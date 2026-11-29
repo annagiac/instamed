@@ -334,7 +334,7 @@ async function toCard(article) {
   }
   if (!SPECIALTIES[card.specialty]) card.specialty = article.journalSpecialty ?? FALLBACK_SPECIALTY;
   const { abstract, sections, journalSpecialty, ...meta } = article;
-  return { ...meta, ...card, aiSummary, addedAt: new Date().toISOString() };
+  return { ...meta, ...card, aiSummary, model: aiSummary ? MODEL : null, addedAt: new Date().toISOString() };
 }
 
 // ---------------------------------------------------------------- main

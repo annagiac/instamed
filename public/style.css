@@ -162,6 +162,45 @@ button { font: inherit; color: inherit; }
 .disclaimer { font-size: 12px; color: var(--muted); margin-top: 10px; }
 .when { display: block; padding: 6px 14px 0; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .3px; }
 
+/* ---------- 🐞 feedback ---------- */
+.bug-btn {
+  position: fixed; z-index: 15;
+  right: max(16px, calc(50vw - 235px + 16px)); /* stays inside the 470px column on desktop */
+  bottom: calc(20px + env(safe-area-inset-bottom));
+  width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--line);
+  background: var(--surface); font-size: 22px; cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0,0,0,.18);
+}
+.bug-btn:active { transform: scale(0.92); }
+
+.sheet {
+  width: 100%; max-width: 470px; margin: auto auto 0; padding: 0; border: 0;
+  border-radius: 18px 18px 0 0; background: var(--surface); color: var(--text);
+}
+.sheet::backdrop { background: rgba(0,0,0,.45); }
+.sheet-inner { position: relative; padding: 10px 16px calc(16px + env(safe-area-inset-bottom)); }
+.sheet-grip { width: 40px; height: 4px; border-radius: 2px; background: var(--line); margin: 0 auto 12px; }
+.sheet h2 { margin: 0 0 8px; font-size: 17px; }
+.bug-where {
+  margin: 0 0 10px; padding: 8px 10px; border-radius: 8px; background: var(--chip);
+  color: var(--muted); font-size: 13px;
+}
+.sheet textarea {
+  width: 100%; resize: vertical; padding: 10px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--text);
+  font: 16px/1.4 var(--font); /* 16px stops iPhone zooming in */
+}
+.sheet-actions { display: flex; gap: 8px; margin-top: 12px; }
+.btn {
+  flex: 1; padding: 11px; border-radius: 10px; border: 0; cursor: pointer;
+  background: var(--chip); font-weight: 600;
+}
+.btn.primary { background: var(--accent); color: #fff; }
+.sheet-close {
+  position: absolute; top: 8px; right: 10px; width: 32px; height: 32px;
+  border: 0; border-radius: 50%; background: none; color: var(--muted); cursor: pointer; font-size: 16px;
+}
+
 /* ---------- toast ---------- */
 .toast {
   position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); translate: -50% 0;

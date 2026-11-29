@@ -14,6 +14,7 @@ const refreshBtn = document.getElementById("refresh");
 const toastEl = document.getElementById("toast");
 
 let items = [];
+let feedUpdated = null;
 let activeFilter = "All";
 
 // ---- tiny localStorage wrapper (saved posts) ----
@@ -44,6 +45,7 @@ function el(tag, props = {}, ...children) {
 // ---- build one post ----
 function renderPost(item) {
   const post = template.content.firstElementChild.cloneNode(true);
+  post.dataset.id = item.id;
   const account = accountFor(item.specialty);
   const [c1, c2] = account.colors;
   const handle = handleFor(item.specialty);
@@ -196,6 +198,7 @@ async function refresh(initial = false) {
     const before = new Set(items.map((i) => i.id));
     const data = await loadFeed();
     items = data.items ?? [];
+    feedUpdated = data.updated;
     const newCount = items.filter((i) => !before.has(i.id)).length;
     renderFilters();
     renderFeed();
@@ -210,6 +213,97 @@ async function refresh(initial = false) {
     refreshBtn.classList.remove("spinning");
   }
 }
+
+// ---- 🐞 feedback: note + where you were in the app ----
+const FEEDBACK_REPO = "annagiac/instamed"; // suggestions become GitHub issues here
+const bugSheet = document.getElementById("bug-sheet");
+const bugText = document.getElementById("bug-text");
+const bugWhere = document.getElementById("bug-where");
+let bugContext = null;
+
+// Works out which post is in the middle of the screen, which slide it's on, etc.
+function currentContext() {
+  let best = null, bestDist = Infinity;
+  for (const p of feedEl.querySelectorAll(".post")) {
+    const r = p.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > innerHeight) continue;
+    const d = Math.abs((r.top + r.bottom) / 2 - innerHeight / 2);
+    if (d < bestDist) { best = p; bestDist = d; }
+  }
+  const ctx = {
+    filter: activeFilter,
+    screen: `${innerWidth}x${innerHeight}`,
+    installedApp: matchMedia("(display-mode: standalone)").matches || navigator.standalone === true,
+    theme: matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light",
+    feedUpdated: feedUpdated ?? "unknown",
+    time: new Date().toISOString(),
+  };
+  if (best) {
+    const item = items.find((i) => i.id === best.dataset.id);
+    const carousel = best.querySelector(".carousel");
+    const slides = carousel.querySelectorAll(".slide");
+    const idx = Math.round(carousel.scrollLeft / carousel.clientWidth);
+    const heading = idx === 0 ? "Cover" : item?.slides?.[idx - 1]?.heading;
+    Object.assign(ctx, {
+      postId: item?.id,
+      postHook: item?.hook,
+      specialty: item?.specialty,
+      journal: item?.journal,
+      slide: `${idx + 1}/${slides.length} (${heading})`,
+      captionOpen: !best.querySelector(".caption-full").hidden,
+      aiSummary: item?.aiSummary,
+      model: item?.model ?? "n/a",
+    });
+  }
+  return ctx;
+}
+
+function contextLabel(ctx) {
+  if (!ctx.postId) return `📍 Feed · filter: ${ctx.filter}`;
+  return `📍 ${handleFor(ctx.specialty)} post · slide ${ctx.slide}` + (ctx.captionOpen ? " · caption open" : "");
+}
+
+function feedbackReport() {
+  const lines = Object.entries(bugContext).map(([k, v]) => `- **${k}**: ${v}`);
+  return `${bugText.value.trim()}\n\n---\n**Where I was in the app**\n${lines.join("\n")}`;
+}
+
+document.getElementById("bug-btn").onclick = () => {
+  bugContext = currentContext();
+  bugWhere.textContent = contextLabel(bugContext);
+  bugText.value = store.get("instamed-bug-draft", "");
+  bugSheet.showModal();
+  bugText.focus();
+};
+bugText.addEventListener("input", () => store.set("instamed-bug-draft", bugText.value));
+bugSheet.addEventListener("click", (e) => { if (e.target === bugSheet) bugSheet.close(); }); // tap backdrop to close
+
+function finishFeedback(msg) {
+  store.set("instamed-bug-draft", "");
+  bugText.value = "";
+  bugSheet.close();
+  toast(msg);
+}
+
+document.getElementById("bug-send").onclick = () => {
+  if (!bugText.value.trim()) return bugText.focus();
+  const first = bugText.value.trim().split("\n")[0];
+  const title = `🐞 ${first.length > 60 ? first.slice(0, 60) + "…" : first}`;
+  const url = `https://github.com/${FEEDBACK_REPO}/issues/new?title=${encodeURIComponent(title)}` +
+    `&body=${encodeURIComponent(feedbackReport())}&labels=feedback`;
+  window.open(url, "_blank", "noopener");
+  finishFeedback("Opening GitHub… tap “Create” there to save it");
+};
+
+document.getElementById("bug-copy").onclick = async () => {
+  if (!bugText.value.trim()) return bugText.focus();
+  try {
+    await navigator.clipboard.writeText(feedbackReport());
+    finishFeedback("Copied 📋");
+  } catch {
+    toast("Couldn't copy — select the text and copy it manually");
+  }
+};
 
 refreshBtn.onclick = () => refresh(false);
 fetch("specialties.json")

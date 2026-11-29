@@ -7,6 +7,13 @@
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
     <title>InstaMed</title>
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <!-- installable, full-screen "home screen app" -->
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="InstaMed" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -26,6 +33,22 @@
     </main>
 
     <div id="toast" class="toast" role="status" hidden></div>
+
+    <!-- 🐞 feedback: notes are tagged with what you were looking at -->
+    <button id="bug-btn" class="bug-btn" aria-label="Suggest an improvement" title="Suggest an improvement">🐞</button>
+    <dialog id="bug-sheet" class="sheet" aria-labelledby="bug-title">
+      <form method="dialog" class="sheet-inner">
+        <div class="sheet-grip" aria-hidden="true"></div>
+        <h2 id="bug-title">Suggest an improvement</h2>
+        <p class="bug-where" id="bug-where"></p>
+        <textarea id="bug-text" rows="5" placeholder="What's wrong, confusing, or could be better here?"></textarea>
+        <div class="sheet-actions">
+          <button type="button" id="bug-copy" class="btn">Copy</button>
+          <button type="button" id="bug-send" class="btn primary">Send to GitHub</button>
+        </div>
+        <button type="submit" class="sheet-close" aria-label="Close">✕</button>
+      </form>
+    </dialog>
 
     <template id="post-template">
       <article class="post">
