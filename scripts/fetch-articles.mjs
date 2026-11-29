@@ -32,7 +32,7 @@ const PUBMED_COUNT = Number(process.env.PUBMED_COUNT ?? 12); // articles per run
 const MEDRXIV_COUNT = Number(process.env.MEDRXIV_COUNT ?? 4); // preprints per run
 const MAX_FEED_ITEMS = 300; // oldest cards drop off after this
 const LOOKBACK_DAYS = 3;
-const MODEL = process.env.CLAUDE_MODEL ?? "claude-opus-5-5";
+const MODEL = process.env.CLAUDE_MODEL || "claude-opus-5-5"; // empty/unset -> default
 
 let useAI = !process.argv.includes("--no-ai");
 
@@ -356,7 +356,7 @@ async function main() {
     ...pubmed.filter((a) => !seen.has(a.id)).slice(0, PUBMED_COUNT),
     ...medrxiv.filter((a) => !seen.has(a.id)).slice(0, MEDRXIV_COUNT),
   ];
-  console.log(`Found ${fresh.length} new articles (${useAI ? "Claude summaries" : "no-AI mode"}).`);
+  console.log(`Found ${fresh.length} new articles (${useAI ? `Claude summaries with ${MODEL}` : "no-AI mode"}).`);
 
   const cards = [];
   for (let i = 0; i < fresh.length; i += 4) {
