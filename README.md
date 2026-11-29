@@ -10,7 +10,7 @@ PubMed (top journals) ─┐
 medRxiv (preprints) ───┘
 ```
 
-- **Sources:** new papers with abstracts from about 27 high-impact journals on PubMed (NEJM, Lancet, JAMA, BMJ, Nature Medicine and others; the list is in `JOURNALS` in the script), plus a few medRxiv preprints, which carry a "Preprint" badge.
+- **Sources:** new papers with abstracts from 52 journals worldwide on PubMed: North America, Europe, China, Japan, Korea, India, Australia, Latin America, Africa and the Middle East. Each run rotates through the regions so no single country dominates. The list is in `public/sources.json`, plus a few medRxiv preprints, which carry a "Preprint" badge.
 - **Cards:** each post has a cover slide with a catchy headline and four slides: *The finding*, *How they studied it*, *Why it matters* and *Keep in mind*. The caption holds a longer summary, key terms and links.
 - **Daily update:** a GitHub Action runs every morning, adds new cards and redeploys the site.
 - **Refresh button (↻):** reloads the feed and tells you how many posts are new.

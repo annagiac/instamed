@@ -55,7 +55,8 @@ function renderPost(item) {
   avatar.style.setProperty("--ring", c1);
   avatar.style.setProperty("--avatar-bg", `color-mix(in srgb, ${c1} 18%, var(--chip))`);
   post.querySelector(".specialty").textContent = handle;
-  post.querySelector(".journal").textContent = item.journal ?? item.source;
+  const flag = item.country ?? SOURCES?.journals.find((j) => j.name === item.journal)?.country;
+  post.querySelector(".journal").textContent = (flag ? flag + " " : "") + (item.journal ?? item.source);
   const badge = post.querySelector(".badge");
   const preprint = item.peerReviewed === false;
   badge.textContent = preprint ? "Preprint" : "✓ Peer-reviewed";
@@ -246,9 +247,11 @@ function renderRefs() {
 
   const hero = el("div", { className: "refs-hero" },
     el("h2", { textContent: "📚 Where your posts come from" }),
-    el("p", { textContent: "Every card links back to the original paper. These are the places we read every morning." }),
+    el("p", { textContent: "Every card links back to the original paper. Every morning we read journals from all over the world." }),
     el("div", { className: "stats" },
-      ...[[SOURCES.journals.length, "journals"], [SOURCES.databases.length, "databases"], [items.length, "posts so far"]]
+      ...[[SOURCES.journals.length, "journals"],
+        [new Set(SOURCES.journals.map((j) => j.country).filter((c) => !"🌐🌍🌎🌏🇪🇺".includes(c))).size, "countries"],
+        [items.length, "posts so far"]]
         .map(([n, label]) => el("div", { className: "stat" }, el("b", { textContent: n }), el("span", { textContent: label })))));
 
   const card = (src, extra) => el("a", { className: "src-card", href: src.url, ...ext },
@@ -277,14 +280,21 @@ function renderRefs() {
       mono,
       n ? el("span", { className: "j-count", textContent: n, title: `${n} posts in your feed` }) : null,
       el("div", {}, el("div", { className: "j-name", textContent: j.name }),
-        el("div", { className: "j-spec", textContent: j.specialty ? `${acc.emoji} ${j.specialty}` : "🩺 All of medicine" })),
+        el("div", { className: "j-spec", textContent: `${j.country}  ${j.specialty ?? "All of medicine"}` })),
       el("span", { className: "j-arrow", textContent: "↗" }));
   };
-  const families = [...new Set(SOURCES.journals.map((j) => j.family))];
-  const journals = families.flatMap((f) => [
-    el("h4", { textContent: f }),
-    el("div", { className: "journal-grid" }, ...SOURCES.journals.filter((j) => j.family === f).map(tile)),
-  ]);
+  const order = SOURCES.regionOrder ?? [];
+  const regions = [...new Set(SOURCES.journals.map((j) => j.region))]
+    .sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
+  const journals = regions.flatMap((r) => {
+    const list = SOURCES.journals.filter((j) => j.region === r);
+    return [
+      el("h4", { className: "region" },
+        el("span", { textContent: `${SOURCES.regionEmoji?.[r] ?? "🌐"} ${r}` }),
+        el("span", { className: "region-count", textContent: `${list.length} journal${list.length === 1 ? "" : "s"}` })),
+      el("div", { className: "journal-grid" }, ...list.map(tile)),
+    ];
+  });
 
   const steps = el("div", { className: "steps" },
     ...[["🔎", "New papers found on PubMed & medRxiv"], ["✨", "Simplified by Claude for first-years"], ["📱", "In your feed every morning"]]

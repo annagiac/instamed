@@ -102,14 +102,14 @@ const MEDRXIV_CATEGORIES = [
 const specialtyForCategory = (category = "") =>
   MEDRXIV_CATEGORIES.find(([kw]) => category.toLowerCase().includes(kw))?.[1] ?? FALLBACK_SPECIALTY;
 
-async function fetchPubMed(count) {
+async function fetchPubMed() {
   const term =
     `(${Object.keys(JOURNALS).map((j) => `"${j}"[ta]`).join(" OR ")}) AND hasabstract[text] ` +
     'AND ("journal article"[pt] OR "review"[pt]) ' +
     "NOT (comment[pt] OR editorial[pt] OR letter[pt] OR news[pt] OR published erratum[pt])";
   const search = await getJSON(
     "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json" +
-      `&datetype=edat&reldate=${LOOKBACK_DAYS + 4}&retmax=${count * 3}` +
+      `&datetype=edat&reldate=${LOOKBACK_DAYS + 4}&retmax=250` + // many candidates, balanced by region later
       `&term=${encodeURIComponent(term)}`,
   );
   const ids = search.esearchresult?.idlist ?? [];
@@ -142,6 +142,8 @@ async function fetchPubMed(count) {
       source: "PubMed",
       journal,
       journalSpecialty: known?.specialty ?? null,
+      country: known?.country ?? null,
+      region: known?.region ?? "Other",
       peerReviewed: true,
       date: isoDate(new Date()),
       url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/`,
@@ -151,7 +153,27 @@ async function fetchPubMed(count) {
       sections,
     });
   }
-  return articles.slice(0, count);
+  return articles;
+}
+
+// Pick articles fairly: rotate through world regions, and within a region through journals,
+// so busy journals (and busy regions) can't fill the whole feed.
+function pickBalanced(articles, count) {
+  const order = SOURCES.regionOrder ?? [];
+  const regions = {};
+  for (const a of articles) ((regions[a.region] ??= {})[a.journal] ??= []).push(a);
+  const queues = Object.keys(regions)
+    .sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99))
+    .map((r) => {
+      const journals = Object.values(regions[r]);
+      const q = [];
+      for (let i = 0; journals.some((j) => j[i]); i++) journals.forEach((j) => j[i] && q.push(j[i]));
+      return q;
+    });
+  const picked = [];
+  for (let i = 0; picked.length < count && queues.some((q) => q[i]); i++)
+    for (const q of queues) if (q[i] && picked.length < count) picked.push(q[i]);
+  return picked;
 }
 
 // medRxiv: health-science preprints (new, NOT yet peer reviewed).
@@ -321,14 +343,18 @@ async function main() {
   }
   const seen = new Set(feed.items.map((i) => i.id));
 
-  const results = await Promise.allSettled([fetchPubMed(PUBMED_COUNT * 2), fetchMedRxiv(MEDRXIV_COUNT * 3)]);
+  const results = await Promise.allSettled([fetchPubMed(), fetchMedRxiv(MEDRXIV_COUNT * 3)]);
   results.forEach((r, i) => r.status === "rejected" && console.warn(`⚠ Source ${i} failed: ${r.reason.message}`));
   const [pubmed, medrxiv] = results.map((r) => (r.status === "fulfilled" ? r.value : []));
 
   const fresh = [
-    ...pubmed.filter((a) => !seen.has(a.id)).slice(0, PUBMED_COUNT),
+    ...pickBalanced(pubmed.filter((a) => !seen.has(a.id)), PUBMED_COUNT),
     ...medrxiv.filter((a) => !seen.has(a.id)).slice(0, MEDRXIV_COUNT),
   ];
+  if (process.env.DRY_RUN) { // preview the selection only: no Claude, no changes to feed.json
+    fresh.forEach((f) => console.log(`${(f.country ?? "🧪").padEnd(3)} ${f.journal.slice(0, 42).padEnd(42)} | ${f.title.slice(0, 60)}`));
+    return;
+  }
   console.log(`Found ${fresh.length} new articles (${useAI ? `Claude summaries with ${MODEL}` : "no-AI mode"}).`);
 
   const cards = [];
