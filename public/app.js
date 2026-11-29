@@ -279,6 +279,11 @@ let view = "home";
 let SOURCES = null;
 
 function showView(hash) {
+  if (hash === "#owner") { // owner-only setup link: unlock the fetch button on this device
+    history.replaceState(null, "", "#refs");
+    setTimeout(openTokenSheet, 300);
+    hash = "#refs";
+  }
   const next = ["home", "saved", "refs"].includes(hash.slice(1)) ? hash.slice(1) : "home";
   const changed = next !== view;
   view = next;
@@ -365,12 +370,14 @@ function renderRefs() {
     el("h3", { textContent: "Journals we follow" }), ...journals,
     el("h3", { textContent: "How your cards are made" }), steps,
     el("div", { style: "height:12px" }), ...SOURCES.tools.map((t) => card(t, el("span", { className: "pill", textContent: "AI" }))),
+    ...(ghToken() ? [
     el("h3", { textContent: "Update the feed" }),
     el("div", { className: "fetch-card" },
       el("p", { textContent: "New articles arrive by themselves every morning. Use this only if you want them right now: it takes about 2 minutes and uses a little Claude credit." }),
       el("p", { className: "fetch-meta", textContent: feedUpdated ? `Last update: ${new Date(feedUpdated).toLocaleString(undefined, { weekday: "short", hour: "2-digit", minute: "2-digit" })}` : "" }),
       Object.assign(el("button", { id: "fetch-now", className: "fetch-btn" }), { onclick: () => runJob() }),
-      ghToken() ? Object.assign(el("button", { className: "link-btn", textContent: "Change GitHub token" }), { onclick: openTokenSheet }) : null),
+      Object.assign(el("button", { className: "link-btn", textContent: "Change or remove GitHub token" }), { onclick: openTokenSheet })),
+    ] : []),
     el("p", { className: "refs-note", textContent: "Summaries are written by AI from the abstract only — always check the original paper before relying on a result." }),
   );
 }
@@ -526,12 +533,15 @@ document.getElementById("gh-save").onclick = () => {
   if (!/^(github_pat_|ghp_)/.test(t)) { toast("That doesn't look like a GitHub token"); return ghInput.focus(); }
   store.set("instamed-gh-token", t);
   ghSheet.close();
-  runJob();
+  toast("Fetch button unlocked on this device 🔓", 3000);
+  location.hash = "#refs";
+  if (view === "refs") renderRefs();
 };
 document.getElementById("gh-forget").onclick = () => {
   store.set("instamed-gh-token", null);
   ghSheet.close();
   toast("Token removed from this device");
+  if (view === "refs") renderRefs();
 };
 ghSheet.addEventListener("click", (e) => { if (e.target === ghSheet) ghSheet.close(); });
 
