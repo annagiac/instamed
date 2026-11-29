@@ -1,6 +1,916 @@
 {
-  "updated": "2026-11-29T21:09:19.772Z",
+  "updated": "2026-11-29T21:28:28.715Z",
   "items": [
+    {
+      "id": "pubmed-43085813",
+      "source": "PubMed",
+      "journal": "The BMJ",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085813/",
+      "doiUrl": "https://doi.org/10.1136/bmj-2026-085090",
+      "title": "Advances in the management of myasthenia gravis.",
+      "hook": "A muscle-weakness disease is becoming far more treatable",
+      "plain_summary": "Experts reviewed how new antibody discoveries and many new drugs are changing care for myasthenia gravis.",
+      "emoji": "💪",
+      "specialty": "Neurology",
+      "tags": [
+        "myasthenia gravis",
+        "autoimmune",
+        "neuromuscular junction",
+        "review",
+        "immunotherapy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Myasthenia gravis, where the immune system attacks the nerve-muscle connection, has shifted from a often disabling, sometimes deadly disease to one that is increasingly manageable, thanks to antibody discoveries and many new treatments."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review, not a new experiment: experts summarised existing research on who gets the disease, its causes, diagnosis, and treatments, from older drugs and thymus removal to newer antibody-targeting medicines."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors now have many options, including drugs that block complement (an immune attack system) or speed antibody removal. Choosing well, including in pregnancy or crisis, and communicating clearly with patients improves outcomes."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "A review summarises others' work and reports no new data. The authors note newer drugs still need more robust evidence on safety and on which patients benefit most."
+        }
+      ],
+      "caption": "This BMJ review gives an overview of myasthenia gravis, an autoimmune disease causing fluctuating muscle weakness that worsens with use. Identifying different antibody subtypes has helped classify patients and guide treatment. Established therapies include acetylcholinesterase inhibitors, steroids, immunosuppressants, IV immunoglobulin, plasma exchange, B cell depleting drugs, complement inhibitors, FcRn inhibitors and thymectomy. The authors also cover emerging treatments, pregnancy, myasthenic crisis and personalised care. They stress that good doctor-patient communication supports adherence, and that more data and better treatment algorithms are still needed.",
+      "key_terms": [
+        {
+          "term": "Neuromuscular junction",
+          "definition": "The synapse where a motor nerve releases acetylcholine to make a muscle fibre contract."
+        },
+        {
+          "term": "Myasthenic crisis",
+          "definition": "A dangerous flare where breathing muscles weaken enough that a patient may need help breathing."
+        },
+        {
+          "term": "Thymectomy",
+          "definition": "Surgical removal of the thymus, an immune gland in the chest linked to the disease."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:27:55.539Z"
+    },
+    {
+      "id": "pubmed-43085809",
+      "source": "PubMed",
+      "journal": "The BMJ",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085809/",
+      "doiUrl": "https://doi.org/10.1136/bmj-2026-101239",
+      "title": "Preconception antidepressant use in fathers and risk of metabolic disorders in offspring: Danish population based cohort study.",
+      "hook": "Dads on antidepressants: is baby's health affected?",
+      "plain_summary": "Kids of dads taking antidepressants before conception had slightly more metabolic problems, but likely due to dad's depression, not the pills.",
+      "emoji": "👨‍🍼",
+      "specialty": "Pharmacology",
+      "tags": [
+        "antidepressants",
+        "fathers",
+        "preconception",
+        "metabolic disorders",
+        "obesity",
+        "cohort study",
+        "Denmark"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Children whose fathers took antidepressants in the 3 months before pregnancy had about a fifth higher risk of metabolic problems. But compared with kids of dads who took them only during pregnancy, there was no extra risk."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cohort study using Danish national records: about 1.4 million babies born 2000–2023 were followed for around 12 years on average, comparing kids by whether and when their fathers used antidepressants."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Men needing antidepressants may worry about harming future children. These results suggest the medicine itself probably isn't the cause, offering reassurance so fathers aren't pushed to stop treatment they need."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is observational: it shows links, not proof. Dad's underlying mental health, genes or lifestyle likely explain the small extra risk, and records may miss milder cases like untreated overweight."
+        }
+      ],
+      "caption": "Researchers asked whether fathers taking antidepressants while sperm are forming (about three months before pregnancy) affects their children's risk of type 2 diabetes, high blood pressure, high cholesterol or obesity. Using Danish registers covering over 1.3 million children, they found a slightly higher risk overall (hazard ratio 1.20), mostly driven by high blood pressure. However, when exposed children were compared with kids whose fathers started antidepressants only during the pregnancy, a group with similar paternal mental health, the extra risk disappeared. The authors conclude the small increase is probably explained by fathers' underlying mental health conditions rather than the drugs. This is reassuring for men treated with antidepressants before conception, though observational data cannot fully prove cause.",
+      "key_terms": [
+        {
+          "term": "Spermatogenesis",
+          "definition": "The process of making sperm, taking roughly three months, so drugs taken then could in theory affect sperm."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "Compares how often an event happens over time in one group versus another; 1.20 means about 20% higher rate."
+        },
+        {
+          "term": "Propensity score weighting",
+          "definition": "A statistical method that balances groups on measured traits (like age or income) to make comparisons fairer in non-randomised studies."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:27:56.331Z"
+    },
+    {
+      "id": "pubmed-43085471",
+      "source": "PubMed",
+      "journal": "Gastroenterology",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085471/",
+      "doiUrl": "https://doi.org/10.1053/j.gastro.2026.10.388",
+      "title": "A Multicenter Randomized Open-Label Trial of On-Demand Direct Oral Anticoagulant Cessation in Colonoscopic Polypectomy (The MADOWAZU Trial).",
+      "hook": "Keep blood thinners until colonoscopy day? Seems safe",
+      "plain_summary": "Stopping blood thinners only if a growth is actually removed during colonoscopy caused no more serious bleeding than stopping beforehand.",
+      "emoji": "🩸",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "colonoscopy",
+        "polyp removal",
+        "blood thinners",
+        "anticoagulants",
+        "randomised trial",
+        "bleeding"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Serious bleeding after polyp removal was similar whether patients kept taking their blood thinner until colonoscopy day (3.2%) or stopped it beforehand (4.4%). Minor bleeding during the procedure, easily stopped, was more common when continuing."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial at 33 Japanese hospitals: 314 people on modern blood-thinning pills who had polyps (small gut growths) removed were split by chance into 'stop before' or 'stop only if a polyp is removed'."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many colonoscopies remove no polyps, so stopping blood thinners in advance can be unnecessary. This simpler approach meant fewer missed doses for those patients, which could help protect them from clots like strokes."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Everyone knew which group they were in, which can bias judgements. The study was fairly small and in Japan only, so rare problems like clots may have been missed and results may differ elsewhere."
+        }
+      ],
+      "caption": "Guidelines usually tell patients on direct oral anticoagulants to pause them before colonoscopy, even though many end up having no polyp removed. This Japanese trial randomly assigned patients to either a scheduled pause before the procedure or an on-demand pause only after polyp removal. Among 314 patients who had polyps removed, clinically significant bleeding was 4.4% with scheduled stopping and 3.2% with on-demand stopping, meeting the test for being 'not worse'. Controllable bleeding during the procedure was more frequent with on-demand stopping (7.0% vs 3.4%). Patients without polyp removal missed fewer doses with the on-demand approach, and no clotting events occurred. The trial was open-label and modest in size, so findings should be confirmed.",
+      "key_terms": [
+        {
+          "term": "Direct oral anticoagulant (DOAC)",
+          "definition": "A modern blood-thinning pill (e.g. apixaban) that blocks clotting factors to prevent strokes and blood clots."
+        },
+        {
+          "term": "Polypectomy",
+          "definition": "Removing a polyp, a small growth on the inner lining of the bowel, usually during colonoscopy to prevent cancer."
+        },
+        {
+          "term": "Noninferiority trial",
+          "definition": "A study designed to show a new approach is not meaningfully worse than the standard one, within a pre-set margin."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:27:55.720Z"
+    },
+    {
+      "id": "pubmed-43085470",
+      "source": "PubMed",
+      "journal": "Gastroenterology",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085470/",
+      "doiUrl": "https://doi.org/10.1053/j.gastro.2026.10.390",
+      "title": "Acute Pancreatitis Reporting Across CFTR Modulators: A Regimen-Specific Pharmacovigilance Analysis.",
+      "hook": "Which cystic fibrosis pill gets more pancreas reports?",
+      "plain_summary": "Safety reports show pancreas inflammation is reported more often with one cystic fibrosis drug than with combination drugs.",
+      "emoji": "🫁",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "cystic fibrosis",
+        "acute pancreatitis",
+        "CFTR modulators",
+        "ivacaftor",
+        "drug safety",
+        "pharmacovigilance"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Reports of acute pancreatitis (sudden pancreas inflammation) were more common with ivacaftor used alone than with combination drugs containing a 'corrector' — roughly 4.5 times higher odds of being reported."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "They searched over 13 million US drug side-effect reports (2016–2026), comparing how often pancreatitis appeared with each cystic fibrosis drug. A separate Canadian database showed the same pattern."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "These drugs transform cystic fibrosis care, but some patients may get pancreatitis after starting them. Knowing which regimen has more reports can help doctors watch for belly pain and pancreas problems."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Side-effect reports are voluntary and incomplete. They show which drugs get reported more often, not true risk or proof the drug caused it. Patients on ivacaftor alone may also have more working pancreas to begin with."
+        }
+      ],
+      "caption": "Researchers checked US and Canadian drug safety databases for reports of acute pancreatitis in people taking CFTR modulators, the drugs that fix the faulty protein in cystic fibrosis. Overall, pancreatitis was reported more often with these drugs than with other medicines. Within the class, ivacaftor alone had clearly higher reporting than corrector-containing combinations, and this held up across several checks and in Canada's database. Because reporting systems lack full patient details and true usage numbers, this is a safety signal, not a measured risk. It suggests doctors should stay alert to pancreatitis, especially with ivacaftor monotherapy.",
+      "key_terms": [
+        {
+          "term": "CFTR modulator",
+          "definition": "A drug that helps the faulty CFTR chloride channel in cystic fibrosis work better or reach the cell surface."
+        },
+        {
+          "term": "Pharmacovigilance",
+          "definition": "Monitoring medicines after approval by collecting and analysing reports of possible side effects."
+        },
+        {
+          "term": "Reporting odds ratio",
+          "definition": "A measure of how much more often a side effect is reported with one drug compared with others in a reporting database."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:27:56.021Z"
+    },
+    {
+      "id": "pubmed-43085380",
+      "source": "PubMed",
+      "journal": "The Lancet Oncology",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085380/",
+      "doiUrl": "https://doi.org/10.1016/S1470-2045(26)00431-6",
+      "title": "Population characteristics and induction treatment outcomes of patients with metastatic clear-cell renal cell carcinoma treated with ipilimumab plus nivolumab (A031704/PDIGREE): an adaptive, randomised, open-label, phase 3 trial.",
+      "hook": "Kidney cancer immunotherapy proves safe in big trial",
+      "plain_summary": "In over 1,000 people with spread kidney cancer, a standard two-drug immune treatment showed no new safety worries.",
+      "emoji": "🫘",
+      "specialty": "Oncology",
+      "tags": [
+        "kidney cancer",
+        "immunotherapy",
+        "renal cell carcinoma",
+        "phase 3 trial",
+        "drug safety"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The first 12 weeks of a two-drug immune treatment caused no new safety problems. Serious side effects like severe diarrhoea (about 5%) were uncommon. About a third of patients stopped before the next step."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "1,111 US adults with spread kidney cancer got the immune drugs first. Then, based on tumour response, some were split by chance (randomised) into two follow-up treatments. This report covers only the first step."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It is the largest group treated this way so far, including sicker, community-hospital patients. It supports giving this combo first, then tailoring next treatment to how the tumour responds."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The main question—whether tailored follow-up helps people live longer—isn't answered yet. Most patients were White men, and 44 died during step 1, about a third possibly from treatment."
+        }
+      ],
+      "caption": "The PDIGREE trial tests a 'response-adapted' approach for metastatic clear-cell kidney cancer: everyone starts with ipilimumab plus nivolumab, then next treatment depends on how the tumour responds at 12 weeks. This early report describes 1,111 enrolled patients and safety during the first step. Severe treatment-related side effects were mostly diarrhoea (4.8%) and raised liver enzymes (3.6%), with no new safety signals. 746 patients moved to step 2, and 596 were randomised to nivolumab alone or with cabozantinib. Patients reaching step 2 were less often poor-risk or had fewer bone metastases. The main survival results are still pending.",
+      "key_terms": [
+        {
+          "term": "Immune checkpoint inhibitor",
+          "definition": "A drug (like ipilimumab or nivolumab) that releases the 'brakes' on immune cells so they can attack cancer."
+        },
+        {
+          "term": "Metastatic",
+          "definition": "Cancer that has spread from where it started to other parts of the body."
+        },
+        {
+          "term": "Adverse event grade 3",
+          "definition": "A severe side effect, often needing hospital care, on a 1–5 scale where 5 is death."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:28:05.454Z"
+    },
+    {
+      "id": "pubmed-43085379",
+      "source": "PubMed",
+      "journal": "The Lancet Diabetes & Endocrinology",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085379/",
+      "doiUrl": "https://doi.org/10.1016/S2213-8587(26)00249-4",
+      "title": "Effect of CagriSema 2·4 mg/2·4 mg on glycaemic outcomes and their association with weight loss: a substudy of the randomised, double-masked, parallel-group, phase 3a REDEFINE 2 trial.",
+      "hook": "Weekly diabetes shot keeps blood sugar steadier",
+      "plain_summary": "A weekly two-drug injection helped people with diabetes and extra weight spend far more time with healthy blood sugar.",
+      "emoji": "📈",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "type 2 diabetes",
+        "obesity",
+        "continuous glucose monitoring",
+        "weight loss",
+        "randomised trial"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "After 68 weeks, people on the weekly injection spent about 43 percentage points more of their day with blood sugar in the healthy range than those on a dummy shot. They also lost about 17% of body weight."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: 199 US adults with type 2 diabetes and overweight were split by chance (3 to 1) into drug or placebo groups. Nobody knew who got which. A skin sensor tracked blood sugar around the clock."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Sensors show what single blood tests miss: how sugar rises and falls all day. A treatment that tackles both weight and blood sugar together could simplify care for many patients with diabetes."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a small subgroup, mostly White US patients, and the authors call it hypothesis-generating (ideas to test further). Side effects, mostly mild or moderate, were common. The drugmaker funded the study."
+        }
+      ],
+      "caption": "CagriSema combines two hormone-like drugs, cagrilintide and semaglutide, given as one weekly injection. In the larger REDEFINE 2 trial it caused major weight loss in adults with type 2 diabetes and overweight or obesity. This substudy fitted 199 US participants with continuous glucose monitors at three points over 68 weeks. Compared with placebo, the drug raised time in the healthy glucose range by about 43 percentage points and time in a tighter range by about 48 points. Adverse events occurred in 97% on the drug versus 84% on placebo, mostly mild or moderate. Results are hypothesis-generating and industry-funded.",
+      "key_terms": [
+        {
+          "term": "Continuous glucose monitoring (CGM)",
+          "definition": "A small sensor worn on the skin that measures sugar levels in body fluid every few minutes, day and night."
+        },
+        {
+          "term": "Time in range (TIR)",
+          "definition": "The percentage of the day a person's blood sugar stays within a target range, here 3.9–10.0 mmol/L."
+        },
+        {
+          "term": "Placebo",
+          "definition": "A dummy treatment with no active drug, used for comparison so researchers can see the real drug effect."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:28:04.388Z"
+    },
+    {
+      "id": "pubmed-43085372",
+      "source": "PubMed",
+      "journal": "The Lancet",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085372/",
+      "doiUrl": "https://doi.org/10.1016/S0140-6736(26)01640-5",
+      "title": "Myocardial injury with non-obstructive coronary arteries: diagnostic pathways and stratified treatment.",
+      "hook": "Heart attacks without blocked arteries need detective work",
+      "plain_summary": "Some people have heart damage with clear arteries; experts say doctors must find the specific cause before treating.",
+      "emoji": "🔍",
+      "specialty": "Cardiology",
+      "tags": [
+        "MINOCA",
+        "heart attack",
+        "coronary arteries",
+        "cardiac MRI",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Heart muscle damage can happen even when the heart's arteries look open. The authors argue this isn't one disease but many causes, so treatment should match the cause, not copy standard heart attack care."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review: experts summarised existing research rather than running a new experiment. They proposed a step-by-step plan for choosing tests like heart scans and artery imaging to pin down the cause."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Causes range from small plaque cracks to artery spasms, tiny-vessel disease, or non-heart problems. Treating everyone the same may miss the real problem, so future doctors need to investigate further."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "A review offers expert interpretation, not new trial results. The abstract says evidence for tailored treatment is 'emerging', meaning it's promising but not yet proven by large studies."
+        }
+      ],
+      "caption": "MINOCA, now called myocardial injury with non-obstructive coronary arteries, describes heart muscle damage when angiography shows no major artery blockage. This Lancet review treats it as a working diagnosis with many possible mechanisms, including plaque disruption, abnormal artery tightening, small-vessel disease and non-coronary conditions. The authors propose a practical framework combining intracoronary imaging, cardiac MRI and coronary function testing, balanced against risk and available resources. They argue treatment should follow the underlying cause rather than standard heart attack protocols. Emerging evidence supports this stratified approach, though more research is needed.",
+      "key_terms": [
+        {
+          "term": "Angiography",
+          "definition": "An X-ray test using dye injected into blood vessels to show whether arteries are narrowed or blocked."
+        },
+        {
+          "term": "Cardiac magnetic resonance (MRI)",
+          "definition": "A scan using magnets and radio waves to make detailed pictures of heart muscle, revealing damage or inflammation."
+        },
+        {
+          "term": "Coronary vasomotor dysfunction",
+          "definition": "When the heart's arteries tighten (spasm) or fail to widen properly, reducing blood flow without a fixed blockage."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:28:04.926Z"
+    },
+    {
+      "id": "pubmed-43084788",
+      "source": "PubMed",
+      "journal": "NEJM",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084788/",
+      "doiUrl": "https://doi.org/10.1056/NEJMra2605238",
+      "title": "Giant-Cell Arteritis.",
+      "hook": "Inflamed head arteries in older adults need speed",
+      "plain_summary": "A big review explains a blood-vessel inflammation in older people that can steal eyesight if not treated fast.",
+      "emoji": "👵",
+      "specialty": "Immunology & Rheumatology",
+      "tags": [
+        "giant-cell arteritis",
+        "vasculitis",
+        "steroids",
+        "review",
+        "older adults",
+        "imaging"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This is a review, not a new experiment. Its key message: suspected giant-cell arteritis (inflamed large arteries) needs urgent checks, and high-risk patients should start treatment immediately, even before diagnosis is confirmed."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Experts summarised existing research on how the disease develops, what symptoms look like, how it is diagnosed and how it is treated. No new patients were studied, and no new numbers are reported."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Steroids still work but cause many side effects, and the disease often comes back. Better imaging and newer targeted drugs that block specific immune signals may help doctors treat more safely."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "A review reflects the authors' reading of other studies, so it adds no new evidence itself. The authors also say important questions remain unanswered and need further research."
+        }
+      ],
+      "caption": "Giant-cell arteritis is an inflammation of large and medium arteries that affects almost only older adults. This NEJM review stresses that suspected cases need urgent evaluation, and immediate treatment when the risk of blocked blood flow is high. Steroids (glucocorticoids) remain the main treatment, but they are often needed for a long time, cause substantial side effects, and relapses are common. Advances in blood-vessel imaging and immune research have shown the disease varies between patients and led to targeted drugs, such as interleukin-6 receptor blockers and Janus kinase inhibitors. The authors also highlight open questions that still need study.",
+      "key_terms": [
+        {
+          "term": "Vasculitis",
+          "definition": "Inflammation of blood vessel walls, which can narrow them and reduce blood flow to tissues."
+        },
+        {
+          "term": "Granulomatous",
+          "definition": "Describes inflammation in which immune cells cluster into small organised lumps, sometimes including large fused 'giant' cells."
+        },
+        {
+          "term": "Glucocorticoids",
+          "definition": "Steroid medicines, such as prednisone, that strongly suppress inflammation but have many side effects with long-term use."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:28:04.691Z"
+    },
+    {
+      "id": "pubmed-43084787",
+      "source": "PubMed",
+      "journal": "NEJM",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084787/",
+      "doiUrl": "https://doi.org/10.1056/NEJMoa2607848",
+      "title": "Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.",
+      "hook": "Lowering blood pressure helps even low-risk people",
+      "plain_summary": "Pooling 51 trials, blood pressure pills cut heart attacks and strokes by a similar share for everyone, whatever their starting risk.",
+      "emoji": "🩺",
+      "specialty": "Cardiology",
+      "tags": [
+        "blood pressure",
+        "hypertension",
+        "meta-analysis",
+        "cardiovascular risk",
+        "prevention"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Every 5-point drop in the top blood pressure number meant about 10% fewer strokes, heart attacks or heart failure, and this held even for people with under 4% risk over 5 years."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A meta-analysis (pooling data from many studies): researchers combined individual records from 51 randomised trials with about 357,000 people, followed for about 4 years, and grouped them by predicted heart risk."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The relative benefit was the same for everyone, but the absolute gain was bigger in high-risk people: treat 38 high-risk people to prevent one event over 5 years, versus 255 low-risk people."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Treatment had downsides: more low blood pressure or slow heart rate, kidney problems, and dizziness or falls. For low-risk people, small benefits must be weighed against these side effects."
+        }
+      ],
+      "caption": "This NEJM study pooled individual data from 51 randomised trials (357,440 people) comparing blood-pressure-lowering treatment with placebo, other drugs or usual care. Each 5 mm Hg reduction in systolic pressure was linked to about a 10% lower risk of major cardiovascular events, with no difference across risk groups. Because low-risk people have few events to begin with, their absolute benefit was small (0.4 vs 2.6 percentage points over 5 years). Side effects such as low blood pressure, kidney problems and falls were more common with treatment. The results support considering treatment across the risk spectrum, balanced against harms and patient preferences.",
+      "key_terms": [
+        {
+          "term": "Hazard ratio",
+          "definition": "A comparison of how often an event happens over time in one group versus another; 0.90 means about 10% lower risk."
+        },
+        {
+          "term": "Number needed to treat",
+          "definition": "How many people must receive a treatment for one person to avoid a bad outcome."
+        },
+        {
+          "term": "Systolic blood pressure",
+          "definition": "The top number in a blood pressure reading, the pressure when the heart pumps."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:28:13.961Z"
+    },
+    {
+      "id": "pubmed-43084646",
+      "source": "PubMed",
+      "journal": "Science Translational Medicine",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084646/",
+      "doiUrl": "https://doi.org/10.1126/scitranslmed.aee8043",
+      "title": "Reduced microbial touch transmission by engineering the microtopography of medical glove surfaces.",
+      "hook": "Textured gloves pick up far fewer germs",
+      "plain_summary": "Scientists added tiny water-repelling bumps to medical gloves, and they picked up and spread about 98% fewer microbes in lab tests.",
+      "emoji": "🧤",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "hospital infections",
+        "gloves",
+        "microtopography",
+        "bacteria",
+        "infection control",
+        "materials engineering"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Gloves with microscopic patterned surfaces picked up about 98% fewer microbes from contaminated surfaces than normal gloves (a 1.65 log reduction), across all six germs tested."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A lab study: researchers moulded tiny posts or grooves (2.5–15 micrometres) onto commercial gloves, pressed them onto surfaces contaminated with six hospital germs, then counted how many microbes transferred."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Germs spread in hospitals partly via staff hands touching patients and surfaces. Gloves that repel microbes regardless of species could one day help cut hospital-acquired infections."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These were controlled lab experiments, not real hospital use. We don't yet know if these gloves actually lower infection rates in patients, or how they hold up during real clinical work."
+        }
+      ],
+      "caption": "Touching contaminated surfaces is a key way germs spread in hospitals. Researchers engineered medical gloves with tiny water-repelling posts and grooves. In lab touch tests with six clinically important microbes, including Staphylococcus aureus and Klebsiella pneumoniae, modified gloves picked up about 98% fewer cells than plain gloves. When touching several surfaces in sequence, S. aureus transfer dropped from about 44% to under 2%, and similar reductions were seen with dry biofilms and hospital bedrails. The effect seems to come from less contaminated fluid transferring and less surface area for microbes to stick to, but clinical trials are needed to show real-world benefit.",
+      "key_terms": [
+        {
+          "term": "Superhydrophobic",
+          "definition": "Extremely water-repelling; water beads up and rolls off, often because of tiny surface textures that trap air."
+        },
+        {
+          "term": "Fomite",
+          "definition": "An object or surface (like a bedrail) that can carry infectious germs from one person to another."
+        },
+        {
+          "term": "Log reduction",
+          "definition": "A way to express germ reduction by powers of ten: 1 log = 90% fewer, 2 logs = 99% fewer."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:28:15.467Z"
+    },
+    {
+      "id": "pubmed-43084645",
+      "source": "PubMed",
+      "journal": "Science Translational Medicine",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084645/",
+      "doiUrl": "https://doi.org/10.1126/scitranslmed.adz7369",
+      "title": "Multiplex proteomics of cerebrospinal fluid reveals markers of clinical and neuropathological heterogeneity in Lewy body dementia.",
+      "hook": "Spinal fluid clues to a tricky dementia",
+      "plain_summary": "Scientists measured many proteins in spinal fluid to find signs that tell different kinds of Lewy body dementia apart.",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [
+        "Lewy body dementia",
+        "Parkinson's disease",
+        "biomarkers",
+        "cerebrospinal fluid",
+        "proteomics",
+        "Alzheimer's"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People with Lewy body dementia had changes in many spinal fluid proteins linked to nerve connections, inflammation and blood vessels. A smaller set tracked with faster memory decline."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "They tested 852 spinal fluid samples from healthy people and people with Parkinson's or dementia with Lewy bodies, some taken over time. Key brain-protein findings were checked again in 917 people from a separate study."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "This dementia looks different from patient to patient, and there's no good fluid test for it. Protein patterns could one day help doctors diagnose it earlier and tailor care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These are candidate markers, not ready-to-use tests. Some proteins went down with Lewy body disease but up with Alzheimer-type changes, making them hard to read in people with both."
+        }
+      ],
+      "caption": "Lewy body dementia includes Parkinson's disease dementia and dementia with Lewy bodies, and it varies a lot between patients. Researchers used a new tool called NULISA to measure many brain-related proteins at once in 852 spinal fluid samples. They looked for protein patterns linked to diagnosis, memory decline over time, and the hidden brain changes underneath (clumped alpha-synuclein and amyloid-beta). Nerve-connection proteins fell with alpha-synuclein disease but rose with amyloid buildup, which complicates interpretation when both are present. Many brain-change patterns were confirmed in a separate group of 917 people. The results point to promising markers, but they still need testing before clinical use.",
+      "key_terms": [
+        {
+          "term": "Cerebrospinal fluid (CSF)",
+          "definition": "The clear fluid surrounding the brain and spinal cord, usually collected with a lumbar puncture (spinal tap)."
+        },
+        {
+          "term": "Lewy bodies",
+          "definition": "Abnormal clumps of the protein alpha-synuclein inside nerve cells, seen in Parkinson's disease and related dementias."
+        },
+        {
+          "term": "Copathology",
+          "definition": "When a person's brain has more than one disease process at the same time, such as Lewy bodies plus Alzheimer's amyloid."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:28:14.759Z"
+    },
+    {
+      "id": "pubmed-43084644",
+      "source": "PubMed",
+      "journal": "Science Translational Medicine",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084644/",
+      "doiUrl": "https://doi.org/10.1126/scitranslmed.aee2583",
+      "title": "Chimeric antigen receptor macrophage-derived extracellular vesicles engage neutrophils to suppress tumors in preclinical cancer models.",
+      "hook": "Tiny cell bubbles call immune troops on tumors",
+      "plain_summary": "Scientists made cell-free nanoparticles from engineered immune cells that shrank solid tumors in mice by recruiting neutrophils.",
+      "emoji": "🫧",
+      "specialty": "Oncology",
+      "tags": [
+        "immunotherapy",
+        "CAR",
+        "extracellular vesicles",
+        "solid tumors",
+        "neutrophils",
+        "preclinical"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Tiny bubbles released by engineered macrophages, aimed at a liver-cancer protein, slowed tumor growth and extended survival in mice. They worked better with fewer side effects than giving the whole engineered cells."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A laboratory study in mice, including mice carrying human tumors. Researchers engineered macrophages (immune scavenger cells) with a targeting receptor, harvested their extracellular vesicles, and compared tumor growth and survival with and without treatment."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "CAR T cell therapy works in blood cancers but struggles against solid tumors. A cell-free, off-the-shelf vesicle could be safer, easier to make, and it recruits neutrophils, an underused anti-tumor force."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is animal and lab work only. Mouse tumors often respond better than human ones, and safety, dosing and manufacturing in people remain untested."
+        }
+      ],
+      "caption": "CAR T cells transformed blood cancer care but do poorly in solid tumors. Here researchers engineered macrophages with a nanobody-based CAR against glypican-3, a protein found on liver cancer, then collected the vesicles these cells shed. The vesicles homed to tumors, delivered TRAIL, triggered immunogenic cell death, and reshaped the tumor environment by reducing pro-tumor M2 macrophages and attracting activated neutrophils. Depleting neutrophils abolished most benefit, showing they drive the effect, partly via inducible nitric oxide synthase. Combining the vesicles with CD47 blockade gave durable tumor control and immune memory in mice.",
+      "key_terms": [
+        {
+          "term": "Chimeric antigen receptor (CAR)",
+          "definition": "An engineered receptor put into immune cells so they recognise and attack a chosen tumor protein."
+        },
+        {
+          "term": "Extracellular vesicle",
+          "definition": "A tiny membrane bubble released by cells that carries proteins and other cargo to other cells."
+        },
+        {
+          "term": "Immunogenic cell death",
+          "definition": "Cancer cell death that releases danger signals, alerting and activating the immune system."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:28:19.102Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.24.26368871",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-26",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368871v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.24.26368871",
+      "title": "DiabetIA: A Longitudinal Electronic Health Record Dataset for Diabetes Research from Mexico",
+      "hook": "A huge new diabetes health record library from Mexico",
+      "plain_summary": "Researchers released free, anonymised clinic records from over 136,000 Mexican adults to help study and predict diabetes.",
+      "emoji": "🗂️",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "type 2 diabetes",
+        "electronic health records",
+        "dataset",
+        "Mexico",
+        "Latin America",
+        "primary care",
+        "prediction",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The team built DiabetIA, a free dataset of 136,674 Mexican adults' clinic records from 2005–2020. At the start, about a quarter had type 2 diabetes, over a third high blood pressure, and about a third obesity."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a data resource, not a trial. They gathered records from six family clinics in Michoacán: over 3.2 million visits, grouped into two-year chunks with diagnoses, body measurements, lab tests and prescriptions. They checked data quality."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Most medical data comes from rich countries. This gives researchers a rare look at diabetes in Latin America, helping build tools that predict who will develop diabetes next year in an underrepresented population."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "It describes a dataset, not a treatment result. Records come from one Mexican state and one insurer, so they may not represent everyone. It's a preprint, not yet checked by independent experts."
+        }
+      ],
+      "caption": "DiabetIA is a newly released dataset built from primary care records of the Mexican Institute of Social Security. It covers 136,674 adults followed at six family medicine clinics in Michoacán from 2005 to 2020, with more than 3.2 million visits summarised into 414,770 two-year windows. Each window includes demographics, diagnoses, body measurements, vital signs, lab results and prescriptions, plus whether type 2 diabetes was diagnosed the following year. At baseline, 24.4% had type 2 diabetes, 37.1% hypertension and 32.3% obesity. The authors checked completeness, plausibility and agreement with a state health survey, and made the data freely downloadable. As a preprint, it has not yet been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Longitudinal electronic health record",
+          "definition": "Digital patient records that follow the same people over many years, showing how their health changes over time."
+        },
+        {
+          "term": "ICD-10",
+          "definition": "An international coding system that gives every diagnosis a standard code, so records can be compared and analysed."
+        },
+        {
+          "term": "Anthropometry",
+          "definition": "Body measurements such as height, weight, and waist size, often used to calculate BMI."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:28:27.727Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.25.26368936",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-26",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368936v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.25.26368936",
+      "title": "Retention in care and viral suppression among people on HIV treatment receiving 6- versus 12-month prescriptions in South Africa: a cohort study using routinely collected electronic health data",
+      "hook": "Fewer doctor visits, same HIV control",
+      "plain_summary": "In South Africa, people given a year's HIV prescription stayed in care and healthy as well as those given six months.",
+      "emoji": "💊",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "HIV",
+        "antiretroviral therapy",
+        "South Africa",
+        "health services",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People with stable HIV given 12-month prescriptions did about as well as those given 6-month ones: around 91% stayed in care and about 80% had the virus under control, with half the clinic visits."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective cohort study: researchers looked back at existing health records of about 429,000 adults across seven provinces, prescribed in 2020, and followed them for two years, adjusting for age, sex and treatment history."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Clinic visits cost patients time, travel and money, and strain busy health systems. Safely halving visits for stable patients could free up resources and make lifelong HIV treatment easier to stick with."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a not-yet-peer-reviewed preprint. Patients weren't assigned prescriptions by chance, so the groups may differ in hidden ways. It shows similar outcomes, not proof, and applies only to stable patients."
+        }
+      ],
+      "caption": "During COVID-19, South Africa let stable HIV patients get 12-month instead of 6-month antiretroviral prescriptions, cutting required clinic visits from two to one per year. Using routine electronic records from nearly 429,000 adults, researchers compared outcomes in the second year of follow-up. Retention in care was 91.4% vs 91.6%, and viral suppression 79.3% vs 80.9%, for 6- vs 12-month groups. After adjustment, there was no clear difference between groups in either outcome. The authors say this supports further evaluation of less frequent prescribing for stable clients. As an observational preprint, the findings need confirmation.",
+      "key_terms": [
+        {
+          "term": "Antiretroviral therapy (ART)",
+          "definition": "A combination of daily medicines that keeps HIV from multiplying, taken for life."
+        },
+        {
+          "term": "Viral suppression",
+          "definition": "When HIV levels in the blood are so low (here under 50 copies per ml) that the virus is controlled."
+        },
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at records of a group of people over time to compare outcomes between subgroups."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:28:27.790Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.25.26368945",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-26",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368945v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.25.26368945",
+      "title": "One-year outcomes after mass transfers during the first COVID-19 epidemic wave in France. A cohort study",
+      "hook": "Moving COVID patients far away saved lives",
+      "plain_summary": "Very sick COVID patients flown to less crowded hospitals in 2020 were far more likely to be alive a year later.",
+      "emoji": "🚁",
+      "specialty": "Emergency & Critical Care",
+      "tags": [
+        "COVID-19",
+        "intensive care",
+        "patient transfer",
+        "mortality",
+        "mental health",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients moved to intensive care units in unaffected regions had about a five-fold lower risk of dying within a year (44 vs 309 deaths). They had more psychiatric problems in intensive care, but similar long-term mental health care."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective cohort study (looking back at existing records) of 1,113 severe COVID patients in eastern France and Paris, spring 2020. 319 were transferred, 794 stayed; national health databases tracked deaths and mental health for a year."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "When one region's hospitals are overwhelmed, spreading patients to calmer regions may save lives, and the benefit seemed to last. This could guide planning for future pandemics or disasters."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Patients weren't transferred by chance: doctors likely picked those stable enough to travel (they were also lighter). Despite statistical adjustment, this shows a link, not proof. It's a preprint, not yet peer reviewed."
+        }
+      ],
+      "caption": "During France's first COVID-19 wave, overcrowded intensive care units in the East and Paris transferred patients to 57 units in regions not yet hit. This study followed 1,113 severely ill patients for one year using linked hospital, prescription and death records. Transferred patients had about a five-fold lower adjusted risk of death, mostly reflecting fewer deaths in intensive care. They had twice as many psychiatric disorders during their ICU stay, but outpatient psychiatric visits and psychotropic prescriptions were similar later. Because healthier patients may have been chosen for transfer, the result shows an association, not definite cause, and the work is not yet peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Intensive care unit (ICU)",
+          "definition": "A hospital ward for the sickest patients, offering constant monitoring and life support such as breathing machines."
+        },
+        {
+          "term": "Incidence rate ratio",
+          "definition": "Compares how often an event (here, death) happens over time in one group versus another; 0.18 means about one-fifth the rate."
+        },
+        {
+          "term": "Psychotropic drugs",
+          "definition": "Medicines that affect the mind, mood or behaviour, such as antidepressants, sedatives or antipsychotics."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:28:28.018Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.25.26368966",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-26",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368966v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.25.26368966",
+      "title": "Coding of No Drug Use at Discharge in Public-Use Treatment Data and Federal Performance Tables",
+      "hook": "A data coding glitch hides people who quit drugs",
+      "plain_summary": "In a big US addiction treatment database, people reporting no drug use were often coded as 'unknown' instead.",
+      "emoji": "🗂️",
+      "specialty": "Public Health",
+      "tags": [
+        "substance use",
+        "addiction treatment",
+        "data quality",
+        "TEDS-D",
+        "opioids",
+        "research methods",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "From 2018 to 2024, records saying a patient used no drugs at discharge were coded as 'missing'. Dropping them made New Jersey look like it had almost no success (6.8% drug-free); counting them raised it to 52%."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers checked how a public US database of addiction treatment discharges (2015–2024) recorded 'no drug use'. They focused on 729,346 adults who used hard drugs daily and stayed at least a month, comparing with official government tables."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Researchers judging which treatments or states work may be throwing away real reports of recovery. One published national study excluded 93.9% of New Jersey's completed treatments, mostly these miscoded records. Bad data coding can mislead policy."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet checked by other experts. 'No use' is self-reported by patients, and the problem mostly affects two states (Massachusetts and New Jersey), so other states' data may be less affected."
+        }
+      ],
+      "caption": "The Treatment Episode Data Set (TEDS-D) is a widely used public US database tracking people leaving substance use treatment. This preprint found that from 2018 to 2024, records listing 'None' as the discharge substance had drug-use frequency coded as missing, rather than as no use. These 'all-None' records were 12.5% of discharges in 2024, with Massachusetts and New Jersey contributing 81.7% in the studied group. Counting them as no use matched official federal performance tables closely, while dropping them made New Jersey's results look drastically worse. The authors warn that analyses using the frequency field may wrongly exclude documented reports of abstinence. The findings are not yet peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Abstinence",
+          "definition": "Not using the substance at all during a given period, here reported at the end of treatment."
+        },
+        {
+          "term": "Block grant",
+          "definition": "Federal money given to states for programs like addiction treatment, which requires reporting performance measures."
+        },
+        {
+          "term": "95% confidence interval",
+          "definition": "A range of values that likely contains the true number; here 97% to 99% around the 98% estimate."
+        }
+      ],
+      "aiSummary": true,
+      "addedAt": "2026-11-29T21:28:28.715Z"
+    },
     {
       "id": "pubmed-43103436",
       "source": "PubMed",
