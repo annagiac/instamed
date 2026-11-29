@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
     <title>InstaMed</title>
-    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="icons/favicon-64.png" type="image/png" />
     <!-- installable, full-screen "home screen app" -->
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
@@ -18,7 +18,10 @@
   </head>
   <body>
     <header class="topbar">
-      <h1 class="logo">InstaMed</h1>
+      <div class="brand">
+        <img class="brand-img" src="icons/icon-192.png" alt="" width="34" height="34" />
+        <h1 class="logo">InstaMed</h1>
+      </div>
       <button id="refresh" class="icon-btn" aria-label="Check for new posts" title="Check for new posts">
         <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
           <path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
