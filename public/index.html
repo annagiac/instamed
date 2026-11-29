@@ -35,6 +35,31 @@
       <p class="status">Loading the latest research…</p>
     </main>
 
+    <section id="refs" class="refs" hidden aria-label="References"></section>
+
+    <!-- Instagram-style bottom bar -->
+    <nav class="tabbar" aria-label="Main">
+      <a href="#home" class="tab" data-tab="home" aria-label="Home">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+          <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+        </svg>
+        <span>Home</span>
+      </a>
+      <a href="#saved" class="tab" data-tab="saved" aria-label="Saved">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+          <path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.5 1.1 4.3 2.4h1.8c.8-1.3 2.2-2.4 4.3-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+        </svg>
+        <span>Saved</span>
+      </a>
+      <a href="#refs" class="tab" data-tab="refs" aria-label="References">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+          <path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5zM5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+          <path class="no-fill" d="M9 7.5h6M9 11h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span>References</span>
+      </a>
+    </nav>
+
     <div id="toast" class="toast" role="status" hidden></div>
 
     <!-- 🐞 feedback: notes are tagged with what you were looking at -->

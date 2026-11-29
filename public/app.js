@@ -157,9 +157,9 @@ function renderPost(item) {
 function renderFilters() {
   const counts = {};
   items.forEach((i) => (counts[i.specialty] = (counts[i.specialty] ?? 0) + 1));
-  const names = ["All", "Saved", ...Object.keys(counts).sort((a, b) => counts[b] - counts[a])];
+  const names = ["All", ...Object.keys(counts).sort((a, b) => counts[b] - counts[a])];
   filtersEl.replaceChildren(...names.map((name) => {
-    const label = name === "All" ? "All" : name === "Saved" ? "♡ Saved" : `${accountFor(name).emoji} ${name}`;
+    const label = name === "All" ? "All" : `${accountFor(name).emoji} ${name}`;
     const chip = el("button", { className: "chip", textContent: label });
     chip.setAttribute("aria-pressed", String(name === activeFilter));
     chip.onclick = () => { activeFilter = name; renderFilters(); renderFeed(); };
@@ -169,10 +169,10 @@ function renderFilters() {
 
 function renderFeed() {
   const visible = items.filter((i) =>
-    activeFilter === "All" ? true : activeFilter === "Saved" ? liked.has(i.id) : i.specialty === activeFilter);
+    view === "saved" ? liked.has(i.id) : activeFilter === "All" || i.specialty === activeFilter);
   if (!visible.length) {
     feedEl.replaceChildren(el("p", { className: "status",
-      textContent: activeFilter === "Saved" ? "Tap ♡ on a post to save it here." : "No posts yet — run the fetch script." }));
+      textContent: view === "saved" ? "Nothing saved yet — tap ♡ on a post to keep it here." : "No posts yet — run the fetch script." }));
     return;
   }
   feedEl.replaceChildren(...visible.map(renderPost));
@@ -201,7 +201,8 @@ async function refresh(initial = false) {
     feedUpdated = data.updated;
     const newCount = items.filter((i) => !before.has(i.id)).length;
     renderFilters();
-    renderFeed();
+    if (view === "refs") renderRefs();
+    else renderFeed();
     if (!initial) {
       toast(newCount ? `${newCount} new post${newCount > 1 ? "s" : ""} ✨` : "You're all caught up ✅");
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -212,6 +213,92 @@ async function refresh(initial = false) {
   } finally {
     refreshBtn.classList.remove("spinning");
   }
+}
+
+// ---- tabs: home / saved / references ----
+const refsEl = document.getElementById("refs");
+let view = "home";
+let SOURCES = null;
+
+function showView(hash) {
+  const next = ["home", "saved", "refs"].includes(hash.slice(1)) ? hash.slice(1) : "home";
+  const changed = next !== view;
+  view = next;
+  document.querySelectorAll(".tab").forEach((t) => {
+    if (t.dataset.tab === view) t.setAttribute("aria-current", "page");
+    else t.removeAttribute("aria-current");
+  });
+  filtersEl.hidden = view !== "home";
+  feedEl.hidden = view === "refs";
+  refsEl.hidden = view !== "refs";
+  if (view === "refs") renderRefs();
+  else renderFeed();
+  if (changed) window.scrollTo({ top: 0 });
+}
+
+function renderRefs() {
+  if (!SOURCES) {
+    refsEl.replaceChildren(el("p", { className: "status", textContent: "Couldn't load the source list." }));
+    return;
+  }
+  const countBy = (fn) => items.filter(fn).length;
+  const ext = { target: "_blank", rel: "noopener" };
+
+  const hero = el("div", { className: "refs-hero" },
+    el("h2", { textContent: "📚 Where your posts come from" }),
+    el("p", { textContent: "Every card links back to the original paper. These are the places we read every morning." }),
+    el("div", { className: "stats" },
+      ...[[SOURCES.journals.length, "journals"], [SOURCES.databases.length, "databases"], [items.length, "posts so far"]]
+        .map(([n, label]) => el("div", { className: "stat" }, el("b", { textContent: n }), el("span", { textContent: label })))));
+
+  const card = (src, extra) => el("a", { className: "src-card", href: src.url, ...ext },
+    el("div", { className: "src-emoji", textContent: src.emoji }),
+    el("div", { className: "src-body" },
+      el("div", { className: "src-top" }, el("strong", { textContent: src.name }), extra),
+      el("div", { className: "src-by", textContent: src.by }),
+      el("p", { className: "src-about", textContent: src.about }),
+      el("div", { className: "src-foot" },
+        el("span", { textContent: src.count != null ? `${src.count} post${src.count === 1 ? "" : "s"} in your feed` : "" }),
+        el("span", { className: "visit", textContent: "Visit ↗" }))));
+
+  const databases = SOURCES.databases.map((d) => {
+    const preprint = d.kind === "preprint";
+    const count = countBy((i) => (preprint ? i.peerReviewed === false : i.peerReviewed !== false));
+    return card({ ...d, count }, el("span", { className: "pill" + (preprint ? " preprint" : ""), textContent: preprint ? "Preprints" : "✓ Peer-reviewed" }));
+  });
+
+  const tile = (j) => {
+    const acc = accountFor(j.specialty ?? "General Medicine");
+    const mono = el("div", { className: "j-mono" + (j.mono.length > 3 ? " long" : ""), textContent: j.mono });
+    mono.style.setProperty("--c1", acc.colors[0]);
+    mono.style.setProperty("--c2", acc.colors[1]);
+    const n = countBy((i) => i.journal === j.name);
+    return el("a", { className: "j-tile", href: j.url, title: j.full, ...ext },
+      mono,
+      n ? el("span", { className: "j-count", textContent: n, title: `${n} posts in your feed` }) : null,
+      el("div", {}, el("div", { className: "j-name", textContent: j.name }),
+        el("div", { className: "j-spec", textContent: j.specialty ? `${acc.emoji} ${j.specialty}` : "🩺 All of medicine" })),
+      el("span", { className: "j-arrow", textContent: "↗" }));
+  };
+  const families = [...new Set(SOURCES.journals.map((j) => j.family))];
+  const journals = families.flatMap((f) => [
+    el("h4", { textContent: f }),
+    el("div", { className: "journal-grid" }, ...SOURCES.journals.filter((j) => j.family === f).map(tile)),
+  ]);
+
+  const steps = el("div", { className: "steps" },
+    ...[["🔎", "New papers found on PubMed & medRxiv"], ["✨", "Simplified by Claude for first-years"], ["📱", "In your feed every morning"]]
+      .flatMap(([e, t], i) => [i ? el("span", { className: "step-arrow", textContent: "→" }) : null,
+        el("div", { className: "step-box" }, el("span", { className: "e", textContent: e }), t)]));
+
+  refsEl.replaceChildren(
+    hero,
+    el("h3", { textContent: "Search databases" }), ...databases,
+    el("h3", { textContent: "Journals we follow" }), ...journals,
+    el("h3", { textContent: "How your cards are made" }), steps,
+    el("div", { style: "height:12px" }), ...SOURCES.tools.map((t) => card(t, el("span", { className: "pill", textContent: "AI" }))),
+    el("p", { className: "refs-note", textContent: "Summaries are written by AI from the abstract only — always check the original paper before relying on a result." }),
+  );
 }
 
 // ---- 🐞 feedback: note + where you were in the app ----
@@ -231,6 +318,7 @@ function currentContext() {
     if (d < bestDist) { best = p; bestDist = d; }
   }
   const ctx = {
+    tab: view,
     filter: activeFilter,
     screen: `${innerWidth}x${innerHeight}`,
     installedApp: matchMedia("(display-mode: standalone)").matches || navigator.standalone === true,
@@ -238,7 +326,7 @@ function currentContext() {
     feedUpdated: feedUpdated ?? "unknown",
     time: new Date().toISOString(),
   };
-  if (best) {
+  if (best && view !== "refs") {
     const item = items.find((i) => i.id === best.dataset.id);
     const carousel = best.querySelector(".carousel");
     const slides = carousel.querySelectorAll(".slide");
@@ -259,7 +347,8 @@ function currentContext() {
 }
 
 function contextLabel(ctx) {
-  if (!ctx.postId) return `📍 Feed · filter: ${ctx.filter}`;
+  if (ctx.tab === "refs") return "📍 References page";
+  if (!ctx.postId) return `📍 ${ctx.tab === "saved" ? "Saved" : "Home"} · filter: ${ctx.filter}`;
   return `📍 ${handleFor(ctx.specialty)} post · slide ${ctx.slide}` + (ctx.captionOpen ? " · caption open" : "");
 }
 
@@ -306,8 +395,11 @@ document.getElementById("bug-copy").onclick = async () => {
 };
 
 refreshBtn.onclick = () => refresh(false);
-fetch("specialties.json")
-  .then((r) => r.json())
-  .then((s) => (SPECIALTIES = s))
-  .catch(() => {}) // posts still render with the default icon
-  .finally(() => refresh(true));
+const getJSON = (url) => fetch(url).then((r) => r.json()).catch(() => null);
+Promise.all([getJSON("specialties.json"), getJSON("sources.json")]).then(([spec, src]) => {
+  SPECIALTIES = spec ?? {}; // posts still render with the default icon if missing
+  SOURCES = src;
+  showView(location.hash);
+  refresh(true);
+});
+addEventListener("hashchange", () => showView(location.hash));

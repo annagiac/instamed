@@ -77,37 +77,10 @@ const SPECIALTIES = JSON.parse(
 const SPECIALTY_NAMES = Object.keys(SPECIALTIES);
 const FALLBACK_SPECIALTY = "General Medicine";
 
-// PubMed: high-impact journals, keyed by their PubMed abbreviation ([ta]).
-// `name` is what the app shows; `specialty` is used when no AI picks one (null = general journal).
-const JOURNALS = {
-  "N Engl J Med": { name: "NEJM", specialty: null },
-  "Lancet": { name: "The Lancet", specialty: null },
-  "JAMA": { name: "JAMA", specialty: null },
-  "BMJ": { name: "The BMJ", specialty: null },
-  "Nat Med": { name: "Nature Medicine", specialty: null },
-  "Ann Intern Med": { name: "Annals of Internal Medicine", specialty: null },
-  "JAMA Intern Med": { name: "JAMA Internal Medicine", specialty: null },
-  "JAMA Netw Open": { name: "JAMA Network Open", specialty: null },
-  "PLoS Med": { name: "PLOS Medicine", specialty: null },
-  "Sci Transl Med": { name: "Science Translational Medicine", specialty: null },
-  "Lancet Oncol": { name: "The Lancet Oncology", specialty: "Oncology" },
-  "J Clin Oncol": { name: "Journal of Clinical Oncology", specialty: "Oncology" },
-  "JAMA Oncol": { name: "JAMA Oncology", specialty: "Oncology" },
-  "Circulation": { name: "Circulation", specialty: "Cardiology" },
-  "J Am Coll Cardiol": { name: "JACC", specialty: "Cardiology" },
-  "Eur Heart J": { name: "European Heart Journal", specialty: "Cardiology" },
-  "Lancet Infect Dis": { name: "The Lancet Infectious Diseases", specialty: "Infectious Disease" },
-  "Lancet Neurol": { name: "The Lancet Neurology", specialty: "Neurology" },
-  "JAMA Neurol": { name: "JAMA Neurology", specialty: "Neurology" },
-  "Lancet Respir Med": { name: "The Lancet Respiratory Medicine", specialty: "Respiratory Medicine" },
-  "Gastroenterology": { name: "Gastroenterology", specialty: "Gastroenterology" },
-  "Diabetes Care": { name: "Diabetes Care", specialty: "Endocrinology & Diabetes" },
-  "Lancet Diabetes Endocrinol": { name: "The Lancet Diabetes & Endocrinology", specialty: "Endocrinology & Diabetes" },
-  "JAMA Pediatr": { name: "JAMA Pediatrics", specialty: "Pediatrics" },
-  "JAMA Psychiatry": { name: "JAMA Psychiatry", specialty: "Psychiatry" },
-  "Lancet Psychiatry": { name: "The Lancet Psychiatry", specialty: "Psychiatry" },
-  "Lancet Public Health": { name: "The Lancet Public Health", specialty: "Public Health" },
-};
+// PubMed journals come from public/sources.json (also shown on the app's References tab).
+// Keyed by PubMed abbreviation ([ta]); `specialty` is used when no AI picks one (null = general journal).
+const SOURCES = JSON.parse(await fs.readFile(path.join(here, "..", "public", "sources.json"), "utf8"));
+const JOURNALS = Object.fromEntries(SOURCES.journals.map((j) => [j.ta, j]));
 
 // medRxiv subject categories -> our specialties (matched by keyword).
 const MEDRXIV_CATEGORIES = [
