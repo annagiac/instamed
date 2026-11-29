@@ -28,6 +28,27 @@ const store = {
 };
 const liked = new Set(store.get("instamed-liked", []));
 
+// A post counts as "seen" once most of it has been on screen for about a second.
+const seen = new Set(store.get("instamed-seen", []));
+let saveSeenTimer;
+function markSeen(id) {
+  if (seen.has(id)) return;
+  seen.add(id);
+  clearTimeout(saveSeenTimer);
+  saveSeenTimer = setTimeout(() => store.set("instamed-seen", [...seen].slice(-3000)), 500);
+}
+const seenObserver = new IntersectionObserver((entries) => {
+  for (const e of entries) {
+    const post = e.target;
+    if (e.isIntersecting && e.intersectionRatio >= 0.6) {
+      post.seenTimer ??= setTimeout(() => markSeen(post.dataset.id), 1000);
+    } else {
+      clearTimeout(post.seenTimer);
+      post.seenTimer = null;
+    }
+  }
+}, { threshold: [0, 0.6] });
+
 function timeAgo(iso) {
   const days = Math.floor((Date.now() - new Date(iso)) / 86400000);
   if (days < 1) return "Today";
@@ -151,6 +172,7 @@ function renderPost(item) {
       (item.aiSummary ? "Summary written by AI from the abstract — check the original before relying on it." : "Built from the article abstract."),
   }));
 
+  seenObserver.observe(post);
   return post;
 }
 
@@ -176,7 +198,39 @@ function renderFeed() {
       textContent: view === "saved" ? "Nothing saved yet — tap ♡ on a post to keep it here." : "No posts yet — run the fetch script." }));
     return;
   }
-  feedEl.replaceChildren(...visible.map(renderPost));
+  if (view === "saved") return feedEl.replaceChildren(...visible.map(renderPost));
+
+  const { fresh, old } = orderForFeed(visible);
+  const caughtUp = el("div", { className: "caught-up" },
+    el("div", { className: "caught-up-icon", textContent: "✓" }),
+    el("strong", { textContent: "You're all caught up" }),
+    el("span", { textContent: fresh.length ? "You've seen all new posts. Older posts are below." : "You've seen every post. New ones arrive every morning." }));
+  feedEl.replaceChildren(...fresh.map(renderPost), ...(old.length ? [caughtUp] : []), ...old.map(renderPost));
+}
+
+// Posts you haven't seen yet come first: newest day first, and within a day mixed up
+// so the same specialty doesn't come twice in a row. Posts you've seen go below.
+function orderForFeed(list) {
+  const day = (i) => (i.addedAt ?? i.date ?? "").slice(0, 10);
+  const unseen = list.filter((i) => !seen.has(i.id));
+  const old = list.filter((i) => seen.has(i.id)).sort((a, b) => (day(b) > day(a) ? 1 : day(b) < day(a) ? -1 : 0));
+  const days = {};
+  unseen.forEach((i) => (days[day(i)] ??= []).push(i));
+  const fresh = Object.keys(days).sort().reverse().flatMap((d) => mixTopics(shuffle(days[d])));
+  return { fresh, old };
+}
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+function mixTopics(arr) {
+  const out = [], rest = [...arr];
+  while (rest.length) {
+    const k = rest.findIndex((i) => i.specialty !== out.at(-1)?.specialty);
+    out.push(...rest.splice(k < 0 ? 0 : k, 1));
+  }
+  return out;
 }
 
 // ---- loading + refresh ----
@@ -205,14 +259,17 @@ async function refresh(initial = false) {
     if (view === "refs") renderRefs();
     else renderFeed();
     if (!initial) {
-      toast(newCount ? `${newCount} new post${newCount > 1 ? "s" : ""} ✨` : "You're all caught up ✅");
+      const unseenCount = items.filter((i) => !seen.has(i.id)).length;
+      toast(newCount ? `${newCount} new post${newCount > 1 ? "s" : ""} ✨`
+        : unseenCount ? `${unseenCount} post${unseenCount > 1 ? "s" : ""} you haven't seen yet, at the top`
+        : "You're all caught up ✅");
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
   } catch {
     if (initial) feedEl.replaceChildren(el("p", { className: "status", textContent: "Couldn't load the feed. Run `npm run fetch` first." }));
     else toast("Couldn't refresh — try again");
   } finally {
-    if (!jobRunning) refreshBtn.classList.remove("spinning");
+    refreshBtn.classList.remove("spinning");
   }
 }
 
@@ -238,6 +295,7 @@ function showView(hash) {
 }
 
 function renderRefs() {
+  queueMicrotask(() => updateFetchButton());
   if (!SOURCES) {
     refsEl.replaceChildren(el("p", { className: "status", textContent: "Couldn't load the source list." }));
     return;
@@ -307,6 +365,12 @@ function renderRefs() {
     el("h3", { textContent: "Journals we follow" }), ...journals,
     el("h3", { textContent: "How your cards are made" }), steps,
     el("div", { style: "height:12px" }), ...SOURCES.tools.map((t) => card(t, el("span", { className: "pill", textContent: "AI" }))),
+    el("h3", { textContent: "Update the feed" }),
+    el("div", { className: "fetch-card" },
+      el("p", { textContent: "New articles arrive by themselves every morning. Use this only if you want them right now: it takes about 2 minutes and uses a little Claude credit." }),
+      el("p", { className: "fetch-meta", textContent: feedUpdated ? `Last update: ${new Date(feedUpdated).toLocaleString(undefined, { weekday: "short", hour: "2-digit", minute: "2-digit" })}` : "" }),
+      Object.assign(el("button", { id: "fetch-now", className: "fetch-btn" }), { onclick: () => runJob() }),
+      ghToken() ? Object.assign(el("button", { className: "link-btn", textContent: "Change GitHub token" }), { onclick: openTokenSheet }) : null),
     el("p", { className: "refs-note", textContent: "Summaries are written by AI from the abstract only — always check the original paper before relying on a result." }),
   );
 }
@@ -475,8 +539,7 @@ async function runJob() {
   if (!ghToken()) return openTokenSheet();
   if (jobRunning) return toast("Already fetching new articles… ⏳");
   jobRunning = true;
-  showPtr(56);
-  refreshBtn.classList.add("spinning");
+  updateFetchButton();
   const started = Date.now();
   try {
     let run = await latestRun();
@@ -496,6 +559,7 @@ async function runJob() {
     for (;;) {
       await sleep(8000);
       toast(`Fetching new articles… ${mmss(Date.now() - started)} ⏳`, 0);
+      updateFetchButton(`Fetching… ${mmss(Date.now() - started)} ⏳`);
       run = await latestRun();
       const ours = run && (busy || new Date(run.created_at) >= started - 30000);
       if (ours && run.status === "completed") break;
@@ -514,19 +578,25 @@ async function runJob() {
     } else if (err.message === "failed") {
       toast("The fetch job failed — check the Actions tab on GitHub", 5000);
     } else if (err.message === "timeout") {
-      toast("Still running on GitHub — tap ↻ again in a minute", 5000);
+      toast("Still running on GitHub — check again in a minute", 5000);
     } else {
       toast("Couldn't reach GitHub — showing the current feed", 4000);
       refresh(false);
     }
   } finally {
     jobRunning = false;
-    refreshBtn.classList.remove("spinning");
-    showPtr(0);
+    updateFetchButton();
   }
 }
 
-// ---- pull down at the top of the feed to run the job (no visible button) ----
+function updateFetchButton(text) {
+  const btn = document.getElementById("fetch-now");
+  if (!btn) return;
+  btn.disabled = jobRunning;
+  btn.textContent = jobRunning ? (text ?? "Fetching… ⏳") : "⟳  Fetch new articles now";
+}
+
+// ---- pull down at the top of the feed: reload and put unseen posts first ----
 const PULL_TRIGGER = 64; // how far (after resistance) you must pull before it fires
 function showPtr(px) {
   refreshBtn.style.setProperty("--pull", px + "px");
@@ -534,7 +604,7 @@ function showPtr(px) {
 }
 let pullStart = null, pullDist = 0, pulling = false;
 addEventListener("touchstart", (e) => {
-  if (scrollY > 0 || jobRunning || view === "refs" || document.querySelector("dialog[open]") || e.touches.length > 1) return;
+  if (scrollY > 0 || view !== "home" || document.querySelector("dialog[open]") || e.touches.length > 1) return;
   pullStart = { x: e.touches[0].clientX, y: e.touches[0].clientY };
   pulling = false;
 }, { passive: true });
@@ -557,8 +627,11 @@ function endPull() {
   const fire = pulling && pullDist >= PULL_TRIGGER;
   pullStart = null; pulling = false; pullDist = 0;
   refreshBtn.classList.remove("dragging", "armed");
-  showPtr(0); // runJob() shows it again (spinning) while the job runs
-  if (fire) { checkForUpdate(); runJob(); }
+  if (!fire) return showPtr(0);
+  showPtr(56);
+  refreshBtn.classList.add("spinning");
+  checkForUpdate();
+  Promise.all([refresh(false), sleep(600)]).finally(() => { refreshBtn.classList.remove("spinning"); showPtr(0); });
 }
 addEventListener("touchend", endPull);
 addEventListener("touchcancel", endPull);
