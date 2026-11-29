@@ -35,7 +35,7 @@ if (!NO_AI_REQUESTED && !key.startsWith("sk-ant-")) {
   process.exit(1);
 }
 
-const PUBMED_COUNT = Number(process.env.PUBMED_COUNT ?? 12); // articles per run
+const PUBMED_COUNT = Number(process.env.PUBMED_COUNT ?? 16); // articles per run
 const MEDRXIV_COUNT = Number(process.env.MEDRXIV_COUNT ?? 4); // preprints per run
 const MAX_FEED_ITEMS = 300; // oldest cards drop off after this
 const LOOKBACK_DAYS = 3;
@@ -57,6 +57,17 @@ async function getText(url) {
   const res = await fetch(url, { headers: { "User-Agent": "instamed-feed/0.1" } });
   if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${url}`);
   return res.text();
+}
+
+// PubMed (E-utilities) via POST, so long journal lists don't hit URL-length limits.
+async function eutils(tool, params) {
+  const res = await fetch(`https://eutils.ncbi.nlm.nih.gov/entrez/eutils/${tool}.fcgi`, {
+    method: "POST",
+    headers: { "User-Agent": "instamed-feed/0.1", "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams(params),
+  });
+  if (!res.ok) throw new Error(`${res.status} ${res.statusText} from PubMed ${tool}`);
+  return params.retmode === "json" ? res.json() : res.text();
 }
 
 function decodeXml(s = "") {
@@ -110,22 +121,28 @@ const specialtyForCategory = (category = "") =>
   MEDRXIV_CATEGORIES.find(([kw]) => category.toLowerCase().includes(kw))?.[1] ?? FALLBACK_SPECIALTY;
 
 async function fetchPubMed() {
-  const term =
-    `(${Object.keys(JOURNALS).map((j) => `"${j}"[ta]`).join(" OR ")}) AND hasabstract[text] ` +
-    'AND ("journal article"[pt] OR "review"[pt]) ' +
-    "NOT (comment[pt] OR editorial[pt] OR letter[pt] OR news[pt] OR published erratum[pt])";
-  const search = await getJSON(
-    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json" +
-      `&datetype=edat&reldate=${LOOKBACK_DAYS + 4}&retmax=250` + // many candidates, balanced by region later
-      `&term=${encodeURIComponent(term)}`,
-  );
-  const ids = search.esearchresult?.idlist ?? [];
+  // One search per world region, so busy journals in one region can't crowd out the others.
+  const byRegion = {};
+  for (const j of SOURCES.journals) (byRegion[j.region] ??= []).push(j.ta);
+  const ids = [];
+  for (const tas of Object.values(byRegion)) {
+    const term =
+      `(${tas.map((t) => `"${t}"[ta]`).join(" OR ")}) AND hasabstract[text] ` +
+      'AND ("journal article"[pt] OR "review"[pt]) ' +
+      "NOT (comment[pt] OR editorial[pt] OR letter[pt] OR news[pt] OR published erratum[pt])";
+    const search = await eutils("esearch", {
+      db: "pubmed", retmode: "json", datetype: "edat", reldate: String(LOOKBACK_DAYS + 4), retmax: "80", term,
+    });
+    ids.push(...(search.esearchresult?.idlist ?? []));
+    await sleep(400); // NCBI asks for <= 3 requests/second without an API key
+  }
   if (!ids.length) return [];
 
-  await sleep(400); // NCBI asks for <= 3 requests/second without an API key
-  const xml = await getText(
-    `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=${ids.join(",")}`,
-  );
+  let xml = "";
+  for (let i = 0; i < ids.length; i += 200) {
+    xml += await eutils("efetch", { db: "pubmed", retmode: "xml", id: ids.slice(i, i + 200).join(",") });
+    await sleep(400);
+  }
 
   const articles = [];
   for (const block of xml.split("<PubmedArticle>").slice(1)) {

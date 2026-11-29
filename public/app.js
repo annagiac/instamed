@@ -351,12 +351,15 @@ function renderRefs() {
     .sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
   const journals = regions.flatMap((r) => {
     const list = SOURCES.journals.filter((j) => j.region === r);
-    return [
-      el("h4", { className: "region" },
-        el("span", { textContent: `${SOURCES.regionEmoji?.[r] ?? "🌐"} ${r}` }),
-        el("span", { className: "region-count", textContent: `${list.length} journal${list.length === 1 ? "" : "s"}` })),
-      el("div", { className: "journal-grid" }, ...list.map(tile)),
-    ];
+    // each region folds open/closed; the closed view shows its countries' flags
+    const flags = [...new Set(list.map((j) => j.country))].join(" ");
+    const posts = items.filter((i) => list.some((j) => j.name === i.journal)).length;
+    return [el("details", { className: "region-box" },
+      el("summary", {},
+        el("span", { className: "region-title", textContent: `${SOURCES.regionEmoji?.[r] ?? "🌐"} ${r}` }),
+        el("span", { className: "region-count", textContent: `${list.length} journal${list.length === 1 ? "" : "s"}${posts ? ` · ${posts} post${posts === 1 ? "" : "s"}` : ""}` }),
+        el("span", { className: "region-flags", textContent: flags })),
+      el("div", { className: "journal-grid" }, ...list.map(tile)))];
   });
 
   const steps = el("div", { className: "steps" },
