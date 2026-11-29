@@ -49,6 +49,12 @@ jobs:
           git diff --cached --quiet || git commit -m "Daily feed update $(date -u +%F)"
           git push
 
+      - name: Stamp build version (so installed apps load the new files)
+        run: |
+          BUILD="${GITHUB_SHA::7}-${GITHUB_RUN_NUMBER}"
+          sed -i "s/__BUILD__/$BUILD/g" public/index.html
+          echo "{\"build\":\"$BUILD\"}" > public/version.json
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

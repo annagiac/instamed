@@ -394,7 +394,27 @@ document.getElementById("bug-copy").onclick = async () => {
   }
 };
 
-refreshBtn.onclick = () => refresh(false);
+// ---- auto-update: installed home-screen apps keep old files around, so whenever the
+// app is opened or brought back to the front, check for a newer version and reload.
+const BUILD = document.querySelector('meta[name="build"]')?.content ?? "__BUILD__";
+async function checkForUpdate() {
+  if (BUILD === "__BUILD__") return; // local testing, nothing to compare
+  try {
+    const res = await fetch(`version.json?t=${Date.now()}`, { cache: "no-store" });
+    const { build } = await res.json();
+    if (!build || build === BUILD) return;
+    // reload at most once per new version, so a stubborn cache can't cause a reload loop
+    let tried = null;
+    try { tried = sessionStorage.getItem("instamed-reloaded-for"); } catch {}
+    if (tried === build) return;
+    try { sessionStorage.setItem("instamed-reloaded-for", build); } catch {}
+    location.reload();
+  } catch { /* offline: keep the current version */ }
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden) checkForUpdate(); });
+checkForUpdate();
+
+refreshBtn.onclick = () => { checkForUpdate(); refresh(false); };
 const getJSON = (url) => fetch(url).then((r) => r.json()).catch(() => null);
 Promise.all([getJSON("specialties.json"), getJSON("sources.json")]).then(([spec, src]) => {
   SPECIALTIES = spec ?? {}; // posts still render with the default icon if missing
