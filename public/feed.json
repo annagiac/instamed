@@ -1,6 +1,944 @@
 {
-  "updated": "2026-11-29T21:28:28.715Z",
+  "updated": "2026-11-29T22:37:26.798Z",
   "items": [
+    {
+      "id": "pubmed-43103416",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103416/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104120",
+      "title": "Resilience for whom? An obligation ledger for health system resilience.",
+      "hook": "Is 'health system resilience' always fair?",
+      "plain_summary": "A Sierra Leone public health leader argues that bouncing back during crises must also ask who paid the costs.",
+      "emoji": "⚖️",
+      "specialty": "Public Health",
+      "tags": [
+        "health systems",
+        "global health",
+        "resilience",
+        "Sierra Leone",
+        "health policy",
+        "ethics"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This is a commentary, not a trial. It argues that health systems should not be judged resilient just because they kept running during crises. The author proposes a five-part \"obligation ledger\" to ask who carried the costs and what is owed."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "No patients were studied and no data were collected. The author writes from direct experience at Sierra Leone's National Public Health Agency during its first 30 months, a period with several emergencies, and builds a framework from existing research."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors and health leaders often inherit systems that survived hardship on the backs of overworked staff. This paper asks you to look beyond whether services continued and check who was harmed, who decided, and whether repair followed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is one author's reflective argument based on one agency's experience, not a measured result. It describes a way of thinking about fairness; it does not prove that any specific health policy works or fails."
+        }
+      ],
+      "caption": "This commentary from The Lancet Global Health questions the idea that a health system is successful simply because it keeps delivering services during crises such as Ebola and COVID-19. Written by a author working inside Sierra Leone's National Public Health Agency, it argues that resilience must be judged by how it was achieved. The author proposes an obligation ledger with five entries: the actors involved, who gave authority for trade-offs, the costs and sacrifices borne, how benefits and losses were distributed, and what repair followed. The central claim is that survival does not cancel the debt created to achieve it. The piece is reflective and based on one setting, so it offers a framework for judging fairness rather than measured evidence.",
+      "key_terms": [
+        {
+          "term": "Health system resilience",
+          "definition": "A health system's ability to absorb shocks, such as outbreaks, and keep providing essential care while adapting."
+        },
+        {
+          "term": "Obligation",
+          "definition": "A moral or legal duty to act, such as to compensate people who were harmed by a decision."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:04.225Z"
+    },
+    {
+      "id": "pubmed-43084643",
+      "source": "PubMed",
+      "journal": "Science Translational Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084643/",
+      "doiUrl": "https://doi.org/10.1126/scitranslmed.aei0487",
+      "title": "Reprogramming insulin receptor activation with a de novo agonist to overcome severe preclinical insulin resistance.",
+      "hook": "A new designed molecule may help severe insulin resistance",
+      "plain_summary": "Scientists built a new designed molecule that switches on the insulin receptor in mice where insulin fails.",
+      "emoji": "🧬",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "insulin resistance",
+        "diabetes",
+        "protein design",
+        "mouse study",
+        "preclinical"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In mice with a rare insulin receptor mutation, the new molecule lowered blood sugar and eased related damage, while insulin did not. It also lasted longer in the body than insulin."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers tested the designed molecule, called RF-409, in healthy mice, diabetic mice without insulin, and mice carrying a patient-derived receptor mutation. This was a laboratory study in animals, not a trial in people."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Severe insulin resistance can be life-threatening and has few long-term treatments. This shows that designed molecules might switch on receptors that normal hormones cannot reach, a new route to explore."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These results come from mice and cell experiments. Safety and effectiveness in humans are still unknown, so this is an early step, not a treatment."
+        }
+      ],
+      "caption": "Researchers designed a new molecule, RF-409, that activates the insulin receptor in a different way than natural insulin. In healthy mice it stayed in circulation longer than insulin and kept lowering blood glucose during repeated dosing, without obvious harm to body composition or liver function. In mice with a severe insulin resistance mutation, it lowered blood sugar and improved several related problems, whereas insulin had no such effect. Cell experiments suggested it triggers insulin-like signalling, with some differences in timing. Because all evidence comes from animals and cells, human benefit and safety remain untested.",
+      "key_terms": [
+        {
+          "term": "Insulin receptor",
+          "definition": "A protein on the surface of cells that insulin binds to, telling the cell to take up glucose from the blood."
+        },
+        {
+          "term": "Insulin resistance",
+          "definition": "A state in which cells respond poorly to insulin, so blood sugar stays high and the body needs more insulin."
+        },
+        {
+          "term": "Agonist",
+          "definition": "A molecule that binds a receptor and switches it on, producing a biological response like the natural signal would."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:02.080Z"
+    },
+    {
+      "id": "pubmed-43105874",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Europe",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105874/",
+      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101928",
+      "title": "National and subnational burden of musculoskeletal disorders in Italy, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023.",
+      "hook": "Back and joint pain is rising across Italy",
+      "plain_summary": "A large study found more Italians now live with back, neck, and joint problems, mostly because the population is getting older.",
+      "emoji": "🦴",
+      "specialty": "Public Health",
+      "tags": [
+        "Italy",
+        "musculoskeletal",
+        "back pain",
+        "arthritis",
+        "population ageing",
+        "global burden of disease"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 20 million people in Italy had musculoskeletal problems in 2023, up from 15 million in 1990. Once age is accounted for, the rate barely changed, rising by about 2.5%."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used Global Burden of Disease 2023 estimates covering Italy's 19 regions and two autonomous provinces. They tracked conditions like low back pain, neck pain, osteoarthritis, and gout, by sex and age, across 1990 to 2023."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Low back pain caused the most disability. Future doctors will see these conditions often, and the study suggests health planning must account for population ageing and regional differences."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a population estimate built from modelled data, not a trial of treatments. It shows how common these problems are and how they changed, but cannot explain why they changed."
+        }
+      ],
+      "caption": "This study estimated the burden of musculoskeletal disorders, meaning conditions affecting muscles, bones, and joints, across Italy from 1990 to 2023. The number of people affected rose from about 15.1 million to 20.0 million, and years lived with disability rose by about a quarter. Much of this increase reflects an ageing population, since age-standardised rates, which adjust for age, rose only slightly. Women had higher burden than men, and northern regions had slightly higher crude rates, though these differences mostly disappeared after age adjustment. The authors argue that health strategies should account for demographic and regional variation.",
+      "key_terms": [
+        {
+          "term": "Age-standardized rate",
+          "definition": "A rate adjusted to a standard age structure, so comparisons over time or between places are not distorted by differences in how old the population is."
+        },
+        {
+          "term": "Years lived with disability (YLDs)",
+          "definition": "A measure of time spent living in a state of reduced health due to a condition, weighted by how severe the disability is."
+        },
+        {
+          "term": "Uncertainty interval (UI)",
+          "definition": "A range showing how precise an estimate is; the true value is likely to fall somewhere within it."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:03.500Z"
+    },
+    {
+      "id": "pubmed-43107479",
+      "source": "PubMed",
+      "journal": "Cancer Science",
+      "country": "🇯🇵",
+      "region": "Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107479/",
+      "doiUrl": "https://doi.org/10.1111/cas.70609",
+      "title": "Impact of Renal Criteria on Pemetrexed-Based Immunotherapy Outcomes in Non-Small Cell Lung Cancer.",
+      "hook": "Kidney tests may change how a lung cancer drug works",
+      "plain_summary": "A kidney-test method may affect how well a common lung cancer treatment works for some patients.",
+      "emoji": "🫘",
+      "specialty": "Oncology",
+      "tags": [
+        "lung cancer",
+        "kidney function",
+        "immunotherapy",
+        "chemotherapy",
+        "pemetrexed",
+        "creatinine clearance"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In lung cancer patients with low PD-L1, a chemo-immunotherapy regimen with pemetrexed kept the disease from worsening longer, about 9 months versus 7 months. The benefit looked smaller in patients with weaker kidney function by one kidney test."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study, meaning researchers looked back at existing medical records. It included 352 patients treated from 2018 to 2023. Kidney function was measured with two lab methods and compared across patient groups."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Pemetrexed is cleared by the kidneys, so kidney function affects dosing and safety. Future doctors should know that different kidney tests can classify the same patient differently, which may influence treatment decisions."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The authors call these findings exploratory and hypothesis-generating. The study does not prove the benefit differs by kidney function, and larger studies are needed to confirm the results."
+        }
+      ],
+      "caption": "This retrospective study looked at 352 patients with advanced non-squamous non-small cell lung cancer and low PD-L1 expression, treated between 2018 and 2023. Pemetrexed-based chemo-immunotherapy was associated with longer progression-free survival than non-pemetrexed regimens, at 8.9 versus 6.9 months. The apparent advantage was less clear in patients whose kidney function was classified as impaired by the Jaffe creatinine method. The authors stress these results are exploratory and do not establish differences in treatment benefit across kidney function groups. Larger validation studies are needed.",
+      "key_terms": [
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing patient records rather than following patients forward over time."
+        },
+        {
+          "term": "Progression-free survival",
+          "definition": "The time a patient lives without their cancer growing or spreading."
+        },
+        {
+          "term": "Creatinine clearance",
+          "definition": "An estimate of how well the kidneys filter waste from the blood, measured in mL/min."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:03.312Z"
+    },
+    {
+      "id": "pubmed-43106016",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106016/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101710",
+      "title": "Real-world impact and effectiveness of universal respiratory syncytial virus vaccination during pregnancy on infant hospitalisations in Buenos Aires: a multicentre retrospective cohort study across two consecutive seasons (2024-2025).",
+      "hook": "A shot in pregnancy may protect newborns",
+      "plain_summary": "Babies in Buenos Aires hospitals needed fewer RSV admissions after mothers were offered a vaccine during pregnancy.",
+      "emoji": "👶",
+      "specialty": "Public Health",
+      "tags": [
+        "RSV",
+        "maternal vaccination",
+        "infant health",
+        "Argentina",
+        "hospitalisation"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In Buenos Aires, RSV hospital stays for babies under 6 months dropped by about 35% in 2024 and about 60% in 2025. The 2025 drop was bigger, when the vaccine window was extended."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed records from four children's hospitals over several years. They compared infant RSV admissions after vaccination started with earlier years, and used a test-negative design to estimate how well the vaccine worked."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Maternal RSV vaccination appears to protect very young infants, who are most at risk of severe lung infection. Future doctors may see it used more widely, so knowing how it works and where evidence is strongest helps."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a retrospective study of records, not a randomised trial, so it shows a strong association rather than proof of cause. Other changes over time could also have influenced the results."
+        }
+      ],
+      "caption": "This retrospective cohort study looked at RSV hospital admissions for infants under 6 months in four Buenos Aires paediatric hospitals from 2018 to 2025. After Argentina offered RSV vaccination to pregnant women in 2024, and extended the window in 2025, RSV-related admissions fell substantially compared with pre-vaccine years. Estimated vaccine effectiveness was about 74% for infants under 6 months and about 79% for those under 3 months, pooled across both seasons. Because the design was observational, the findings suggest strong protection but cannot fully rule out other explanations.",
+      "key_terms": [
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing records rather than following people forward in time."
+        },
+        {
+          "term": "Test-negative design",
+          "definition": "A method comparing vaccinated and unvaccinated people who were all tested for the same illness, to estimate how well a vaccine works."
+        },
+        {
+          "term": "Vaccine effectiveness",
+          "definition": "How much a vaccine lowers the chance of getting sick under real-world conditions."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:08.930Z"
+    },
+    {
+      "id": "pubmed-43101884",
+      "source": "PubMed",
+      "journal": "Eastern Mediterranean Health Journal",
+      "country": "🌍",
+      "region": "Africa & Middle East",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101884/",
+      "doiUrl": "https://doi.org/10.26719/2026.32.10.734",
+      "title": "Establishment and impact of the Hypertension Research Center in Islamic Republic of Iran.",
+      "hook": "A city's blood pressure program that changed national care",
+      "plain_summary": "A review looks at how one Iranian city built a research center that helped tackle high blood pressure over three decades.",
+      "emoji": "🫀",
+      "specialty": "Public Health",
+      "tags": [
+        "blood pressure",
+        "hypertension",
+        "Iran",
+        "public health",
+        "community health",
+        "guidelines"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Local research in Isfahan, Iran, found many people had high blood pressure but few knew it or kept it under control. This led to a dedicated center that later helped shape national guidelines and community programs."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a review, not a trial. Researchers checked institutional records, old documents, reports and published studies, and interviewed staff who helped build the center. No patient groups were compared."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "High blood pressure is a major cause of heart disease and stroke, especially in lower-income countries. This example shows how local evidence, clinics, and community work can improve prevention and control."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a descriptive account written by people involved in the center, so it cannot prove which activities caused the improvements. It describes efforts and milestones rather than measured health outcomes."
+        }
+      ],
+      "caption": "This paper describes the creation and growth of the Hypertension Research Center in Isfahan, Iran, which was set up as a department in 1996 and upgraded to a research center in 2010. The authors reviewed records, documents, published work and interviews covering about three decades of activity. Early local studies had shown high blood pressure with low awareness and poor treatment and control, which drove the center's work. The center supported community programs, a hypertension clinic, training, public campaigns, national guidelines and partnerships with nongovernment groups. The authors conclude that locally generated evidence, teamwork, community involvement and tailored guidelines may help other low- and middle-income countries, though the study does not measure outcomes directly.",
+      "key_terms": [
+        {
+          "term": "Hypertension",
+          "definition": "The medical name for high blood pressure, where the force of blood against artery walls stays too high over time."
+        },
+        {
+          "term": "Cardiovascular morbidity and mortality",
+          "definition": "How often heart and blood vessel diseases occur in a population (morbidity) and how often they cause death (mortality)."
+        },
+        {
+          "term": "Prevalence",
+          "definition": "The share of a population that has a particular condition at a given time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:08.511Z"
+    },
+    {
+      "id": "pubmed-43098678",
+      "source": "PubMed",
+      "journal": "BMJ Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098678/",
+      "doiUrl": "https://doi.org/10.1136/bmjgh-2025-022632",
+      "title": "Post-conflict and post-accord interventions to reduce violence: a multidisciplinary scoping review.",
+      "hook": "Stopping war doesn't always stop violence",
+      "plain_summary": "A review of 26 studies looked at what helps reduce violence in places after wars have officially ended.",
+      "emoji": "🕊️",
+      "specialty": "Public Health",
+      "tags": [
+        "violence prevention",
+        "post-conflict",
+        "scoping review",
+        "public health",
+        "global health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Even after peace deals are signed, violence often continues. The review found that programmes working at several levels at once, like home, community and society, seemed most useful."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A scoping review: researchers searched academic journals and other reports, then mapped 26 studies that measured violence 5 to 20 years after a peace agreement."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may see the effects of violence in patients from these areas. Understanding what reduces it helps when thinking about wider health and community care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a map of existing studies, not a test of which programme works best. Few studies looked at big societal changes, so the evidence there is thin."
+        }
+      ],
+      "caption": "This scoping review looked at studies of efforts to reduce violence in fragile settings that had moved past armed conflict, using both academic papers and grey literature such as reports. It included 26 studies that measured violence 5 to 20 years after a peace accord. The authors found that interventions working across several levels, from individuals and families to communities, often seemed effective. However, they reported major gaps, especially in tackling structural causes of violence at the societal level. The authors argue for combined strategies that link everyday behaviour change with lasting policy and institutional reform. As a scoping review, this work maps the evidence rather than measuring how well any single approach works.",
+      "key_terms": [
+        {
+          "term": "Scoping review",
+          "definition": "A study that maps out what research exists on a topic, rather than testing a specific treatment or answering one narrow question."
+        },
+        {
+          "term": "Ecological model",
+          "definition": "A way of understanding health by looking at layers of influence, from the individual and family up to community and society."
+        },
+        {
+          "term": "Grey literature",
+          "definition": "Research material published outside traditional journals, such as government or organisation reports, reports, and theses."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:09.575Z"
+    },
+    {
+      "id": "pubmed-43084640",
+      "source": "PubMed",
+      "journal": "PLOS Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084640/",
+      "doiUrl": "https://doi.org/10.1371/journal.pmed.1005306",
+      "title": "Pre-eclampsia: Time to focus on delivery rather than discovery.",
+      "hook": "A deadly pregnancy condition still needs better care",
+      "plain_summary": "Pre-eclampsia is still a major killer of mothers, and experts say we know how to help more than we do.",
+      "emoji": "🤰",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "pre-eclampsia",
+        "maternal health",
+        "antenatal care",
+        "global health",
+        "pregnancy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Efforts to lower deaths of mothers have stalled over the past five years. Pre-eclampsia, a dangerous blood pressure disorder in pregnancy, remains a leading cause of death."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a commentary, not a study with patients or numbers. The authors review the situation and argue that existing, proven care should be delivered more widely."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Pre-eclampsia can be managed with regular antenatal checks and timely planned delivery. Future doctors need to know that access to this care, not only new discoveries, can save lives."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an opinion piece, so it does not test any new treatment. Its claims rest on the authors' judgement of existing evidence rather than new data."
+        }
+      ],
+      "caption": "This PLOS Medicine commentary argues that progress in reducing maternal deaths has stalled in recent years. Pre-eclampsia, a pregnancy condition marked by high blood pressure and organ strain, remains a leading cause of maternal death. The authors contend that the priority should shift from finding new treatments to delivering what already works. In particular, they call for reliable access to good quality antenatal care and planned early birth when needed. The piece offers a viewpoint rather than new trial data, so its recommendations reflect the authors' judgement.",
+      "key_terms": [
+        {
+          "term": "Pre-eclampsia",
+          "definition": "A pregnancy complication involving high blood pressure and possible damage to organs such as the liver or kidneys, usually after 20 weeks."
+        },
+        {
+          "term": "Antenatal care",
+          "definition": "Medical check-ups and monitoring during pregnancy, before the baby is born."
+        },
+        {
+          "term": "Maternal mortality",
+          "definition": "Deaths of women during pregnancy, childbirth, or within six weeks after the birth."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:08.368Z"
+    },
+    {
+      "id": "pubmed-43100181",
+      "source": "PubMed",
+      "journal": "Eurosurveillance",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100181/",
+      "doiUrl": "https://doi.org/10.2807/1560-7917.ES.2026.31.47.2600193",
+      "title": "A true and large increase in pertussis incidence in 2025 based on an assessment of the national surveillance data, Japan, 2018 to 2025.",
+      "hook": "Whooping cough surged in Japan in 2025",
+      "plain_summary": "Japan reported far more whooping cough cases in 2025, and researchers checked whether this was real or just a reporting quirk.",
+      "emoji": "🤧",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "pertussis",
+        "whooping cough",
+        "Japan",
+        "surveillance",
+        "public health",
+        "infectious disease"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Japan recorded about 89,000 whooping cough cases in 2025, far above the usual yearly count. Researchers concluded the rise was real, not just better reporting, though the true increase was smaller than raw numbers suggested."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study: researchers looked back at national surveillance records from 2018 to 2025. They checked reporting speed, severe cases, deaths, and clinics that reported consistently, using several indicators together."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Whooping cough can be serious in infants, and this study shows why doctors need to watch case trends closely. Early detection of outbreaks helps protect babies who are too young for full vaccination."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Surveillance data only include reported cases, so the true number is uncertain. The study also cannot fully separate real spread from changes in testing or reporting habits."
+        }
+      ],
+      "caption": "Japan saw a sharp rise in reported whooping cough cases in 2025, with about 89,387 cases compared with a yearly average of roughly 5,400 in 2018 to 2024. The researchers used national surveillance data and several checks, including severe cases, deaths, and consistently reporting clinics, to test whether the rise was real. They concluded that incidence truly increased, although crude case-rate comparisons likely overstated its size. The findings highlight the need for timely, multi-indicator monitoring of this infection.",
+      "key_terms": [
+        {
+          "term": "Surveillance",
+          "definition": "Ongoing systematic collection and tracking of disease reports to spot trends and outbreaks."
+        },
+        {
+          "term": "Incidence",
+          "definition": "The number of new cases of a disease that appear in a population during a given time period."
+        },
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing records or past data rather than following people forward in time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:13.653Z"
+    },
+    {
+      "id": "pubmed-43106991",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Western Pacific",
+      "country": "🌏",
+      "region": "Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106991/",
+      "doiUrl": "https://doi.org/10.1016/j.lanwpc.2026.102035",
+      "title": "Patient profile, treatment exposure, and disease burden in myasthenia gravis: a baseline cross-sectional analysis of the MG-China cohort.",
+      "hook": "Why some myasthenia gravis patients struggle more",
+      "plain_summary": "Researchers in China tracked 1,199 myasthenia gravis patients to see who struggles most with daily life.",
+      "emoji": "🧬",
+      "specialty": "Neurology",
+      "tags": [
+        "myasthenia gravis",
+        "neurology",
+        "China",
+        "cohort study",
+        "disease burden"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Older patients whose symptoms began at age 65 or later, and patients with hard-to-control disease, had more ongoing symptoms and heavier disease burden when they joined the study."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional analysis: a snapshot taken at enrolment. It included 1,199 patients from 32 tertiary hospitals across China, with some past medical records added."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Myasthenia gravis causes muscle weakness that can be hard to treat. Knowing which patients carry more burden helps doctors think about who may need closer care or stronger treatment."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a snapshot, not a follow-up, so it cannot show what causes the extra burden or whether treatment changes outcomes. Patients came from specialist hospitals, so results may not match all patients."
+        }
+      ],
+      "caption": "This study describes 1,199 people with myasthenia gravis, a condition causing muscle weakness, enrolled at 32 tertiary hospitals in China between September 2024 and June 2025. Patients whose symptoms started at age 65 or later, and those with refractory disease that is hard to control, had higher scores on standard weakness and daily-function measures and lower quality-of-life scores. Patients with these features were also more likely to receive targeted biologic treatments. Because this was a baseline snapshot from a referral-based cohort, it cannot prove why these groups have more burden. The authors plan prospective follow-up to examine how treatment choices and timing relate to long-term outcomes.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional analysis",
+          "definition": "A study that looks at data from one point in time, like a single snapshot, rather than following people over years."
+        },
+        {
+          "term": "Refractory",
+          "definition": "Describes a disease that does not respond well to standard treatments."
+        },
+        {
+          "term": "Biologics",
+          "definition": "Treatments made from living cells or proteins, often given by injection or infusion, that target specific parts of the immune system."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:13.955Z"
+    },
+    {
+      "id": "pubmed-43085220",
+      "source": "PubMed",
+      "journal": "Clinics",
+      "country": "🇧🇷",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085220/",
+      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101246",
+      "title": "The choice of first-line treatment options for follicular lymphoma: A single-center retrospective real-world study.",
+      "hook": "A blood cancer treatment comparison favors one option",
+      "plain_summary": "Hospital records from 318 lymphoma patients suggest one treatment shrank tumors more often, though survival looked similar.",
+      "emoji": "🩸",
+      "specialty": "Oncology",
+      "tags": [
+        "lymphoma",
+        "cancer treatment",
+        "follicular lymphoma",
+        "retrospective study",
+        "chemotherapy",
+        "survival"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients given bendamustine with an antibody drug were more likely to respond: 98% versus 84%, after matching the groups for similar traits. Survival times did not differ clearly between the two treatments."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study: doctors reviewed past records of 318 newly diagnosed patients treated at one cancer hospital between 2014 and 2023. Patients were not randomly assigned, so the groups were compared after statistical matching."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Follicular lymphoma is a slow-growing blood cancer, and the first treatment can shape early outcomes. This study adds real-world evidence that future doctors may weigh when choosing between options."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was one hospital looking back at records, so it shows an association, not proof that one treatment is better. The authors call for larger prospective studies, where patients are followed forward, to confirm the results."
+        }
+      ],
+      "caption": "This retrospective study looked at 318 people newly diagnosed with follicular lymphoma, a slow-growing blood cancer, treated at one cancer hospital between 2014 and 2023. It compared two first-line regimens: an antibody drug plus CHOP chemotherapy, and an antibody drug plus bendamustine. After statistical matching, the bendamustine combination had a higher overall response rate, 98% versus 83.7%. Progression-free survival and overall survival did not differ significantly between the groups. Because the data came from one center and were collected retrospectively, the authors say larger prospective trials are needed before drawing firm conclusions.",
+      "key_terms": [
+        {
+          "term": "Follicular lymphoma",
+          "definition": "A slow-growing cancer of the lymph system, a part of the immune system, made of white blood cells called B cells."
+        },
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing medical records, rather than enrolling patients and following them forward."
+        },
+        {
+          "term": "Overall response rate",
+          "definition": "The share of patients whose tumors shrank or disappeared after treatment, as judged by scans and tests."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:18.738Z"
+    },
+    {
+      "id": "pubmed-43080682",
+      "source": "PubMed",
+      "journal": "Pan African Medical Journal",
+      "country": "🌍",
+      "region": "Africa & Middle East",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43080682/",
+      "doiUrl": "https://doi.org/10.11604/pamj.2026.54.50.53025",
+      "title": "Evaluation of the multidrug-resistant tuberculosis surveillance system in the Centre Region, Cameroon, 2020-2021.",
+      "hook": "Tracking drug-resistant tuberculosis reporting in one Cameroon region",
+      "plain_summary": "Researchers checked how well one region in Cameroon records and reports hard-to-treat tuberculosis cases.",
+      "emoji": "🫁",
+      "specialty": "Public Health",
+      "tags": [
+        "tuberculosis",
+        "drug resistance",
+        "Cameroon",
+        "public health surveillance",
+        "disease reporting"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Only about 8% of reports arrived on time, and none were checked by a second person before being sent. Records were mostly complete (86%), but the reporting system was judged complex, unstable and poor quality."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers pulled 2020 to 2021 national records and surveyed 33 staff from 12 treatment centres, including doctors, nurses and lab technicians. It was an evaluation of the reporting system, not a test of a treatment."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Accurate case reporting shows where drug-resistant tuberculosis is spreading and whether patients are being found and treated. The authors suggest staff training, regular supervision and machine maintenance could help."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This covers one region over two years and relies on staff questionnaires, so results may not apply elsewhere. It shows problems with reporting but does not directly measure how many cases were missed."
+        }
+      ],
+      "caption": "This study evaluated the system used to track multidrug-resistant tuberculosis in the Centre region of Cameroon in 2020 and 2021. Researchers combined national database records with questionnaires given to staff at 12 diagnosis and treatment centres. They found that reports were often late, rarely double-checked, and that only about a quarter of staff could correctly define a suspected case. Only 2 of the 12 centres had a dedicated person responsible for surveillance of this disease. The authors conclude that staff training, regular supervision and maintaining diagnostic machines could improve case detection and control, though the findings come from a single region.",
+      "key_terms": [
+        {
+          "term": "Surveillance system",
+          "definition": "An organised way of collecting, recording and tracking data about a disease so that health authorities can spot and respond to cases."
+        },
+        {
+          "term": "Presumptive case",
+          "definition": "A patient who is suspected of having a disease based on symptoms or early tests, but whose diagnosis is not yet confirmed."
+        },
+        {
+          "term": "Multidrug-resistant tuberculosis",
+          "definition": "A form of tuberculosis caused by bacteria that resist at least two of the main first-line antibiotic drugs, making it harder to treat."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:20.790Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.24.26368791",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-26",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368791v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.24.26368791",
+      "title": "B-Cell Activation Reflects Psychiatric Symptom Severity Amid Multi-Lineage Peripheral Immune Activation in Pediatric Acute-Onset Neuropsychiatric Syndrome",
+      "hook": "Blood signs may track a rare childhood brain-inflammation illness",
+      "plain_summary": "Researchers looked for immune changes in children's blood during flares of a sudden, severe psychiatric condition.",
+      "emoji": "🧠",
+      "specialty": "Immunology & Rheumatology",
+      "tags": [
+        "PANS",
+        "immune system",
+        "B cells",
+        "children's mental health",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "During flares, children with PANS had more activated immune cells in their blood than healthy children or the same children during recovery. Higher activation of B-cells, a type of antibody-making immune cell, was linked to worse mood symptoms and daily functioning."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a prospective cohort study at one US centre: 20 children with PANS and 20 matched healthy children. Blood was measured in flare and recovery, and symptoms were scored with standard questionnaires and clinician ratings."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "If confirmed, a blood marker could help doctors judge how active the illness is and track treatment. Future clinicians may need to recognise PANS as an immune-linked condition rather than only a psychiatric one."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a small preprint that has not been peer reviewed. It shows an association, not proof that B-cells cause symptoms, and the blood marker is not ready for clinical use."
+        }
+      ],
+      "caption": "This small preprint studied 20 children with pediatric acute-onset neuropsychiatric syndrome (PANS), a condition where sudden obsessive, anxious or behavioural symptoms appear, and 20 healthy children. Blood samples taken during flares showed higher levels of activated immune cells, including B-cells, CD4 T-cells, monocytes and NK cells, than in healthy children or during recovery. Among these, only the B-cell activation ratio was linked to more severe psychiatric symptoms and greater impairment in daily life. The authors suggest this ratio may be a candidate marker worth testing in other groups. Because the study was observational, single-centre and not peer reviewed, the findings do not establish cause or clinical use.",
+      "key_terms": [
+        {
+          "term": "B-cell",
+          "definition": "A white blood cell that can become activated and produce antibodies, which are proteins that target specific threats."
+        },
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a group of people over time and compares outcomes between those with and without an exposure or condition."
+        },
+        {
+          "term": "Biomarker",
+          "definition": "A measurable substance or feature in the body, such as a blood level, that signals a disease state or its activity."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:26.797Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.24.26368867",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-26",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368867v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.24.26368867",
+      "title": "Estimating the prevalence of undiagnosed Long COVID using health insurance claims data",
+      "hook": "Many people may have Long COVID undiagnosed",
+      "plain_summary": "A computer model using insurance records suggests many Coloradans with lingering COVID symptoms never got a diagnosis.",
+      "emoji": "🧩",
+      "specialty": "Public Health",
+      "tags": [
+        "Long COVID",
+        "undiagnosed illness",
+        "health insurance data",
+        "machine learning",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The model estimated about 8% of Colorado adults have Long COVID that was never diagnosed, roughly 7 undiagnosed cases for every diagnosed one. Younger adults, men and city residents appeared more often among the undiagnosed."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used Colorado insurance claims records. They trained a computer model on about 38,000 adults, comparing people with the Long COVID code to matched people without it, then applied it to 2.1 million adults."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Long COVID is hard to diagnose, so official counts may miss many people. Knowing who goes undiagnosed can help doctors look more carefully at patients with lingering symptoms and frequent visits."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet checked by peer reviewers. The 8% is a model estimate, not a count of confirmed cases, and the data come from insured people in one state."
+        }
+      ],
+      "caption": "This preprint used Colorado insurance claims data to estimate how many adults have Long COVID without a diagnosis. Researchers trained a machine learning model on adults with and without the Long COVID code, matched by age, sex and insurer. The model predicted about 8% of adults in the state may have undiagnosed Long COVID, around seven undiagnosed cases for each diagnosed case. Predictors included heavy healthcare use and respiratory symptoms, while some conditions helped rule the illness out. Because the study is not yet peer reviewed and relies on estimates from insured patients in one state, the findings should be treated as preliminary.",
+      "key_terms": [
+        {
+          "term": "Machine learning",
+          "definition": "A computer method that finds patterns in large datasets to make predictions, here estimating who likely has an illness."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted publicly before it has been checked by independent expert reviewers."
+        },
+        {
+          "term": "Claims data",
+          "definition": "Records of healthcare services and prescriptions that insurers collect when they pay for care."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:25.147Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.25.26368973",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-26",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368973v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.25.26368973",
+      "title": "Proteogenomic analysis provides insights into the effect of physical activity on cancers",
+      "hook": "How exercise may lower cancer risk",
+      "plain_summary": "Researchers traced how physical activity might change proteins in the blood that could influence cancer risk.",
+      "emoji": "🏃",
+      "specialty": "Oncology",
+      "tags": [
+        "exercise",
+        "cancer",
+        "proteins",
+        "genetics",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Being more active was linked to changes in many blood proteins, and some of these proteins were also linked to cancer risk. For prostate cancer, less sitting and more light activity were linked to changes in proteins that may lower risk."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used existing large genetic datasets rather than new patients. They used a method called Mendelian randomization, which uses inherited genetic differences as a stand-in for behaviour, to test possible cause-and-effect links."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Proteins that respond to activity could become targets for future prevention or treatment. This study points to a shortlist worth testing in lab and clinical research."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not been peer reviewed. Genetic methods suggest links but cannot fully prove that exercise itself causes the protein changes or the cancer effects."
+        }
+      ],
+      "caption": "This preprint used a genetic research method called Mendelian randomization to explore how physical activity may affect cancer through proteins in the blood. The team analysed data on 22 measures of activity and about 2,940 blood proteins. They found 687 links between activity and proteins, and 213 of the 503 involved proteins also showed effects on at least one cancer. Prostate cancer was highlighted as an example, with the protein MSMB and TNF proposed as possible links. Because the work has not been peer reviewed and relies on genetic estimates, the findings should be treated as hypotheses rather than proof.",
+      "key_terms": [
+        {
+          "term": "Mendelian randomization",
+          "definition": "A method that uses inherited genetic variants as a natural experiment to test whether a factor, like activity, may cause an outcome."
+        },
+        {
+          "term": "Proteome",
+          "definition": "The full set of proteins present in a cell, tissue, or body fluid such as blood plasma."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:25.025Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.25.26368954",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-26",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368954v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.25.26368954",
+      "title": "Facilitators for green behaviour change during GP consultations: a qualitative study",
+      "hook": "How some family doctors are making visits greener",
+      "plain_summary": "Some Dutch family doctors have found ways to make their appointments kinder to the planet, and researchers asked how.",
+      "emoji": "🌱",
+      "specialty": "General Medicine",
+      "tags": [
+        "sustainable healthcare",
+        "family doctors",
+        "green medicine",
+        "qualitative study",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Doctors who already prescribe in greener ways said a few things helped them change. Key helpers were realising healthcare's environmental impact, seeing benefits, a supportive workplace, and a network of like-minded colleagues."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers interviewed 12 Dutch family doctors (GPs) who were already known for green habits. They used a qualitative study: open conversations about three realistic examples, then looked for common themes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Family doctors see a huge number of patients, so everyday choices add up. Understanding what helps doctors change could guide future training and clinic set-ups to make the greener option the easier one."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a small preprint, not yet peer reviewed, and only 12 doctors from one country took part. The results describe their experiences and do not prove what would work elsewhere."
+        }
+      ],
+      "caption": "Family doctor appointments have a real environmental footprint, including the medicines prescribed and how much is ordered per visit. This Dutch qualitative study interviewed 12 GPs who already practise sustainably and asked what helped them change. The main facilitators were realising the impact of healthcare on the planet, focusing on benefits, a supportive green workplace, and a green professional network. The authors suggest that changing care environments, not just individual willpower, may help more doctors choose greener options. As a preprint that has not been peer reviewed and involved a small group in one country, the findings should be treated as early and exploratory.",
+      "key_terms": [
+        {
+          "term": "Qualitative study",
+          "definition": "Research that explores people's experiences and views through interviews or observation, rather than measuring numbers."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
+        },
+        {
+          "term": "Thematic analysis",
+          "definition": "A method of finding recurring patterns or themes across interview transcripts."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-29T22:37:25.932Z"
+    },
     {
       "id": "pubmed-43085813",
       "source": "PubMed",
