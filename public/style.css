@@ -318,3 +318,12 @@ button { font: inherit; color: inherit; }
 .refs-note { margin-top: 18px; font-size: 12px; color: var(--muted); text-align: center; }
 .refs h4.region { display: flex; justify-content: space-between; align-items: baseline; }
 .region-count { font-size: 12px; font-weight: 400; color: var(--muted); }
+
+/* ---------- GitHub token sheet ---------- */
+.gh-help { margin: 0 0 8px; color: var(--muted); font-size: 13px; }
+.gh-steps { margin: 0 0 12px; padding-left: 20px; font-size: 13px; line-height: 1.5; }
+.gh-steps a { color: var(--accent); font-weight: 600; }
+#gh-token {
+  width: 100%; padding: 11px 10px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--bg); color: var(--text); font: 16px var(--font);
+}

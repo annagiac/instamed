@@ -79,6 +79,31 @@
       </form>
     </dialog>
 
+    <!-- ↻ runs the GitHub job: needs a token that is stored on this device only -->
+    <dialog id="gh-sheet" class="sheet" aria-labelledby="gh-title">
+      <form method="dialog" class="sheet-inner">
+        <div class="sheet-grip" aria-hidden="true"></div>
+        <h2 id="gh-title">Connect GitHub to fetch new articles</h2>
+        <p class="gh-help">
+          To let ↻ start the daily job, paste a GitHub token that can <b>only run this app's job</b>.
+          It is saved on this phone only, never in the app's code.
+        </p>
+        <ol class="gh-steps">
+          <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a></li>
+          <li><b>Token name:</b> InstaMed refresh · <b>Expiration:</b> up to 1 year</li>
+          <li><b>Repository access:</b> Only select repositories → <i>instamed</i></li>
+          <li><b>Permissions → Repository → Actions:</b> Read and write</li>
+          <li>Tap <b>Generate token</b>, copy it, and paste it below</li>
+        </ol>
+        <input id="gh-token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" />
+        <div class="sheet-actions">
+          <button type="button" id="gh-forget" class="btn">Remove token</button>
+          <button type="button" id="gh-save" class="btn primary">Save & fetch</button>
+        </div>
+        <button type="submit" class="sheet-close" aria-label="Close">✕</button>
+      </form>
+    </dialog>
+
     <template id="post-template">
       <article class="post">
         <header class="post-head">

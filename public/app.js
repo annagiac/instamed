@@ -186,11 +186,11 @@ async function loadFeed() {
   return res.json();
 }
 
-function toast(msg) {
+function toast(msg, ms = 2500) {
   toastEl.textContent = msg;
   toastEl.hidden = false;
   clearTimeout(toast.t);
-  toast.t = setTimeout(() => (toastEl.hidden = true), 2500);
+  if (ms) toast.t = setTimeout(() => (toastEl.hidden = true), ms);
 }
 
 async function refresh(initial = false) {
@@ -212,7 +212,7 @@ async function refresh(initial = false) {
     if (initial) feedEl.replaceChildren(el("p", { className: "status", textContent: "Couldn't load the feed. Run `npm run fetch` first." }));
     else toast("Couldn't refresh — try again");
   } finally {
-    refreshBtn.classList.remove("spinning");
+    if (!jobRunning) refreshBtn.classList.remove("spinning");
   }
 }
 
@@ -424,7 +424,107 @@ async function checkForUpdate() {
 document.addEventListener("visibilitychange", () => { if (!document.hidden) checkForUpdate(); });
 checkForUpdate();
 
-refreshBtn.onclick = () => { checkForUpdate(); refresh(false); };
+// ---- ↻ = run the GitHub job that fetches new articles, then load them ----
+// The token lives only in this device's storage (never in the code), and should be a
+// fine-grained token limited to this repo's Actions.
+const WORKFLOW = "daily-feed.yml";
+const ghSheet = document.getElementById("gh-sheet");
+const ghInput = document.getElementById("gh-token");
+let jobRunning = false;
+
+const ghToken = () => store.get("instamed-gh-token", null);
+function gh(path, options = {}) {
+  return fetch(`https://api.github.com/repos/${FEEDBACK_REPO}${path}`, {
+    ...options,
+    headers: {
+      Authorization: `Bearer ${ghToken()}`,
+      Accept: "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
+      ...(options.body ? { "Content-Type": "application/json" } : {}),
+    },
+    cache: "no-store",
+  });
+}
+async function latestRun() {
+  const res = await gh(`/actions/workflows/${WORKFLOW}/runs?per_page=1&event=workflow_dispatch`);
+  if (!res.ok) throw Object.assign(new Error("github"), { status: res.status });
+  return (await res.json()).workflow_runs?.[0] ?? null;
+}
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const mmss = (ms) => `${Math.floor(ms / 60000)}:${String(Math.floor(ms / 1000) % 60).padStart(2, "0")}`;
+
+function openTokenSheet() {
+  ghInput.value = "";
+  ghSheet.showModal();
+}
+document.getElementById("gh-save").onclick = () => {
+  const t = ghInput.value.trim();
+  if (!/^(github_pat_|ghp_)/.test(t)) { toast("That doesn't look like a GitHub token"); return ghInput.focus(); }
+  store.set("instamed-gh-token", t);
+  ghSheet.close();
+  runJob();
+};
+document.getElementById("gh-forget").onclick = () => {
+  store.set("instamed-gh-token", null);
+  ghSheet.close();
+  toast("Token removed from this device");
+};
+ghSheet.addEventListener("click", (e) => { if (e.target === ghSheet) ghSheet.close(); });
+
+async function runJob() {
+  if (!ghToken()) return openTokenSheet();
+  if (jobRunning) return toast("Already fetching new articles… ⏳");
+  jobRunning = true;
+  refreshBtn.classList.add("spinning");
+  const started = Date.now();
+  try {
+    let run = await latestRun();
+    const busy = run && run.status !== "completed";
+    if (!busy) {
+      const ago = run ? Date.now() - new Date(run.updated_at) : Infinity;
+      if (ago < 15 * 60000 && !confirm(`New articles were fetched ${Math.round(ago / 60000)} min ago. Fetch again?
+(Each fetch uses a little Claude credit.)`)) {
+        jobRunning = false;
+        return refresh(false);
+      }
+      const res = await gh(`/actions/workflows/${WORKFLOW}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main" }) });
+      if (!res.ok) throw Object.assign(new Error("github"), { status: res.status });
+    }
+    toast("Fetching new articles… ⏳", 0);
+    // follow the run until it finishes (fetch + Claude + deploy, usually ~2 min)
+    for (;;) {
+      await sleep(8000);
+      toast(`Fetching new articles… ${mmss(Date.now() - started)} ⏳`, 0);
+      run = await latestRun();
+      const ours = run && (busy || new Date(run.created_at) >= started - 30000);
+      if (ours && run.status === "completed") break;
+      if (Date.now() - started > 10 * 60000) throw new Error("timeout");
+    }
+    if (run.conclusion !== "success") throw new Error("failed");
+    jobRunning = false;
+    await sleep(3000); // give the website a moment to update
+    await refresh(false);
+    checkForUpdate();
+  } catch (err) {
+    if (err.status === 401 || err.status === 403 || err.status === 404) {
+      toast("GitHub didn't accept the token — please add it again", 4000);
+      store.set("instamed-gh-token", null);
+      setTimeout(openTokenSheet, 800);
+    } else if (err.message === "failed") {
+      toast("The fetch job failed — check the Actions tab on GitHub", 5000);
+    } else if (err.message === "timeout") {
+      toast("Still running on GitHub — tap ↻ again in a minute", 5000);
+    } else {
+      toast("Couldn't reach GitHub — showing the current feed", 4000);
+      refresh(false);
+    }
+  } finally {
+    jobRunning = false;
+    refreshBtn.classList.remove("spinning");
+  }
+}
+
+refreshBtn.onclick = () => { checkForUpdate(); runJob(); };
 const getJSON = (url) => fetch(url).then((r) => r.json()).catch(() => null);
 Promise.all([getJSON("specialties.json"), getJSON("sources.json")]).then(([spec, src]) => {
   SPECIALTIES = spec ?? {}; // posts still render with the default icon if missing
