@@ -475,6 +475,7 @@ async function runJob() {
   if (!ghToken()) return openTokenSheet();
   if (jobRunning) return toast("Already fetching new articles… ⏳");
   jobRunning = true;
+  showPtr(56);
   refreshBtn.classList.add("spinning");
   const started = Date.now();
   try {
@@ -521,10 +522,46 @@ async function runJob() {
   } finally {
     jobRunning = false;
     refreshBtn.classList.remove("spinning");
+    showPtr(0);
   }
 }
 
-refreshBtn.onclick = () => { checkForUpdate(); runJob(); };
+// ---- pull down at the top of the feed to run the job (no visible button) ----
+const PULL_TRIGGER = 64; // how far (after resistance) you must pull before it fires
+function showPtr(px) {
+  refreshBtn.style.setProperty("--pull", px + "px");
+  refreshBtn.style.setProperty("--ptr-o", Math.min(1, px / 40));
+}
+let pullStart = null, pullDist = 0, pulling = false;
+addEventListener("touchstart", (e) => {
+  if (scrollY > 0 || jobRunning || view === "refs" || document.querySelector("dialog[open]") || e.touches.length > 1) return;
+  pullStart = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+  pulling = false;
+}, { passive: true });
+addEventListener("touchmove", (e) => {
+  if (!pullStart) return;
+  const dx = e.touches[0].clientX - pullStart.x, dy = e.touches[0].clientY - pullStart.y;
+  if (!pulling) {
+    // only a clear, mostly-vertical downward pull counts (not swiping through slides)
+    if (dy > 10 && dy > Math.abs(dx) * 2 && scrollY <= 0) pulling = true;
+    else if (Math.abs(dx) > 10 || dy < -5) { pullStart = null; return; }
+    else return;
+  }
+  pullDist = Math.min(96, dy * 0.45); // resistance
+  refreshBtn.classList.add("dragging");
+  refreshBtn.classList.toggle("armed", pullDist >= PULL_TRIGGER);
+  showPtr(pullDist);
+}, { passive: true });
+function endPull() {
+  if (!pullStart) return;
+  const fire = pulling && pullDist >= PULL_TRIGGER;
+  pullStart = null; pulling = false; pullDist = 0;
+  refreshBtn.classList.remove("dragging", "armed");
+  showPtr(0); // runJob() shows it again (spinning) while the job runs
+  if (fire) { checkForUpdate(); runJob(); }
+}
+addEventListener("touchend", endPull);
+addEventListener("touchcancel", endPull);
 const getJSON = (url) => fetch(url).then((r) => r.json()).catch(() => null);
 Promise.all([getJSON("specialties.json"), getJSON("sources.json")]).then(([spec, src]) => {
   SPECIALTIES = spec ?? {}; // posts still render with the default icon if missing

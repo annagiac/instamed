@@ -23,12 +23,14 @@
         <img class="brand-img" src="icons/icon-192.png?v=2" alt="" width="34" height="34" />
         <h1 class="logo">InstaMed</h1>
       </div>
-      <button id="refresh" class="icon-btn" aria-label="Check for new posts" title="Check for new posts">
-        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-          <path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-      </button>
     </header>
+
+    <!-- pull down from the top of the feed to fetch new articles -->
+    <div id="refresh" class="ptr" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22">
+        <path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </div>
 
     <nav class="filters" id="filters" aria-label="Filter by specialty"></nav>
 
