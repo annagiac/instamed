@@ -1,0 +1,597 @@
+{
+  "updated": "2026-11-29T21:09:19.772Z",
+  "items": [
+    {
+      "id": "pubmed-43103436",
+      "source": "PubMed",
+      "journal": "The Lancet Neurology",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103436/",
+      "doiUrl": "https://doi.org/10.1016/S1474-4422(26)00391-1",
+      "title": "Safety and efficacy of optimised, anteromedial pallidal deep brain stimulation for severe Tourette's syndrome in the UK (Op-TICS): a single-centre, randomised, double-blind, crossover trial.",
+      "hook": "Safety and efficacy of optimised, anteromedial pallidal deep brain stimulation for severe…",
+      "plain_summary": "",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Of 30 participants screened between Aug 3, 2022, and June 14, 2024, 20 underwent DBS implantation. Mean age was 36·8 years (SD 10·4), seven (35%) participants were female, and 13 (65%) were male. 19 participants completed the optimisation phase and 18 the blinded phase. Mean…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "In this single-centre, randomised crossover trial (Op-TICS), we recruited participants from two specialist hospital clinics for Tourette's syndrome in the UK. We enrolled adults aged 18 years and older, with a Yale Global Tic Severity Scale (YGTSS) global score above 50, who had…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Our findings support a role for anteromedial GPi DBS in the management of selected individuals with severe, treatment-refractory Tourette's syndrome, and also highlight that its longer-term clinical benefit might not be fully captured by short-term, masked assessment."
+        },
+        {
+          "heading": "Background",
+          "text": "Tourette's syndrome is characterised by chronic motor and vocal tics that can be refractory to available treatments. Deep brain stimulation (DBS) has been explored in small, randomised controlled trials targeting the thalamus or the globus pallidus internus (GPi), with…"
+        }
+      ],
+      "caption": "Tourette's syndrome is characterised by chronic motor and vocal tics that can be refractory to available treatments. Deep brain stimulation (DBS) has been explored in small, randomised controlled trials targeting the thalamus or the globus pallidus internus (GPi), with inconsistent results. We aimed to evaluate the safety and efficacy of optimised DBS of the anteromedial GPi in individuals with severe Tourette's syndrome. In this single-centre, randomised crossover trial (Op-TICS), we recruited participants from two specialist hospital clinics for Tourette's syndrome in the UK. We enrolled adults aged 18 years and older, with a Yale Global Tic Severity Scale (YGTSS) global score above 50,…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.771Z"
+    },
+    {
+      "id": "pubmed-43103435",
+      "source": "PubMed",
+      "journal": "The Lancet Neurology",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103435/",
+      "doiUrl": "https://doi.org/10.1016/S1474-4422(26)00396-0",
+      "title": "Diagnosis and management of facioscapulohumeral muscular dystrophy.",
+      "hook": "Diagnosis and management of facioscapulohumeral muscular dystrophy.",
+      "plain_summary": "",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The updated recommendations cover 14 key domains, including three new topics: communication, speech, and swallow impairment; mental health; and pregnancy, birth, and gynaecological care. Although the evidence base remains limited, with many studies small and underpowered, the…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "The previous international clinical care guideline for facioscapulohumeral muscular dystrophy was published in 2015. Since then, advances in research, emerging potential disease-modifying therapies, and stronger patient engagement have created the need for updated…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The recommendations represent the most comprehensive and current guidance for the diagnosis and multidisciplinary management of facioscapulohumeral muscular dystrophy and provide a practical framework for improving clinical care while preparing patients for future therapeutic…"
+        },
+        {
+          "heading": "Background",
+          "text": "Facioscapulohumeral muscular dystrophy is entering a new era of therapeutic development, making high-quality multidisciplinary care and trial readiness more important than ever."
+        }
+      ],
+      "caption": "Facioscapulohumeral muscular dystrophy is entering a new era of therapeutic development, making high-quality multidisciplinary care and trial readiness more important than ever. The previous international clinical care guideline for facioscapulohumeral muscular dystrophy was published in 2015. Since then, advances in research, emerging potential disease-modifying therapies, and stronger patient engagement have created the need for updated recommendations. Between 2021 and 2026, an international panel of clinical experts, researchers, and individuals with facioscapulohumeral muscular dystrophy developed a revised set of recommendations to improve care, optimise health outcomes, and enhance…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.771Z"
+    },
+    {
+      "id": "pubmed-43099185",
+      "source": "PubMed",
+      "journal": "Nature Medicine",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099185/",
+      "doiUrl": "https://doi.org/10.1038/s41591-026-04530-3",
+      "title": "Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over a 20-year period.",
+      "hook": "Performance of intracortical microelectrode arrays in people with implanted brain-computer interfaces over…",
+      "plain_summary": "",
+      "emoji": "🩺",
+      "specialty": "General Medicine",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Using a 'decoding signal-to-noise ratio' (dSNR) metric, we found that 11 of 14 arrays provided meaningful movement decoding throughout participation (median dSNR >1), with three achieving >70% accuracy compared with able-bodied mouse control. We also found that dSNR increased…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "However, reports so far have typically been limited to one or two individuals, with no systematic assessment of array longevity, decoding accuracy and day-to-day stability. Here we present a comprehensive 20-year evaluation of neural data from the BrainGate clinical trials,…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "While longevity exceeded previous nonhuman primate studies, achieving peak performance consistently may require further improvements."
+        },
+        {
+          "heading": "Background",
+          "text": "The silicon microelectrode 'Utah' array has enabled people with paralysis to control computer cursors, operate prosthetic limbs and communicate using high-performance brain-computer interfaces."
+        }
+      ],
+      "caption": "The silicon microelectrode 'Utah' array has enabled people with paralysis to control computer cursors, operate prosthetic limbs and communicate using high-performance brain-computer interfaces. However, reports so far have typically been limited to one or two individuals, with no systematic assessment of array longevity, decoding accuracy and day-to-day stability. Here we present a comprehensive 20-year evaluation of neural data from the BrainGate clinical trials, spanning 2,289 recording sessions, 20 arrays and 14 participants. On average, arrays successfully recorded neural spiking waveforms on 35.6% of electrodes, with a modest 7 percentage point decline over the recording period (up to…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.771Z"
+    },
+    {
+      "id": "pubmed-43099184",
+      "source": "PubMed",
+      "journal": "Nature Medicine",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099184/",
+      "doiUrl": "https://doi.org/10.1038/s41591-026-04754-3",
+      "title": "Integrated wastewater and clinical genomic surveillance for high-resolution tracking of measles virus evolution and transmission.",
+      "hook": "Integrated wastewater and clinical genomic surveillance for high-resolution tracking of measles virus…",
+      "plain_summary": "",
+      "emoji": "🩺",
+      "specialty": "General Medicine",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Wastewater MeV genotype prevalence tracked clinical estimates, and phylogenetic analyses combining wastewater and clinical sequences revealed geographically structured transmission and previously undetected inter-provincial spread. WGS recovered transmission links not captured…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "In South Africa, the 2024-2025 measles outbreak led to nearly 4,000 reported cases, triggering a nationwide vaccination campaign. However, tracking measles virus (MeV; species Morbillivirus hominis) transmission and evolution remains difficult at scale, particularly in settings…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Our study provides a cost-effective and scalable genomic surveillance approach to support measles control and elimination."
+        },
+        {
+          "heading": "Background",
+          "text": "Measles outbreaks have surged globally, challenging surveillance and control efforts."
+        }
+      ],
+      "caption": "Measles outbreaks have surged globally, challenging surveillance and control efforts. In South Africa, the 2024-2025 measles outbreak led to nearly 4,000 reported cases, triggering a nationwide vaccination campaign. However, tracking measles virus (MeV; species Morbillivirus hominis) transmission and evolution remains difficult at scale, particularly in settings with limited access to care, diagnostic testing and sequencing capacity. Wastewater can enable population-scale virus surveillance, but low MeV concentrations limit detection sensitivity and sequencing quality. Here we show that overcoming these technical challenges enables integrated wastewater and clinical genomic surveillance…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.771Z"
+    },
+    {
+      "id": "pubmed-43098165",
+      "source": "PubMed",
+      "journal": "The Lancet Oncology",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098165/",
+      "doiUrl": "https://doi.org/10.1016/S1470-2045(26)00456-0",
+      "title": "Rafutrombopag for chemotherapy-induced thrombocytopenia in patients with solid tumours: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.",
+      "hook": "Rafutrombopag for chemotherapy-induced thrombocytopenia in patients with solid tumours: a multicentre, randomised…",
+      "plain_summary": "",
+      "emoji": "🎗️",
+      "specialty": "Oncology",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Between April 27, 2023, and March 3, 2025, 213 patients were randomly assigned to continuous rafutrombopag (n=70), switch rafutrombopag (n=72), or placebo (n=71). Overall, 211 (99%) patients entered the pre-chemotherapy correction period and received at least one dose of study…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "In this randomised, double-blind, placebo-controlled, phase 3 trial done at 43 sites in China, adults aged 18-75 years with solid tumours, platelet count less than 75 × 109/L, and an actual thrombocytopenia-related chemotherapy delay of at least 7 days associated with…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "In patients with solid tumours and established chemotherapy-induced thrombocytopenia associated with platinum-based chemotherapy with an actual thrombocytopenia-related chemotherapy delay, continuous rafutrombopag improved the prespecified composite primary endpoint compared…"
+        },
+        {
+          "heading": "Background",
+          "text": "Chemotherapy-induced thrombocytopenia can disrupt planned chemotherapy through treatment delay, dose reduction, discontinuation, or rescue therapy. We assessed the efficacy and safety of rafutrombopag, an oral thrombopoietin receptor agonist, in patients with solid tumours and…"
+        }
+      ],
+      "caption": "Chemotherapy-induced thrombocytopenia can disrupt planned chemotherapy through treatment delay, dose reduction, discontinuation, or rescue therapy. We assessed the efficacy and safety of rafutrombopag, an oral thrombopoietin receptor agonist, in patients with solid tumours and established chemotherapy-induced thrombocytopenia associated with platinum-based chemotherapy. In this randomised, double-blind, placebo-controlled, phase 3 trial done at 43 sites in China, adults aged 18-75 years with solid tumours, platelet count less than 75 × 109/L, and an actual thrombocytopenia-related chemotherapy delay of at least 7 days associated with platinum-based combination chemotherapy were randomly…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.771Z"
+    },
+    {
+      "id": "pubmed-43098163",
+      "source": "PubMed",
+      "journal": "The Lancet Respiratory Medicine",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098163/",
+      "doiUrl": "https://doi.org/10.1016/S2213-2600(26)00290-0",
+      "title": "Association of BMI with type 2 biomarkers, asthma burden, and severe asthma attack risk: an analysis of control groups of the ORACLE2 patient-level meta-analysis.",
+      "hook": "Association of BMI with type 2 biomarkers, asthma burden, and severe asthma…",
+      "plain_summary": "",
+      "emoji": "🫁",
+      "specialty": "Respiratory Medicine",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In the ORACLE2 patient-level meta-analysis (n=6513), 2393 (37%) of 6513 participants with asthma had overweight (BMI 25 kg/m2 to <30 kg/m2) and 2723 (42%) had obesity (BMI ≥30 kg/m2). Those with obesity had highest symptom burden, lowest baseline ppFEV1, and were most frequently…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "We analysed data from the ORACLE2 patient-level meta-analysis of control groups of 22 randomised placebo-controlled asthma trials, previously identified through a systematic review of MEDLINE from Jan 1, 1993, to April 1, 2021. We estimated annualised severe asthma attack rate…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Most patients with obesity-related asthma have evidence of type 2 inflammation despite a modest shift towards type 2-low disease. High BMI is associated with increased asthma burden and attack risk. These findings support a multidimensional view of obesity-associated asthma, in…"
+        },
+        {
+          "heading": "Background",
+          "text": "Obesity-related asthma is frequently described as a type 2-low phenotype, but data on type 2 biomarker distributions across BMI and their relationship with asthma attack risk are scarce. We aimed to examine the distribution of type 2 biomarkers across BMI categories in…"
+        }
+      ],
+      "caption": "Obesity-related asthma is frequently described as a type 2-low phenotype, but data on type 2 biomarker distributions across BMI and their relationship with asthma attack risk are scarce. We aimed to examine the distribution of type 2 biomarkers across BMI categories in adolescents and adults with asthma and to investigate how BMI relates to risk of severe attacks. We analysed data from the ORACLE2 patient-level meta-analysis of control groups of 22 randomised placebo-controlled asthma trials, previously identified through a systematic review of MEDLINE from Jan 1, 1993, to April 1, 2021. We estimated annualised severe asthma attack rate ratios using negative binomial models, adjusted for…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.771Z"
+    },
+    {
+      "id": "pubmed-43098161",
+      "source": "PubMed",
+      "journal": "The Lancet Respiratory Medicine",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098161/",
+      "doiUrl": "https://doi.org/10.1016/S2213-2600(26)00328-0",
+      "title": "Stopping versus continuing nebulised mucoactive therapy in people with cystic fibrosis established on elexacaftor-tezacaftor-ivacaftor (CF STORM): a multicentre, registry-based, randomised, controlled, non-inferiority trial.",
+      "hook": "Stopping versus continuing nebulised mucoactive therapy in people with cystic fibrosis established…",
+      "plain_summary": "",
+      "emoji": "🫁",
+      "specialty": "Respiratory Medicine",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Between July 8, 2021, and Aug 6, 2024, 1716 people were screened. Of 684 patients eligible for enrolment, 591 were randomly assigned to either the STOP group (n=297) or the CONTINUE group (n=294). Median age was 15·5 years (IQR 12·7-29·4) and mean baseline ppFEV1 was 89·4% (SD…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "CF STORM was a multicentre, open-label, randomised, controlled, non-inferiority trial, done across 40 adult or paediatric specialist cystic fibrosis centres in the UK. Eligible participants were aged 6 years or older with cystic fibrosis who were established on ETI treatment for…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Stopping nebulised mucoactive therapy was non-inferior to continuing treatment. Registry-recorded pulmonary exacerbations were more common in the STOP group than the CONTINUE group. These data provide evidence that discontinuing nebulised mucoactive therapy is unlikely to result…"
+        },
+        {
+          "heading": "Background",
+          "text": "Reducing treatment burden is a priority for people with cystic fibrosis and their families. Daily nebulised therapies are a substantial treatment burden. The CF STORM study aimed to assess whether cessation of daily nebulised mucoactive therapy (dornase alfa, hypertonic saline,…"
+        }
+      ],
+      "caption": "Reducing treatment burden is a priority for people with cystic fibrosis and their families. Daily nebulised therapies are a substantial treatment burden. The CF STORM study aimed to assess whether cessation of daily nebulised mucoactive therapy (dornase alfa, hypertonic saline, or both) was non-inferior to continuing treatment in people with cystic fibrosis established on the cystic fibrosis transmembrane conductance regulator (CTFR) modulator elexacaftor plus tezacaftor plus ivacaftor (ETI). CF STORM was a multicentre, open-label, randomised, controlled, non-inferiority trial, done across 40 adult or paediatric specialist cystic fibrosis centres in the UK. Eligible participants were aged 6…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.772Z"
+    },
+    {
+      "id": "pubmed-43098160",
+      "source": "PubMed",
+      "journal": "The Lancet Respiratory Medicine",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098160/",
+      "doiUrl": "https://doi.org/10.1016/S2213-2600(26)00297-3",
+      "title": "Multi-biomarker risk score for idiopathic pulmonary fibrosis based on serum proteins by the Prognostic Lung Fibrosis Consortium (PROLIFIC): a risk score development and validation study.",
+      "hook": "Multi-biomarker risk score for idiopathic pulmonary fibrosis based on serum proteins by…",
+      "plain_summary": "",
+      "emoji": "🫁",
+      "specialty": "Respiratory Medicine",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In 657 participants in the PFF Patient Registry IPF derivation cohort, the mean age was 70·69 years (SD 8·08), 168 (26%) were female, 489 (74%) were male, 617 (94%) were White, ten (2%) were Black, 14 (2%) were Asian, and 16 (2%) were other race. A 10% or higher absolute decline…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "For this risk score development and validation study, assays were developed for 12 peripheral blood biomarkers discovered in previous studies, representing epithelial damage (CYFRA 21-1, SP-D, CA-125, CA-19-9, and KL-6), fibrosis (MMP-7, TNC, and POSTN), inflammation (CCL18,…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "A multi-marker algorithm confirmed the important serum proteins consistent with findings from previous analyses and yielded a patient-level prognostic risk score for transplant-free survival and FVC decline in IPF. The PROLIFIC risk score has been accepted into the US Food and…"
+        },
+        {
+          "heading": "Background",
+          "text": "Despite decades of research, clinicians still do not have approved prognostic biomarkers that can help predict how quickly idiopathic pulmonary fibrosis (IPF) will progress in individual patients. The Prognostic Lung Fibrosis Consortium (PROLIFIC) was formed to develop…"
+        }
+      ],
+      "caption": "Despite decades of research, clinicians still do not have approved prognostic biomarkers that can help predict how quickly idiopathic pulmonary fibrosis (IPF) will progress in individual patients. The Prognostic Lung Fibrosis Consortium (PROLIFIC) was formed to develop well-qualified assays suitable for use as prognostic biomarkers within the context of clinical trials for IPF. For this risk score development and validation study, assays were developed for 12 peripheral blood biomarkers discovered in previous studies, representing epithelial damage (CYFRA 21-1, SP-D, CA-125, CA-19-9, and KL-6), fibrosis (MMP-7, TNC, and POSTN), inflammation (CCL18, CXCL13, and sICAM-1), and thrombosis…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.772Z"
+    },
+    {
+      "id": "pubmed-43098155",
+      "source": "PubMed",
+      "journal": "The Lancet",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098155/",
+      "doiUrl": "https://doi.org/10.1016/S0140-6736(26)01483-2",
+      "title": "Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen receptor pathway inhibitors (STOPCAP): a systematic review and meta-analysis of individual participant data.",
+      "hook": "Identifying which patients with metastatic hormone-sensitive prostate cancer benefit most from androgen…",
+      "plain_summary": "",
+      "emoji": "🩺",
+      "specialty": "General Medicine",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Individual participant data were available from seven eligible trial comparisons (two comparisons from STAMPEDE, LATITUDE, PEACE-1, SWOG-S1216, ENZAMET, and TITAN) and 7778 participants (66% of total eligible). In the primary analysis of six trials (6467 participants and 3322…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "In this systematic review and meta-analysis (STOPCAP), we sought individual participant data for completed trials adding ARPIs to standard of care. Intention-to-treat, two-stage, common-effect meta-analysis of hazard ratios (HRs) were adjusted for a common set of covariates and…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Adding an ARPI to standard of care significantly improved overall survival for most patients with mHSPC. Although abiraterone improved cancer-specific survival for all, non-cancer mortality was increased among older patients. Further individual participant data are needed to…"
+        },
+        {
+          "heading": "Background",
+          "text": "Adding novel androgen receptor pathway inhibitors (ARPIs) to standard of care improves outcomes for patients with metastatic hormone-sensitive prostate cancer (mHSPC), but whether benefits are consistent across patient subgroups remains uncertain. We aimed to assess whether ARPI…"
+        }
+      ],
+      "caption": "Adding novel androgen receptor pathway inhibitors (ARPIs) to standard of care improves outcomes for patients with metastatic hormone-sensitive prostate cancer (mHSPC), but whether benefits are consistent across patient subgroups remains uncertain. We aimed to assess whether ARPI effects vary according to participant or tumour characteristics, or by docetaxel use. In this systematic review and meta-analysis (STOPCAP), we sought individual participant data for completed trials adding ARPIs to standard of care. Intention-to-treat, two-stage, common-effect meta-analysis of hazard ratios (HRs) were adjusted for a common set of covariates and docetaxel use. Main effects were based on overall…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.772Z"
+    },
+    {
+      "id": "pubmed-43098154",
+      "source": "PubMed",
+      "journal": "The Lancet",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098154/",
+      "doiUrl": "https://doi.org/10.1016/S0140-6736(26)01649-1",
+      "title": "Envudeucitinib in moderate-to-severe plaque psoriasis (ONWARD1 and ONWARD2): results from two replicate, multicentre, double-blinded, placebo-controlled and active comparator-controlled, phase 3 randomised controlled trials.",
+      "hook": "Envudeucitinib in moderate-to-severe plaque psoriasis (ONWARD1 and ONWARD2): results from two replicate…",
+      "plain_summary": "",
+      "emoji": "🩺",
+      "specialty": "General Medicine",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "From July 25, 2024, to Dec 18, 2025, 912 and 859 patients were randomly assigned to ONWARD1 and ONWARD2, respectively (envudeucitinib, n=459 and n=433; placebo, n=230 and n=211; apremilast, n=223 and n=215). In both trials, coprimary and all key secondary endpoints were met (all…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "ONWARD1 (NCT06586112) and ONWARD2 (NCT06588738) are completed, replicate, multicentre, randomised, double-blinded, placebo-controlled and active comparator-controlled, phase 3 trials that enrolled patients in 333 sites (eg, research and medical centres, private practices, and…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Envudeucitinib improved both skin signs and patient-reported outcomes, and maintained favourable tolerability, supporting its role as a promising oral treatment for patients with moderate-to-severe plaque psoriasis."
+        },
+        {
+          "heading": "Background",
+          "text": "Safe and highly effective oral treatment options for patients with moderate-to-severe psoriasis are scarce. Here, we aimed to assess the efficacy and safety of envudeucitinib (ESK-001), an investigational next-generation, highly selective, oral, allosteric tyrosine kinase 2…"
+        }
+      ],
+      "caption": "Safe and highly effective oral treatment options for patients with moderate-to-severe psoriasis are scarce. Here, we aimed to assess the efficacy and safety of envudeucitinib (ESK-001), an investigational next-generation, highly selective, oral, allosteric tyrosine kinase 2 inhibitor, in patients with moderate-to-severe plaque psoriasis. ONWARD1 (NCT06586112) and ONWARD2 (NCT06588738) are completed, replicate, multicentre, randomised, double-blinded, placebo-controlled and active comparator-controlled, phase 3 trials that enrolled patients in 333 sites (eg, research and medical centres, private practices, and hospitals) across 19 countries. Adults with a diagnosis of plaque psoriasis for at…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.772Z"
+    },
+    {
+      "id": "pubmed-43096922",
+      "source": "PubMed",
+      "journal": "European Heart Journal",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43096922/",
+      "doiUrl": "https://doi.org/10.1093/eurheartj/ehag790",
+      "title": "ST-elevation myocardial infarction in Europe (2022-24): the EuroHeart Acute Coronary Syndromes-Percutaneous Coronary Interventions Programme.",
+      "hook": "ST-elevation myocardial infarction in Europe (2022-24): the EuroHeart Acute Coronary Syndromes-Percutaneous Coronary…",
+      "plain_summary": "",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In total, 146 958 STEMI admissions were collected between 2022 and 2024. Mean age across all countries was 65.4 years (lowest and highest individual country mean: 62.0; 69.3); 27.9% were female (18.2; 36.2), 37.8% current smoker (22.4; 58.7), 58.2% had hypertension (42.9; 76.2),…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Aggregated data were analysed from national registries in the EuroHeart Acute Coronary Syndromes-Percutaneous Coronary Interventions registry collaboration, expanding from six countries in 2022 to 13 in 2024. Baseline characteristics, acute reperfusion, discharge medications,…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The EuroHeart Acute Coronary Syndromes-Percutaneous Coronary Interventions registry provides continuous monitoring of standards of care for patients with STEMI. While quality of care is high overall, opportunities for improvement remain in modifiable risk factors, timing of…"
+        },
+        {
+          "heading": "Background",
+          "text": "The European Unified Registries on Heart Care Evaluation And Randomized Trials (EuroHeart) collaboration of national registries evaluates contemporary care of common cardiovascular diseases in Europe. This report summarizes care of patients with ST-elevation myocardial…"
+        }
+      ],
+      "caption": "The European Unified Registries on Heart Care Evaluation And Randomized Trials (EuroHeart) collaboration of national registries evaluates contemporary care of common cardiovascular diseases in Europe. This report summarizes care of patients with ST-elevation myocardial infarction (STEMI) across 13 countries using EuroHeart Acute Coronary Syndromes-Percutaneous Coronary Interventions registry data. Aggregated data were analysed from national registries in the EuroHeart Acute Coronary Syndromes-Percutaneous Coronary Interventions registry collaboration, expanding from six countries in 2022 to 13 in 2024. Baseline characteristics, acute reperfusion, discharge medications, and in-hospital…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.772Z"
+    },
+    {
+      "id": "pubmed-43085815",
+      "source": "PubMed",
+      "journal": "The BMJ",
+      "peerReviewed": true,
+      "date": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085815/",
+      "doiUrl": "https://doi.org/10.1136/bmj-2026-101236",
+      "title": "Prenatal exposure to drug treatment for attention deficit/hyperactivity disorder and risk of neurodevelopmental disorders: Scandinavian multinational cohort study.",
+      "hook": "Prenatal exposure to drug treatment for attention deficit/hyperactivity disorder and risk of…",
+      "plain_summary": "",
+      "emoji": "🩺",
+      "specialty": "General Medicine",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "7595 (0.2%) children were prenatally exposed to any ADHD drug (5230 methylphenidate, 1510 amphetamines, 553 atomoxetine only). About one third (n=2389) were exposed in the second/third trimester. After control for confounders, neither any nor second/third trimester exposure to…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Population based cohort study."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "This multinational cohort study found no increased risk of childhood neurodevelopmental disorders associated with prenatal exposure to ADHD drugs. These findings strengthen existing evidence and can assist pregnant people and clinicians in weighing the benefits and risks of such…"
+        },
+        {
+          "heading": "Background",
+          "text": "To assess whether prenatal exposure to drug treatment for attention deficit/hyperactivity disorder (ADHD) increases the risk of neurodevelopmental disorders in children."
+        }
+      ],
+      "caption": "To assess whether prenatal exposure to drug treatment for attention deficit/hyperactivity disorder (ADHD) increases the risk of neurodevelopmental disorders in children. Population based cohort study. Nationwide register data on births, dispensed drugs, and specialist healthcare diagnoses from Denmark, Norway, and Sweden. 3 643 376 children born in 2000-21 followed up for a median 9 years after birth in Sweden and 10 years in Norway and Denmark. Prenatal exposure, defined as ≥1 filled prescription for ADHD drug treatment anytime during pregnancy or in the second/third trimester (≥98 days after the last menstrual period). Analyses were also done for monotherapy with methylphenidate,…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.772Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.25.26368939",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-26",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368939v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.25.26368939",
+      "title": "Distinct Associations of Gait Variability and Physical Fitness with Resting-State Dynamic Functional Connectivity in Cognitively Normal Older Adults from the AGUEDA Trial",
+      "hook": "Distinct Associations of Gait Variability and Physical Fitness with Resting-State Dynamic Functional…",
+      "plain_summary": "",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Whole-brain analyses revealed lower local temporal consistency in the left parahippocampal gyrus with greater stride length variability ({beta} = -0.43; family-wise error-corrected P = 0.002) and in the left calcarine cortex with greater gait velocity variability ({beta} =…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "We examined associations of gait variability and physical fitness with local and distant temporal consistency of resting-state dynamic functional connectivity in 86 cognitively normal older adults from the AGUEDA trial. Gait variability was assessed using coefficients of…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "These findings suggest that gait variability may reflect aspects of local dynamic functional brain organization in cognitively normal older adults."
+        },
+        {
+          "heading": "Background",
+          "text": "Gait variability and physical fitness may provide accessible indicators of brain health in aging, yet their associations with resting-state dynamic functional connectivity remain unclear."
+        }
+      ],
+      "caption": "Gait variability and physical fitness may provide accessible indicators of brain health in aging, yet their associations with resting-state dynamic functional connectivity remain unclear. We examined associations of gait variability and physical fitness with local and distant temporal consistency of resting-state dynamic functional connectivity in 86 cognitively normal older adults from the AGUEDA trial. Gait variability was assessed using coefficients of variation for stride length, gait velocity, step time, and step length, while physical fitness included muscular strength and cardiorespiratory fitness. Dynamic functional connectivity was estimated using voxel-wise stepwise connectivity…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.772Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.23.26368566",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-26",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.23.26368566v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.23.26368566",
+      "title": "Genetic variants associated with 90-day survival in sepsis patients",
+      "hook": "Genetic variants associated with 90-day survival in sepsis patients",
+      "plain_summary": "",
+      "emoji": "🧬",
+      "specialty": "Genetics",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Gene Set Enrichment Analysis, a sensitive nonparametric method to rank pathways associated with variants and genes, consistently highlighted terms associated with the central nervous system, synapse physiology and cardio-endocrine regulation. Altogether, our findings shed new…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Its etiology is multifactorial and involves both environmental and genetic factors that are presently poorly understood. We conducted a genome-wide association study (GWAS) on sepsis patients survival at 90-day following admission in the ICU."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "However, further investigation in an independent cohort will be necessary for validation of the associations."
+        },
+        {
+          "heading": "Background",
+          "text": "Sepsis is a highly prevalent and life-threatening syndrome resulting from an exaggerated inflammatory response to an infection."
+        }
+      ],
+      "caption": "Sepsis is a highly prevalent and life-threatening syndrome resulting from an exaggerated inflammatory response to an infection. Its etiology is multifactorial and involves both environmental and genetic factors that are presently poorly understood. We conducted a genome-wide association study (GWAS) on sepsis patients survival at 90-day following admission in the ICU. We extracted genotypes of single-nucleotide variants (SNVs) from whole-genome sequencing data of 1030 patients from three cohorts, including APROCCHSS, RECORDS-Observational and TRIAL. We used a proportional hazard Cox model adjusted for age, the first two genetic principal components and the cohort. We identified 7…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.772Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.24.26368883",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-26",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368883v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.24.26368883",
+      "title": "Hormone Replacement Therapy and Cognitive Trajectories in Females: A Longitudinal Study of Estrogen-Only and Estrogen-Progestin Therapies",
+      "hook": "Hormone Replacement Therapy and Cognitive Trajectories in Females: A Longitudinal Study of…",
+      "plain_summary": "",
+      "emoji": "🧓",
+      "specialty": "Aging & Geriatrics",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Linear mixed-effect models examined the relationships between HRT conditions and cognitive functioning over time. RESULTS: Both types of HRT were associated with slower decline in cognition, with combination HRT predicting better cognitive outcomes than estrogen-only HRT.…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Hormone-replacement therapy (HRT) could prevent cognitive decline in females by replacing endogenous estrogen. However, research has generated contradictory findings on whether HRT benefits cognition in females."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "DISCUSSION: The findings suggest that HRT may offer protective effects for cognition over time, especially estrogen-progestin HRT, contrary to some previous research; however, more research is needed."
+        },
+        {
+          "heading": "Background",
+          "text": "Estrogen is thought to be neuroprotective; however, estrogen drops during menopause."
+        }
+      ],
+      "caption": "Estrogen is thought to be neuroprotective; however, estrogen drops during menopause. Hormone-replacement therapy (HRT) could prevent cognitive decline in females by replacing endogenous estrogen. However, research has generated contradictory findings on whether HRT benefits cognition in females. The current study explores the influence of estrogen-only HRT and estrogen-progestin HRT on cognitive performance in females over time. METHODS: Longitudinal data from 22,706 female participants aged 55+ (n = 1336 estrogen-only HRT, n = 144 estrogen-progestin HRT, n = 21,226 no HRT) was included from the National Alzheimer's Coordinating Center. Linear mixed-effect models examined the relationships…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.772Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.25.26368934",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-26",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368934v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.25.26368934",
+      "title": "LifeLine.ai: A SigLIP-MedGemma Multimodal Framework with KTO Alignment for Open-Vocabulary 12-Lead ECG Report Generation",
+      "hook": "LifeLine.ai: A SigLIP-MedGemma Multimodal Framework with KTO Alignment for Open-Vocabulary 12-Lead ECG…",
+      "plain_summary": "",
+      "emoji": "🤖",
+      "specialty": "Digital Health & AI",
+      "tags": [],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "On this compact subset, SigLIP outperformed Swin Transformer encodings (~0.21 vs. ~0.25 validation loss), achieving 71.0% open-vocabulary precision and a 75.0% contextual F1 score across a cloud deployment spanning Vercel, mobile apps, Amazon EC2, Firebase, Hugging Face, Modal…"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "While categorizing predefined arrhythmias well, these static classifiers cannot generate narrative clinical reports, incorporate patient history, or support interactive clinical question-answering (Q&A). We present LifeLine.ai, an end-toend multimodal Vision-ECG-Language…"
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Our code is available at https://github.com/Asad939asad/ LifeLine.ai-."
+        },
+        {
+          "heading": "Background",
+          "text": "Automated twelve-lead electrocardiogram (ECG) interpretation has historically relied on discriminative classifiers limited to closed-set diagnostic labels, signal reconstruction, or saliency heatmaps."
+        }
+      ],
+      "caption": "Automated twelve-lead electrocardiogram (ECG) interpretation has historically relied on discriminative classifiers limited to closed-set diagnostic labels, signal reconstruction, or saliency heatmaps. While categorizing predefined arrhythmias well, these static classifiers cannot generate narrative clinical reports, incorporate patient history, or support interactive clinical question-answering (Q&A). We present LifeLine.ai, an end-toend multimodal Vision-ECG-Language framework for automated cardiac diagnosis and clinical reporting. After early attempts at waveform peak-tracking and coordinate mapping failed against complex morphological variations, we leveraged large-scale PhysioNet…",
+      "key_terms": [],
+      "aiSummary": false,
+      "addedAt": "2026-11-29T21:09:19.772Z"
+    }
+  ]
+}

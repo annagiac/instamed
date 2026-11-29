@@ -1,0 +1,378 @@
+// Fetches new medical research (PubMed core clinical journals + medRxiv preprints),
+// turns each article into a swipeable card with Claude, and saves public/feed.json.
+//
+//   npm run fetch          -> summaries written by Claude (needs ANTHROPIC_API_KEY)
+//   npm run fetch:no-ai    -> cards built straight from the abstract (free, for testing)
+
+import fs from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import Anthropic from "@anthropic-ai/sdk";
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const FEED_PATH = path.join(here, "..", "public", "feed.json");
+
+// Load settings from the local .env file, if there is one (GitHub uses its own secrets instead).
+try {
+  const envText = await fs.readFile(path.join(here, "..", ".env"), "utf8");
+  for (const line of envText.split(/\r?\n/)) {
+    const m = line.match(/^\s*([A-Z_][A-Z0-9_]*)\s*=\s*(.*?)\s*$/);
+    if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^["']|["']$/g, "");
+  }
+} catch {
+  /* no .env file */
+}
+const key = process.env.ANTHROPIC_API_KEY ?? "";
+if (!process.argv.includes("--no-ai") && !key.startsWith("sk-ant-")) {
+  console.warn("⚠ No API key found. Paste yours into the .env file (see README). Using --no-ai mode for now.");
+  process.argv.push("--no-ai");
+}
+
+const PUBMED_COUNT = Number(process.env.PUBMED_COUNT ?? 12); // articles per run
+const MEDRXIV_COUNT = Number(process.env.MEDRXIV_COUNT ?? 4); // preprints per run
+const MAX_FEED_ITEMS = 300; // oldest cards drop off after this
+const LOOKBACK_DAYS = 3;
+const MODEL = process.env.CLAUDE_MODEL ?? "claude-opus-5-5";
+
+let useAI = !process.argv.includes("--no-ai");
+
+// ---------------------------------------------------------------- helpers
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function getJSON(url) {
+  const res = await fetch(url, { headers: { "User-Agent": "instamed-feed/0.1" } });
+  if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${url}`);
+  return res.json();
+}
+
+async function getText(url) {
+  const res = await fetch(url, { headers: { "User-Agent": "instamed-feed/0.1" } });
+  if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${url}`);
+  return res.text();
+}
+
+function decodeXml(s = "") {
+  return s
+    .replace(/<[^>]+>/g, "") // strip inline tags like <i>, <sup>
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'")
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+    .replace(/&amp;/g, "&")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+const isoDate = (d) => d.toISOString().slice(0, 10);
+
+// ---------------------------------------------------------------- sources
+
+// Fixed list of specialties ("accounts"), shared with the app.
+const SPECIALTIES = JSON.parse(
+  await fs.readFile(path.join(here, "..", "public", "specialties.json"), "utf8"),
+);
+const SPECIALTY_NAMES = Object.keys(SPECIALTIES);
+const FALLBACK_SPECIALTY = "General Medicine";
+
+// PubMed: high-impact journals, keyed by their PubMed abbreviation ([ta]).
+// `name` is what the app shows; `specialty` is used when no AI picks one (null = general journal).
+const JOURNALS = {
+  "N Engl J Med": { name: "NEJM", specialty: null },
+  "Lancet": { name: "The Lancet", specialty: null },
+  "JAMA": { name: "JAMA", specialty: null },
+  "BMJ": { name: "The BMJ", specialty: null },
+  "Nat Med": { name: "Nature Medicine", specialty: null },
+  "Ann Intern Med": { name: "Annals of Internal Medicine", specialty: null },
+  "JAMA Intern Med": { name: "JAMA Internal Medicine", specialty: null },
+  "JAMA Netw Open": { name: "JAMA Network Open", specialty: null },
+  "PLoS Med": { name: "PLOS Medicine", specialty: null },
+  "Sci Transl Med": { name: "Science Translational Medicine", specialty: null },
+  "Lancet Oncol": { name: "The Lancet Oncology", specialty: "Oncology" },
+  "J Clin Oncol": { name: "Journal of Clinical Oncology", specialty: "Oncology" },
+  "JAMA Oncol": { name: "JAMA Oncology", specialty: "Oncology" },
+  "Circulation": { name: "Circulation", specialty: "Cardiology" },
+  "J Am Coll Cardiol": { name: "JACC", specialty: "Cardiology" },
+  "Eur Heart J": { name: "European Heart Journal", specialty: "Cardiology" },
+  "Lancet Infect Dis": { name: "The Lancet Infectious Diseases", specialty: "Infectious Disease" },
+  "Lancet Neurol": { name: "The Lancet Neurology", specialty: "Neurology" },
+  "JAMA Neurol": { name: "JAMA Neurology", specialty: "Neurology" },
+  "Lancet Respir Med": { name: "The Lancet Respiratory Medicine", specialty: "Respiratory Medicine" },
+  "Gastroenterology": { name: "Gastroenterology", specialty: "Gastroenterology" },
+  "Diabetes Care": { name: "Diabetes Care", specialty: "Endocrinology & Diabetes" },
+  "Lancet Diabetes Endocrinol": { name: "The Lancet Diabetes & Endocrinology", specialty: "Endocrinology & Diabetes" },
+  "JAMA Pediatr": { name: "JAMA Pediatrics", specialty: "Pediatrics" },
+  "JAMA Psychiatry": { name: "JAMA Psychiatry", specialty: "Psychiatry" },
+  "Lancet Psychiatry": { name: "The Lancet Psychiatry", specialty: "Psychiatry" },
+  "Lancet Public Health": { name: "The Lancet Public Health", specialty: "Public Health" },
+};
+
+// medRxiv subject categories -> our specialties (matched by keyword).
+const MEDRXIV_CATEGORIES = [
+  ["cardio", "Cardiology"], ["oncology", "Oncology"], ["neurology", "Neurology"],
+  ["psychiatry", "Psychiatry"], ["addiction", "Psychiatry"], ["infectious", "Infectious Disease"],
+  ["hiv", "Infectious Disease"], ["respiratory", "Respiratory Medicine"],
+  ["gastro", "Gastroenterology"], ["endocrin", "Endocrinology & Diabetes"],
+  ["pediatric", "Pediatrics"], ["obstetric", "Obstetrics & Gynecology"], ["sexual and reproductive", "Obstetrics & Gynecology"],
+  ["surgery", "Surgery"], ["anesthesia", "Surgery"], ["orthopedic", "Surgery"],
+  ["rheumatology", "Immunology & Rheumatology"], ["immunology", "Immunology & Rheumatology"],
+  ["dermatology", "Dermatology"], ["nephrology", "Kidney & Urology"], ["urology", "Kidney & Urology"],
+  ["hematology", "Hematology"], ["genetic", "Genetics"], ["epidemiology", "Public Health"],
+  ["public and global health", "Public Health"], ["occupational", "Public Health"],
+  ["informatics", "Digital Health & AI"], ["pharmacology", "Pharmacology"],
+  ["ophthalmology", "Eyes, Ears & Nose"], ["otolaryngology", "Eyes, Ears & Nose"],
+  ["geriatric", "Aging & Geriatrics"], ["emergency", "Emergency & Critical Care"],
+  ["intensive care", "Emergency & Critical Care"],
+];
+const specialtyForCategory = (category = "") =>
+  MEDRXIV_CATEGORIES.find(([kw]) => category.toLowerCase().includes(kw))?.[1] ?? FALLBACK_SPECIALTY;
+
+async function fetchPubMed(count) {
+  const term =
+    `(${Object.keys(JOURNALS).map((j) => `"${j}"[ta]`).join(" OR ")}) AND hasabstract[text] ` +
+    'AND ("journal article"[pt] OR "review"[pt]) ' +
+    "NOT (comment[pt] OR editorial[pt] OR letter[pt] OR news[pt] OR published erratum[pt])";
+  const search = await getJSON(
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json" +
+      `&datetype=edat&reldate=${LOOKBACK_DAYS + 4}&retmax=${count * 3}` +
+      `&term=${encodeURIComponent(term)}`,
+  );
+  const ids = search.esearchresult?.idlist ?? [];
+  if (!ids.length) return [];
+
+  await sleep(400); // NCBI asks for <= 3 requests/second without an API key
+  const xml = await getText(
+    `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=${ids.join(",")}`,
+  );
+
+  const articles = [];
+  for (const block of xml.split("<PubmedArticle>").slice(1)) {
+    const pmid = block.match(/<PMID[^>]*>(\d+)<\/PMID>/)?.[1];
+    const title = decodeXml(block.match(/<ArticleTitle[^>]*>([\s\S]*?)<\/ArticleTitle>/)?.[1]);
+    const ta = decodeXml(block.match(/<MedlineTA>([\s\S]*?)<\/MedlineTA>/)?.[1]);
+    const known = JOURNALS[ta];
+    const journal =
+      known?.name ?? decodeXml(block.match(/<Journal>[\s\S]*?<Title>([\s\S]*?)<\/Title>/)?.[1]);
+    const doi = block.match(/<ArticleId IdType="doi">([^<]+)<\/ArticleId>/)?.[1];
+    const sections = [...block.matchAll(/<AbstractText([^>]*)>([\s\S]*?)<\/AbstractText>/g)].map(
+      ([, attrs, text]) => {
+        const label = attrs.match(/Label="([^"]+)"/)?.[1];
+        return { label: label ? label.toUpperCase() : null, text: decodeXml(text) };
+      },
+    );
+    const abstract = sections.map((s) => (s.label ? `${s.label}: ${s.text}` : s.text)).join("\n");
+    if (!pmid || !title || abstract.length < 300) continue;
+    articles.push({
+      id: `pubmed-${pmid}`,
+      source: "PubMed",
+      journal,
+      journalSpecialty: known?.specialty ?? null,
+      peerReviewed: true,
+      date: isoDate(new Date()),
+      url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/`,
+      doiUrl: doi ? `https://doi.org/${doi}` : null,
+      title,
+      abstract,
+      sections,
+    });
+  }
+  return articles.slice(0, count);
+}
+
+// medRxiv: health-science preprints (new, NOT yet peer reviewed).
+async function fetchMedRxiv(count) {
+  const to = new Date();
+  const from = new Date(Date.now() - LOOKBACK_DAYS * 86400000);
+  const data = await getJSON(
+    `https://api.biorxiv.org/details/medrxiv/${isoDate(from)}/${isoDate(to)}/0`,
+  );
+  return (data.collection ?? [])
+    .filter((p) => p.version === "1" && p.abstract?.length > 300)
+    .slice(0, count)
+    .map((p) => ({
+      id: `medrxiv-${p.doi}`,
+      source: "medRxiv",
+      journal: "medRxiv",
+      journalSpecialty: specialtyForCategory(p.category),
+      peerReviewed: false,
+      date: p.date,
+      url: `https://www.medrxiv.org/content/${p.doi}v${p.version}`,
+      doiUrl: `https://doi.org/${p.doi}`,
+      title: decodeXml(p.title),
+      abstract: decodeXml(p.abstract),
+      sections: [],
+    }));
+}
+
+// ---------------------------------------------------------------- card writing
+
+const CARD_SCHEMA = {
+  type: "object",
+  additionalProperties: false,
+  required: ["hook", "plain_summary", "emoji", "specialty", "tags", "slides", "caption", "key_terms"],
+  properties: {
+    hook: { type: "string", description: "Cover headline: max 8 words, everyday words, no jargon" },
+    plain_summary: {
+      type: "string",
+      description: "Cover subtitle: one sentence, max 20 words, explaining the study like to a friend",
+    },
+    emoji: { type: "string", description: "One emoji that fits this specific study" },
+    specialty: { type: "string", enum: SPECIALTY_NAMES },
+    tags: { type: "array", items: { type: "string" } },
+    slides: {
+      type: "array",
+      description: "Exactly 4 slides: The finding, How they studied it, Why it matters, Keep in mind",
+      items: {
+        type: "object",
+        additionalProperties: false,
+        required: ["heading", "text"],
+        properties: { heading: { type: "string" }, text: { type: "string" } },
+      },
+    },
+    caption: { type: "string", description: "4-6 sentence summary for the 'more' section" },
+    key_terms: {
+      type: "array",
+      description: "2-3 terms a medical student might want defined",
+      items: {
+        type: "object",
+        additionalProperties: false,
+        required: ["term", "definition"],
+        properties: { term: { type: "string" }, definition: { type: "string" } },
+      },
+    },
+  },
+};
+
+const SYSTEM_PROMPT = `You turn new medical research abstracts into swipeable social-style cards for FIRST-YEAR medical students. They know basic biology but have not yet studied clinical medicine, statistics or trial design.
+
+The cover is the first thing they see while scrolling, so keep it very simple:
+- hook: max 8 words, everyday language, no abbreviations or drug names (say "a new psoriasis pill", not "Envudeucitinib").
+- plain_summary: one sentence, max 20 words, as if explaining to a friend over coffee.
+
+Then write 4 slides, in this order, with these headings:
+1. "The finding" – the main result in 1–2 short sentences. Translate numbers into plain words ("about a third fewer heart attacks"), and give the original number in brackets only if it helps.
+2. "How they studied it" – who was studied, how many, and how, in plain words. Briefly explain the study type (e.g. "a randomised trial: patients were split by chance into two groups").
+3. "Why it matters" – why a future doctor should care.
+4. "Keep in mind" – the main limitation, explained simply (e.g. "this shows a link, not proof of cause").
+
+Each slide text must be under 40 words. When a medical term is unavoidable, explain it in a few words right after it. Choose the single best specialty from the list for this study. In key_terms, define 2–3 words from the study that a first-year would not know yet.
+
+Be accurate: report only what the abstract supports, never invent numbers, and do not overstate causation. Simple must never mean wrong.`;
+
+let client;
+async function writeCardWithClaude(article) {
+  client ??= new Anthropic();
+  const response = await client.beta.messages.create({
+    model: MODEL,
+    max_tokens: 16000,
+    betas: ["server-side-fallback-2026-07-01"],
+    fallbacks: "default",
+    output_config: { effort: "low", format: { type: "json_schema", schema: CARD_SCHEMA } },
+    system: SYSTEM_PROMPT,
+    messages: [
+      {
+        role: "user",
+        content:
+          `Source: ${article.journal}${article.peerReviewed ? "" : " (preprint, NOT peer reviewed)"}\n` +
+          `Title: ${article.title}\n\nAbstract:\n${article.abstract}`,
+      },
+    ],
+  });
+  if (response.stop_reason === "refusal") throw new Error("Claude declined this article");
+  if (response.stop_reason === "max_tokens") throw new Error("response was cut off");
+  const text = response.content.find((b) => b.type === "text")?.text;
+  if (!text) throw new Error("no text in response");
+  return JSON.parse(text);
+}
+
+// Free fallback: build the slides straight from the abstract's own sections.
+function writeCardWithoutAI(article) {
+  const clip = (s, n = 280) => (s.length > n ? s.slice(0, n).replace(/\s+\S*$/, "") + "…" : s);
+  const find = (...labels) =>
+    article.sections.find((s) => s.label && labels.some((l) => s.label.includes(l)))?.text;
+  const sentences = article.abstract.replace(/^[A-Z ]+: /gm, "").split(/(?<=\.)\s+/);
+  const slides = [
+    { heading: "The finding", text: clip(find("RESULT", "FINDING") ?? sentences.slice(-3).join(" ")) },
+    { heading: "How they studied it", text: clip(find("METHOD", "DESIGN") ?? sentences.slice(1, 3).join(" ")) },
+    { heading: "Why it matters", text: clip(find("CONCLUSION", "INTERPRETATION") ?? sentences.slice(-1).join(" ")) },
+    { heading: "Background", text: clip(find("BACKGROUND", "IMPORTANCE", "OBJECTIVE") ?? sentences[0]) },
+  ];
+  const specialty = article.journalSpecialty ?? FALLBACK_SPECIALTY;
+  const words = article.title.split(" ");
+  return {
+    hook: words.length > 12 ? words.slice(0, 12).join(" ").replace(/[,:;]$/, "") + "…" : article.title,
+    plain_summary: "",
+    emoji: SPECIALTIES[specialty].emoji,
+    specialty,
+    tags: [],
+    slides,
+    caption: clip(sentences.join(" "), 700),
+    key_terms: [],
+  };
+}
+
+async function toCard(article) {
+  let card;
+  let aiSummary = false;
+  if (useAI) {
+    try {
+      card = await writeCardWithClaude(article);
+      aiSummary = true;
+    } catch (err) {
+      if (err instanceof Anthropic.AuthenticationError) {
+        console.warn("⚠ No valid Anthropic API key – switching to --no-ai mode.");
+        useAI = false;
+      } else {
+        console.warn(`⚠ Claude failed for ${article.id}: ${err.message}`);
+      }
+      card = writeCardWithoutAI(article);
+    }
+  } else {
+    card = writeCardWithoutAI(article);
+  }
+  if (!SPECIALTIES[card.specialty]) card.specialty = article.journalSpecialty ?? FALLBACK_SPECIALTY;
+  const { abstract, sections, journalSpecialty, ...meta } = article;
+  return { ...meta, ...card, aiSummary, addedAt: new Date().toISOString() };
+}
+
+// ---------------------------------------------------------------- main
+
+async function main() {
+  let feed = { updated: null, items: [] };
+  try {
+    feed = JSON.parse(await fs.readFile(FEED_PATH, "utf8"));
+  } catch {
+    /* first run */
+  }
+  const seen = new Set(feed.items.map((i) => i.id));
+
+  const results = await Promise.allSettled([fetchPubMed(PUBMED_COUNT * 2), fetchMedRxiv(MEDRXIV_COUNT * 3)]);
+  results.forEach((r, i) => r.status === "rejected" && console.warn(`⚠ Source ${i} failed: ${r.reason.message}`));
+  const [pubmed, medrxiv] = results.map((r) => (r.status === "fulfilled" ? r.value : []));
+
+  const fresh = [
+    ...pubmed.filter((a) => !seen.has(a.id)).slice(0, PUBMED_COUNT),
+    ...medrxiv.filter((a) => !seen.has(a.id)).slice(0, MEDRXIV_COUNT),
+  ];
+  console.log(`Found ${fresh.length} new articles (${useAI ? "Claude summaries" : "no-AI mode"}).`);
+
+  const cards = [];
+  for (let i = 0; i < fresh.length; i += 4) {
+    // 4 at a time keeps us well inside rate limits
+    cards.push(...(await Promise.all(fresh.slice(i, i + 4).map(toCard))));
+    console.log(`  ${cards.length}/${fresh.length} cards done`);
+  }
+
+  feed.items = [...cards, ...feed.items].slice(0, MAX_FEED_ITEMS);
+  feed.updated = new Date().toISOString();
+  await fs.mkdir(path.dirname(FEED_PATH), { recursive: true });
+  await fs.writeFile(FEED_PATH, JSON.stringify(feed, null, 2));
+  console.log(`Saved ${feed.items.length} cards to public/feed.json`);
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

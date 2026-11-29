@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <title>InstaMed</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1 class="logo">InstaMed</h1>
+      <button id="refresh" class="icon-btn" aria-label="Check for new posts" title="Check for new posts">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+          <path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
+    </header>
+
+    <nav class="filters" id="filters" aria-label="Filter by specialty"></nav>
+
+    <main id="feed" class="feed" aria-live="polite">
+      <p class="status">Loading the latest research…</p>
+    </main>
+
+    <div id="toast" class="toast" role="status" hidden></div>
+
+    <template id="post-template">
+      <article class="post">
+        <header class="post-head">
+          <div class="avatar"></div>
+          <div class="who">
+            <strong class="specialty"></strong>
+            <span class="journal"></span>
+          </div>
+          <span class="badge"></span>
+        </header>
+
+        <div class="carousel-wrap">
+          <div class="carousel" tabindex="0"></div>
+          <span class="counter"></span>
+          <button class="nav prev" aria-label="Previous slide">‹</button>
+          <button class="nav next" aria-label="Next slide">›</button>
+        </div>
+
+        <div class="actions">
+          <button class="icon-btn like" aria-label="Save" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+              <path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.5 1.1 4.3 2.4h1.8c.8-1.3 2.2-2.4 4.3-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <a class="icon-btn open" target="_blank" rel="noopener" aria-label="Open original article">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+              <path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <div class="dots" aria-hidden="true"></div>
+        </div>
+
+        <div class="caption">
+          <p class="caption-short"><strong class="cap-user"></strong> <span class="cap-text"></span> <button class="more">more</button></p>
+          <div class="caption-full" hidden></div>
+        </div>
+        <time class="when"></time>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
