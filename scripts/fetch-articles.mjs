@@ -23,9 +23,16 @@ try {
   /* no .env file */
 }
 const key = process.env.ANTHROPIC_API_KEY ?? "";
-if (!process.argv.includes("--no-ai") && !key.startsWith("sk-ant-")) {
-  console.warn("⚠ No API key found. Paste yours into the .env file (see README). Using --no-ai mode for now.");
-  process.argv.push("--no-ai");
+// Free "--no-ai" cards just cut the abstract (unfinished sentences), so they are only made
+// when you ask for them explicitly. The daily GitHub job must never fall back to them.
+const NO_AI_REQUESTED = process.argv.includes("--no-ai");
+if (process.env.GITHUB_ACTIONS && !NO_AI_REQUESTED && !key.startsWith("sk-ant-")) {
+  console.error("✖ ANTHROPIC_API_KEY secret is missing or invalid — not adding any cards.");
+  process.exit(1);
+}
+if (!NO_AI_REQUESTED && !key.startsWith("sk-ant-")) {
+  console.error("✖ No API key found. Paste yours into the .env file (see README), or run `npm run fetch:no-ai` for rough test cards.");
+  process.exit(1);
 }
 
 const PUBMED_COUNT = Number(process.env.PUBMED_COUNT ?? 12); // articles per run
@@ -317,14 +324,15 @@ async function toCard(article) {
       aiSummary = true;
     } catch (err) {
       if (err instanceof Anthropic.AuthenticationError) {
-        console.warn("⚠ No valid Anthropic API key – switching to --no-ai mode.");
+        console.warn("⚠ The Anthropic API key was rejected – skipping the remaining articles.");
         useAI = false;
       } else {
-        console.warn(`⚠ Claude failed for ${article.id}: ${err.message}`);
+        console.warn(`⚠ Claude failed for ${article.id}: ${err.message} – skipped, will retry next run`);
       }
-      card = writeCardWithoutAI(article);
+      return null; // never fall back to cut-off abstract cards; the article is retried next run
     }
   } else {
+    if (!NO_AI_REQUESTED) return null; // AI was switched off by an error: skip, don't make cut-off cards
     card = writeCardWithoutAI(article);
   }
   if (!SPECIALTIES[card.specialty]) card.specialty = article.journalSpecialty ?? FALLBACK_SPECIALTY;
@@ -360,7 +368,7 @@ async function main() {
   const cards = [];
   for (let i = 0; i < fresh.length; i += 4) {
     // 4 at a time keeps us well inside rate limits
-    cards.push(...(await Promise.all(fresh.slice(i, i + 4).map(toCard))));
+    cards.push(...(await Promise.all(fresh.slice(i, i + 4).map(toCard))).filter(Boolean));
     console.log(`  ${cards.length}/${fresh.length} cards done`);
   }
 
