@@ -1,6 +1,1181 @@
 {
-  "updated": "2026-11-29T22:37:26.798Z",
+  "updated": "2026-11-30T17:38:43.322Z",
   "items": [
+    {
+      "id": "pubmed-43085825",
+      "source": "PubMed",
+      "journal": "BMJ Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085825/",
+      "doiUrl": "https://doi.org/10.1136/bmjgh-2026-025257",
+      "title": "Beyond training workshops: building institutional capability for non-communicable disease prevention in fragile health systems - lessons from Somaliland.",
+      "hook": "Training alone may not fix chronic disease care",
+      "plain_summary": "Health workers in fragile regions need more than workshops, so the authors propose a six-part framework.",
+      "emoji": "🧭",
+      "specialty": "Public Health",
+      "tags": [
+        "non-communicable disease",
+        "health systems",
+        "workforce training",
+        "fragile states",
+        "Somaliland",
+        "global health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This paper argues that short training workshops alone are not enough. It proposes six linked areas that institutions need to build for lasting chronic disease prevention."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a perspective piece, not a trial. The authors combined published research, programme records and policy guidance, then compared them with experience in Somaliland."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Chronic diseases are rising in conflict-affected areas. Future doctors may work where health institutions are fragile, so building lasting local capacity directly affects patient care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The six-part framework was not formally tested. Its usefulness, how it works and its effects still need prospective evaluation in other fragile health systems."
+        }
+      ],
+      "caption": "Non-communicable diseases such as heart disease, diabetes and cancer are increasing in fragile and conflict-affected settings. Many efforts to strengthen the health workforce rely on short training courses that are poorly linked to local institutions. This analysis argues that training should be one part of a wider process of building institutional capability. The authors propose six connected domains: technical competence, implementation capability, adaptive leadership, institutional anchoring, governance alignment and learning infrastructure. Their Somaliland experience illustrates how these can be built around a local academic platform, but the framework has not been formally validated and needs future evaluation.",
+      "key_terms": [
+        {
+          "term": "Fragile health system",
+          "definition": "A health system that is weak or unstable, often due to conflict, poor funding or limited staff, so it struggles to deliver reliable care."
+        },
+        {
+          "term": "Implementation science",
+          "definition": "The field that studies how proven health interventions can be put into everyday practice effectively and sustainably."
+        },
+        {
+          "term": "Health systems strengthening",
+          "definition": "Efforts to improve the people, organisations, funding and rules that together deliver health care."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:05.508Z"
+    },
+    {
+      "id": "pubmed-43110266",
+      "source": "PubMed",
+      "journal": "Gastroenterology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110266/",
+      "doiUrl": "https://doi.org/10.1053/j.gastro.2026.11.008",
+      "title": "Economic evaluation of colorectal cancer screening with fecal occult blood tests: causal inference using real-world data.",
+      "hook": "Did a stool-test screening program really save money?",
+      "plain_summary": "Researchers in Stockholm checked whether inviting people to bowel cancer screening was worth its cost, and the answer was unclear.",
+      "emoji": "🧪",
+      "specialty": "Public Health",
+      "tags": [
+        "colorectal cancer",
+        "screening",
+        "health economics",
+        "Sweden",
+        "fecal immunochemical test"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The study could not show that inviting people to bowel cancer screening was worth the cost. It found no clear difference in life-years or healthcare costs compared with not being invited."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "They used real records from population registers, following about 359,000 people aged 60 to 80 in Stockholm. People invited to screening were compared with people who were not invited, which is an observational comparison, not a random split."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Screening programs cost real money, so doctors and health systems need evidence on whether they pay off. This study shows that real-world data can test this, but also that the answer can still be uncertain."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The results were inconclusive, with wide confidence ranges that include both savings and extra costs. The study also cannot prove that invitation itself caused the differences seen, so the findings do not settle the question."
+        }
+      ],
+      "caption": "This study looked at whether inviting people aged 60 to 80 in Stockholm to bowel cancer screening was cost-effective. Using population register data on about 359,000 people, it compared invitees with non-invitees over follow-up. The screening used a stool blood test (guaiac or FIT) every two years for up to five rounds, with colonoscopy after positive results. The researchers found no evidence of gains in life-years or savings in costs, and the confidence intervals were wide. They concluded the study could neither confirm nor rule out cost-effectiveness, and called for continued work to improve screening programs.",
+      "key_terms": [
+        {
+          "term": "Cost-effectiveness",
+          "definition": "A measure of whether a health program's extra benefit, such as added life-years, is worth its extra cost."
+        },
+        {
+          "term": "Fecal immunochemical test (FIT)",
+          "definition": "A stool test that detects hidden blood from the bowel, used to screen for colorectal cancer."
+        },
+        {
+          "term": "Confidence interval",
+          "definition": "A range of values that likely contains the true effect; a very wide range means the result is uncertain."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:02.291Z"
+    },
+    {
+      "id": "pubmed-43111097",
+      "source": "PubMed",
+      "journal": "Clinics",
+      "country": "🇧🇷",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111097/",
+      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101244",
+      "title": "Blood-derived genetic marker associated with myocardial infarction: a multi-omics SMR analysis.",
+      "hook": "A blood gene may signal heart attack risk",
+      "plain_summary": "Researchers linked a gene found in blood to heart attack risk, using large genetic databases rather than patients directly.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart attack",
+        "genetics",
+        "DDR1",
+        "blood biomarker",
+        "heart failure",
+        "multi-omics"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A gene called DDR1 showed a possible genetic link to heart attack risk. The gene's activity in blood also tracked with changes in heart scar-forming cells. Protein-level evidence was not conclusive."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "They analysed existing genetic data from large databases (FinnGen and UK Biobank) using a statistical method called SMR, which tests whether a gene is causally linked to a disease. Genetic data came from many people; no new patients were treated."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "If confirmed, blood gene markers could help doctors spot people at higher risk of heart damage after a heart attack. The study also points to possible drug targets for future research."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a genetic association study, so it shows a link, not proof that DDR1 causes heart attacks. The drug suggestions are predictions only and need testing in clinical trials."
+        }
+      ],
+      "caption": "This study used large genetic databases to look for blood-derived genetic markers linked to myocardial infarction, or heart attack. The researchers focused on DDR1, a gene whose DNA methylation and mRNA expression were associated with heart attack risk and with cardiac myofibroblast activation. Protein-level evidence was not established because of statistical heterogeneity. Bioinformatics analyses pointed to pathways involved in fibrotic remodeling and suggested possible drugs, but these are predictions. The authors propose DDR1 as a possible systemic biomarker, which would require validation in clinical cohorts before any clinical use.",
+      "key_terms": [
+        {
+          "term": "Myocardial infarction",
+          "definition": "The medical name for a heart attack, when blood flow to part of the heart muscle is blocked and tissue is damaged."
+        },
+        {
+          "term": "Mendelian randomisation (SMR)",
+          "definition": "A method that uses inherited genetic variants as natural experiments to test whether a biological factor may cause a disease."
+        },
+        {
+          "term": "eQTL",
+          "definition": "A genetic variant that influences how much a particular gene is expressed, meaning how actively it makes its product."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:02.354Z"
+    },
+    {
+      "id": "pubmed-43110209",
+      "source": "PubMed",
+      "journal": "Infectious Diseases Now",
+      "country": "🇫🇷",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110209/",
+      "doiUrl": "https://doi.org/10.1016/j.idnow.2026.105400",
+      "title": "Nationwide surveillance of novel antibiotics for multi-resistant bacteria in pediatric infections.",
+      "hook": "Strong antibiotics are being used in children, sometimes wrongly",
+      "plain_summary": "A large check of hospitals found last-resort antibiotics given to kids were often not clearly needed.",
+      "emoji": "💊",
+      "specialty": "Pediatrics",
+      "tags": [
+        "antibiotics",
+        "children",
+        "antibiotic resistance",
+        "stewardship",
+        "infection"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About one in five last-resort antibiotic prescriptions for common infections in children was judged unjustified (21.6%). For newer drugs against Gram-negative bacteria, it was about one in three (35.1%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective observational study: doctors reviewed records of 297 children aged 1 day to 18 years, from 13 pediatric wards across the country, treated between April 2023 and December 2025. An expert panel judged each prescription."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Last-resort antibiotics are kept for the most dangerous, drug-resistant infections. Using them unnecessarily can fuel resistance, so future doctors need to know when they are truly needed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a record review, so it shows how prescriptions were used, not whether patients did better. Judgments of 'unjustified' came from expert opinion, not from a controlled comparison."
+        }
+      ],
+      "caption": "This nationwide study looked at 297 children across 13 pediatric wards who received last-resort antibiotics between 2023 and 2025. Children were grouped by whether the drugs targeted Gram-positive bacteria (260 children) or newer agents targeted Gram-negative bacteria (37 children). An expert committee reviewed each prescription against the clinical and lab findings. About 22% of prescriptions for the first group and 35% for the second were judged unjustified. The authors call for closer work between microbiologists and pediatric infection specialists, and faster molecular testing, to guide better use.",
+      "key_terms": [
+        {
+          "term": "Gram-negative bacteria",
+          "definition": "Bacteria whose cell wall has a thin outer layer that stains pink in the Gram test; they are often harder to treat with antibiotics."
+        },
+        {
+          "term": "Retrospective observational study",
+          "definition": "A study that looks back at existing medical records without assigning treatments to patients."
+        },
+        {
+          "term": "Antimicrobial stewardship",
+          "definition": "Programs that help doctors prescribe antibiotics only when needed, at the right dose and duration."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:02.463Z"
+    },
+    {
+      "id": "pubmed-43109652",
+      "source": "PubMed",
+      "journal": "The Medical Journal of Australia",
+      "country": "🇦🇺",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109652/",
+      "doiUrl": "https://doi.org/10.5694/mja2.70347",
+      "title": "Widespread Commercial Food Consumption in Early Childhood Calls for Healthier Australian Food Environments: A Victorian Cross-Sectional Survey.",
+      "hook": "Most toddlers eat packaged baby snacks",
+      "plain_summary": "A large Victorian survey found most young children already eat packaged baby and toddler foods, often from their first year.",
+      "emoji": "🍪",
+      "specialty": "Public Health",
+      "tags": [
+        "child nutrition",
+        "early childhood",
+        "food regulation",
+        "Australia",
+        "parent survey"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Nine in ten children had eaten packaged baby or toddler foods, usually starting before age one. Four in ten ate them five to seven days a week."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers ran an online survey of 7,538 parents of children aged 1.5 to under 4 in Victoria, Australia. It was a cross-sectional survey: a single snapshot in time, not a follow-up over years."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Early diet shapes lifelong health, and these foods often do not meet young children's nutritional needs. The authors argue this supports stronger rules on how these foods are made and marketed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Parents self-reported their children's eating, so answers may be inaccurate. The survey shows how common these foods are, not whether they directly cause harm."
+        }
+      ],
+      "caption": "This online survey of 7,538 Victorian parents looked at how often children aged 1.5 to under 4 ate packaged commercial foods designed for infants and young children. About 90% had eaten them before, most often starting before their first birthday, and about 80% had eaten them in the past month, mostly as snacks. Around 4 in 10 children ate them frequently, five to seven days a week. Nearly all parents supported rules to make on-pack marketing accurate. The authors call for regulation of both the composition and marketing of these foods, though the survey cannot show direct health effects.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional survey",
+          "definition": "A study that collects data from a group at one point in time, showing how common something is but not what causes it."
+        },
+        {
+          "term": "Confidence interval (CI)",
+          "definition": "A range of values likely to contain the true figure for the wider population, given the sample studied."
+        },
+        {
+          "term": "Socio-economic disadvantage",
+          "definition": "Lower income, education, or occupational status in a community, often linked to poorer health outcomes."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:10.128Z"
+    },
+    {
+      "id": "pubmed-43101440",
+      "source": "PubMed",
+      "journal": "Acta Medica Philippina",
+      "country": "🇵🇭",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101440/",
+      "doiUrl": "https://doi.org/10.47895/amp.v60i20.13758",
+      "title": "Mapping Randomized Controlled Trials of Early Mobilization Interventions for ICU Delirium: A Scoping Review.",
+      "hook": "Does getting ICU patients moving help delirium?",
+      "plain_summary": "Researchers reviewed trials testing early movement for confused, critically ill patients, and found the studies vary widely.",
+      "emoji": "🛏️",
+      "specialty": "Emergency & Critical Care",
+      "tags": [
+        "ICU",
+        "delirium",
+        "early mobilization",
+        "scoping review",
+        "randomized trials",
+        "critical care"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Across six trials, the studies differed a lot in how they got patients moving and how they measured delirium. The review found no single clear answer about how well movement works. It mainly shows the evidence needs more consistency."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a scoping review: researchers searched PubMed and CINAHL from 2009 to April 2024 for randomised trials. Six trials with 859 adult ICU patients met the criteria. Two reviewers independently screened studies and extracted data."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Delirium is a sudden confusion that raises the risk of death and long-term problems in ICU patients. Future doctors need consistent movement protocols and outcome measures so that studies can be compared and combined."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a map of existing trials, not a pooled result. It does not tell us whether early movement works best, or which exercises are safest."
+        }
+      ],
+      "caption": "This scoping review looked at six randomised controlled trials, including 859 mostly middle-aged and older adults in intensive care, that tested early movement for ICU delirium. Delirium is a sudden, acute confusion linked to longer hospital stays, higher death rates and lasting cognitive decline. The trials used very different movements, from passive range-of-motion and bed mobility to walking and cycling, and measured delirium in different ways, even though many used the CAM-ICU tool. The authors found wide variation in eligibility, safety reporting and outcome metrics, so the review does not give a clear verdict on effectiveness. Its main value is highlighting the need for standardised intervention descriptions and delirium outcome reporting in future research.",
+      "key_terms": [
+        {
+          "term": "Scoping review",
+          "definition": "A review that maps what research exists on a topic and how it was done, rather than pooling results to judge whether a treatment works."
+        },
+        {
+          "term": "Randomised controlled trial",
+          "definition": "A study where participants are assigned to groups by chance, so one group can be compared fairly with another."
+        },
+        {
+          "term": "Delirium",
+          "definition": "A sudden, temporary state of confusion and disorientation, often with changes in attention, common in seriously ill hospital patients."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:10.919Z"
+    },
+    {
+      "id": "pubmed-43109443",
+      "source": "PubMed",
+      "journal": "Medical Principles and Practice",
+      "country": "🇰🇼",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109443/",
+      "doiUrl": "https://doi.org/10.1159/mpp/adpag038",
+      "title": "Hemostasis Time and Tampon Pulpotomy in Vital Pulp Therapy: Mechanistic Rationale and Clinical Evidence.",
+      "hook": "Can a bleeding tooth nerve be treated mid-bleed?",
+      "plain_summary": "A review asks whether dentists can safely place a special cement while a tooth nerve is still bleeding.",
+      "emoji": "🦷",
+      "specialty": "General Medicine",
+      "tags": [
+        "dentistry",
+        "pulp therapy",
+        "hemostasis",
+        "narrative review",
+        "calcium silicate cement"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Long bleeding during tooth nerve treatment may not reliably predict failure. Some patients did well even when bleeding took up to 15 minutes to stop. Direct evidence for placing cement during active bleeding is limited."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a narrative review, which summarises and discusses existing published work rather than testing patients directly. It covers prospective data on conventional nerve treatment and mostly case reports and observational experience for the newer technique."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Bleeding is a common problem during dental nerve procedures. Knowing whether a bleeding nerve can be treated safely helps dentists decide what to do next. The technique is described as a testable idea needing more study."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The direct evidence for this technique is weak, mostly case reports and experience rather than controlled trials. The authors call for independent, standardised comparison studies before drawing firm conclusions."
+        }
+      ],
+      "caption": "This narrative review looks at two linked questions in dental pulp therapy: how much bleeding time matters, and whether a special cement can be placed while the pulp is still bleeding, a approach called tampon pulpotomy. Prospective data from conventional treatment suggest that bleeding lasting up to 15 minutes does not reliably predict failure. Evidence specifically for placing cement during active bleeding is mainly case reports and observational experience. The authors argue the technique is plausible based on the cement's properties but needs standardised comparative studies to define its safety, indications and effectiveness.",
+      "key_terms": [
+        {
+          "term": "Pulpotomy",
+          "definition": "A dental procedure that removes the inflamed top part of a tooth's pulp (nerve and blood supply) while preserving the root pulp."
+        },
+        {
+          "term": "Hemostasis",
+          "definition": "The process of stopping bleeding, such as when a blood clot forms at a wound."
+        },
+        {
+          "term": "Narrative review",
+          "definition": "A summary article that discusses and interprets existing studies, without pooling their data statistically."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:10.446Z"
+    },
+    {
+      "id": "pubmed-43080677",
+      "source": "PubMed",
+      "journal": "Pan African Medical Journal",
+      "country": "🌍",
+      "region": "Africa",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43080677/",
+      "doiUrl": "https://doi.org/10.11604/pamj.2026.54.44.52280",
+      "title": "The relationship between mental health and academic performance amongst undergraduate medical students in low-middle income countries (LMICs): a protocol for a systematic review.",
+      "hook": "Do stressed medical students struggle with exams?",
+      "plain_summary": "Researchers are planning a big review of studies on mental health and grades in medical students in lower-income countries.",
+      "emoji": "🧠",
+      "specialty": "Psychiatry",
+      "tags": [
+        "medical students",
+        "mental health",
+        "academic performance",
+        "systematic review",
+        "lower-income countries"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This is a plan, not a result yet. It describes how researchers will pool existing studies on depression, stress and anxiety, and how they relate to exam performance, in medical students in lower-income countries."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A systematic review: researchers will search four research databases for studies from the past 10 years. Two reviewers will independently screen studies, and others will check each study's quality for bias."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Mental health problems may affect how well medical students learn, and these countries often have few mental health services. A clear answer could show where student support is most needed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a protocol, which is a written plan made before the research starts, so it has no conclusions yet. Even when the review is finished, it can only show links, not prove that poor mental health causes poor grades."
+        }
+      ],
+      "caption": "This document is a protocol, meaning a detailed plan for a systematic review that has not yet been carried out. The researchers want to combine existing studies on how depression, stress and anxiety relate to academic performance in undergraduate medical students in lower-income countries. They plan to search several major databases for studies published in the past 10 years, with independent reviewers screening studies and assessing bias. The review will follow established reporting guidelines and use a method called ConQual to rate how confident they can be in the combined findings. Because it is only a plan, no results or conclusions are available yet.",
+      "key_terms": [
+        {
+          "term": "Systematic review",
+          "definition": "A study that collects and analyses all the published research on one question using a fixed, transparent search and selection method."
+        },
+        {
+          "term": "Protocol",
+          "definition": "A written plan, set out before the research begins, that describes exactly what the researchers will do and how."
+        },
+        {
+          "term": "PRISMA 2020",
+          "definition": "A reporting checklist that tells researchers how to describe their systematic review clearly and completely."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:13.892Z"
+    },
+    {
+      "id": "pubmed-43085376",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085376/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104081",
+      "title": "The global hypertension care cascade in May Measurement Month 2023: a cross-sectional opportunistic blood pressure screening campaign.",
+      "hook": "Many people with high blood pressure never find out",
+      "plain_summary": "A huge global screening drive found that many people with high blood pressure were unaware or untreated.",
+      "emoji": "🩺",
+      "specialty": "Public Health",
+      "tags": [
+        "blood pressure",
+        "hypertension",
+        "global health",
+        "screening",
+        "awareness"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 1 in 4 people screened had high blood pressure that was untreated or not well controlled. Among those with high blood pressure, about 6 in 10 knew they had it."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Over 673,000 volunteers in 70 countries had their blood pressure measured three times and answered a health questionnaire. This was a snapshot survey, so it recorded who had high blood pressure on the day, without following people over time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "High blood pressure is a leading cause of heart attacks and strokes. Quick, low-cost screening in everyday places like clinics and community centres could help more people find out and get treatment."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Volunteers were recruited by convenience, not chosen at random, so they may not represent everyone. This study shows a link and a snapshot, not proof that screening itself lowers heart problems."
+        }
+      ],
+      "caption": "This global survey measured blood pressure in over 673,000 volunteers across 70 countries as part of May Measurement Month 2023. About one in four participants had untreated or inadequately treated high blood pressure, and awareness and control were low overall. Women were more likely than men to know their status, be treated, and have controlled readings. Because volunteers joined by convenience and the study captured a single moment, the results cannot be assumed to represent entire populations. The authors argue that opportunistic screening campaigns are a practical way to find more cases.",
+      "key_terms": [
+        {
+          "term": "Hypertension",
+          "definition": "The medical name for persistently high blood pressure, which raises the risk of heart attack, stroke and kidney damage."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures people at one point in time, showing what exists now but not what caused it or what will happen later."
+        },
+        {
+          "term": "Convenience sampling",
+          "definition": "Recruiting whoever is easily available, such as volunteers at a site, rather than selecting participants randomly."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:20.241Z"
+    },
+    {
+      "id": "pubmed-43109217",
+      "source": "PubMed",
+      "journal": "Circulation",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109217/",
+      "doiUrl": "https://doi.org/10.1161/CIR.0000000000001494",
+      "title": "Virtual, Remote, and Hybrid Cardiac Rehabilitation: A Scientific Statement From the American Heart Association.",
+      "hook": "Cardiac rehab from home can work well",
+      "plain_summary": "Heart rehab done through video, phone, or home exercise appears about as helpful as in-person sessions, according to a new American Heart Association review.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "cardiac rehabilitation",
+        "telehealth",
+        "heart health",
+        "home exercise",
+        "American Heart Association"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "When supervised, virtual, remote, and hybrid heart rehab are safe. They improve fitness and quality of life about as well as in-person rehab, and are better than no rehab."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a scientific statement, a report by expert committee reviewing recent studies of heart rehab delivered at home or online. It summarises the existing evidence rather than running a new test."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Not every patient can travel to a rehab centre. These options give future doctors more ways to keep heart patients active and recovering, especially those with heart failure."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Studies varied widely in program design, and few monitored heart rhythm during exercise. The authors say long-term benefits, cost, and which patients benefit most are still unclear."
+        }
+      ],
+      "caption": "This American Heart Association scientific statement reviews how cardiac rehabilitation, a supervised exercise and education program after heart problems, is now delivered. Options include virtual sessions with live video, remote programs done mostly at home, and hybrid models mixing both with in-person visits. The authors report that when medically supervised, these approaches are safe and improve fitness and quality of life comparably to in-person rehab, and are superior to no rehab. Recent studies included higher-risk patients and measured longer-term outcomes, though designs varied. The statement also highlights gaps, including long-term effectiveness, cost-effectiveness, and optimal program length and staffing.",
+      "key_terms": [
+        {
+          "term": "Cardiac rehabilitation",
+          "definition": "A structured program of supervised exercise, education, and support for people recovering from heart conditions such as heart attack or heart failure."
+        },
+        {
+          "term": "Synchronous",
+          "definition": "Happening in real time, such as a live video session where patient and clinician interact at the same moment."
+        },
+        {
+          "term": "Scientific statement",
+          "definition": "An expert review published by a professional society that summarises existing evidence and offers recommendations, rather than reporting new experiments."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:18.833Z"
+    },
+    {
+      "id": "pubmed-43105845",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105845/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101709",
+      "title": "The newborn value proposition: neonatal intensive care, equity, and human capital in US Health Policy.",
+      "hook": "Caring for newborns pays off for everyone",
+      "plain_summary": "A policy paper argues that better newborn and maternal care in the US would help babies, families, and the economy.",
+      "emoji": "👶",
+      "specialty": "Pediatrics",
+      "tags": [
+        "newborn care",
+        "neonatal intensive care",
+        "health policy",
+        "maternal health",
+        "health equity"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "US babies and mothers have worse health outcomes than in many other rich countries, even though the US spends more on health care. Newborn survival has improved, but gaps remain between groups."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a policy paper, not a patient trial. The authors reviewed existing evidence on birth outcomes, care systems, and how newborn care connects to education, earnings, and quality of life."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will see how payment systems split pregnancy, birth, intensive care, and follow-up into separate services. The authors argue that linking them could improve outcomes and support families."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an argument for policy change, not a test of one treatment. It draws on existing research and does not prove that the proposed reforms would work."
+        }
+      ],
+      "caption": "This paper from The Lancet Regional Health – Americas argues that newborn care should be treated as an investment in human capital. The US has made large gains in newborn survival but still lags behind many high-income countries on maternal and infant outcomes. Black, rural, and publicly insured families are disproportionately affected. The authors propose linking coverage and payment from pregnancy through infancy, strengthening regional care and transport, and expanding postpartum support and early intervention. The paper is a policy analysis built on existing evidence, not a new clinical study.",
+      "key_terms": [
+        {
+          "term": "Neonatal intensive care",
+          "definition": "Specialized hospital care for newborns who are sick or born early, often needing breathing support or monitoring."
+        },
+        {
+          "term": "Human capital",
+          "definition": "The skills, health, and education of people, viewed as a driver of economic productivity."
+        },
+        {
+          "term": "Regionalized care",
+          "definition": "A system where high-risk pregnancies and newborns are sent to hospitals with the right specialist equipment and staff."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:18.260Z"
+    },
+    {
+      "id": "pubmed-43109140",
+      "source": "PubMed",
+      "journal": "Annals of Medicine",
+      "country": "🇫🇮",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109140/",
+      "doiUrl": "https://doi.org/10.1080/07853890.2026.2766020",
+      "title": "Association between trait mindfulness and postpartum depressive symptoms in Chinese women: a generalized additive model and computer-simulated network analysis.",
+      "hook": "Mindfulness may relate to postpartum mood",
+      "plain_summary": "A Chinese study found that being more mindful was linked to fewer low-mood symptoms after giving birth.",
+      "emoji": "🧘",
+      "specialty": "Psychiatry",
+      "tags": [
+        "mindfulness",
+        "postpartum depression",
+        "new mothers",
+        "China",
+        "mental health",
+        "network analysis"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Women who were more mindful tended to have fewer depressive symptoms after childbirth. The link was not a simple straight line: it appeared to level off above a score of about 72 on the mindfulness scale. Symptoms did not clearly differ between groups."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "598 Chinese women after childbirth completed two questionnaires: one measuring trait mindfulness (a steady tendency to pay attention to the present) and one screening for depressive symptoms. Researchers used statistical models to look for patterns, not a trial that tested treatments."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It suggests mindfulness may be a useful protective factor to consider in postpartum care. The study also points to which depressive symptoms may be most worth targeting, though these results are still exploratory."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a one-time survey, so it shows an association, not that mindfulness causes fewer symptoms. Several symptom rankings and simulated intervention targets were unstable, so longer prospective studies are needed."
+        }
+      ],
+      "caption": "This study of 598 Chinese postpartum women found that higher trait mindfulness was non-linearly and inversely associated with postpartum depressive symptoms, with an inflection point of about 72 on the Mindful Attention Awareness Scale. The researchers used a generalized additive model and computer-simulated network analysis to explore symptom patterns. Network structure was broadly similar across binary and ordinal coding, though some symptom rankings varied. No significant differences in network structure were found between mindfulness groups. The authors describe the findings as exploratory and call for longitudinal and prospective validation.",
+      "key_terms": [
+        {
+          "term": "Generalized additive model",
+          "definition": "A statistical method that fits flexible curves, so it can detect bends or non-straight relationships between variables."
+        },
+        {
+          "term": "Network analysis",
+          "definition": "A method that maps symptoms as connected nodes to see which symptoms are most influential or linked to others."
+        },
+        {
+          "term": "Inflection point",
+          "definition": "The point on a curve where its direction or rate of change shifts noticeably."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:18.624Z"
+    },
+    {
+      "id": "pubmed-43109650",
+      "source": "PubMed",
+      "journal": "Chinese Medical Journal",
+      "country": "🇨🇳",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109650/",
+      "doiUrl": "https://doi.org/10.1097/CM9.0000000000004242",
+      "title": "Tri-ponderal mass index and blood pressure by pubertal status in Chinese children and adolescents.",
+      "hook": "Body measure may flag child blood pressure risk",
+      "plain_summary": "A big Chinese survey found a simple body measure linked to high blood pressure in young people.",
+      "emoji": "🩺",
+      "specialty": "Pediatrics",
+      "tags": [
+        "blood pressure",
+        "children",
+        "adolescents",
+        "body measurements",
+        "China",
+        "puberty"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Kids and teens with higher TMI (a body-size measure based on height and weight) were more likely to have high blood pressure. Among boys after puberty, the link was strongest, with about 1.28 times the odds (OR 1.28)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed national school health surveys from 2010, 2014 and 2019, covering about 588,000 children aged 7 to 17. They measured height, weight, blood pressure and stage of puberty, then compared groups statistically."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blood pressure problems in childhood can carry into adult heart disease. The authors suggest TMI might track heart risk during growth spurts better than BMI, though more research is needed before it changes routine care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that body size causes high blood pressure. It was a one-time snapshot, so it cannot show what happens over time."
+        }
+      ],
+      "caption": "This large Chinese study looked at more than 588,000 children and teens aged 7 to 17 across three national surveys from 2010, 2014 and 2019. It found that a body-size measure called TMI was linked to higher blood pressure, with the link stronger in boys and in those past puberty. Blood pressure readings were judged against 2017 American pediatric guidelines. Because the study only captured a snapshot of each group, it shows association rather than cause. The authors suggest TMI may be a useful alternative to BMI for assessing heart risk during growth, but further work is needed.",
+      "key_terms": [
+        {
+          "term": "Odds ratio (OR)",
+          "definition": "A number comparing how likely an outcome is in one group versus another; 1.28 means about 28% higher odds."
+        },
+        {
+          "term": "Cross-sectional survey",
+          "definition": "A study that measures many people at a single point in time, showing links but not cause and effect."
+        },
+        {
+          "term": "Hypertension",
+          "definition": "Persistently high blood pressure, which strains the heart and blood vessels over time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:24.840Z"
+    },
+    {
+      "id": "pubmed-43098901",
+      "source": "PubMed",
+      "journal": "Kathmandu University Medical Journal",
+      "country": "🇳🇵",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098901/",
+      "doiUrl": null,
+      "title": "Generalized Short Root Anomaly in Permanent Dentition.",
+      "hook": "A rare tooth root difference found by chance",
+      "plain_summary": "A teenager's dental X-ray showed unusually short tooth roots in all of his adult teeth.",
+      "emoji": "🦷",
+      "specialty": "General Medicine",
+      "tags": [
+        "dentistry",
+        "X-ray",
+        "rare condition",
+        "case report",
+        "tooth development"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A 16-year-old boy with swelling in his lower left face had an X-ray showing short tooth roots in all his adult teeth. The crowns, the visible parts, looked normal."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a case report: one patient was described in detail, with no comparison group. A panoramic X-ray, a wide view of the whole mouth, was taken during his checkup, and the team measured root length against crown size."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "This condition is rare and can go unnoticed for years. Careful reading of routine dental X-rays can catch it, so future doctors should look at roots, not just the teeth they can see."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This describes one patient, so it cannot show how common the condition is or what causes it. The report shows a pattern, not proof of cause."
+        }
+      ],
+      "caption": "This case report describes a 16-year-old boy whose dental X-ray showed unusually short roots in his permanent teeth, while the crowns looked normal. He came in with swelling on the lower left side of his face, and the shortening was found during a routine panoramic X-ray. His medical and dental history, family history, and any past trauma or orthodontic treatment were unremarkable, and he had no other body-wide problems. The authors emphasize that careful radiographic review can detect this uncommon anomaly, which may otherwise go unnoticed. Because it involves a single patient, the findings cannot be generalized to others.",
+      "key_terms": [
+        {
+          "term": "Rhizomicry",
+          "definition": "Another name for short root anomaly, a developmental condition where tooth roots are abnormally short while the crown looks typical."
+        },
+        {
+          "term": "Panoramic radiograph",
+          "definition": "A single wide X-ray image that shows all the teeth, jaws, and surrounding bones in one picture."
+        },
+        {
+          "term": "Root-to-crown ratio",
+          "definition": "A comparison of how long a tooth's root is versus the visible crown; a lower ratio means shorter roots relative to the crown."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:28.359Z"
+    },
+    {
+      "id": "pubmed-43101883",
+      "source": "PubMed",
+      "journal": "Eastern Mediterranean Health Journal",
+      "country": "🌍",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101883/",
+      "doiUrl": "https://doi.org/10.26719/2026.32.10.725",
+      "title": "Epidemiologic profile of Cannabis intoxications in Morocco.",
+      "hook": "Cannabis poisonings in Morocco over four decades",
+      "plain_summary": "Doctors reviewed nearly 2,900 cannabis poisoning cases in Morocco, mostly men, from 1980 to 2023.",
+      "emoji": "🌿",
+      "specialty": "Public Health",
+      "tags": [
+        "cannabis",
+        "poisoning",
+        "Morocco",
+        "toxicology",
+        "public health",
+        "retrospective study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most cases were men, and most were deliberate rather than accidental (68.8% intentional, 19.5% accidental). Among cases with known outcomes, 98.7% recovered well, while 18 people died (0.9%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed all 2,866 cannabis intoxication cases reported to Morocco's Poison Control Center from 1980 to 2023. This was a retrospective study: they looked back at existing records rather than following patients forward."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Cannabis poisonings are common in Morocco and affect all age groups. The authors call for prevention campaigns, training for health workers in managing these cases, and tighter regulation."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows patterns, not cause. Poison center reports may miss cases, and outcomes were known for only 2,022 of the 2,866 cases."
+        }
+      ],
+      "caption": "This study reviewed 2,866 cannabis intoxication cases reported to the Poison Control Center of Morocco between 1980 and 2023. Most patients were male, and the average age was about 20. Neurologic symptoms, meaning those affecting the brain and nerves, were the most common, and most cases were intentional. Among cases with known outcomes, 98.7% had a favourable outcome, but 18 deaths were recorded. The authors recommend national awareness programmes, health worker training and stronger regulation, though the records-based design cannot prove cause.",
+      "key_terms": [
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing records or past data instead of following people forward over time."
+        },
+        {
+          "term": "Sequelae",
+          "definition": "Lasting health problems that remain after an illness or injury has passed."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:28.629Z"
+    },
+    {
+      "id": "pubmed-43080671",
+      "source": "PubMed",
+      "journal": "Pan African Medical Journal",
+      "country": "🌍",
+      "region": "Africa",
+      "peerReviewed": true,
+      "date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43080671/",
+      "doiUrl": "https://doi.org/10.11604/pamj.2026.54.45.48901",
+      "title": "Impact of the COVID-19 pandemic on maternal-fetal toxoplasmosis screening and incidence: a retrospective study.",
+      "hook": "Pregnancy infection checks dropped during COVID",
+      "plain_summary": "A hospital in Tunisia found far fewer pregnant women were tested for a parasite infection during the pandemic.",
+      "emoji": "🧪",
+      "specialty": "Public Health",
+      "tags": [
+        "pregnancy",
+        "screening",
+        "toxoplasmosis",
+        "COVID-19",
+        "maternal health",
+        "Tunisia"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Blood test requests were roughly halved after COVID-19 began in 2020. Fewer women were tested early in pregnancy: 39%, down from about half."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study: researchers looked back at existing records of 33,786 maternal toxoplasma blood tests at one university hospital in Tunisia, from 2016 to 2021, comparing screening before and during the pandemic."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Toxoplasmosis can pass from mother to baby and cause serious harm. Regular early testing helps find infections in women with no immunity, so future doctors need to protect screening when health services are strained."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was one hospital, and it shows a link between the pandemic and fewer tests, not proof that the pandemic caused the drop. Only seven congenital cases were confirmed, so the numbers are small."
+        }
+      ],
+      "caption": "Researchers at Farhat Hached University Hospital in Sousse, Tunisia, reviewed six years of maternal toxoplasmosis blood tests, from 2016 to 2021. Annual test requests stayed near 7,000 until 2019, then fell below 4,000 after the pandemic began. Fewer pregnant women had repeat tests, and fewer were screened before 10 weeks of pregnancy. Ninety-four maternal infections were found, and seven congenital cases were confirmed, four of them in 2020 to 2021. The authors conclude that screening adherence declined significantly and call for more awareness and stronger prevention for women without immunity. The study is retrospective and from a single centre, so it cannot prove the pandemic caused the decline.",
+      "key_terms": [
+        {
+          "term": "Serology",
+          "definition": "A blood test that detects antibodies, showing whether a person has been exposed to an infection."
+        },
+        {
+          "term": "Congenital toxoplasmosis",
+          "definition": "A toxoplasma infection passed from mother to baby during pregnancy, which can affect the baby's health."
+        },
+        {
+          "term": "Seronegative",
+          "definition": "Describes a person whose blood shows no antibodies to an infection, meaning they have not been exposed and are still at risk."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:32.074Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.24.26368917",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-27",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368917v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.24.26368917",
+      "title": "Incidence and outcome of intracerebral hemorrhage in a prospective cohort and healthcare data.",
+      "hook": "Bleeding in the brain: how common is it?",
+      "plain_summary": "Scottish researchers checked whether hospital and pharmacy records can accurately track brain bleeds, saving time on costly studies.",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [
+        "stroke",
+        "brain bleed",
+        "intracerebral hemorrhage",
+        "epidemiology",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 24 in every 100,000 people had a bleed in the brain each year in Lothian, Scotland, and this rate has not changed over time. Hospital and pharmacy records gave almost the same picture (about 23 per 100,000)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers recorded all non-injury brain bleeds in Lothian residents aged 16 or over during two periods, about 2010 to 2013 and 2018 to 2021. They compared this with hospital, prescription and death records from the same area and period. This was a prospective cohort study, meaning people were followed forward in time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Brain bleeds are common and often deadly, with about 4 in 10 people dying within 30 days. Routine health records may be a cheaper way for doctors and planners to track how often these bleeds happen."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been checked by other experts. Records caught only about 78% of true cases correctly, and the study covers one region, so results may differ elsewhere."
+        }
+      ],
+      "caption": "This preprint study looked at intracerebral hemorrhage, a bleed inside the brain, in Lothian, Scotland. Researchers ran a prospective cohort study recording every non-traumatic case in two time periods and compared the results with routinely collected hospital, prescription and death records. The yearly rate was about 24 per 100,000 people and did not change over time, while death within 30 days was about 41%. Routine records gave a similar incidence and survival picture, suggesting they may be useful for surveillance. Because the work is unreviewed and limited to one region, the findings should be treated as provisional.",
+      "key_terms": [
+        {
+          "term": "Prospective cohort study",
+          "definition": "A study that follows a defined group of people forward in time and records what happens to them."
+        },
+        {
+          "term": "Incidence",
+          "definition": "The number of new cases of a condition that appear in a population over a set time, often per 100,000 people per year."
+        },
+        {
+          "term": "Positive predictive value",
+          "definition": "The share of people flagged by a test or record system who truly have the condition."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:38.937Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.24.26368915",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-27",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368915v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.24.26368915",
+      "title": "Final Days with Advanced Heart Failure: Facility Variation in Home Time and Hospice Enrollment",
+      "hook": "Where veterans with heart failure spend their last days",
+      "plain_summary": "A large US veterans study looked at where people with severe heart failure spent their final three months.",
+      "emoji": "🏥",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart failure",
+        "end of life",
+        "hospice",
+        "veterans",
+        "health services"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients with severe heart failure spent about 59 days at home in their final 90 days. Hospice use varied a lot between hospitals, though home time differed little."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study, meaning researchers looked back at existing records. It included about 10,000 US veterans with advanced heart failure who died in 2022 or 2023, across 119 VA medical centers."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Hospice is end-of-life care focused on comfort. Hospitals differ in how often they refer patients, so the care a patient gets may depend partly on where they are treated."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been peer reviewed. It shows differences and links between hospitals, not proof that any specific change would improve care."
+        }
+      ],
+      "caption": "This preprint studied about 10,000 US veterans with advanced heart failure who died in 2022 or 2023, treated at 119 VA medical centers. On average, they spent about 59 of their last 90 days at home, and about 45% enrolled in hospice. Time at home varied little between centers after adjusting for patient and hospital factors, but hospice use varied substantially. The authors suggest hospital referral practices could be a target for improving hospice use. Because the study is a retrospective preprint that has not been peer reviewed, its findings should be treated as preliminary.",
+      "key_terms": [
+        {
+          "term": "Hospice",
+          "definition": "Care focused on comfort and quality of life for people nearing the end of life, rather than treatment to cure disease."
+        },
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing records of a group of people to see what happened to them over time."
+        },
+        {
+          "term": "Intraclass correlation coefficient (ICC)",
+          "definition": "A number showing how much of the total variation in an outcome comes from differences between groups, such as hospitals, rather than between individuals."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:36.357Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.24.26368918",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-27",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368918v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.24.26368918",
+      "title": "PBMC transcriptional and plasma chemokine profiles show differential associations with the presence and burden of coronary artery calcification",
+      "hook": "Blood signals may reveal early heart artery calcium",
+      "plain_summary": "Scientists checked immune cells and blood messengers in people, to see which ones match heart artery calcium buildup.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart disease",
+        "coronary calcium",
+        "immune cells",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Immune cells in the blood showed gene activity linked to calcium in the heart arteries. Certain chemical messengers in the blood were also different in people with calcium. The link was a correlation, not proof of cause."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a small cross-sectional study at one centre, with 53 adults who had heart CT scans. Twenty-seven had no artery calcium and 26 had some. Researchers compared blood gene activity and chemical messengers between the groups."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Coronary calcium is a marker of plaque build-up in the arteries. Blood markers that track it could one day help doctors spot risk earlier, though this is still early research."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not been peer reviewed. With only 53 people, a single centre, and a snapshot in time, the results need confirming in larger studies."
+        }
+      ],
+      "caption": "This small preprint study looked at 53 adults who had heart CT scans to measure calcium in their coronary arteries. Researchers measured gene activity in immune cells from the blood and levels of eight chemical messengers called chemokines. Several immune-cell genes and messengers differed between people with and without artery calcium, and a few also tracked with how much calcium was present among those who had some. Because the study is cross-sectional, a single snapshot, it shows associations rather than cause. The work has not been peer reviewed and needs confirmation in larger groups before any clinical use.",
+      "key_terms": [
+        {
+          "term": "Coronary artery calcium",
+          "definition": "Calcium deposits in the heart's arteries, detected by CT scan, that reflect plaque build-up from atherosclerosis."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures people at one point in time, so it can show links but not cause and effect."
+        },
+        {
+          "term": "Chemokine",
+          "definition": "A small signalling protein that guides immune cells to move to sites of inflammation."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:36.966Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.26.26368828",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-27",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26368828v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.26.26368828",
+      "title": "Cross-cohort reproducibility of AI-assisted nanopore methylation profiling establishes diagnostic equivalence to WHO-integrated diagnoses in adult CNS tumors",
+      "hook": "A faster new way to classify brain tumors",
+      "plain_summary": "A new DNA-reading method matched the current standard lab tests for sorting brain tumors.",
+      "emoji": "🧠",
+      "specialty": "Oncology",
+      "tags": [
+        "brain tumors",
+        "CNS tumors",
+        "DNA methylation",
+        "nanopore sequencing",
+        "AI diagnosis",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In 175 usable tumor samples, the new method agreed with the standard diagnosis in 167 cases. None clearly contradicted it, and 8 needed extra tests."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a comparison study: 201 tumor samples, split into two groups (154 and 47), were analysed with a nanopore DNA-reading method and an AI tool. Results were checked against the standard lab diagnosis."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "If confirmed, the method could make brain tumor diagnosis cheaper, faster and available beyond specialist centers. The authors also released their software publicly, so labs can check it themselves."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. 26 samples were excluded for poor tissue, and the study measures agreement with a reference test, not patient outcomes."
+        }
+      ],
+      "caption": "Researchers tested whether a newer method called nanopore methylation sequencing, combined with an AI classifier called Sturgeon-v2, could sort adult brain and spinal cord tumors as reliably as the current standard. The method was compared with established lab diagnoses in two separate groups of tumors, 154 and 47 samples. Of 201 samples, 26 were too low in tumor content or too poor in quality to analyse, and of the 175 remaining, 167 matched the reference diagnosis while 8 needed further analysis. No samples were clearly contradicted, and the upper estimate of disagreement was 1.7%, below the 10% threshold the authors set for equivalence. The authors also released their pipeline, called NEURON, as a publicly available tool. This work is a preprint and has not yet been peer reviewed, so the findings should be treated as provisional.",
+      "key_terms": [
+        {
+          "term": "Methylation",
+          "definition": "Small chemical tags attached to DNA that help switch genes on or off; their pattern differs between tumor types and is used to classify them."
+        },
+        {
+          "term": "Nanopore sequencing",
+          "definition": "A method that reads DNA by pulling strands through a tiny pore and measuring changes in electrical current as each base passes through."
+        },
+        {
+          "term": "Copy-number alteration",
+          "definition": "A change in the number of copies of a DNA segment in a cell, such as extra or missing chunks, which is common in cancer cells."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-11-30T17:38:43.322Z"
+    },
     {
       "id": "pubmed-43103416",
       "source": "PubMed",
