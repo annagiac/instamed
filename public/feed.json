@@ -1,6 +1,1189 @@
 {
-  "updated": "2026-12-02T00:37:01.732Z",
+  "updated": "2026-12-03T05:48:40.642Z",
   "items": [
+    {
+      "id": "pubmed-43126166",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126166/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104102",
+      "title": "Effect of metronidazole plus intermittent preventive treatment of malaria using sulfadoxine-pyrimethamine or dihydroartemisinin-piperaquine on adverse pregnancy outcomes and curable sexually transmitted infections in Zambia (ASPIRE): a three-arm, double-blind, randomised, controlled, phase 3 trial.",
+      "hook": "Extra pills didn't prevent pregnancy problems in Zambia",
+      "plain_summary": "Researchers in Zambia added an antibiotic to malaria pills in pregnancy, and it didn't change overall outcomes.",
+      "emoji": "🤰",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "malaria",
+        "pregnancy",
+        "clinical trial",
+        "Zambia",
+        "sexually transmitted infections",
+        "antenatal care"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The antibiotic made no difference to overall pregnancy or birth problems, about 16 in 100 women in each group. One malaria pill combination cleared malaria far more often."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised, double-blind trial: 5,436 pregnant women in Zambia were split by chance into three groups. Neither the women nor the researchers knew who got which treatment."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Malaria is a major threat in pregnancy, so doctors must choose preventive treatments carefully. This trial shows that clearing malaria better does not automatically mean the safest choice for babies."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The results come from four clinics in one area of Zambia and include only HIV-negative women. Other places may see different results."
+        }
+      ],
+      "caption": "This large randomised trial in Zambia tested whether adding an antibiotic, metronidazole, to malaria prevention in pregnancy reduced pregnancy and birth problems. It found no overall difference between the three groups, with about 16 in 100 women having an adverse outcome regardless of treatment. One combination, a malaria pill plus the antibiotic, cleared malaria far more often than the standard pill. However, babies in that group were more often small for gestational age, so the researchers concluded it was not a suitable replacement for the standard treatment. The antibiotic did help clear some infections such as bacterial vaginosis and trichomoniasis, but the study covered only one region and HIV-negative women.",
+      "key_terms": [
+        {
+          "term": "Intermittent preventive treatment (IPTp)",
+          "definition": "Giving a full course of malaria medicine at scheduled antenatal visits during pregnancy, even when the woman has no symptoms, to prevent infection."
+        },
+        {
+          "term": "Small for gestational age",
+          "definition": "A baby whose birth weight is lower than expected for how many weeks pregnant the mother was at delivery."
+        },
+        {
+          "term": "Randomised trial",
+          "definition": "A study in which participants are assigned to treatment groups by chance, so that the groups are comparable and any difference is more likely caused by the treatment."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:05.760Z"
+    },
+    {
+      "id": "pubmed-43125612",
+      "source": "PubMed",
+      "journal": "NEJM",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125612/",
+      "doiUrl": "https://doi.org/10.1056/NEJMra2514107",
+      "title": "Comprehensive Cancer Pain Management.",
+      "hook": "A new guide to easing cancer pain",
+      "plain_summary": "Experts reviewed how doctors can better assess and treat pain caused by cancer, using medicines, therapies and procedures.",
+      "emoji": "🩺",
+      "specialty": "Oncology",
+      "tags": [
+        "cancer pain",
+        "palliative care",
+        "opioids",
+        "pain management",
+        "review article"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Cancer pain is still very common and hard to control, even with modern cancer treatments. This review offers a framework for treating it at every stage of illness."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a new trial. The authors summarised existing evidence on assessing cancer pain and treating it with medicines, therapies and procedures."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Pain can come from the tumour itself, from treatments, or from tests. Future doctors need to assess the cause first, then tailor treatment to each patient's goals and risks."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an overview of expert guidance, not proof that any single approach works best. The abstract does not report new patient results or specific numbers."
+        }
+      ],
+      "caption": "Cancer pain remains one of the most common and disabling complications of cancer, even as cancer therapies and palliative care have improved. The review explains that pain can arise from the tumour, from cancer treatments, or from diagnostic procedures, and that these can form distinct pain syndromes. The authors recommend a thorough assessment of the cause, how pain affects daily function, emotional factors, and barriers to care before choosing treatment. Treatment may combine medicines such as opioids and adjuvant analgesics, integrative therapies, and procedures for hard-to-control pain, tailored to the patient's situation. The abstract describes a framework rather than a new study, so its recommendations are best read as expert guidance.",
+      "key_terms": [
+        {
+          "term": "Opioids",
+          "definition": "Strong pain-relieving medicines that act on receptors in the brain and spinal cord, such as morphine."
+        },
+        {
+          "term": "Adjuvant analgesics",
+          "definition": "Medicines not primarily designed for pain, such as some antidepressants or anticonvulsants, that are added to boost pain relief."
+        },
+        {
+          "term": "Interventional pain techniques",
+          "definition": "Procedures, such as nerve blocks, that deliver pain relief directly to a targeted area of the body."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:00.920Z"
+    },
+    {
+      "id": "pubmed-43118772",
+      "source": "PubMed",
+      "journal": "Clinics",
+      "country": "🇧🇷",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118772/",
+      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101232",
+      "title": "Evaluation of the associations between pharmacological treatment and different classes of comorbidities in chronic obstructive pulmonary disease patients.",
+      "hook": "Inhaler choice may depend on other health conditions",
+      "plain_summary": "A study of lung disease patients found that other conditions were linked to which inhaler treatments they took.",
+      "emoji": "🫁",
+      "specialty": "Respiratory Medicine",
+      "tags": [
+        "COPD",
+        "inhalers",
+        "comorbidities",
+        "observational study",
+        "lung disease"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients with metabolic conditions, like diabetes, more often used a single inhaler medicine and less often used triple inhaler therapy. The study also found links between heart conditions and predicted risk of death."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers evaluated 313 people with COPD, a long-term lung disease. They recorded health history, medicines, lung function and other tests at one initial visit, then compared patients by their other conditions."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Other health problems can shape which treatments patients receive. Future doctors may need to check a patient's whole health picture, not just their lungs, when choosing inhalers."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a snapshot at one visit, so it shows associations, not cause. It cannot prove that a treatment choice was driven by these conditions or changed outcomes."
+        }
+      ],
+      "caption": "This study looked at 313 adults with COPD, a long-term lung disease, to see how their other health conditions related to their inhaler treatments. Patients with metabolic conditions were more likely to use a single inhaler medicine and less likely to use triple therapy, which combines three medicines. The researchers also used a risk score, the COTE index, which suggested higher predicted risk of death in patients with heart conditions and lower predicted risk in those with psychiatric conditions. Because the study captured one point in time, it identifies links rather than cause and effect. The findings suggest other conditions should be considered alongside lung function when planning COPD care.",
+      "key_terms": [
+        {
+          "term": "COPD",
+          "definition": "Chronic obstructive pulmonary disease: a long-term lung condition that makes breathing airflow restricted and difficult."
+        },
+        {
+          "term": "Comorbidities",
+          "definition": "Other health conditions a patient has at the same time as the main disease being studied."
+        },
+        {
+          "term": "Triple therapy",
+          "definition": "An inhaler treatment combining three medicines to open airways and reduce inflammation in COPD."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:47:58.826Z"
+    },
+    {
+      "id": "pubmed-43126568",
+      "source": "PubMed",
+      "journal": "The BMJ",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126568/",
+      "doiUrl": "https://doi.org/10.1136/bmj-2026-101251",
+      "title": "Emergency department visits due to cannabis and risk of subsequent visits for falls: population based cohort study.",
+      "hook": "Cannabis ER trips linked to later falls",
+      "plain_summary": "Older adults who visited an ER for cannabis were more likely to later visit an ER after a fall.",
+      "emoji": "🩹",
+      "specialty": "Emergency & Critical Care",
+      "tags": [
+        "cannabis",
+        "falls",
+        "older adults",
+        "emergency department",
+        "population health",
+        "Ontario"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Older adults who went to the emergency department because of cannabis were more likely to later go back after a fall. Within three years, 13% had such a fall, versus 7.6% of others."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a population cohort study: records of over 3 million Ontario adults aged 50 and up, from 2008 to 2022, were analysed. Those with a cannabis-related ER visit were compared with those whose ER visits were for other reasons, adjusting for health conditions and medicines."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Falls can cause serious injury in older people, so doctors should consider cannabis as a possible risk factor. It may also be worth discussing during fall prevention and counselling after an ER visit."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that cannabis causes falls. People who needed ER care for cannabis may differ in other ways that were not fully measured."
+        }
+      ],
+      "caption": "This large Canadian study followed over three million adults aged 50 and older. Those who visited an emergency department due to cannabis had a higher risk of a later emergency visit for a fall within three years, with a hazard ratio of about 1.37 after adjustment. The link held in people aged 65 and over even after accounting for medicines that increase fall risk. The authors suggest cannabis may be an under-recognised, changeable risk factor for falls. Because the study is observational, it cannot prove cause and effect.",
+      "key_terms": [
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows groups of people over time to see who develops an outcome, such as a fall."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A measure comparing how quickly an event happens in one group versus another; 1.37 means about 37% higher rate."
+        },
+        {
+          "term": "Propensity score weighting",
+          "definition": "A statistical method that balances groups on measured characteristics so they can be compared fairly."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:47:59.291Z"
+    },
+    {
+      "id": "pubmed-43126492",
+      "source": "PubMed",
+      "journal": "The Medical Journal of Australia",
+      "country": "🇦🇺",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126492/",
+      "doiUrl": "https://doi.org/10.5694/mja2.70349",
+      "title": "Genomics and Justice: Ethical Risks, Data Sovereignty and Consent for First Nations Australians in Genomic Health Research.",
+      "hook": "Genetic research must protect First Nations communities",
+      "plain_summary": "A paper argues that gene research with Indigenous Australians needs strong ethical safeguards to avoid repeating past harm.",
+      "emoji": "🧬",
+      "specialty": "Public Health",
+      "tags": [
+        "Genomics",
+        "First Nations Australians",
+        "Research ethics",
+        "Indigenous data sovereignty",
+        "Informed consent"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This is a discussion paper, not a test of a treatment. It argues that genetic research with First Nations Australians could cause harm unless ethics review and community control are strong."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "The authors did not collect new patient data. They reviewed ethical issues under Australia's national research ethics guidelines, covering risks, the nature of genetic data, Indigenous data sovereignty and consent."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Genetic medicine could improve health, but past research abuses mean trust must be earned. Doctors and researchers need clear ethics rules so the benefits reach these communities fairly."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The abstract reports no numbers or patient outcomes. It presents ethical arguments, so it does not show how well genetic research works in practice."
+        }
+      ],
+      "caption": "This Medical Journal of Australia article discusses the ethics of genomics research, which studies a person's full set of genes, with First Nations Australians. The authors note a history of exploitation in research and ongoing unequal power, so poorly governed projects could cause harm. They identify four considerations: ethical risks, the nature of genomic data, Indigenous data sovereignty, and the complexity of consent. The paper argues that Indigenous-led, health-focused research, overseen by ethics committees and Aboriginal community-controlled governance, is an important step towards reducing health inequity. The abstract reports no new study results.",
+      "key_terms": [
+        {
+          "term": "Genomics",
+          "definition": "The study of all of a person's genes and how they work together."
+        },
+        {
+          "term": "Indigenous data sovereignty",
+          "definition": "A community's right to control how data about its people is collected, stored and used."
+        },
+        {
+          "term": "Human research ethics committee",
+          "definition": "A group that reviews research plans to protect participants before a study begins."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:14.650Z"
+    },
+    {
+      "id": "pubmed-43116322",
+      "source": "PubMed",
+      "journal": "Asian Biomedicine",
+      "country": "🇹🇭",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116322/",
+      "doiUrl": "https://doi.org/10.2478/abm-2026-0036",
+      "title": "National trends in palliative care use and associated outcomes in the elderly with hepatocellular carcinoma.",
+      "hook": "Fewer aggressive treatments for older liver cancer patients",
+      "plain_summary": "Thai hospital records suggest older liver cancer patients getting palliative care had fewer aggressive procedures, but the study can't prove cause.",
+      "emoji": "🩺",
+      "specialty": "Oncology",
+      "tags": [
+        "palliative care",
+        "liver cancer",
+        "older adults",
+        "Thailand",
+        "hospital records"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Only 18% of hospitalised older patients with liver cancer received palliative care, which focuses on comfort and quality of life. Those who did had fewer aggressive procedures, such as liver surgery and CPR, and lower costs."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study: researchers looked back at hospital billing records from 2017 to 2024 for patients over a certain age with liver cancer in Thailand. They compared those who got palliative care with those who did not, adjusting for other factors."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will often care for older patients with advanced liver cancer. Knowing how palliative care is used, and how rarely it is offered, can help you think about comfort-focused options early."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that palliative care caused fewer procedures or changed survival. Patients who received it were likely sicker, and palliative care patients had higher mortality, so the reasons are unclear."
+        }
+      ],
+      "caption": "This retrospective study used Thai hospital billing records from 2017 to 2024, covering 71,373 hospital visits by older patients with liver cancer. About 18% of these visits included palliative care, which aims to relieve symptoms and support quality of life. Patients receiving palliative care had fewer blood transfusions, intubations, liver surgeries, and CPR, and shorter costs, but also longer stays and higher mortality. Because the data are observational and the groups differed, these links cannot establish that palliative care caused the differences. The findings mainly highlight how low palliative care use has been and where more research is needed.",
+      "key_terms": [
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing records rather than following patients forward in time."
+        },
+        {
+          "term": "Palliative care",
+          "definition": "Care focused on comfort, symptom relief, and quality of life, alongside or instead of treatments aimed at cure."
+        },
+        {
+          "term": "Adjusted odds ratio",
+          "definition": "A number comparing how likely an outcome is between groups after accounting for other factors; values above 1 mean higher odds, below 1 lower odds."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:11.799Z"
+    },
+    {
+      "id": "pubmed-43111851",
+      "source": "PubMed",
+      "journal": "Medical Principles and Practice",
+      "country": "🇰🇼",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111851/",
+      "doiUrl": "https://doi.org/10.1159/mpp/adpag048",
+      "title": "Multifocal Neurological Manifestations of Scrub Typhus in Eastern India: A Hospital-Based Cross-Sectional Study.",
+      "hook": "Tropical infection can strike the brain and nerves",
+      "plain_summary": "A fever called scrub typhus often caused shaking hands, facial weakness and other nerve problems in eastern India.",
+      "emoji": "🧠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "scrub typhus",
+        "neurology",
+        "tremor",
+        "brain imaging",
+        "eastern India",
+        "infectious disease"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Almost every patient had hand tremor, and most had facial weakness. Seven in ten had abnormal brain scans, and those patients more often had weakness on one side of the body."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional study: researchers examined 50 patients at one hospital in eastern India at a single point in time. All had fever, nerve symptoms, blood tests confirming scrub typhus, and brain scans."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Nerve problems can occur with this fever, even when the brain scan looks normal. Doctors should not dismiss tremor or facial weakness just because imaging appears clear."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows links, not proof that the infection caused each symptom. It came from one hospital, so the results may not apply everywhere."
+        }
+      ],
+      "caption": "Researchers studied 50 patients with scrub typhus at one hospital in eastern India between 2021 and 2022. Hand tremor, facial nerve weakness and weakness on one side of the body were common, and most patients had multiple nerve problems at once. Seven in ten patients had abnormal brain scans, and one-sided weakness and involuntary eye movements were more common in those patients. Some patients with normal scans still had tremor or facial weakness, so a normal scan does not rule out nerve involvement. Because the study looked at patients at one point in time and came from a single hospital, it shows associations rather than proof of cause.",
+      "key_terms": [
+        {
+          "term": "Scrub typhus",
+          "definition": "A bacterial infection that causes fever and can affect many organs, including the nervous system."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that looks at many people at one point in time, showing links but not cause and effect."
+        },
+        {
+          "term": "Hemiparesis",
+          "definition": "Weakness affecting one side of the body, such as one arm and leg."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:14.309Z"
+    },
+    {
+      "id": "pubmed-43124247",
+      "source": "PubMed",
+      "journal": "Science Translational Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124247/",
+      "doiUrl": "https://doi.org/10.1126/scitranslmed.aee9231",
+      "title": "Precision imaging drug trials to assess target engagement of CNS therapeutics.",
+      "hook": "A new way to test brain drugs faster",
+      "plain_summary": "Scientists built a brain-scanning method that can spot whether a drug is reaching its target, using fewer people.",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [
+        "brain imaging",
+        "fMRI",
+        "drug trials",
+        "neuroscience",
+        "clinical research"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Researchers describe a new brain-scan method for drug trials called precision imaging drug trials. It can detect changes in brain activity and connections in small groups of people."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a review-style paper describing a method, not a single patient study. It combines detailed scans of each person's brain networks with repeated brain scans before and after treatment."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Drugs for the brain often fail, partly because it is hard to show they actually reach and affect their target. Better brain markers could help test new treatments sooner and more cheaply."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The abstract describes a method and compares it with older approaches, and it does not report clinical outcomes. Its real-world benefit still needs to be proven in actual drug trials."
+        }
+      ],
+      "caption": "This paper introduces precision imaging drug trials, a brain-scanning approach for checking whether central nervous system drugs act on their intended brain circuits. Standard functional MRI is limited by large differences between people and by day-to-day variation in scans. The method addresses both by mapping each person's brain networks individually and scanning them repeatedly before and after treatment. The authors argue this lets researchers detect changes in brain activity and connectivity even in small study groups. The paper compares this approach with other translational imaging methods and reviews early examples. It is a methods overview, so its benefits are promising rather than yet confirmed in clinical outcomes.",
+      "key_terms": [
+        {
+          "term": "Target engagement",
+          "definition": "Evidence that a drug reaches and acts on the specific molecule or brain circuit it was designed to affect."
+        },
+        {
+          "term": "fMRI (functional MRI)",
+          "definition": "A scanning method that measures changes in blood flow in the brain as a proxy for how active brain regions are."
+        },
+        {
+          "term": "Biomarker",
+          "definition": "A measurable sign in the body, such as a scan pattern or blood test, that indicates a biological state or treatment effect."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:10.111Z"
+    },
+    {
+      "id": "pubmed-43118771",
+      "source": "PubMed",
+      "journal": "Clinics",
+      "country": "🇧🇷",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118771/",
+      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101245",
+      "title": "HYDIN-mediated Hedgehog pathway regulates immune homeostasis of NK cells in tumor immune microenvironment.",
+      "hook": "A gene may help the immune system fight ovarian cancer",
+      "plain_summary": "Scientists found a gene linked to better survival in ovarian cancer, and it seems to help natural killer immune cells fight tumours.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "ovarian cancer",
+        "immunotherapy",
+        "NK cells",
+        "HYDIN",
+        "prognosis",
+        "Hedgehog pathway"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Ovarian cancer patients with higher levels of the HYDIN gene tended to live longer. In lab tests, lowering HYDIN weakened natural killer (NK) cells and let cancer cells grow faster."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "They examined tumour samples from 120 women with epithelial ovarian cancer and reviewed public gene databases. They also used lab cell experiments and mice with human tumours, comparing outcomes. This is an observational analysis plus lab work, not a randomised trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "HYDIN may be a useful marker of how a tumour will behave. It also points to a possible target for future immunotherapy that boosts the body's own immune cells against ovarian cancer."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that HYDIN causes better survival. The exact mechanism in NK cells is not yet confirmed, and the results still need testing in larger studies."
+        }
+      ],
+      "caption": "This study looked at HYDIN, a gene that was found at lower levels in ovarian cancer tissue. In 120 patients, higher HYDIN levels were linked to longer overall survival. Researchers also found HYDIN was concentrated in natural killer cells, which help destroy tumour cells. In lab and mouse experiments, reducing HYDIN weakened these cells and sped up cancer cell growth, and a Hedgehog pathway inhibitor reversed the effect. The authors suggest HYDIN could be a prognostic marker and a target for immunotherapy, but the direct mechanism and the role of NK cells still need further validation.",
+      "key_terms": [
+        {
+          "term": "Natural killer (NK) cells",
+          "definition": "Immune cells that can directly destroy infected or cancerous cells without prior exposure to them."
+        },
+        {
+          "term": "Hedgehog pathway",
+          "definition": "A cell signalling pathway that controls cell growth and development; it can be abnormally active in some cancers."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how quickly an event, such as death, happens in one group versus another over time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:19.008Z"
+    },
+    {
+      "id": "pubmed-43126465",
+      "source": "PubMed",
+      "journal": "Hellenic Journal of Cardiology",
+      "country": "🇬🇷",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126465/",
+      "doiUrl": "https://doi.org/10.1016/j.hjc.2026.11.003",
+      "title": "Prevalence of Transthyretin Amyloid Cardiomyopathy in Patients with Left Ventricular Hypertrophy in Greece: the RETTRACE Study.",
+      "hook": "Hidden heart disease may be missed in older patients",
+      "plain_summary": "In Greek heart clinics, about one in five older patients with thickened heart walls had a rare protein-related heart disease.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart failure",
+        "amyloidosis",
+        "cardiac imaging",
+        "Greece",
+        "screening"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About one in five older patients with a thickened heart wall had transthyretin amyloid heart disease, a rare condition where abnormal protein builds up in the heart. Only a small share of these cases carried inherited gene changes."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A nationwide prospective study at 14 Greek heart outpatient clinics screened 313 patients aged 50 or older with thickened heart walls. Doctors used a bone scan and blood protein tests, and 221 patients had complete results."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The disease is serious and often diagnosed late, so future doctors should think of it in older patients with heart thickening. Simple scan-based screening can help catch it earlier."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a descriptive study without a comparison group, so it estimates how common the disease is but cannot show treatment benefit. Results come from one country and specialist clinics."
+        }
+      ],
+      "caption": "This nationwide Greek study screened 313 patients aged 50 or older who had thickened heart walls, looking for transthyretin amyloid cardiomyopathy, a serious heart disease caused by abnormal protein deposits. Using bone scans and blood tests, researchers found that 45 of 221 evaluable patients (about 20%) met the non-invasive criteria for the disease. Among these, 4 carried gene changes in the transthyretin gene. Older age and a history of carpal tunnel surgery were linked to higher odds, while high blood pressure was linked to lower odds. The authors conclude the disease is likely underrecognized and that awareness and screening should increase, though the design cannot prove how common it is across the whole population.",
+      "key_terms": [
+        {
+          "term": "Left ventricular hypertrophy",
+          "definition": "Thickening of the heart's main pumping chamber, often caused by high blood pressure or other strain on the heart."
+        },
+        {
+          "term": "Bone scintigraphy",
+          "definition": "An imaging test where a small amount of radioactive tracer is injected and taken up by abnormal heart protein deposits, shown on a scanner."
+        },
+        {
+          "term": "Transthyretin (TTR) genotyping",
+          "definition": "A genetic test that checks the transthyretin gene for inherited changes that can cause amyloid protein to build up."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:19.471Z"
+    },
+    {
+      "id": "pubmed-43120904",
+      "source": "PubMed",
+      "journal": "Hong Kong Medical Journal",
+      "country": "🇭🇰",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120904/",
+      "doiUrl": "https://doi.org/10.12809/hkmj2513720",
+      "title": "Endoscopic removal of small gastric subepithelial lesions originating from the muscularis propria using an endoscopic full-thickness resection device: a local centre experience.",
+      "hook": "A new way to remove small stomach lumps",
+      "plain_summary": "Doctors in Hong Kong tested a new tool that removes small lumps in the stomach wall through a camera, with few serious problems.",
+      "emoji": "🩺",
+      "specialty": "Surgery",
+      "tags": [
+        "stomach",
+        "endoscopy",
+        "gastric tumours",
+        "minimally invasive",
+        "Hong Kong"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Doctors removed most small stomach wall lumps successfully using the device, with few serious complications. Nearly three in four lumps were fully removed (72.7%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective case series: doctors looked back at 11 patients treated between May and December 2024 at one hospital. Most patients were around 67 years old on average."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Some patients prefer removal to years of repeat checks. This suggests a possible option for them, so future doctors should know this technique exists."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a small study at a single centre with no comparison group, so it cannot prove the device is better than other treatments. Larger studies are needed."
+        }
+      ],
+      "caption": "This small study from Tuen Mun Hospital in Hong Kong looked at 11 patients who had small lumps in the muscle layer of the stomach wall removed with a new full-thickness resection device. The device successfully removed the lump in about 91% of cases, and about 73% were removed completely with no cells left behind. Minor bleeding occurred in just over half of patients, and no major bleeding, perforation, or emergency surgery was needed. Most lumps were gastrointestinal stromal tumours, and follow-up scopes showed no residual tissue in 8 of 10 patients who returned. Because the group was small and had no comparison, the authors suggest the device may be a feasible option, not a proven standard.",
+      "key_terms": [
+        {
+          "term": "Gastrointestinal stromal tumour",
+          "definition": "A rare growth arising from specialised cells in the wall of the digestive tract, most often the stomach."
+        },
+        {
+          "term": "Full-thickness resection",
+          "definition": "Removing a lump through every layer of the organ wall, not just the inner lining."
+        },
+        {
+          "term": "Retrospective case series",
+          "definition": "A study that looks back at the medical records of a group of patients treated in the past."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:18.885Z"
+    },
+    {
+      "id": "pubmed-43101422",
+      "source": "PubMed",
+      "journal": "Acta Medica Philippina",
+      "country": "🇵🇭",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101422/",
+      "doiUrl": "https://doi.org/10.47895/amp.v60i20.13763",
+      "title": "Outcomes of Online Clinical Training Programs for Occupational, Physical, and Speech Therapy Students.",
+      "hook": "Can online training prepare therapy students well?",
+      "plain_summary": "A Philippine study checked whether therapy students trained online are as skilled as students trained in person.",
+      "emoji": "💻",
+      "specialty": "General Medicine",
+      "tags": [
+        "online learning",
+        "clinical training",
+        "occupational therapy",
+        "physical therapy",
+        "speech therapy",
+        "telerehabilitation",
+        "medical education"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Clinical educators rated online-trained therapy students as roughly comparable to students trained on-site across most skills. Confidence in conducting assessments was rated weaker."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional survey: 33 clinical educators rated 40 students in occupational, physical, and speech therapy. Students also rated their own confidence and satisfaction, and clinical grades were collected."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Online clinical training appears to be a workable option for therapy programs. Frequent client contact and varied caseloads may help students feel more confident and satisfied."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Educators compared students to memories of past cohorts, not direct side-by-side tests. The sample was small and mostly speech therapy students, so this is a snapshot, not proof."
+        }
+      ],
+      "caption": "This descriptive cross-sectional study from the Philippines looked at online and blended clinical training for occupational, physical, and speech therapy students. Thirty-three clinical educators rated students' competencies compared with earlier on-site cohorts, and 40 students reported their self-efficacy and satisfaction. Educators generally rated online-trained students as comparable to on-site students, with assessment confidence as the main exception. Students' self-efficacy was highest for interview skills and professionalism and lowest for time management and clinical reasoning. The authors conclude online training is viable, while noting that the design relies on retrospective perceptions in a small sample.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that collects information from a group at one point in time, showing associations but not cause and effect."
+        },
+        {
+          "term": "Self-efficacy",
+          "definition": "A person's belief in their own ability to successfully carry out a specific task."
+        },
+        {
+          "term": "Blended learning",
+          "definition": "A teaching approach that mixes online learning with traditional in-person training."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:18.512Z"
+    },
+    {
+      "id": "pubmed-43101881",
+      "source": "PubMed",
+      "journal": "Eastern Mediterranean Health Journal",
+      "country": "🌍",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101881/",
+      "doiUrl": "https://doi.org/10.26719/2026.32.10.707",
+      "title": "Chronic disease prevalence and unmet health care needs among elderly people in Türkiye.",
+      "hook": "Many older adults in Türkiye struggle to afford care",
+      "plain_summary": "A national survey found common long-term illnesses in older Turkish adults, and that cost often stops them getting care.",
+      "emoji": "🩺",
+      "specialty": "Public Health",
+      "tags": [
+        "aging",
+        "chronic disease",
+        "health access",
+        "Türkiye",
+        "older adults"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "More than half of adults aged 65 and over had high blood pressure, and about a third had diabetes. Overall, 8 in 100 skipped needed care because of cost."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed a national health survey of 3,144 adults aged 65 or older. This was a survey study: people reported their conditions and whether they went without care."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will see these conditions daily. Cost can quietly block treatment, so asking about money and insurance is part of good care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows links, not cause and effect. Surveys rely on what people report, so the findings describe patterns rather than prove why they happen."
+        }
+      ],
+      "caption": "This study looked at 3,144 older adults in Türkiye using a 2022 national health survey. Hypertension (high blood pressure) was the most common condition at 53.3%, followed by diabetes at 31.4% and coronary heart disease at 19.4%. About 8% of these adults reported going without needed care because of cost. People without social security coverage had about three times the odds of unmet need, and those with asthma, coronary heart disease or depression also had higher odds. Because this was a survey with statistical associations, it cannot prove that these factors cause unmet need.",
+      "key_terms": [
+        {
+          "term": "Chronic disease",
+          "definition": "A long-lasting condition that usually develops slowly and needs ongoing management, such as diabetes or hypertension."
+        },
+        {
+          "term": "Odds ratio (OR)",
+          "definition": "A number comparing how likely an outcome is in one group versus another; a value above 1 means higher odds."
+        },
+        {
+          "term": "Social security",
+          "definition": "Government-backed insurance or welfare coverage that helps people pay for health care and other needs."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:24.656Z"
+    },
+    {
+      "id": "pubmed-43123667",
+      "source": "PubMed",
+      "journal": "JAMA",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123667/",
+      "doiUrl": "https://doi.org/10.1001/jama.2026.25893",
+      "title": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial.",
+      "hook": "A new way to time the HPV vaccine",
+      "plain_summary": "Scheduling the HPV vaccine at ages 9 to 10 helped kids finish it sooner than waiting until 11 to 12.",
+      "emoji": "💉",
+      "specialty": "Public Health",
+      "tags": [
+        "HPV vaccine",
+        "vaccination",
+        "pediatrics",
+        "cancer prevention",
+        "clinical trial"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Children whose clinics recommended the HPV vaccine at ages 9 to 10 finished the two-shot series about a year earlier, at a median of 12.2 years versus 13.3 years. About 62 in 100 finished by age 13, compared with 45 in 100 under the usual schedule."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cluster randomized trial: 31 pediatric practices in California and Colorado were split by chance into two groups. The groups followed different vaccine timing policies, covering 62,246 patients in total."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "HPV causes several cancers, but the vaccine is underused in the US. Earlier timing may help more children finish both doses before their teens, which is what this trial was designed to test."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The trial measured how many children finished the vaccine, not how many later got HPV-related cancers. It was done in only two states, and the policy was randomized by clinic, not by child."
+        }
+      ],
+      "caption": "This cluster randomized trial compared two HPV vaccine timing policies across 31 pediatric practices in California and Colorado, covering more than 62,000 patients. Practices recommending the first dose at ages 9 to 10 saw children finish the two-dose series earlier, with a median completion age of 12.2 years versus 13.3 years. The share completing the series by age 13 was 61.7% versus 45.1%. Clinicians in both groups received similar training, which supports the comparison. The authors conclude that a preferential recommendation for ages 9 to 10 is supported, though the study measured vaccine completion rather than cancer outcomes.",
+      "key_terms": [
+        {
+          "term": "Cluster randomized trial",
+          "definition": "A study where groups of people, such as whole clinics, are assigned by chance to different treatments instead of individual people."
+        },
+        {
+          "term": "Median",
+          "definition": "The middle value in a list of numbers, where half the values are above it and half below."
+        },
+        {
+          "term": "Adjusted hazard ratio",
+          "definition": "A number comparing how quickly an event happens in two groups over time, after accounting for other differences between them."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:27.984Z"
+    },
+    {
+      "id": "pubmed-43118770",
+      "source": "PubMed",
+      "journal": "Clinics",
+      "country": "🇧🇷",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118770/",
+      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101231",
+      "title": "Staple-line reinforcement in laparoscopic sleeve gastrectomy: a systematic review and meta-analysis of technique-specific outcomes.",
+      "hook": "A stomach surgery add-on may cut bleeding",
+      "plain_summary": "Reinforcing the stitched seam in weight-loss stomach surgery may reduce early bleeding, but more proof is needed.",
+      "emoji": "🩺",
+      "specialty": "Surgery",
+      "tags": [
+        "bariatric surgery",
+        "stomach surgery",
+        "meta-analysis",
+        "weight loss surgery",
+        "bleeding"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Reinforcing the staple line in sleeve gastrectomy was linked to less early bleeding. The effect on leaks was uncertain, not proven."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers combined 11 comparative studies, including six randomised trials with 1,980 patients. In a randomised trial, patients are split into groups by chance."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Surgeons choose from many reinforcement methods. Knowing which help, and whether they are worth the cost, guides safer operations."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The bleeding result was sensitive to small-study effects, and the methods could not be ranked. Surgery time results were inconsistent, so this is not a firm answer."
+        }
+      ],
+      "caption": "This systematic review and meta-analysis pooled comparative studies of staple-line reinforcement during laparoscopic sleeve gastrectomy, a common weight-loss operation. Six randomised trials with 1,980 patients suggested reinforcement reduced postoperative bleeding under the conventional model. The leak result was uncertain, and a sensitivity analysis for bleeding crossed the null. Operative time varied widely between studies, and the authors could not reliably rank individual reinforcement techniques.",
+      "key_terms": [
+        {
+          "term": "Staple line",
+          "definition": "The row of metal staples that seals and joins tissue along the cut edge of the stomach during surgery."
+        },
+        {
+          "term": "Meta-analysis",
+          "definition": "A statistical method that combines results from several separate studies to estimate an overall effect."
+        },
+        {
+          "term": "Risk ratio",
+          "definition": "A comparison of how often an event happens in one group versus another; below 1 means fewer events in the treated group."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:23.161Z"
+    },
+    {
+      "id": "pubmed-43126174",
+      "source": "PubMed",
+      "journal": "The Lancet Infectious Diseases",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126174/",
+      "doiUrl": "https://doi.org/10.1016/S1473-3099(26)00578-5",
+      "title": "The last mile of leprosy elimination needs diagnostic assurance.",
+      "hook": "Getting leprosy diagnoses right as it nears elimination",
+      "plain_summary": "Experts argue doctors should keep trusting clinical checks for leprosy, with lab tests as backup.",
+      "emoji": "🔬",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "leprosy",
+        "diagnosis",
+        "infectious disease",
+        "elimination",
+        "molecular testing",
+        "public health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This is a expert opinion piece, not a new study. It argues that doctors should keep diagnosing leprosy mainly by examining patients, with lab tests adding support rather than replacing that judgement."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a commentary, so the authors did not run a new experiment or trial. They reviewed the problem and proposed a staged plan for expanding quality-checked lab testing for leprosy."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "As leprosy becomes rarer, doctors may get less practice spotting it, so cases can be missed or wrongly labelled. Keeping diagnoses reliable helps keep elimination tracking trustworthy."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The paper gives no new patient data, so its proposals are untested. A positive lab test alone does not prove disease, and a negative one cannot rule leprosy out."
+        }
+      ],
+      "caption": "This Lancet Infectious Diseases commentary addresses the final stage of leprosy elimination, when cases become rare and diagnosis gets harder. The authors argue that clinical assessment by experienced clinicians should remain the foundation of care. Molecular tests that detect leprosy bacteria can add useful evidence, especially when doctors are unsure, but they should not replace expert judgement or be required before treatment. The authors propose a staged rollout built on existing laboratory networks, with standard sample collection, external quality checks, referral pathways and review of conflicting results. The piece presents an argument and plan rather than new study data.",
+      "key_terms": [
+        {
+          "term": "Paucibacillary",
+          "definition": "A form of leprosy with very few bacteria in the body, which makes lab tests less likely to detect it."
+        },
+        {
+          "term": "Pre-test probability",
+          "definition": "How likely a condition is before any test is done, based on symptoms and context."
+        },
+        {
+          "term": "Molecular testing",
+          "definition": "Lab tests that detect a microbe's genetic material, rather than looking at it under a microscope or judging symptoms."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:27.618Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.26.26369032",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-30",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369032v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.26.26369032",
+      "title": "Prevalence, co-occurrence, and associated factors of post-dengue depressive, anxiety, and stress symptoms among adults in Bangladesh: a cross-sectional study",
+      "hook": "Many dengue patients feel anxious or low afterward",
+      "plain_summary": "A study in Bangladesh found that many adults felt low, anxious or stressed a month after dengue.",
+      "emoji": "🧠",
+      "specialty": "Psychiatry",
+      "tags": [
+        "dengue",
+        "mental health",
+        "depression",
+        "anxiety",
+        "stress",
+        "Bangladesh",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 44% had anxiety symptoms, 44% depression symptoms and 32% stress symptoms about a month after discharge. Nearly three in four had at least one."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "288 adults with confirmed dengue at a Dhaka hospital in 2024 took a phone mental-health questionnaire about a month later. It was a cross-sectional study: one snapshot in time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Mental health is often overlooked after dengue, which can be a serious illness. These results suggest doctors should ask about mood and anxiety during follow-up care, especially for people with a history of mental-health illness."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was one hospital, a single snapshot in time, using a screening questionnaire rather than clinical diagnosis. It shows links with factors like smoking and marriage, not that dengue causes these symptoms."
+        }
+      ],
+      "caption": "This preprint, which has not yet been peer reviewed, followed 288 adults treated for dengue at BIRDEM General Hospital in Dhaka between June and October 2024. About a month after discharge, they completed a phone questionnaire called the DASS-21 that screens for depression, anxiety and stress. Roughly 44% had depression or anxiety symptoms, 32% had stress symptoms, and about 73% had at least one. Some factors, such as age, marital status, smoking, income, rural living and past mental-health illness, were linked to particular symptoms. The study was cross-sectional, so it shows associations rather than cause, and it excluded people with chronic conditions like diabetes or hypertension. Its findings support paying more attention to psychological wellbeing during post-dengue care.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures people's health and exposures at one point in time, so it can show links but not cause and effect."
+        },
+        {
+          "term": "Adjusted odds ratio (AOR)",
+          "definition": "A number comparing the odds of an outcome between groups after accounting for other factors; above 1 means higher odds, below 1 means lower."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:40.642Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.26.26369058",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-30",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369058v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.26.26369058",
+      "title": "The Overlooked Burden: Prevalence, Risk Factors, and Neonatal Outcomes of Fetal Macrosomia from a Prospective Pregnancy Cohort in Sub-Saharan Africa",
+      "hook": "Big babies may carry hidden risks in Africa",
+      "plain_summary": "A large study in three African countries links very big newborns to more C-sections and stillbirths.",
+      "emoji": "👶",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "macrosomia",
+        "stillbirth",
+        "C-section",
+        "sub-Saharan Africa",
+        "pregnancy cohort",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Babies weighing 4 kg or more (called macrosomia, meaning unusually large at birth) had higher odds of a C-section and of stillbirth. The risks rose further for babies of 4.5 kg or more."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reanalysed data from a prospective cohort, meaning women were followed over time, in The Gambia, Kenya and Mozambique from 2019 to 2022. Pregnant women aged 16 to 49 were recruited at seven government clinics."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Large babies can make delivery harder and more dangerous. The study suggests some risk factors, like obesity and going past the due date, might be addressed through earlier care and better planning of delivery."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that large size causes these problems. It is also a preprint, so it has not yet been checked by peer review."
+        }
+      ],
+      "caption": "This preprint looked at how often very large babies occur and what raises the risk, using data from pregnant women attending government clinics in The Gambia, Kenya and Mozambique. Babies weighing 4 kg or more were linked to higher odds of C-section and stillbirth, and the risks were greater for babies of 4.5 kg or more. Factors linked to larger babies included higher parity (having had several earlier births), larger arm measurements, taller mothers, and pregnancies going past the due date, while being female was linked to a lower chance. The authors suggest some causes, such as obesity and post-term pregnancy, could be addressed, and that better intrapartum care might prevent some stillbirths and newborn deaths. Because this is an observational study that has not yet been peer reviewed, the findings show links rather than proven causes.",
+      "key_terms": [
+        {
+          "term": "Macrosomia",
+          "definition": "A birth weight of 4000 grams (about 4 kg) or more, regardless of gestational age."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A measure comparing how often an outcome happens in one group versus another; a value above 1 means higher odds."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted publicly before it has been reviewed by independent experts for quality."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:36.224Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.25.26369016",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-30",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26369016v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.25.26369016",
+      "title": "Subtype-Specific Genetic Liability to Congenital Heart Disease and Late Atrial Fibrillation: A Cross-Cohort Mendelian Randomization Study with Quantification of Same-Cohort Bias",
+      "hook": "Some heart defects linked to later irregular heartbeat",
+      "plain_summary": "Genetic study suggests certain congenital heart defects slightly raise odds of atrial fibrillation later in life.",
+      "emoji": "💓",
+      "specialty": "Cardiology",
+      "tags": [
+        "congenital heart disease",
+        "atrial fibrillation",
+        "genetics",
+        "Mendelian randomisation",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Two types of congenital heart defect, a bicuspid aortic valve (a valve with two flaps instead of three) and a narrowed heart outflow path or aorta, were linked to slightly higher odds of atrial fibrillation (an irregular heartbeat). Odds rose by roughly 5% and 7%."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used inherited genetic variants linked to these heart defects as stand-ins, then tested whether they went with later atrial fibrillation. This is a Mendelian randomisation study, which uses genes to test cause and effect. Results were checked in separate, independent groups of people."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors caring for adults born with these defects may need to watch their heart rhythm more closely. The study supports tailored monitoring, but it does not yet change standard care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an unreviewed preprint. The effects are small and describe odds, not an individual's absolute risk. Earlier results suggesting larger aortic effects did not hold up in separate data."
+        }
+      ],
+      "caption": "This preprint used genetic data to examine whether certain congenital heart defects cause a higher chance of atrial fibrillation later in life. Bicuspid aortic valve and a narrowed left heart outflow path or aorta were linked to modestly higher odds of atrial fibrillation, while links to heart failure were not reliable. The researchers also found that a larger effect seen within one dataset for aortic enlargement disappeared when tested in independent data, showing how same-dataset analyses can exaggerate results. The effects are odds ratios, not absolute risks, and the study has not been peer reviewed. The authors suggest rhythm monitoring may be worth considering for affected adults, pending further confirmation.",
+      "key_terms": [
+        {
+          "term": "Mendelian randomisation",
+          "definition": "A method that uses inherited genetic variants as natural experiments to test whether a factor causes a disease."
+        },
+        {
+          "term": "Atrial fibrillation",
+          "definition": "A heart rhythm disorder in which the upper chambers beat irregularly and often too fast."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A comparison of how likely an outcome is in one group versus another; a value of 1.05 means about 5% higher odds."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:37.629Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.26.26369040",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-11-30",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369040v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.26.26369040",
+      "title": "An uncorrected hematology analyzer change distorts blood-count measures of aging and inflammation in NHANES: A cross-sectional study",
+      "hook": "A lab machine change skewed years of health data",
+      "plain_summary": "A US survey's blood-test machine was swapped in 2013, which may have made people seem biologically older than they were.",
+      "emoji": "🩸",
+      "specialty": "Public Health",
+      "tags": [
+        "NHANES",
+        "blood counts",
+        "biological aging",
+        "data quality",
+        "preprint",
+        "research methods"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A 2013 switch to a new blood analyzer shifted two blood counts up about 6%. In adults, this made apparent biological aging jump by about 2.6 years, an artifact rather than real change."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed US national survey data from 1999 to 2023, about 89,000 people. Teens were used as a reference, since their blood counts should not change much over two years. Effects were then checked in 48,961 adults."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Over a thousand studies use these survey blood measures. Pooling survey years without correction could produce false trends in aging or inflammation, so researchers should check their data carefully."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. The suggested fix relies on a teen comparison group rather than re-testing stored blood, so the correction is an estimate, not a certainty."
+        }
+      ],
+      "caption": "A preprint analysed the US National Health and Nutrition Examination Survey (NHANES) and found that a 2013-2014 change in the blood analyzer shifted red cell distribution width and white blood cell count by about 6%. Because these shifts appeared only at that change and not at other survey boundaries, the researchers treated them as artifacts. When applied to adults, the shift added about 2.6 years of apparent phenotypic age, creating a false surge in biological aging after 2012. The authors suggest subtracting fixed amounts from the two affected measures and avoiding pooling of red cell indices across cycles without checking lab documentation. The study has not been peer reviewed, and its correction relies on adolescents as a reference rather than direct re-testing of stored samples.",
+      "key_terms": [
+        {
+          "term": "Red cell distribution width (RDW)",
+          "definition": "A routine blood count measure of how much red blood cells vary in size."
+        },
+        {
+          "term": "Phenotypic age",
+          "definition": "An estimate of biological age calculated from several blood test results and other markers, compared with actual years lived."
+        },
+        {
+          "term": "NHANES",
+          "definition": "The US National Health and Nutrition Examination Survey, a repeated national study combining interviews, physical exams and lab tests."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-03T05:48:37.294Z"
+    },
     {
       "id": "pubmed-43085824",
       "source": "PubMed",
