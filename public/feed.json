@@ -1,6 +1,1187 @@
 {
-  "updated": "2026-12-03T05:48:40.642Z",
+  "updated": "2026-12-04T06:30:28.156Z",
   "items": [
+    {
+      "id": "pubmed-43131467",
+      "source": "PubMed",
+      "journal": "Journal of Clinical Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131467/",
+      "doiUrl": "https://doi.org/10.1200/JCO-26-00698",
+      "title": "[18F]16α-Fluoro-17β-Estradiol-Positron Emission Tomography as a Predictive Measure for First-Line Endocrine Therapy in Patients With Newly Diagnosed Metastatic Breast Cancer (ECOG-ACRIN EAI142).",
+      "hook": "A scan that may help choose breast cancer treatment",
+      "plain_summary": "Researchers tested a special scan to see if it can predict which breast cancer patients will respond to hormone-based treatment.",
+      "emoji": "🔬",
+      "specialty": "Oncology",
+      "tags": [
+        "breast cancer",
+        "PET scan",
+        "hormone therapy",
+        "metastatic cancer",
+        "precision medicine"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The scan showed the cancer's hormone receptors across many spots, but almost no patient had a low enough reading to rule out a poor response. The scan worked well at showing where the cancer had hormone receptors, and repeat scans gave consistent results."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a multicentre study of 98 patients with newly diagnosed, spread breast cancer from 14 centres. Each had a special PET scan before starting hormone treatment, and tumour response was checked after 6 months and during follow-up."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors need better tools to pick the right treatment for each patient. This study shows the scan can map cancer spread, and it is a step toward testing whether it can predict who benefits most."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The scan could not yet prove it predicts treatment success, because almost no scans were negative. The study was small and did not compare outcomes against a control group."
+        }
+      ],
+      "caption": "This study from the ECOG-ACRIN EAI142 trial tested a PET scan called FES-PET/CT in 98 women and men with newly diagnosed, spread estrogen receptor-positive breast cancer. The scan uses a tracer that binds to estrogen receptors, showing where hormone-sensitive cancer sits in the body. Most tumours were in the bones, and nearly all scans showed some receptor activity, so the scan could not clearly separate patients who would or would not respond to treatment. Repeat scans were consistent, suggesting the test is reliable. Researchers say larger studies are needed before the scan can guide treatment choices.",
+      "key_terms": [
+        {
+          "term": "Estrogen receptor-positive",
+          "definition": "Cancer cells that have proteins on their surface which bind the hormone estrogen, so hormone-blocking drugs can work against them."
+        },
+        {
+          "term": "Metastatic",
+          "definition": "Cancer that has spread from where it started to other parts of the body, such as bones or organs."
+        },
+        {
+          "term": "Negative predictive value",
+          "definition": "The share of patients with a negative test result who truly do not have the condition or will not respond, used to judge how reliable a negative result is."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:29:47.857Z"
+    },
+    {
+      "id": "pubmed-43129663",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129663/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101706",
+      "title": "Long COVID burden attributable to preexisting comorbidity: a retrospective cohort study.",
+      "hook": "Could lowering chronic conditions prevent long COVID cases?",
+      "plain_summary": "A large US study estimates how many long COVID cases might be avoided by managing existing health conditions.",
+      "emoji": "🫁",
+      "specialty": "Public Health",
+      "tags": [
+        "Long COVID",
+        "Preexisting conditions",
+        "Population health",
+        "Health disparities",
+        "Retrospective cohort"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Roughly 1 in 5 long COVID cases could potentially be prevented by treating common existing conditions such as diabetes, lung disease and depression. The estimated share rose from about 19% in 2021 to about 29% in 2024."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective cohort study: researchers looked back at existing electronic health records of about 3.8 million US adults who had COVID-19 between 2021 and 2024. They estimated how much long COVID was linked to seven pre-existing conditions."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Long COVID can be disabling, so knowing which conditions contribute most can guide prevention and where health services should focus. The study points to diabetes, lung disease and depression as priorities, especially in younger and middle-aged adults."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that controlling these conditions would prevent long COVID. The estimates depend on health records and the statistical method used, and records may miss some diagnoses."
+        }
+      ],
+      "caption": "This retrospective cohort study used electronic health records from the National Clinical Cohort Collaborative to examine long COVID in US adults with COVID-19 from 2021 to 2024. The authors estimated the share of long COVID cases attributable to seven pre-existing conditions, including hypertension, diabetes, chronic lung disease and depression. The overall estimate rose from 18.67% in 2021 to 29.34% in 2024, with diabetes, chronic lung disease and depression contributing the most. Younger and middle-aged adults, females and people with obesity had higher estimates. Because the design is observational, the results describe associations and cannot confirm that treating these conditions would prevent long COVID.",
+      "key_terms": [
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing records to follow groups of people over time and compare outcomes."
+        },
+        {
+          "term": "Comorbidity",
+          "definition": "A health condition a person has alongside the main condition being studied, such as diabetes alongside COVID-19."
+        },
+        {
+          "term": "Population attributable fraction",
+          "definition": "The estimated share of cases in a population that would not occur if a risk factor were removed."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:29:47.310Z"
+    },
+    {
+      "id": "pubmed-43132730",
+      "source": "PubMed",
+      "journal": "Acta Clinica Belgica",
+      "country": "🇧🇪",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132730/",
+      "doiUrl": "https://doi.org/10.1080/17843286.2026.2772436",
+      "title": "Nonlinear association of serum total CO2 with long-term mortality in US adults with laboratory evidence of kidney disease.",
+      "hook": "Low blood CO2 level and kidney disease risk",
+      "plain_summary": "A common blood test value may signal higher death risk in people with kidney problems, though not for heart-related deaths.",
+      "emoji": "🫁",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "kidney disease",
+        "blood tests",
+        "mortality",
+        "CO2",
+        "NHANES"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In adults with kidney disease, a moderately low blood CO2 level was linked to higher all-cause death risk (HR 1.23). The link was strongest for non-heart-related deaths, not heart-related deaths."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used US national health survey data (NHANES, 1999-2016) covering 7,879 adults with signs of kidney disease. CO2 was measured once, then people were followed over time to track deaths. This was an observational study, not a trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may see this test often in kidney patients. The results suggest a single moderately low value may carry some prognostic information, though it did not add much to existing risk prediction."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that low CO2 causes death. One measurement was used, and the study cannot say whether treating the level would change outcomes."
+        }
+      ],
+      "caption": "This study analyzed US national health survey data from 7,879 adults with laboratory signs of kidney disease. Serum total CO2, a blood measure of bicarbonate and dissolved carbon dioxide, was measured once and linked to deaths during follow-up. Moderately low values (18 to 21.9 mmol/L) were associated with higher all-cause mortality compared with values of 22 or above, and the relationship was nonlinear, with risk also rising at high values. The association held for non-cardiovascular deaths but not cardiovascular deaths. The authors concluded that adding a binary CO2 cutoff gave negligible extra prognostic value and should not be used as a standalone threshold for prognosis or treatment.",
+      "key_terms": [
+        {
+          "term": "Nonlinear association",
+          "definition": "A relationship where changing a value does not produce a steady, straight-line change in risk; risk can dip in the middle and rise at both ends."
+        },
+        {
+          "term": "Hazard ratio (HR)",
+          "definition": "A comparison of how often an event happens over time in one group versus another; 1.23 means about 23% higher rate in the group studied."
+        },
+        {
+          "term": "Cox model",
+          "definition": "A statistical method that estimates how factors affect the timing of an event, such as death, while following people over time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:29:47.696Z"
+    },
+    {
+      "id": "pubmed-43127679",
+      "source": "PubMed",
+      "journal": "Cancer Science",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127679/",
+      "doiUrl": "https://doi.org/10.1111/cas.70613",
+      "title": "HLA-Stratified Analysis and Per-Donor Binding Affinity Ranking Prioritize Shared Neoepitope Candidates in Melanoma.",
+      "hook": "A new way to find melanoma cancer targets",
+      "plain_summary": "Researchers built a smarter method to pick cancer targets that many skin cancer patients could share.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "melanoma",
+        "immunotherapy",
+        "neoantigens",
+        "HLA",
+        "cancer vaccines"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Researchers found 27 possible shared targets for one tissue-type group and 10 for another. About 39% and 32% of matched patients had at least one target."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "They analysed genetic data from 457 melanoma patients in a public cancer database. They compared a standard method with one that sorted patients by immune tissue type, then tested top-ranked targets on patient immune cells in the lab."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Shared targets could allow ready-made cancer immunotherapy rather than custom treatment for each patient. Ranking by how well a target fits each donor's immune type may help choose better candidates."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These results come from lab tests and computer analysis, not patient treatment. Strong immune reactions in a dish do not prove the approach will shrink tumours in people."
+        }
+      ],
+      "caption": "This study looked at melanoma, a serious skin cancer, and searched for mutation-based targets that many patients might share. Using genetic data from 457 patients, the team sorted people by two common immune tissue types, HLA-A*02:01 and HLA-A*24:02, before looking for targets. They introduced a ranking method based on how well each target binds immune molecules in each donor. For one tissue type, the top-ranked targets triggered stronger immune responses in patient immune cells grown in the lab. The findings suggest these methods may help select better candidates, but clinical benefit still needs testing.",
+      "key_terms": [
+        {
+          "term": "Neoantigen",
+          "definition": "A protein fragment made from a mutation found only in the tumour, which the immune system can potentially recognise."
+        },
+        {
+          "term": "HLA (human leukocyte antigen)",
+          "definition": "Immune molecules on cell surfaces that display protein fragments to T cells; they vary between people."
+        },
+        {
+          "term": "PBMCs (peripheral blood mononuclear cells)",
+          "definition": "A mix of immune cells collected from blood, often used in lab tests of immune responses."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:29:47.581Z"
+    },
+    {
+      "id": "pubmed-43116314",
+      "source": "PubMed",
+      "journal": "Asian Biomedicine",
+      "country": "🇹🇭",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116314/",
+      "doiUrl": "https://doi.org/10.2478/abm-2026-0032",
+      "title": "Ultra-processed foods: a hidden threat to kidney health.",
+      "hook": "Packaged junk food may quietly harm your kidneys",
+      "plain_summary": "A review of studies suggests that eating lots of heavily processed food may be linked to kidney disease.",
+      "emoji": "🫘",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "ultra-processed food",
+        "kidney disease",
+        "CKD",
+        "diet",
+        "narrative review",
+        "nutrition"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Eating lots of ultra-processed foods is linked to worse kidney outcomes, including developing and progressing chronic kidney disease. The link is seen in observational studies, not proven as cause."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a narrative review: the authors gathered and summarised existing research on processed food and kidney health. It was not a new experiment with its own group of patients."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may need to ask about diet quality and food labels, not just traditional diet rules, when helping patients with kidney disease or those at risk."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a review, not a new trial, and most evidence comes from observational studies. These can show an association but cannot prove that processed food directly causes kidney damage."
+        }
+      ],
+      "caption": "This narrative review summarises current research linking ultra-processed foods, which are high in sugar, salt, unhealthy fats and additives but low in fibre and micronutrients, with kidney health. The authors describe possible mechanisms such as chronic inflammation, oxidative stress and gut microbiome changes. Evidence from observational cohort studies, meta-analyses and metabolomic studies supports an association with chronic kidney disease development and progression. The authors argue this link may be underappreciated and suggest clinicians guide patients toward overall diet quality and better food-label literacy. Because the review does not report new patient numbers or proof of cause, the findings should be treated as an association that needs further confirmation.",
+      "key_terms": [
+        {
+          "term": "Ultra-processed foods",
+          "definition": "Industrially manufactured foods with added sugar, salt, fats and additives, typically low in fibre and micronutrients."
+        },
+        {
+          "term": "Chronic kidney disease (CKD)",
+          "definition": "A long-term, gradual loss of kidney function that can progress over months to years."
+        },
+        {
+          "term": "Observational study",
+          "definition": "A study that watches what people do or eat and records outcomes without assigning treatments, so it can show links but not prove cause."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:29:52.065Z"
+    },
+    {
+      "id": "pubmed-43101880",
+      "source": "PubMed",
+      "journal": "Eastern Mediterranean Health Journal",
+      "country": "🌍",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101880/",
+      "doiUrl": "https://doi.org/10.26719/2026.32.10.699",
+      "title": "Prevalence of hepatitis B surface antigen and hepatitis B core antibodies among pregnant women in Yemen.",
+      "hook": "Hepatitis B in pregnant women in Yemen",
+      "plain_summary": "About 1 in 20 pregnant women tested in Yemen carried hepatitis B, a virus that can pass to babies.",
+      "emoji": "🤰",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "hepatitis B",
+        "pregnancy",
+        "Yemen",
+        "mother-to-child transmission",
+        "public health",
+        "vaccination"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 5 in every 100 pregnant women tested had active hepatitis B (45 of 921). In Marib, about 1 in 10 did (10.4%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers interviewed and blood-tested 921 pregnant women at primary health clinics in Aden, Mukalla and Marib. This was a survey, a snapshot taken over December 2023 to February 2024."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Hepatitis B can pass from mother to baby and may cause lifelong liver disease in children. The authors recommend routine screening of pregnant women and a birth dose of the vaccine."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This survey covered three regions, so it may not reflect all of Yemen. It shows how common infection is, but not what caused it or how it changes over time."
+        }
+      ],
+      "caption": "Researchers tested 921 pregnant women attending primary health centres in Aden, Mukalla and Marib, Yemen, between December 2023 and February 2024. About 5% had hepatitis B surface antigen, meaning the virus was active in their blood, and about 7% had antibodies to the hepatitis B core, which indicate past or current exposure. Infection was highest in Marib, and the type of governorate and women's social status were linked to infection. The authors describe the prevalence as moderate, and say it raises the risk of transmission to babies and chronic liver disease in infected children. They call for routine screening of pregnant women and introduction of a birth dose hepatitis B vaccine.",
+      "key_terms": [
+        {
+          "term": "HBsAg (hepatitis B surface antigen)",
+          "definition": "A protein on the surface of the hepatitis B virus. Finding it in the blood means the person currently has an active infection."
+        },
+        {
+          "term": "Anti-HBc (hepatitis B core antibodies)",
+          "definition": "Antibodies the immune system makes against the hepatitis B core protein. They show that a person has been exposed to the virus, now or in the past."
+        },
+        {
+          "term": "Prevalence",
+          "definition": "The proportion of a population that has a condition at one specific time. It is a snapshot, not a measure of new cases."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:29:56.166Z"
+    },
+    {
+      "id": "pubmed-43131318",
+      "source": "PubMed",
+      "journal": "PLOS Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131318/",
+      "doiUrl": "https://doi.org/10.1371/journal.pmed.1005137",
+      "title": "Intravitreal VEGF-inhibitor use and cardiorenal adverse events: An active-comparator, new-user cohort study.",
+      "hook": "Eye injections may affect kidneys and blood pressure",
+      "plain_summary": "A large English study looked at whether common eye injections might harm kidneys or raise blood pressure.",
+      "emoji": "👁️",
+      "specialty": "Eyes, Ears & Nose",
+      "tags": [
+        "eye injections",
+        "kidney health",
+        "blood pressure",
+        "diabetes",
+        "observational study",
+        "patient records"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Overall, there was no clear link to serious kidney decline. People without diabetes had a higher risk of new high blood pressure, about a third higher (hazard ratio 1.32)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was an observational study of English GP records from 2013 to 2020, not a random trial. About 8,000 adults with diabetes and 185,000 without were included. Eye-injection patients were compared with similar patients who had laser treatment or cataract surgery."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Anti-VEGF eye injections are widely used, so doctors may want to monitor kidney function and blood pressure in higher-risk patients. The findings are not conclusive, but they point to where future research should focus."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows a link, not proof that the injections cause harm. Other factors, such as eye or diabetes severity, may explain some results, and some findings could be due to chance."
+        }
+      ],
+      "caption": "This large English study followed adults receiving intravitreal anti-VEGF injections, a common treatment for eye diseases, and compared them with similar patients treated in other ways. Overall, the injections were not clearly linked to a major drop in kidney function in either diabetic or non-diabetic patients. However, among people without diabetes, the injections were associated with a higher risk of developing high blood pressure, strongest in the first six months. Kidney warning signs appeared early after treatment and in people who already had protein in their urine. Because this was an observational study, it cannot prove cause and effect, and unmeasured factors may have influenced the results. The authors suggest that kidney and heart monitoring should be considered for higher-risk patients.",
+      "key_terms": [
+        {
+          "term": "Anti-VEGF",
+          "definition": "Drugs that block VEGF, a protein that signals the growth of abnormal blood vessels, used to treat eye conditions like macular degeneration."
+        },
+        {
+          "term": "eGFR",
+          "definition": "Estimated glomerular filtration rate, a blood-test-based estimate of how well the kidneys filter waste from the blood."
+        },
+        {
+          "term": "Albuminuria",
+          "definition": "The presence of albumin, a blood protein, in the urine, which can be an early sign of kidney damage."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:29:58.124Z"
+    },
+    {
+      "id": "pubmed-43118769",
+      "source": "PubMed",
+      "journal": "Clinics",
+      "country": "🇧🇷",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118769/",
+      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101234",
+      "title": "Human milk-derived immunoglobulin A in newborns undergoing gastroschisis surgery: a therapeutic approach to postoperative care.",
+      "hook": "A milk-based boost for babies after belly surgery",
+      "plain_summary": "Researchers tested whether extra immune proteins from breast milk help newborns recover after gastroschisis surgery, a belly wall defect repair.",
+      "emoji": "🍼",
+      "specialty": "Pediatrics",
+      "tags": [
+        "gastroschisis",
+        "newborn care",
+        "breast milk",
+        "gut microbiome",
+        "immune nutrition"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Babies who were exclusively breastfed after feeding began tended to leave hospital sooner and needed less IV feeding. Sepsis was linked to longer stays, especially in mixed-diet babies."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A small pilot trial of 40 newborns having simple gastroschisis repair. Babies were split by chance into groups; one got breast milk immune proteins, the other got distilled water, and neither staff nor parents knew which."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Feeding choices after surgery may influence infection risk and gut bacteria in these babies. Future doctors may need to coordinate feeding plans carefully with surgical and nursing teams."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a small pilot with only 40 babies, and feeding groups were not randomly assigned. The results show links, not proof that breastfeeding caused the better outcomes."
+        }
+      ],
+      "caption": "This small double-blind, placebo-controlled pilot study looked at newborns recovering from simple gastroschisis repair, a surgery to close a belly wall opening. It compared a supplement of immune proteins from human milk with distilled water, and also tracked how babies were fed. Exclusive breastfeeding was associated with shorter hospital stays, less time on IV nutrition, higher fecal immune protein levels, and a gut bacteria profile with more diversity. Sepsis was linked to longer hospital stays, but the study was small and observational in its feeding comparisons, so these findings are hypothesis-generating rather than definitive.",
+      "key_terms": [
+        {
+          "term": "Gastroschisis",
+          "definition": "A birth defect where the baby's intestines protrude through an opening beside the belly button, usually repaired by surgery after birth."
+        },
+        {
+          "term": "Sepsis",
+          "definition": "A dangerous, whole-body reaction to infection that can damage organs."
+        },
+        {
+          "term": "Parenteral nutrition",
+          "definition": "Feeding given directly into a vein through an IV, bypassing the gut."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:29:52.456Z"
+    },
+    {
+      "id": "pubmed-43132220",
+      "source": "PubMed",
+      "journal": "Hellenic Journal of Cardiology",
+      "country": "🇬🇷",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132220/",
+      "doiUrl": "https://doi.org/10.1016/j.hjc.2026.11.005",
+      "title": "Development and Internal Validation of a Machine-Learning Model for Technical Success in Chronic Total Occlusion Percutaneous Coronary Intervention.",
+      "hook": "A new tool to predict heart blockage fixes",
+      "plain_summary": "Researchers built a computer model that guesses whether doctors can open a fully blocked heart artery, slightly better than current scoring tools.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart disease",
+        "coronary angioplasty",
+        "machine learning",
+        "chronic total occlusion",
+        "predictive model"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A computer model predicted whether doctors could open a fully blocked heart artery a bit better than existing scores. It was only modestly more accurate, not dramatically so."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed about 20,700 procedures from a large international registry. They used 80% of the cases to train the model and 20% to test it, checking accuracy on cases it had not seen."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors must judge early whether a blocked artery is worth trying to open. Better predictions could help them choose the safest plan for each patient before starting the procedure."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The model has not yet been tested in other hospitals or groups of patients. Outside testing is needed before it is used in real care."
+        }
+      ],
+      "caption": "Chronic total occlusion is a heart artery that is fully blocked for a long time. Opening it with a thin wire and balloon or stent is called percutaneous coronary intervention (PCI), and it does not always succeed. Researchers analysed 20,728 procedures from the PROGRESS-CTO registry and built a machine-learning model using five angiographic features seen on X-ray images of the arteries. The model predicted success modestly better than three established scores, with an area under the curve of 0.693 on held-out data. Logistic regression using the same five variables performed similarly, suggesting the useful information lies in those variables. The model still requires external validation before clinical use.",
+      "key_terms": [
+        {
+          "term": "Chronic total occlusion",
+          "definition": "A heart artery that has been completely blocked for at least three months, so no blood flows through it."
+        },
+        {
+          "term": "Area under the curve (AUC)",
+          "definition": "A score from 0.5 (guessing) to 1.0 (perfect) showing how well a test separates successful cases from unsuccessful ones."
+        },
+        {
+          "term": "Machine learning",
+          "definition": "A way for computers to find patterns in large datasets and use them to make predictions, rather than following fixed rules."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:30:02.342Z"
+    },
+    {
+      "id": "pubmed-43127206",
+      "source": "PubMed",
+      "journal": "Internal Medicine (Japan)",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127206/",
+      "doiUrl": "https://doi.org/10.2169/internalmedicine.8536-26",
+      "title": "Treatment with Amivantamab in Advanced Non-Small Cell Lung Cancer Harboring a Novel EGFR Exon 20 Insertion Mutation (p.H773delinsQC) Identified by GenMineTOP.",
+      "hook": "Gene testing found a rare lung cancer change",
+      "plain_summary": "In one patient, deeper tumor testing found a rare mutation, and a targeted drug held the cancer steady.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "lung cancer",
+        "genetic testing",
+        "targeted therapy",
+        "case report",
+        "EGFR mutation"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In one patient, the lung cancer stopped growing on scans after two treatment cycles. Side effects were mild, mainly a skin rash."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case report, a detailed write-up of one patient: a 40-year-old woman who never smoked, with lung cancer that returned after surgery and chemotherapy. Doctors sequenced her tumor's genes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Standard tests can miss some gene changes, so deeper testing may be worth considering when results come back negative. It also hints that a targeted drug may help this rare type of change."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a single patient, so it cannot prove the treatment works or predict results for others. Larger studies are needed."
+        }
+      ],
+      "caption": "A 40-year-old woman who had never smoked developed lung cancer that spread after surgery and chemotherapy. Her original tumor tests found no treatable changes, so doctors ran a broader genetic analysis on her stored surgical sample. That analysis identified a rare, previously unreported insertion in the EGFR gene. Treatment with chemotherapy plus a targeted antibody drug led to stable disease after two cycles, with only mild, manageable rash as a side effect. The authors argue that broader genetic testing can help when standard tests come back negative. Because this is a single case report, it cannot show how well the treatment works in other patients.",
+      "key_terms": [
+        {
+          "term": "EGFR exon 20 insertion",
+          "definition": "An extra piece of DNA added within part of the EGFR gene, which can drive cancer growth and sometimes responds to targeted drugs."
+        },
+        {
+          "term": "Stable disease",
+          "definition": "A cancer response category meaning the tumor neither shrank enough nor grew enough to count as progression on scans."
+        },
+        {
+          "term": "Comprehensive genomic profiling",
+          "definition": "A broad lab test that reads many cancer-related genes at once to find mutations that may be treatable."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:30:06.452Z"
+    },
+    {
+      "id": "pubmed-43101417",
+      "source": "PubMed",
+      "journal": "Acta Medica Philippina",
+      "country": "🇵🇭",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101417/",
+      "doiUrl": "https://doi.org/10.47895/amp.v60i20.13767",
+      "title": "Agreement and Test Duration of a Revised Modified Hughson-Westlake Down-Up Procedure for Pure-Tone Audiometry: A Method-Comparison Study.",
+      "hook": "A quicker way to run hearing tests",
+      "plain_summary": "Researchers tested a shorter hearing test method and found it gives similar results in less time.",
+      "emoji": "👂",
+      "specialty": "Eyes, Ears & Nose",
+      "tags": [
+        "hearing test",
+        "audiometry",
+        "ENT",
+        "method comparison",
+        "clinical research"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A slightly shorter version of a standard hearing test gave results very close to the original. Testing took about 1.5 minutes less, roughly 22% quicker."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "30 adults aged 18 to 60 took both test versions, in random order. This was a method-comparison study: the same people were tested both ways so the results could be lined up directly."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Hearing tests are among the most common ear checks you will see. A reliable, faster method could free up clinic time without changing the results much."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Only 30 healthy volunteers were tested, so results may not apply to children or people with ear problems. Individual readings still varied by up to about 12 dB either way."
+        }
+      ],
+      "caption": "Researchers compared the standard manual hearing test with a revised version that cuts one repeated step. They tested 30 adults with healthy ears, with each person taking both versions in random order. Across 600 paired measurements, the two versions gave very similar results, with an average difference of only 0.55 decibels. The revised test was about 1.5 minutes faster, roughly a 22% reduction in time. The study was small and limited to healthy adults, so larger studies are needed before wider use.",
+      "key_terms": [
+        {
+          "term": "Audiometry",
+          "definition": "Testing that measures the quietest sounds a person can hear at different pitches."
+        },
+        {
+          "term": "Hearing threshold",
+          "definition": "The quietest sound a person can just detect, measured in decibels (dB)."
+        },
+        {
+          "term": "Bland-Altman analysis",
+          "definition": "A statistical method that checks how closely two measurements agree with each other."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:30:05.857Z"
+    },
+    {
+      "id": "pubmed-43101879",
+      "source": "PubMed",
+      "journal": "Eastern Mediterranean Health Journal",
+      "country": "🌍",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43101879/",
+      "doiUrl": "https://doi.org/10.26719/2026.32.10.692",
+      "title": "Tobacco use and media exposure among teenagers in Saudi Arabia.",
+      "hook": "Teen tobacco use and social media in Saudi Arabia",
+      "plain_summary": "Researchers asked Saudi teens about smoking and what media they watch, and found a clear link to pro-tobacco content.",
+      "emoji": "📱",
+      "specialty": "Public Health",
+      "tags": [
+        "tobacco",
+        "teenagers",
+        "social media",
+        "Saudi Arabia",
+        "public health",
+        "e-cigarettes"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 7 in 100 students aged 13 to 15 used some tobacco product. E-cigarettes were the most common, at about 6%. Teens exposed to pro-tobacco media had higher odds of smoking."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed a national survey of 5,610 students aged 13 to 15, from all 13 regions of Saudi Arabia. It came from the 2022 Global Youth Tobacco Survey, and they used statistical tests to compare groups."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Social media and entertainment may push young people toward tobacco. The authors argue this supports stricter limits on tobacco advertising and prevention programmes aimed at teens."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that media causes smoking. Other factors could explain part of the link, and the findings come from one country's survey."
+        }
+      ],
+      "caption": "This national survey of 5,610 Saudi students aged 13 to 15 looked at how often they used tobacco and what media they were exposed to. About 6.9% reported using some form of tobacco, and 3.1% were current smokers. E-cigarettes were the most common product, used by 5.7%. Exposure to pro-tobacco media was linked to higher odds of smoking, even after accounting for other factors such as gender and grade. The authors conclude that stronger advertising restrictions and youth-focused prevention are needed, though the study shows association rather than proof of cause.",
+      "key_terms": [
+        {
+          "term": "Prevalence",
+          "definition": "The share of a group that has a condition or behaviour at a given time, such as 6.9% of students using tobacco."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A number comparing how likely an outcome is in one group versus another; a value above 1 means higher odds."
+        },
+        {
+          "term": "Multivariate analysis",
+          "definition": "A statistical method that examines several factors at once to see which ones are linked to an outcome."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:30:04.956Z"
+    },
+    {
+      "id": "pubmed-43131051",
+      "source": "PubMed",
+      "journal": "JAMA Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131051/",
+      "doiUrl": "https://doi.org/10.1001/jamaoncol.2026.5003",
+      "title": "Cryotherapy Using Frozen Gloves and Socks for Docetaxel-Induced Nail Toxic Effects in Early Breast Cancer: The BANQUISE Randomized Clinical Trial.",
+      "hook": "A cold glove trick may protect fingernails",
+      "plain_summary": "Wearing frozen gloves and socks during chemo may stop fingernails from falling off, though it can hurt.",
+      "emoji": "🧊",
+      "specialty": "Oncology",
+      "tags": [
+        "breast cancer",
+        "chemotherapy",
+        "cryotherapy",
+        "nail damage",
+        "randomised trial",
+        "supportive care"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Women who wore frozen gloves and socks during docetaxel infusions had fewer serious nail problems at week 8 than those who did not (18% vs 37%). Nail damage scores were also lower at weeks 8 and 24."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: 280 women with early breast cancer were split by chance into two groups. One group wore frozen gloves and socks around each docetaxel infusion; the other had standard care. Doctors were not blinded to group."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Nail damage can be painful and may lead to delayed chemo. This is a low-cost option that doctors can offer, so future doctors should know it exists and how it works."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Many patients found the cold painful or uncomfortable, and quality of life scores did not clearly differ between groups. Results apply to one chemo schedule and one country, so more evidence is needed."
+        }
+      ],
+      "caption": "This open-label randomised trial in France tested whether frozen gloves and socks, worn 15 minutes before and after docetaxel infusion, could prevent nail damage in women with early breast cancer. Among 280 women, those using cryotherapy had significantly fewer grade 2 or higher nail toxic effects at week 8 (18% vs 37%), and dermatologist scores were lower at weeks 8 and 24. Cold-related discomfort and pain were common, and overall quality of life did not differ significantly between groups. The study was conducted with a specific low-dose chemotherapy sequence, so broader application requires further study.",
+      "key_terms": [
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to groups by chance, so the groups are as similar as possible apart from the treatment being tested."
+        },
+        {
+          "term": "Docetaxel",
+          "definition": "A chemotherapy drug used to treat several cancers, including breast cancer, that can damage fast-growing cells such as those in the nail bed."
+        },
+        {
+          "term": "Onycholysis",
+          "definition": "The lifting or separation of the nail from the nail bed, a common side effect of some chemotherapy drugs."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:30:10.781Z"
+    },
+    {
+      "id": "pubmed-43118768",
+      "source": "PubMed",
+      "journal": "Clinics",
+      "country": "🇧🇷",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118768/",
+      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101233",
+      "title": "Analysis of factors associated with lower limb muscle strains in college students engaged in sports training: a cross-sectional study based on logistic regression.",
+      "hook": "What raises the risk of leg muscle strains in student athletes",
+      "plain_summary": "A study of college athletes found several habits and conditions linked to leg muscle strains during training.",
+      "emoji": "🏃",
+      "specialty": "General Medicine",
+      "tags": [
+        "sports injuries",
+        "muscle strain",
+        "college students",
+        "warm-up",
+        "cross-sectional study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Students who were in poor physical condition before exercise, warmed up inadequately, were inattentive, or made technical errors were more likely to have leg muscle strains."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers surveyed 156 college students in regular sports training, chosen by random sampling. They compared 45 students with strains to 111 without, using questionnaires and observation."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "These factors may be useful targets for prevention. Future doctors will often see young athletes with leg injuries, so knowing likely risk factors helps guide advice."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a snapshot study showing associations, not proof of cause. Some answers were recalled from memory, so results may be affected by recall bias."
+        }
+      ],
+      "caption": "This cross-sectional study looked at 156 college students who did structured sports training. Among them, 45 had lower limb muscle strains and 111 did not. Using logistic regression, a statistical method for finding linked factors, the researchers found that poor pre-exercise physical condition, inadequate warm-up, inattention, and technical errors were associated with strains. The most common strain sites were the gluteal muscles, adductors, hamstrings, quadriceps and gastrocnemius. The authors note that some factors were recalled retrospectively, and that prospective or intervention studies are needed to test whether these measures actually reduce injury risk.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures exposures and outcomes at one point in time, so it can show links but not prove cause and effect."
+        },
+        {
+          "term": "Logistic regression",
+          "definition": "A statistical method that estimates how several factors together relate to the chance of a yes-or-no outcome, such as having an injury."
+        },
+        {
+          "term": "Recall bias",
+          "definition": "Error that happens when people remember past events inaccurately, which can distort study results."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:30:11.701Z"
+    },
+    {
+      "id": "pubmed-43132089",
+      "source": "PubMed",
+      "journal": "The Lancet Infectious Diseases",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132089/",
+      "doiUrl": "https://doi.org/10.1016/S1473-3099(26)00532-3",
+      "title": "Cefmetazole versus meropenem for treatment of bloodstream infections caused by extended-spectrum β-lactamase-producing Escherichia coli (CEFMEC): a multicentre, open-label, randomised, non-inferiority trial.",
+      "hook": "Older antibiotic may treat dangerous blood infections",
+      "plain_summary": "In a Japanese trial, an older antibiotic worked about as well as a stronger one for blood infections.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "antibiotics",
+        "bloodstream infection",
+        "E coli",
+        "randomised trial",
+        "Japan"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients given cefmetazole were about as likely to survive 30 days as those given meropenem. Deaths within 30 days were 2 of 102 (2%) versus 5 of 97 (5%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: patients were split by chance into two groups. 199 adults in 27 Japanese hospitals, with bloodstream E. coli resistant to many antibiotics, were analysed. Median age was 82."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Meropenem is a carbapenem, a strong antibiotic usually kept for serious infections. If cefmetazole works, doctors may be able to save carbapenems for cases that truly need them."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The trial was open-label, so patients and doctors knew which drug was given. Only seven deaths occurred overall, so the result is uncertain. Evidence in severely ill patients is scarce."
+        }
+      ],
+      "caption": "This multicentre trial in Japan randomly assigned adults with E. coli bloodstream infections to cefmetazole or meropenem. Both drugs were given for 5 to 14 days, and 30-day deaths were low in both groups. Cefmetazole was non-inferior to meropenem, meaning it was not meaningfully worse for this outcome. The authors suggest it could be a carbapenem-sparing option for selected patients with susceptible bacteria. Because only seven deaths occurred and few severely ill patients were included, the confidence range is wide and the evidence is limited. Doctors should not assume the result applies to everyone.",
+      "key_terms": [
+        {
+          "term": "Carbapenem",
+          "definition": "A powerful class of antibiotics, such as meropenem, often reserved for serious or resistant infections."
+        },
+        {
+          "term": "ESBL (extended-spectrum β-lactamase)",
+          "definition": "An enzyme that lets some bacteria break down many common antibiotics, making infections harder to treat."
+        },
+        {
+          "term": "Non-inferior",
+          "definition": "A result showing a new treatment is not meaningfully worse than the standard treatment, within a set margin."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:30:16.713Z"
+    },
+    {
+      "id": "pubmed-43127018",
+      "source": "PubMed",
+      "journal": "Hypertension Research",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127018/",
+      "doiUrl": "https://doi.org/10.1038/s41440-026-02924-x",
+      "title": "Selective adrenal artery and venous embolization for unilateral left-sided primary aldosteronism: a proof‑of‑principle study of efficacy and safety.",
+      "hook": "Gentler treatment for a hormone-driven blood pressure problem",
+      "plain_summary": "Doctors tested a less invasive procedure on 27 people whose blood pressure was driven by one adrenal gland.",
+      "emoji": "🩺",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "blood pressure",
+        "hormones",
+        "adrenal gland",
+        "minimally invasive",
+        "primary aldosteronism",
+        "proof of principle"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "After 3 months, blood pressure fell by about 21 points on the top number on average. Hormone levels improved in most patients, and about 4 in 10 fully met the study's success criteria."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A small study of 27 patients who made too much aldosterone (a hormone that raises blood pressure) from one left adrenal gland. Each had a procedure that blocks certain blood vessels, then was followed for 3 months."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Removing the gland with surgery is the usual fix, but some patients cannot have it or do not want it. This suggests a possible alternative, though the evidence is still early."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The study was small, had no comparison group, and followed patients for only 3 months. No major side effects were reported, but larger and longer studies are needed."
+        }
+      ],
+      "caption": "Researchers tested a new hybrid procedure that blocks blood flow in the artery and vein of one adrenal gland in patients with primary aldosteronism, a condition where that gland makes too much aldosterone and raises blood pressure. In 27 patients with overproduction from the left gland, blood pressure dropped noticeably over 3 months, and hormone imbalances, including low potassium, improved in most. About 40 percent met the full clinical success criteria, and no major complications were reported. The authors describe this as preliminary evidence for patients who cannot or prefer not to have surgery to remove the gland. Because the study had no comparison group and a short follow-up, it cannot yet show how well the treatment works long term.",
+      "key_terms": [
+        {
+          "term": "Primary aldosteronism",
+          "definition": "A condition where an adrenal gland makes too much aldosterone, a hormone that makes the body hold on to salt and water and raises blood pressure."
+        },
+        {
+          "term": "Embolization",
+          "definition": "A procedure where a doctor deliberately blocks a blood vessel, usually with tiny particles or coils, to reduce blood flow to an area."
+        },
+        {
+          "term": "Aldosterone/renin ratio (ARR)",
+          "definition": "A blood test comparing aldosterone to renin, another hormone; a high ratio suggests primary aldosteronism."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:30:17.901Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.27.26369149",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-01",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369149v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.27.26369149",
+      "title": "Factors influencing outbreak and routine vaccination in Nigeria: a qualitative comparative study of adult COVID-19 and childhood measles and malaria programs",
+      "hook": "Why some Nigerians accept some vaccines and not others",
+      "plain_summary": "Researchers asked Nigerian families and health workers what helps or blocks vaccines, for COVID, measles and malaria.",
+      "emoji": "💉",
+      "specialty": "Public Health",
+      "tags": [
+        "Nigeria",
+        "vaccination",
+        "COVID-19",
+        "measles",
+        "malaria",
+        "qualitative study",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Acceptance of vaccines in Nigeria depended on the program. Health system readiness and tailored communication mattered, and some parents accepted measles shots but declined COVID-19 vaccines."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A qualitative study: researchers ran eight group discussions and 53 interviews with 132 people across three Nigerian states, then grouped the themes they heard. This was a preprint, not yet peer reviewed."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will see that one vaccine strategy rarely works for every vaccine. Delivery plans may need changes for each program and community."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study captures people's views and experiences, not measured vaccine uptake. It is also a preprint, so the findings may change after expert review."
+        }
+      ],
+      "caption": "Researchers in Nigeria explored what affects vaccine rollout and uptake for adult COVID-19 vaccination and childhood measles and malaria vaccination. They held eight focus groups and 53 interviews with 132 participants across three states. Health system readiness, political commitment and adaptable service delivery shaped how programs worked. Some parents who vaccinated their children against measles still declined COVID-19 vaccination, showing hesitancy can be vaccine-specific. The authors conclude that strategies should be tailored to each program rather than assumed transferable, and this is a non-peer-reviewed preprint.",
+      "key_terms": [
+        {
+          "term": "Qualitative study",
+          "definition": "Research that explores people's experiences and opinions through interviews and discussions, rather than counting outcomes with numbers."
+        },
+        {
+          "term": "Vaccine hesitancy",
+          "definition": "Delay in accepting or refusing a vaccine, even when it is available."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:30:22.045Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.26.26369107",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-01",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369107v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.26.26369107",
+      "title": "Developing and validating predictive models for emergency department mortality in critically ill patients",
+      "hook": "Computer model may flag critically ill patients at risk",
+      "plain_summary": "Researchers in Nepal tested a computer model using hospital records to estimate which critically ill patients might not survive.",
+      "emoji": "🚑",
+      "specialty": "Emergency & Critical Care",
+      "tags": [
+        "emergency medicine",
+        "critical care",
+        "machine learning",
+        "mortality prediction",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A computer model using five routine blood and treatment measures flagged about 8 in 10 patients who later died. However, it also wrongly flagged many survivors, and its overall accuracy was only modest."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "They reviewed records of 597 critically ill adults at a hospital in Nepal, from 2005 to 2024. It was a retrospective cohort study, meaning it looked back at existing data. Some patients were held back to test the model."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Emergency teams must decide quickly who needs the most intensive care. Tests already collected in routine care might help rank risk, though this model is not ready for use at the bedside."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This comes from one hospital and was tested only on its own data. It is a preprint, not yet peer reviewed. Testing in prospective studies and other hospitals is needed before any clinical use."
+        }
+      ],
+      "caption": "Researchers built machine learning models to predict death in critically ill adults arriving at an emergency department in Nepal. The best model used five measures: arterial lactate, creatinine, urea, platelet count and whether resuscitation was given. On a held-out test group it caught about 80 percent of patients who died, but only 38 percent of survivors were correctly identified as lower risk. Its overall discrimination was modest, and it outperformed a modified early warning score only slightly. The study used data from a single centre with internal validation only, and it has not been peer reviewed. The authors state that prospective and external validation are needed before any clinical use.",
+      "key_terms": [
+        {
+          "term": "Specificity",
+          "definition": "The share of people who do not have the condition (here, survivors) that a test correctly labels as negative."
+        },
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing records of a group of patients to see what happened to them."
+        },
+        {
+          "term": "Random forest",
+          "definition": "A machine learning method that combines many decision trees to make a prediction."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:30:28.156Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.29.26369236",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-01",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369236v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.29.26369236",
+      "title": "Dynamic frictional resistance reveals mechanisms of impaired evacuation in dyssynergic defecation based on the Rome V criteria",
+      "hook": "Why some people struggle to pass stool",
+      "plain_summary": "Researchers used a stool-shaped sensor to see why some people cannot empty their bowels properly.",
+      "emoji": "🧪",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "bowel health",
+        "constipation",
+        "preprint",
+        "dyssynergic defecation",
+        "friction"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People with a bowel emptying problem did not push harder at the peak. Instead, friction acted against stool for much longer, so passing it took more total effort over time."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A preprint study (not yet peer reviewed) compared 42 women with this problem to 20 healthy women. A sensor device was used during real seated evacuation to measure pressure and friction."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Standard bowel tests may miss why emptying fails. Measuring friction during actual evacuation could help doctors find the cause and guide treatment."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a small, early study of women only, and it has not been independently checked. It shows associations, so it cannot prove what causes the problem."
+        }
+      ],
+      "caption": "This preprint study looked at why some women have trouble emptying their bowels, a condition called dyssynergic defecation. Researchers used a sensor-equipped device to measure pressure and friction during seated evacuation in 42 women with the condition and 20 healthy women. Peak friction was similar between groups, but the total friction over time was much higher in women with the condition, and they took longer to pass stool. Ten participants could not pass the device at all. The findings suggest that prolonged friction and poor conversion of pressure into passage may matter more than peak force. Because the study is a small preprint without peer review, the results need confirmation in larger studies.",
+      "key_terms": [
+        {
+          "term": "Anorectal manometry",
+          "definition": "A test that measures pressure and muscle coordination in the rectum and anal canal using a thin catheter."
+        },
+        {
+          "term": "Friction impulse",
+          "definition": "The total amount of friction force added up over the whole time of evacuation, reflecting overall effort rather than the single highest force."
+        },
+        {
+          "term": "Dyssynergic defecation",
+          "definition": "Difficulty passing stool caused by the pelvic floor muscles tightening or failing to relax when they should."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:30:22.328Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.27.26369145",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-01",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369145v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.27.26369145",
+      "title": "Acceptability and Feasibility of a Co-Produced Peer Support Group for Parents of Adult Children at Risk of Toxic Drug Poisoning: A Mixed-Methods Pilot Study",
+      "hook": "A support group that helps parents worried about overdose",
+      "plain_summary": "A new peer support group for parents of at-risk adult children seemed workable and well liked in a small pilot study.",
+      "emoji": "🤝",
+      "specialty": "Public Health",
+      "tags": [
+        "peer support",
+        "overdose prevention",
+        "families",
+        "pilot study",
+        "British Columbia",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Parents who joined a 12-week peer support group found it comfortable, useful and easy to keep attending. They reported less isolation and more hope. Satisfaction averaged 9.1 out of 10."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A pilot study at two community non-profit sites in British Columbia, Canada. Sixteen parents took part, along with four facilitators and two clinical supervisors. Researchers counted attendance and surveys and held interviews. This was a feasibility test, not a comparison of outcomes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Families of people at risk of overdose often get little support of their own. This study suggests a group run by a peer parent with professional help could be practical to offer. It supports testing it in larger studies."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a small pilot with no comparison group, so it cannot show the group reduces overdoses or improves mental health. It is also a preprint, not yet peer reviewed."
+        }
+      ],
+      "caption": "Parents of adult children at risk of toxic drug poisoning often face serious stress, yet their needs are rarely met. Researchers developed a 12-week peer support group for these parents, run by a peer parent and a staff member. In a small pilot at two community sites in British Columbia, 16 parents took part, and most attended regularly and rated the group highly. Parents described feeling less alone and more hopeful, and staff found the program feasible to run. The study was not designed to measure health outcomes, so it cannot show whether the group prevents overdoses. Larger studies are the suggested next step. This is a preprint that has not yet been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Peer support",
+          "definition": "Help given by people who share a similar lived experience, such as other parents facing the same problem."
+        },
+        {
+          "term": "Feasibility study",
+          "definition": "A small early study checking whether an intervention can be carried out and accepted, before testing whether it works."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-04T06:30:22.210Z"
+    },
     {
       "id": "pubmed-43126166",
       "source": "PubMed",
