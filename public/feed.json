@@ -1,6 +1,1185 @@
 {
-  "updated": "2026-12-04T06:30:28.156Z",
+  "updated": "2026-12-05T14:49:27.079Z",
   "items": [
+    {
+      "id": "pubmed-43139047",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139047/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104107",
+      "title": "Behavioural activation versus optimised usual care for depression in people with type 2 diabetes: an open-label, multicentre, parallel group, randomised controlled trial.",
+      "hook": "A simple new therapy helps depression in diabetes",
+      "plain_summary": "Short sessions that encourage daily activity eased depression in people with type 2 diabetes in a trial.",
+      "emoji": "🚶",
+      "specialty": "Psychiatry",
+      "tags": [
+        "depression",
+        "type 2 diabetes",
+        "behavioural activation",
+        "randomised trial",
+        "low-income countries",
+        "multimorbidity"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Six short sessions of behavioural activation led to much lower depression scores after 6 months than usual care. The average drop was about 6 points on a 27-point depression scale (PHQ-9 mean 8.98 vs 15.12)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised controlled trial: 603 adults with type 2 diabetes and depression in five clinics in Bangladesh and Pakistan were split by chance into two groups. One group got the therapy, the other optimised usual care. 551 were analysed."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Depression often goes untreated in people with diabetes, especially in lower-income countries. This therapy was given by non-specialists inside diabetes clinics, which could help close that treatment gap."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Participants knew which group they were in, and about 9% had missing follow-up data. Most participants were women, and the trial covered only two countries, so this shows a benefit but not yet a proven cost saving."
+        }
+      ],
+      "caption": "This randomised controlled trial tested a six-session behavioural activation programme for adults with both type 2 diabetes and depression. The sessions were adapted to local language and culture and focused on diabetes self-care, such as taking medication and being active. Across five clinics in Bangladesh and Pakistan, people receiving the programme had markedly lower depression scores at 6 months than those receiving optimised usual care. The authors describe the approach as low-cost and potentially scalable, though the abstract gives no cost figures. Limitations include lack of participant blinding, missing data, a mostly female sample, and only two countries studied.",
+      "key_terms": [
+        {
+          "term": "Randomised controlled trial",
+          "definition": "A study where participants are assigned to groups by chance, so differences between groups are more likely due to the treatment."
+        },
+        {
+          "term": "Behavioural activation",
+          "definition": "A therapy that helps people with depression increase positive, rewarding activities and daily routines to lift mood."
+        },
+        {
+          "term": "Intention-to-treat analysis",
+          "definition": "A method that analyses everyone in the group they were first assigned to, even if they dropped out or did not follow the plan."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:48:58.942Z"
+    },
+    {
+      "id": "pubmed-43139146",
+      "source": "PubMed",
+      "journal": "Gastroenterology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139146/",
+      "doiUrl": "https://doi.org/10.1053/j.gastro.2026.11.016",
+      "title": "Bacterial lysophospholipids link dietary phosphatidylcholine to visceral hypersensitivity in IBS.",
+      "hook": "Gut bacteria may turn diet into IBS pain",
+      "plain_summary": "Some gut bacteria may turn a common fat from food into chemicals that make the gut feel more painful.",
+      "emoji": "🦠",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "IBS",
+        "gut bacteria",
+        "diet",
+        "visceral pain",
+        "microbiome"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About a third of people with irritable bowel syndrome (IBS) had higher levels of two gut-made fat-related chemicals, which matched how severe their belly pain was. In mice, these chemicals caused gut pain only when the diet contained extra phosphatidylcholine, a fat found in foods like egg yolk."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers measured chemicals in stool samples from 34 IBS patients and 25 healthy people. They then gave germ-free mice (mice with no gut bacteria) bacteria from these people and fed them either a normal or a fat-enriched diet, testing gut sensitivity in lab experiments."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It suggests a possible route from diet and gut bacteria to IBS pain, which could one day guide diet advice or new treatments. Doctors may someday need to think about the microbiome, the community of microbes in the gut, when treating pain."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These were lab mice and small groups, so this shows a possible mechanism, not proof that it causes IBS pain in people. The study also cannot show how common this pathway is across all IBS patients."
+        }
+      ],
+      "caption": "This study looked at whether gut bacteria change a dietary fat called phosphatidylcholine into chemicals that increase visceral hypersensitivity, meaning the gut becomes overly sensitive to pain. Stool samples from 34 IBS patients and 25 healthy controls were analysed, and about one-third of IBS patients had raised levels of these chemicals, which tracked with pain scores. Germ-free mice given IBS patients' gut bacteria developed gut hypersensitivity only on a fat-enriched diet, and the chemicals activated pain-sensing nerve cells through the TRPC5 and LPA receptor pathways. Because the work relies on small groups and animal models, it identifies a promising pathway for future research rather than a proven treatment.",
+      "key_terms": [
+        {
+          "term": "Visceral hypersensitivity",
+          "definition": "An increased sensitivity of internal organs, such as the gut, so that normal sensations feel painful."
+        },
+        {
+          "term": "Germ-free mice",
+          "definition": "Laboratory mice raised without any microbes, so researchers can add specific bacteria and see their effects."
+        },
+        {
+          "term": "Phosphatidylcholine",
+          "definition": "A fat molecule found in foods such as egg yolk and soybeans, and a major component of cell membranes."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:48:57.074Z"
+    },
+    {
+      "id": "pubmed-43138924",
+      "source": "PubMed",
+      "journal": "Clinics",
+      "country": "🇧🇷",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138924/",
+      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101249",
+      "title": "Multiple daily insulin injections versus insulin pump therapy in literate patients with type 1 diabetes mellitus: systematic review and meta-analysis.",
+      "hook": "An insulin pump may control blood sugar better",
+      "plain_summary": "Researchers combined 12 trials to compare insulin pumps with daily insulin shots for type 1 diabetes.",
+      "emoji": "💉",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "type 1 diabetes",
+        "insulin pump",
+        "insulin injections",
+        "HbA1c",
+        "meta-analysis",
+        "systematic review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Insulin pumps lowered average blood sugar (HbA1c, a marker of the past 2–3 months) by about half a percentage point more than daily injections after 12 months. Severe low blood sugar and serious side effects were not significantly different between the two."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a systematic review with meta-analysis: researchers pooled 12 randomised trials. In these trials, 1,333 people aged 7 to 75 were split by chance into pump or injection groups."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Pumps may help some people with type 1 diabetes reach better blood sugar control. The authors say the choice should be individual, based on each patient's health, adherence to treatment and social circumstances."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The certainty of evidence was mostly very low, and results varied a lot between trials. This shows a difference in outcomes between treatments, not a guarantee that every patient will benefit."
+        }
+      ],
+      "caption": "This meta-analysis pooled 12 randomised trials of 1,333 people with type 1 diabetes who used carbohydrate counting. Insulin pumps lowered HbA1c more than optimised daily injections, with the clearest benefit at 12 months. Time spent in the target blood sugar range also increased, though this result varied widely between studies. Rates of severe hypoglycaemia, diabetic ketoacidosis, adverse events and quality of life did not differ significantly. The authors conclude that pump use should be individualised, and the overall certainty of evidence is limited.",
+      "key_terms": [
+        {
+          "term": "HbA1c",
+          "definition": "A blood test showing average blood sugar over roughly the past 2–3 months."
+        },
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to treatment groups by chance, to make fair comparisons."
+        },
+        {
+          "term": "Diabetic ketoacidosis",
+          "definition": "A dangerous complication of diabetes where the body produces harmful acids because it lacks enough insulin."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:01.027Z"
+    },
+    {
+      "id": "pubmed-43139951",
+      "source": "PubMed",
+      "journal": "Internal and Emergency Medicine",
+      "country": "🇮🇹",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139951/",
+      "doiUrl": "https://doi.org/10.1007/s11739-026-04621-6",
+      "title": "The hidden target: high lipoprotein (a) beyond PCSK9i therapy.",
+      "hook": "A hidden heart risk your cholesterol test may miss",
+      "plain_summary": "Some people stay at higher heart risk even on strong cholesterol drugs, and a genetic fat particle may explain why.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "cholesterol",
+        "lipoprotein(a)",
+        "PCSK9 inhibitors",
+        "heart disease",
+        "residual risk"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Among 463 patients on PCSK9 inhibitor cholesterol drugs, those with high lipoprotein(a) had about twice the odds of a heart event (odds ratio 2.1). Lipoprotein(a) is a blood fat particle largely set by genes."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A single-centre observational study: researchers followed 463 consecutive patients for about 5 years and recorded who had a heart event, such as a heart attack. They compared the two groups, 77 with events and the rest without."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "LDL cholesterol looked well controlled in both groups, so standard testing alone can miss risk. The authors suggest doctors consider checking lipoprotein(a) in high-risk patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was an observational study, so it shows an association, not proof that lipoprotein(a) causes the events. It came from one centre and was not randomised, so other factors may still play a role."
+        }
+      ],
+      "caption": "This single-centre observational study followed 463 patients treated with PCSK9 inhibitor cholesterol drugs for about 5 years. Of these, 77 (17%) had at least one cardiovascular event. Patients with events were more likely to have high lipoprotein(a), a genetically influenced fat particle, with 38% versus 16% affected. After adjusting for other factors, high lipoprotein(a) remained independently linked to events, with an odds ratio of 2.1. The authors suggest checking lipoprotein(a) in high-risk patients, but causation and treatment benefit remain to be proven.",
+      "key_terms": [
+        {
+          "term": "Lipoprotein(a)",
+          "definition": "A cholesterol-carrying particle in the blood, mostly set by genes, that raises heart and artery risk independently of LDL cholesterol."
+        },
+        {
+          "term": "PCSK9 inhibitor",
+          "definition": "A drug that lowers LDL cholesterol by helping the liver remove more of it from the blood."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A measure of how much more likely an outcome is in one group versus another; a value of 2 means roughly double the odds."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:48:56.454Z"
+    },
+    {
+      "id": "pubmed-43140306",
+      "source": "PubMed",
+      "journal": "The Medical Journal of Australia",
+      "country": "🇦🇺",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140306/",
+      "doiUrl": "https://doi.org/10.5694/mja2.70351",
+      "title": "Preparing the Current and Future Clinical Workforce for AI: A Call to Action.",
+      "hook": "Doctors need training to use AI safely",
+      "plain_summary": "Hospitals are adding AI tools fast, so future doctors need to learn how to use them well.",
+      "emoji": "🤖",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "AI in medicine",
+        "medical education",
+        "Australia",
+        "clinical workforce",
+        "digital health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "AI tools are spreading in Australian hospitals and clinics, but many clinicians and students have low AI skills. The authors call for urgent training changes."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a call to action, not a trial. The authors review the current situation and argue for reforms, rather than testing patients or measuring outcomes in a study group."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will work alongside AI and talk with patients who use AI health chatbots. Knowing how to use these tools safely is becoming part of basic clinical skills."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a position paper giving recommendations, not new evidence. It does not show that AI improves care or which specific training methods work best."
+        }
+      ],
+      "caption": "This Medical Journal of Australia paper argues that AI tools are increasingly used in Australian hospitals, clinics and consumer health chatbots. The authors say current and future clinicians need training to use these tools safely and effectively. They report that AI literacy among Australian clinicians and students is low and needs to improve. They call for defined AI competencies and educational reform by universities and professional colleges, including using AI to support learning. The paper is a call to action rather than a study with new data.",
+      "key_terms": [
+        {
+          "term": "AI literacy",
+          "definition": "The ability to understand what AI tools do, how they work, and their limits, so they can be used safely."
+        },
+        {
+          "term": "Competencies",
+          "definition": "Specific skills and knowledge a person must be able to demonstrate to practise safely in their role."
+        },
+        {
+          "term": "Position paper",
+          "definition": "An article that argues for a viewpoint or recommendations, rather than reporting new experimental results."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:05.017Z"
+    },
+    {
+      "id": "pubmed-43116302",
+      "source": "PubMed",
+      "journal": "Asian Biomedicine",
+      "country": "🇹🇭",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116302/",
+      "doiUrl": "https://doi.org/10.2478/abm-2026-0033",
+      "title": "2025 Thai Society for Metabolic and Bariatric Surgery (TSMBS) consensus guidelines on metabolic and bariatric surgery: a modified Delphi study.",
+      "hook": "Thailand updates its weight-loss surgery rules",
+      "plain_summary": "Thai experts have rewritten national guidelines on weight-loss surgery to improve obesity care across the country.",
+      "emoji": "🏥",
+      "specialty": "Surgery",
+      "tags": [
+        "bariatric surgery",
+        "obesity",
+        "Thailand",
+        "clinical guidelines",
+        "consensus statement"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Thailand's medical society has issued updated national guidelines for weight-loss surgery. The update covers who should have surgery, how to prepare, which operation to choose, and aftercare."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a consensus process, not a trial. The committee reviewed existing guidelines, systematic reviews and published studies from 2007 to 2024, then approved each section by unanimous agreement."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Obesity and weight-loss surgery are both rising in Thailand. Clear, shared standards help doctors give consistent care and track patient outcomes in a national database."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These are expert recommendations, not new test results. The abstract does not report patient outcomes, so the guidelines depend on the quality of the evidence they reviewed."
+        }
+      ],
+      "caption": "The Thai Society for Metabolic and Bariatric Surgery published revised national guidelines for weight-loss surgery in 2025. The update responds to rising obesity rates and growing numbers of operations in Thailand. The guidelines cover six areas: obesity classification, surgical indications, preoperative care, choice of procedure, postoperative care, and revision surgery. The committee also set up a framework for accredited bariatric centres and a national patient database to monitor outcomes. The guidelines were produced by reviewing prior guidelines, systematic reviews and publications, and approved by unanimous committee agreement. They are expected to be updated as new evidence emerges.",
+      "key_terms": [
+        {
+          "term": "Consensus guideline",
+          "definition": "A set of recommendations written by expert committee members who agree on them, usually when strong trial evidence is limited."
+        },
+        {
+          "term": "Systematic review",
+          "definition": "A structured summary that gathers and assesses all published studies on a specific question using a fixed method."
+        },
+        {
+          "term": "Bariatric surgery",
+          "definition": "Operations that change the stomach or intestines to help people with obesity lose weight and improve related health problems."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:05.586Z"
+    },
+    {
+      "id": "pubmed-43138519",
+      "source": "PubMed",
+      "journal": "Journal of Clinical Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138519/",
+      "doiUrl": "https://doi.org/10.1200/JCO-26-00256",
+      "title": "Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing.",
+      "hook": "Hormone pills and radiation can often be given together",
+      "plain_summary": "A review of many studies found that breast cancer hormone pills can usually be taken during radiation safely.",
+      "emoji": "🎗️",
+      "specialty": "Oncology",
+      "tags": [
+        "breast cancer",
+        "radiation therapy",
+        "endocrine therapy",
+        "systematic review",
+        "treatment sequencing"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Taking hormone pills at the same time as radiation did not add clear side effects. Delaying the pills did not clearly reduce radiation side effects either."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers searched five medical databases for studies from 1995 to March 2026. They combined randomised trials and cohort studies, where patients are followed over time, in a systematic review."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Concurrent treatment is the default for most patients getting modern breast radiation. Future doctors should know that waiting is not automatically safer, and the choice should be tailored to each patient."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a review of existing studies, not a new trial, and most data come from tamoxifen and aromatase inhibitors. Results may differ for newer hormone drugs, which have less evidence."
+        }
+      ],
+      "caption": "This systematic review looked at studies of hormone therapy given alongside or after radiation in early hormone receptor-positive breast cancer. Historically, tamoxifen given with radiation was linked to more fibrosis, or scarring, in breast and lung tissue, but newer studies show few clinically relevant side effects. Delaying tamoxifen did not clearly reduce side effects, and aromatase inhibitors showed no increase in radiation-related harm. Cancer control and survival did not differ consistently between the two approaches. The authors conclude that delaying hormone therapy should not be routine for side effect reasons, and timing should be individualised.",
+      "key_terms": [
+        {
+          "term": "Systematic review",
+          "definition": "A study that gathers and combines results from many published studies using a fixed, transparent search method."
+        },
+        {
+          "term": "Endocrine therapy",
+          "definition": "Treatment that blocks hormones such as oestrogen to slow the growth of hormone receptor-positive cancers."
+        },
+        {
+          "term": "Fibrosis",
+          "definition": "Scarring of tissue that becomes thicker and stiffer after injury, such as from radiation."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:05.420Z"
+    },
+    {
+      "id": "pubmed-43135357",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135357/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101705",
+      "title": "The genomic landscape of hereditary cancer in 1,500 Mexican individuals using pan-cancer sequencing panels: a single-center cross-sectional study.",
+      "hook": "Genetic cancer risk tested in 1,500 Mexican patients",
+      "plain_summary": "Doctors checked gene changes in over a thousand Mexican patients to see who carried hereditary cancer risk.",
+      "emoji": "🧬",
+      "specialty": "Genetics",
+      "tags": [
+        "hereditary cancer",
+        "genetic testing",
+        "Mexico",
+        "precision oncology",
+        "BRCA1"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 1 in 4 patients (23.2%) carried a gene change linked to cancer risk. Most of these changes sat in about 20 key genes, including BRCA1 and BRCA2."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cross-sectional study: researchers looked at 1,500 people referred to one cancer genetics clinic in Mexico City from 2016 to 2018. Each person's DNA was tested with gene panels."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Most genetic cancer research has used people of European ancestry. Local data helps doctors judge whether a gene result is truly risky for patients in Latin America."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was one clinic, and patients were chosen because their family history suggested inherited cancer. The results may not apply to the general population."
+        }
+      ],
+      "caption": "Researchers analysed DNA from 1,500 people in Mexico who were referred to a hereditary cancer clinic because of their personal or family history. Using gene panels, they found a potentially harmful gene change in 23.2% of participants. Most of these changes were concentrated in about 20 genes, with BRCA1, BRCA2, CHEK2, MLH1 and CDKN2A the most common. The study also found a recurrent BRCA1 variant in about 14.6% of those screened for it. Because it came from a single centre and a referred population, the findings are a valuable starting point rather than a full national picture.",
+      "key_terms": [
+        {
+          "term": "Germline variant",
+          "definition": "A change in a gene present in the DNA of every cell, inherited from a parent, which can raise the risk of disease."
+        },
+        {
+          "term": "Pathogenic variant",
+          "definition": "A gene change that experts have judged to clearly cause or strongly raise the risk of a disease."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that takes a snapshot of a group at one point in time, showing associations but not cause and effect."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:05.568Z"
+    },
+    {
+      "id": "pubmed-43139539",
+      "source": "PubMed",
+      "journal": "Acta Clinica Belgica",
+      "country": "🇧🇪",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139539/",
+      "doiUrl": "https://doi.org/10.1080/17843286.2026.2772433",
+      "title": "Seasonality of 25 hydroxy vitamin D concentration depends on sex and age.",
+      "hook": "Vitamin D levels change with the seasons",
+      "plain_summary": "Belgian researchers found vitamin D levels rise and fall through the year differently depending on age and sex.",
+      "emoji": "☀️",
+      "specialty": "General Medicine",
+      "tags": [
+        "vitamin D",
+        "seasonal variation",
+        "age",
+        "sex differences",
+        "Belgium",
+        "observational study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Vitamin D levels peaked around August in everyone studied. Seasonal swings shrank with age and were bigger in men than in women. Temperature was the strongest weather factor linked to these changes."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was an observational study of about 120,000 people in Belgium, followed over four years. Researchers tracked blood vitamin D levels across seasons and compared them with local weather records, grouped by sex and age."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Vitamin D blood tests can look different depending on the time of year, age and sex. Future doctors may need to consider these factors before deciding whether a patient is low in vitamin D."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows patterns and links, not proof of cause. It was done in one country, and the authors' suggested explanations, such as body composition, were not directly tested here."
+        }
+      ],
+      "caption": "This study looked at how blood vitamin D levels change across the year in about 120,000 people in Belgium over four years. Levels peaked around August for all groups. The seasonal rise and fall was less pronounced with age and was larger in men than in women. Temperature was the strongest weather factor linked to these patterns. The authors suggest vitamin D testing and replacement should account for season, age and sex, especially after age 70. Because the study is observational and limited to one population, it shows associations rather than proven causes.",
+      "key_terms": [
+        {
+          "term": "25-hydroxyvitamin D [25(OH)D]",
+          "definition": "The main circulating form of vitamin D in the blood, used by doctors to measure a person's vitamin D status."
+        },
+        {
+          "term": "Cosinor model",
+          "definition": "A statistical method that fits a wave-like curve to data to measure yearly rhythms, such as seasonal highs and lows."
+        },
+        {
+          "term": "Acrophase",
+          "definition": "The point in a cycle where a measured value reaches its peak, here the time of year when vitamin D is highest."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:09.390Z"
+    },
+    {
+      "id": "pubmed-43139727",
+      "source": "PubMed",
+      "journal": "Journal of the Formosan Medical Association",
+      "country": "🇹🇼",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139727/",
+      "doiUrl": "https://doi.org/10.1016/j.jfma.2026.11.045",
+      "title": "Tissue-resident memory signatures define a pro-inflammatory T-cell phenotype associated with disease activity and renal involvement in systemic lupus erythematosus.",
+      "hook": "Blood T-cell pattern may signal lupus kidney trouble",
+      "plain_summary": "Researchers found a blood immune-cell pattern linked to how active lupus is and to kidney involvement.",
+      "emoji": "🧬",
+      "specialty": "Immunology & Rheumatology",
+      "tags": [
+        "lupus",
+        "T cells",
+        "biomarker",
+        "kidney involvement",
+        "single-cell sequencing"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In people with lupus, a specific group of white blood cells, called T cells, showed a pro-inflammatory pattern. Some of these cells were more common in patients whose lupus was more active and whose kidneys were affected."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "The team reanalysed existing gene data from blood samples of lupus patients and healthy people. They then confirmed key cell types in a separate group of lupus patients, comparing them with disease activity scores and urine protein levels."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "A simple blood test might one day help doctors spot lupus that is affecting the kidneys, without needing a kidney biopsy. This is still early research, so it is not ready for clinical use."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows a link between the cell pattern and lupus activity, not proof that the cells cause the disease. The study was small and exploratory, and the findings still need testing in larger groups."
+        }
+      ],
+      "caption": "Lupus is an autoimmune disease in which the immune system attacks the body's own tissues, and kidney involvement is a serious complication. This study reanalysed public single-cell gene data from patients with lupus and healthy controls, focusing on T cells. The researchers identified a pro-inflammatory T-cell pattern and then measured some of these cell types in a separate patient group using flow cytometry. Certain CD8 T-cell types correlated with disease activity scores and urine protein levels. The authors suggest these circulating cells could become an accessible biomarker, but the associations do not prove cause and effect and require validation.",
+      "key_terms": [
+        {
+          "term": "T cell",
+          "definition": "A type of white blood cell that coordinates or directly attacks targets in the immune system."
+        },
+        {
+          "term": "Single-cell RNA sequencing",
+          "definition": "A method that measures which genes are active in each individual cell, rather than averaging across a whole sample."
+        },
+        {
+          "term": "Biomarker",
+          "definition": "A measurable sign in the body, such as a blood test result, that indicates a disease state or its severity."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:10.092Z"
+    },
+    {
+      "id": "pubmed-43115976",
+      "source": "PubMed",
+      "journal": "Asian Biomedicine",
+      "country": "🇹🇭",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115976/",
+      "doiUrl": "https://doi.org/10.2478/abm-2026-0035",
+      "title": "Chronic kidney disease attributable to hypertension: global burden and trends.",
+      "hook": "High blood pressure is quietly damaging kidneys worldwide",
+      "plain_summary": "A large global study found kidney damage from high blood pressure is rising, hitting poorer countries and older men hardest.",
+      "emoji": "🫘",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "kidney disease",
+        "high blood pressure",
+        "global health",
+        "Global Burden of Disease",
+        "public health trends"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Cases of kidney disease caused by high blood pressure are rising worldwide, with more deaths and years of healthy life lost from 1990 to 2021. Overall rates of people living with it dipped slightly."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed Global Burden of Disease 2021 data, a large database of health statistics, covering 204 countries and territories. This was a population data analysis, not a trial, and future trends were estimated with a statistical forecasting model."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blood pressure control and early kidney checks may prevent much of this harm. Future doctors will need to tailor care to local needs, since burden is heaviest in lower-income regions and among older men."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study uses estimated data, which varies in quality between countries. Its forecasts are predictions, not certainties, and the findings show patterns, not proof that any single intervention would work."
+        }
+      ],
+      "caption": "This study used Global Burden of Disease 2021 estimates to examine chronic kidney disease caused by high blood pressure across 204 countries and territories from 1990 to 2021. Although the number of people living with this condition per population dipped slightly, rates of new cases, deaths, and disability-adjusted life years, a measure of healthy years lost, kept climbing. The heaviest burden fell on low and middle income regions, such as Central Asia and sub-Saharan Africa, and on elderly men, especially in high income settings. The authors call for better blood pressure control and earlier kidney detection, tailored to each region. Limitations include uneven data quality across countries and reliance on predictive modelling.",
+      "key_terms": [
+        {
+          "term": "Chronic kidney disease",
+          "definition": "A long-term, gradual loss of kidney function that can eventually lead to kidney failure."
+        },
+        {
+          "term": "Disability-adjusted life years (DALYs)",
+          "definition": "A measure combining years of life lost to early death and years lived with disability, counting total healthy years lost."
+        },
+        {
+          "term": "ARIMA modelling",
+          "definition": "A statistical method that predicts future values based on patterns in past data over time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:09.954Z"
+    },
+    {
+      "id": "pubmed-43137950",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137950/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.45306",
+      "title": "Life-Course Cumulative Blood Pressure Load and Cardiovascular-Kidney-Metabolic Syndrome in Midlife.",
+      "hook": "Early high blood pressure may harm the heart later",
+      "plain_summary": "Years of high blood pressure, starting in childhood, were linked to more serious heart, kidney and metabolic problems by middle age.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "blood pressure",
+        "childhood health",
+        "heart disease",
+        "kidney health",
+        "metabolic health",
+        "cohort study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The more time a person spent with high blood pressure, from childhood into adulthood, the more likely they had advanced heart-kidney-metabolic disease in midlife. People with the highest exposure had about 3.75 times the odds of advanced stages compared with those with none (for systolic pressure)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cohort study: researchers followed 1,803 people from northwestern China for 36 years, starting when they were 6 to 18. They measured blood pressure repeatedly and tracked how much of the time it ran high, then checked heart, kidney and metabolic health at midlife."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blood pressure measured in childhood may help flag people at higher risk of heart, kidney and blood sugar problems decades later. Doctors may need to watch young patients' blood pressure more closely, not only after adulthood."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that high blood pressure caused these problems. The study was done in rural China, so results may not apply directly to other populations."
+        }
+      ],
+      "caption": "This prospective cohort study followed 1,803 participants from the Hanzhong Adolescent Hypertension Study in China for 36 years, from childhood into midlife. Researchers measured cumulative blood pressure load, meaning how much time and how far above normal levels pressure stayed across life. Higher cumulative load was associated with advanced cardiovascular-kidney-metabolic syndrome stages, with adjusted odds ratios rising from 1.60 to 3.75 for systolic load and from 2.83 to 6.79 for diastolic load. Higher load was also linked to heart changes, kidney damage, obesity, diabetes and high triglycerides. Because this is an observational study, it shows association rather than proof of cause.",
+      "key_terms": [
+        {
+          "term": "Cardiovascular-kidney-metabolic (CKM) syndrome",
+          "definition": "A combined condition in which heart, kidney and metabolic (blood sugar, fat, weight) problems occur together and affect each other."
+        },
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a group of people over time to see who develops a condition and what factors came before it."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A measure comparing how likely an outcome is in one group versus another; a value of 2 means about twice the odds."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:10.145Z"
+    },
+    {
+      "id": "pubmed-43139056",
+      "source": "PubMed",
+      "journal": "The Lancet Infectious Diseases",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139056/",
+      "doiUrl": "https://doi.org/10.1016/S1473-3099(26)00534-7",
+      "title": "Clinical implications of antimicrobial resistance in armed conflicts.",
+      "hook": "Wars make drug-resistant infections harder to treat",
+      "plain_summary": "A review explains how conflict zones let hard-to-treat germs spread and how doctors can respond.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "antibiotic resistance",
+        "armed conflict",
+        "infection control",
+        "humanitarian health",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Conflict, forced displacement and damaged hospitals can help drug-resistant bacteria spread. Where resistant germs are already common, conflict can make the problem worse and infections harder to treat."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review paper, not a single experiment. The authors built on earlier published research and looked at current evidence on resistant infections in conflict settings, plus practical ways to manage them."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors working in war zones, refugee camps or overstretched hospitals may meet infections that standard antibiotics do not treat well. Understanding these risks helps guide safer choices about which antibiotics to start."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This paper summarises existing evidence and does not report new numbers or prove cause and effect. The situation varies a lot between conflicts, so local conditions matter."
+        }
+      ],
+      "caption": "This Series paper looks at how armed conflict affects antimicrobial resistance, meaning the ability of germs to survive antibiotics. Conflict can destroy water systems, disrupt hospital care, reduce staff and limit lab testing, which together make resistant infections more likely to spread. Doctors may then have to use broad-spectrum antibiotics before they know exactly which germ is causing the infection. The authors discuss practical ways to control infections and treat patients in settings with high rates of resistant organisms, including the role of better diagnostic tools. As a review, the paper synthesises existing research rather than reporting a new study with fresh results.",
+      "key_terms": [
+        {
+          "term": "Antimicrobial resistance",
+          "definition": "When germs such as bacteria change so that antibiotics or other antimicrobial drugs no longer work well against them."
+        },
+        {
+          "term": "Multidrug-resistant organisms",
+          "definition": "Germs that resist several different classes of antibiotics at once, making infections harder to treat."
+        },
+        {
+          "term": "Antimicrobial stewardship",
+          "definition": "Programmes that aim to use antibiotics only when needed, choosing the right drug, dose and duration to limit resistance."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:17.724Z"
+    },
+    {
+      "id": "pubmed-43132858",
+      "source": "PubMed",
+      "journal": "Hypertension Research",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132858/",
+      "doiUrl": "https://doi.org/10.1038/s41440-026-02883-3",
+      "title": "Brain and hypertension: from autonomic regulation to blood pressure dynamics and brain health.",
+      "hook": "Blood pressure may affect your brain in more ways",
+      "plain_summary": "This review says high blood pressure is more than a number; it can strain the brain, blood vessels and thinking.",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [
+        "hypertension",
+        "brain health",
+        "blood pressure variability",
+        "cognitive decline",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Blood pressure and the brain affect each other in both directions. Swings in blood pressure and damage to small brain vessels may be linked to thinking problems."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a new experiment. The authors summarised recent mechanistic and clinical studies, mostly from 2025 to 2026, on hypertension and brain health."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors may need to look beyond average blood pressure. Tracking how much it varies and checking for organ damage could help judge future brain and heart risk."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a summary of emerging ideas, not proof of treatment benefit. The authors say longer and intervention studies are still needed before changing care."
+        }
+      ],
+      "caption": "This review argues that hypertension should be seen as a whole-body condition rather than just a high average blood pressure reading. It describes how the brain helps control blood pressure, and how sustained or fluctuating pressure can injure brain blood vessels and nerve tissue. The authors highlight links with small-vessel disease, arterial stiffness, heart changes and cognitive decline. They suggest that measuring blood pressure variability and organ damage alongside stable control may improve risk assessment. However, the evidence is still emerging, and longitudinal and interventional studies are needed to confirm clinical importance.",
+      "key_terms": [
+        {
+          "term": "Blood pressure variability",
+          "definition": "How much a person's blood pressure rises and falls over time, rather than just its average level."
+        },
+        {
+          "term": "Cerebral small-vessel disease",
+          "definition": "Damage to the tiny blood vessels deep in the brain, which can affect thinking and mood over time."
+        },
+        {
+          "term": "Sympathoexcitation",
+          "definition": "Overactivity of the sympathetic nervous system, the body's fight-or-flight network, which can raise heart rate and blood pressure."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:13.699Z"
+    },
+    {
+      "id": "pubmed-43115964",
+      "source": "PubMed",
+      "journal": "Asian Biomedicine",
+      "country": "🇹🇭",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115964/",
+      "doiUrl": "https://doi.org/10.2478/abm-2026-0037",
+      "title": "Incidence and characteristics of migraine attacks in the perimenstrual period compared to other times of the menstrual cycle in Thailand.",
+      "hook": "Migraines can spike around a woman's period",
+      "plain_summary": "A Thai study found migraines hit harder and more often in the days around a woman's period.",
+      "emoji": "🩸",
+      "specialty": "Neurology",
+      "tags": [
+        "migraine",
+        "menstrual cycle",
+        "women's health",
+        "Thailand",
+        "headache"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Migraine attacks were more common from the day before a period through about four days into it. Those attacks were also more painful than migraines at other times of the cycle. About one in five women with migraine had only period-linked migraines (20.8%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers looked back at headache diaries from 24 women with migraine at a Bangkok headache clinic, covering 345 menstrual cycles. This was a retrospective cohort study: they reviewed records of past events rather than assigning treatments."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Most menstrual migraine data come from Western countries. This study adds evidence from Asian women, so doctors can better ask about periods when assessing headaches."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The group was small, only 24 women from one clinic, and some were excluded. This shows a link between periods and migraine, not proof that periods cause the attacks."
+        }
+      ],
+      "caption": "This retrospective cohort study from Thailand reviewed headache diaries from 24 women with migraine, covering 345 menstrual cycles. Migraine attacks were significantly more frequent from one day before to four days into menstruation, and attacks in this window were more severe. About 20.8% of the women had pure menstrual migraine, meaning their attacks occurred only around their period. The study was small and came from a single headache center, so the results need confirmation in larger groups. The findings suggest that menstrual timing is worth considering when treating migraine in women.",
+      "key_terms": [
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing records over time to compare people who had an exposure with those who did not."
+        },
+        {
+          "term": "Relative risk (RR)",
+          "definition": "A ratio comparing how likely an event is in one group versus another; a value above 1 means the event is more likely."
+        },
+        {
+          "term": "Perimenstrual period",
+          "definition": "The window of time shortly before and during a menstrual period."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:14.189Z"
+    },
+    {
+      "id": "pubmed-43137591",
+      "source": "PubMed",
+      "journal": "Diabetes Care",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137591/",
+      "doiUrl": "https://doi.org/10.2337/dc26-2117",
+      "title": "Central Adiposity-Related Lipidomic Signatures and Changed Diabetes Risks in a Cohort and Heterogeneous Glycemic Responses in a Dietary Intervention Trial.",
+      "hook": "Blood fat patterns may flag future diabetes risk",
+      "plain_summary": "Certain blood fats appear linked to who develops diabetes later, and they may affect how people respond to diet changes.",
+      "emoji": "🩸",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "diabetes",
+        "blood lipids",
+        "lipidomics",
+        "diet",
+        "insulin resistance",
+        "body fat"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People with the highest levels of a specific blood fat pattern had about 2.3 times the risk of developing diabetes over 6 years, compared with those with the lowest levels. This pattern was linked to diabetes risk even after accounting for body fat."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers first followed a cohort of 844 people for 6 years, 771 of whom were free of diabetes at the start, and measured their blood fats and body fat. Then in a 6-month diet trial of 169 people, participants were assigned by chance to Mediterranean, Jiangnan, or control diets."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "A simple blood test of fat patterns might one day help identify people at higher diabetes risk. It may also help doctors choose which diet suits a patient, since blood fat levels affected how much insulin resistance improved on the control and Jiangnan diets."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The cohort part only shows an association, not that these blood fats cause diabetes. The score also needs testing in other groups before it could be used in clinics."
+        }
+      ],
+      "caption": "This study looked at whether a pattern of blood fats, called a lipidomic score, is linked to body fat and diabetes risk. In a 6-year cohort of 771 people without diabetes at the start, a higher score was associated with about 2.3 times the diabetes risk when comparing the highest and lowest quartiles. The link held after accounting for body fat, BMI, and triglycerides. In a 6-month diet trial of 169 people, people with higher scores improved insulin resistance less on the control and Jiangnan diets, but not on the Mediterranean diet. The findings suggest possible uses for risk screening and diet planning, but the cohort results are observational and do not prove cause.",
+      "key_terms": [
+        {
+          "term": "Lipidomics",
+          "definition": "The large-scale measurement of many different fat molecules in the blood at once."
+        },
+        {
+          "term": "Insulin resistance",
+          "definition": "When the body's cells respond poorly to insulin, so blood sugar stays higher than it should."
+        },
+        {
+          "term": "Risk ratio",
+          "definition": "A comparison of how likely an event is in one group versus another; 2.3 means about 2.3 times as likely."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:17.052Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.02.26369066",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-02",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369066v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.02.26369066",
+      "title": "Lower-Limb Electromyography as a Robust Hands-Free Wheelchair Interface Across Indoor and Outdoor Environments",
+      "hook": "A leg band could steer a wheelchair",
+      "plain_summary": "Researchers tested a wheelchair controlled by muscle signals from the lower leg, instead of a hand joystick.",
+      "emoji": "♿",
+      "specialty": "Neurology",
+      "tags": [
+        "wheelchair",
+        "EMG",
+        "spinal cord injury",
+        "assistive technology",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Healthy volunteers and one person with spinal cord injury could steer a powered wheelchair outdoors using ankle muscle signals. Outdoor trips took longer than with a joystick, about 84% of joystick speed in healthy volunteers."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A sleeve-like band of 32 sensors was worn around the lower leg to read muscle electrical activity. Fourteen healthy people and one person with spinal cord injury tested indoor and outdoor driving. This was a feasibility study, with no comparison group of patients."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "People who cannot use their hands may still need a way to drive a wheelchair. This study shows leg muscle signals could be one possible option, which is useful to know when planning future assistive devices."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not been checked by other experts yet. Only 15 people were tested, with one person with spinal cord injury, so results may not apply to everyone."
+        }
+      ],
+      "caption": "Researchers developed a hands-free wheelchair control system that reads ankle movement signals from a 32-sensor band worn around the lower leg. The system was tested with 14 healthy volunteers and one person with complete spinal cord injury, in both indoor and outdoor settings. Healthy volunteers controlled a cursor with about 91% to 95% accuracy, and no collisions occurred during supervised trials. Outdoor routes took longer with the leg system than with a joystick, at about 84% of joystick speed in healthy volunteers and 79% for the participant with spinal cord injury. As a preprint that has not been peer reviewed, and with very few participants, the findings suggest feasibility rather than proof that the approach works for everyone.",
+      "key_terms": [
+        {
+          "term": "Electromyography (EMG)",
+          "definition": "A test that records the electrical signals produced when muscles contract."
+        },
+        {
+          "term": "Spinal cord injury",
+          "definition": "Damage to the spinal cord that can cause loss of movement or feeling below the injury."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:22.019Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.02.26369134",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-02",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369134v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.02.26369134",
+      "title": "A Pilot Randomized Controlled Trial of Immersive versus Non-immersive Group-Based Activity: Effects on Engagement and Attention Control",
+      "hook": "Would VR headsets help students stay engaged?",
+      "plain_summary": "A small study tested whether group activities in virtual reality keep university students more engaged than on a normal web page.",
+      "emoji": "🥽",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "virtual reality",
+        "student wellbeing",
+        "engagement",
+        "pilot trial",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Students using immersive virtual reality seemed more engaged than those on a web page. The result was uncertain, though, because the range of possible effects included no difference. Attention control showed no clear difference between the two formats."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a pilot randomised trial: 66 university students were split by chance into a virtual reality group or a web group. Only 23 attended their sessions and finished, so the sample was very small."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will likely meet digital tools for student mental health. This study shows that such programmes can be tested, but that getting people to take part is hard."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint that has not been peer reviewed. With only 23 finishers, the engagement result could easily change in a larger study."
+        }
+      ],
+      "caption": "This preprint reports a pilot randomised controlled trial at Western University in Canada. Of 66 undergraduate students randomised, 23 attended and completed the study, split between immersive virtual reality and non-immersive web-based group activities. Participation after randomisation was low, but students who attended finished the activity in both formats. Engagement appeared higher with virtual reality, but the estimate was inconclusive and sensitive to assumptions. Attention control showed no clear difference between the formats. The authorsframe the work as feasibility groundwork for a larger definitive trial.",
+      "key_terms": [
+        {
+          "term": "Randomised controlled trial",
+          "definition": "A study where participants are assigned to groups by chance, so the groups can be fairly compared."
+        },
+        {
+          "term": "Pilot study",
+          "definition": "A small early study that checks whether a larger study is practical and gives rough effect estimates."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:21.687Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.30.26368754",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-02",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26368754v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.30.26368754",
+      "title": "AI-derived quantitative histologic measures of CKD are associated with kidney failure across native and allograft kidney biopsy cohorts",
+      "hook": "AI now reads kidney biopsies for clues",
+      "plain_summary": "An AI tool measured kidney tissue details that may help predict who will later develop kidney failure.",
+      "emoji": "🧫",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "kidney biopsy",
+        "artificial intelligence",
+        "chronic kidney disease",
+        "kidney failure",
+        "pathology",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Adding AI-measured features of kidney tissue to standard tests slightly improved predictions of kidney failure within 5 years. In one native kidney group, accuracy rose from 0.807 to 0.844 (a score where 1.0 is perfect)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers trained an AI model to outline 25 structures in 434 kidney tissue slides from Mayo Clinic. They then linked the measurements to later kidney failure in three patient groups, using a cohort study design."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Biopsies are often judged by eye, which varies between doctors. Measuring tissue objectively could make reports more consistent and add information beyond blood and urine tests."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not been peer reviewed. The study shows an association, not proof that these features cause kidney failure, and the accuracy gains were small and not all statistically clear."
+        }
+      ],
+      "caption": "Researchers used an AI model to measure 25 structures in kidney biopsy slides from Mayo Clinic, then turned them into quantitative features. Eight features were linked with kidney failure over five years, spanning damage to filters, scarring, blood vessel changes, and inflammation. In clinically indicated native and transplant biopsies, adding these features to age, sex, kidney function and urine protein modestly improved prediction. The gain was not consistent across all groups, and one comparison did not reach statistical significance. The authors say the measures may complement conventional biopsy reading. This is a non-peer-reviewed preprint, so findings should be treated as preliminary.",
+      "key_terms": [
+        {
+          "term": "eGFR",
+          "definition": "Estimated glomerular filtration rate, a blood-test estimate of how well the kidneys filter waste."
+        },
+        {
+          "term": "Proteinuria",
+          "definition": "Excess protein in the urine, often a sign that the kidney filters are damaged."
+        },
+        {
+          "term": "C statistic",
+          "definition": "A score from 0.5 (no better than chance) to 1.0 (perfect) showing how well a model separates people who will or will not have an outcome."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:22.117Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.02.26368190",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-02",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26368190v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.02.26368190",
+      "title": "RAB29 p.Arg175Lys in Parkinson's disease",
+      "hook": "A rare gene change may raise Parkinson's risk",
+      "plain_summary": "Scientists found a rare gene variant that may be linked to higher Parkinson's risk, though more research is needed.",
+      "emoji": "🧬",
+      "specialty": "Neurology",
+      "tags": [
+        "Parkinson's disease",
+        "genetics",
+        "RAB29",
+        "LRRK2",
+        "rare variants",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Carriers of a rare RAB29 gene change had about 3.5 times the odds of Parkinson's in pooled data. The estimate is uncertain, ranging from about 1.5 to 8.4 times."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers pooled genetic data from nine groups worldwide, including people with Parkinson's, healthy controls and family members. This was a genetic association study, comparing how often the gene change appeared in each group. Lab tests on cells grown from patients were added."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The results point to the LRRK2 pathway, a cell system that handles waste recycling, as a possible target for future Parkinson's research. Nothing changes in clinical care yet."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been peer reviewed. Only 81 carriers were found, the range is wide, and the lab effects were modest. It shows an association, not proof that the gene causes Parkinson's."
+        }
+      ],
+      "caption": "This preprint examined rare changes in three RAB genes to see whether they are linked to Parkinson's disease. The team found that a change called RAB29 p.Arg175Lys appeared more often in people with Parkinson's, with a pooled odds ratio of 3.53 and a wide 95% confidence interval of 1.48 to 8.44. Across 950,041 people, only 81 carried this change, so the estimate is imprecise. Lab experiments in cells from patients showed a modest increase in LRRK2 activity and enlarged lysosomes, which was partly reversed by an LRRK2 inhibitor. The authors describe the variant as a candidate risk factor rather than a proven cause, and the study has not yet been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Odds ratio",
+          "definition": "A measure of how much more likely an outcome is in one group than another; 1 means no difference."
+        },
+        {
+          "term": "Meta-analysis",
+          "definition": "A statistical method that combines results from several separate studies to get one overall estimate."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-05T14:49:27.078Z"
+    },
     {
       "id": "pubmed-43131467",
       "source": "PubMed",
