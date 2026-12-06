@@ -1,6 +1,1187 @@
 {
-  "updated": "2026-12-05T14:49:27.079Z",
+  "updated": "2026-12-06T14:49:36.058Z",
   "items": [
+    {
+      "id": "pubmed-43143094",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143094/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104131",
+      "title": "Safety of the RTS,S/AS01E malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study.",
+      "hook": "A malaria vaccine's safety, checked in real life",
+      "plain_summary": "Researchers followed over 44,000 African children to see whether the malaria vaccine was safe once given in everyday clinics.",
+      "emoji": "💉",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "malaria",
+        "vaccines",
+        "child health",
+        "Africa",
+        "public health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In real-world use, the malaria vaccine showed no increase in serious side effects, meningitis, cerebral malaria, or deaths in children. Rates of death were similar whether or not children were vaccinated."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cohort study in Ghana, Kenya and Malawi enrolled about 44,900 children under 18 months. Vaccinated children were compared with unvaccinated children living in nearby areas where the vaccine was not offered."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The vaccine is being rolled out across malaria-affected countries. Ongoing safety checks like this help show that it can be given widely without adding hidden risks for children."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was an observational study, not a randomised trial, so groups may differ in ways the researchers could not fully account for. Very rare side effects could still be missed."
+        }
+      ],
+      "caption": "This large study followed children in Ghana, Kenya and Malawi after the RTS,S/AS01E malaria vaccine entered routine immunisation programmes. It compared vaccinated children with unvaccinated children in nearby areas over a set follow-up period. The researchers found no increased risk of serious adverse events of special interest, meningitis, cerebral malaria, or death after vaccination, including after the full four-dose schedule. Death rates were similar between the two groups. Because the study was observational rather than randomised, it cannot prove the vaccine is harmless, but it supports its continued use.",
+      "key_terms": [
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a group of people over time to see who develops an outcome, comparing those exposed and not exposed to something."
+        },
+        {
+          "term": "Meningitis",
+          "definition": "Inflammation of the membranes around the brain and spinal cord, usually caused by infection."
+        },
+        {
+          "term": "Cerebral malaria",
+          "definition": "A severe form of malaria in which the parasite infects the brain, causing confusion, seizures or coma."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:48:47.873Z"
+    },
+    {
+      "id": "pubmed-43139144",
+      "source": "PubMed",
+      "journal": "Gastroenterology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139144/",
+      "doiUrl": "https://doi.org/10.1053/j.gastro.2026.11.020",
+      "title": "Management of irritable bowel syndrome.",
+      "hook": "Why gut problems need a personal plan",
+      "plain_summary": "This review explains how doctors can best help people with irritable bowel syndrome, a common gut condition, feel better.",
+      "emoji": "🩺",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "IBS",
+        "gut health",
+        "treatment",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Irritable bowel syndrome (IBS) is common, affecting an estimated 8.9% of people worldwide. The best care is personalised, combining several treatment approaches tailored to each patient."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a single experiment. The authors summarised existing knowledge on managing IBS, covering diagnosis, education, diet, medicines, and behaviour-based therapies."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "IBS symptoms are common in clinics. Future doctors need to know that treatment works best when it fits the patient's symptoms, stress levels, and daily life, often with a team including dietitians and psychologists."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an overview of existing evidence, not new trial results. It does not give exact effect sizes for each treatment, so check the original studies before applying any specific advice."
+        }
+      ],
+      "caption": "Irritable bowel syndrome (IBS) is a disorder of the gut and brain working together, and it affects an estimated 8.9% of people worldwide. This review argues that management should focus on relieving symptoms rather than curing the condition. Good care starts with a confident diagnosis, clear patient education, and a strong partnership between doctor and patient. Treatment should be individualised, considering symptom type, psychological and social factors, and how much the condition limits daily life. Options include lifestyle changes, diet, medicines, and brain-gut behaviour therapies, ideally delivered by a multidisciplinary team.",
+      "key_terms": [
+        {
+          "term": "Irritable bowel syndrome (IBS)",
+          "definition": "A long-term condition causing abdominal pain and changed bowel habits, with no visible structural damage found on tests."
+        },
+        {
+          "term": "Prevalence",
+          "definition": "The proportion of a population that has a condition at a given time."
+        },
+        {
+          "term": "Brain-gut behaviour therapies",
+          "definition": "Treatments such as psychological therapy or hypnotherapy that target how the brain and gut communicate to ease symptoms."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:48:47.872Z"
+    },
+    {
+      "id": "pubmed-43141560",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141560/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101715",
+      "title": "Sociodemographic and regional variations in heat-related hospitalizations among older adults in the United States: a time-stratified case-crossover study.",
+      "hook": "Hot days send more older adults to hospital",
+      "plain_summary": "A large US study found that hot weather is linked to more hospital stays for heat illness among seniors, especially in certain groups.",
+      "emoji": "🌡️",
+      "specialty": "Public Health",
+      "tags": [
+        "heat illness",
+        "older adults",
+        "climate and health",
+        "Medicare",
+        "health equity",
+        "hospitalization"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "On hotter days, Medicare patients aged 65 and over were more likely to be hospitalized for heat illness. At the hottest 1% of temperatures, this link held in 44 of 49 states studied, and it was strongest among Asian and Black patients, dual-eligible patients, and men."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed Medicare records from 2000 to 2022 covering about 37 million people aged 65 and over in the warm months, June to September. This was a case-crossover study: each heat-illness hospital stay was compared with the same person's own warmer and cooler days from other weeks."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Heat illness is a leading weather-related cause of death in older adults. Doctors may need to watch high-risk patients closely during heatwaves, and public health plans may need to target the groups and regions most affected."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association between heat and hospital stays, not proof that heat directly caused each one. It also relied on billing codes and temperature estimates, which can be imperfect."
+        }
+      ],
+      "caption": "This large US study looked at Medicare beneficiaries aged 65 and older during warm months from 2000 to 2022. Researchers compared each hospitalization for heat-related illness with the same person's temperatures on other days. Higher temperatures were linked to more heat-related hospital stays across most states, with the strongest links at the hottest temperatures. The association differed by state, sex, race and ethnicity, and dual Medicare-Medicaid eligibility, suggesting that heat preparedness should be tailored to local communities. Because the design shows association rather than proof of cause, the findings guide planning rather than confirm individual causes.",
+      "key_terms": [
+        {
+          "term": "Case-crossover study",
+          "definition": "A design that compares each person's exposure just before an event with their exposure at other times, so each person acts as their own control."
+        },
+        {
+          "term": "Heat-related illness",
+          "definition": "Health problems caused by the body overheating, ranging from heat cramps and exhaustion to life-threatening heat stroke."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A measure of how much more (or less) likely an outcome is under one condition compared with another; a value above 1 means higher odds."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:48:47.784Z"
+    },
+    {
+      "id": "pubmed-43143539",
+      "source": "PubMed",
+      "journal": "Internal and Emergency Medicine",
+      "country": "🇮🇹",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143539/",
+      "doiUrl": "https://doi.org/10.1007/s11739-026-04615-4",
+      "title": "Blood urea nitrogen-to-creatinine ratio, systemic venous congestion, and clinical outcomes in ambulatory chronic heart failure.",
+      "hook": "A simple blood ratio may flag heart failure risk",
+      "plain_summary": "A routine blood test ratio seemed linked to fluid build-up and worse outcomes in heart failure patients over six months.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart failure",
+        "kidney function",
+        "blood test",
+        "congestion",
+        "cardiorenal"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Higher BUN-to-creatinine ratios went along with more fluid build-up in the veins and more deaths or worsening heart failure within 180 days. The ratio did not predict who would be affected better than existing markers."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was an observational study of 1094 stable outpatients with chronic heart failure from a Spanish registry across several centres. Researchers compared blood, ultrasound and treatment measures with the ratio, then tracked outcomes for six months."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The ratio may add a cheap, easy clue about congestion in heart failure, which could support bedside assessment. Future doctors should know it is a helpful sign, not a stand-alone test."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Only 53 patients had the outcome, and the link weakened after adjusting for diuretic dose. This shows an association, not proof that the ratio causes harm."
+        }
+      ],
+      "caption": "This observational study examined 1094 outpatients with chronic heart failure in Spain. A higher blood urea nitrogen-to-creatinine ratio was associated with signs of venous congestion, higher CA125 levels, and greater loop-diuretic use. It was also associated with death or worsening heart failure over 180 days, though the association weakened after adjusting for diuretic dose. The ratio improved model fit but did not improve discrimination beyond established markers, so its value for predicting individual risk appears limited. It may complement bedside assessment, but larger studies are needed.",
+      "key_terms": [
+        {
+          "term": "Chronic heart failure",
+          "definition": "A long-term condition where the heart cannot pump blood as effectively as needed, often causing fluid build-up."
+        },
+        {
+          "term": "Congestion",
+          "definition": "Fluid backing up into the body's veins and tissues because the heart is not clearing it well."
+        },
+        {
+          "term": "Observational study",
+          "definition": "A study that watches what happens to people without assigning them a treatment, so it can show links but not prove cause."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:48:48.164Z"
+    },
+    {
+      "id": "pubmed-43144306",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Western Pacific",
+      "country": "🌏",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144306/",
+      "doiUrl": "https://doi.org/10.1016/j.lanwpc.2026.102007",
+      "title": "A prospective cohort study of Streptococcus pyogenes sore throat among Australian children: preparation for future vaccine trials.",
+      "hook": "Strep throat in kids: how common is it?",
+      "plain_summary": "A large Australian study tracked children for a year to see how often strep throat strikes, to help plan future vaccine tests.",
+      "emoji": "🧒",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "strep throat",
+        "children",
+        "vaccines",
+        "Australia",
+        "cohort study",
+        "Streptococcus pyogenes"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 1 in 7 children (15%) caught a strep throat over the year. About 13% also carried the bacteria without being sick. Strep throat was most common in children aged 5 to 9."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cohort study: 503 children aged 3 to 14 in Melbourne and Perth were followed for 12 months. Swabs and blood tests were taken at set visits and during sore throats."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Strep throat can lead to rheumatic heart disease, which damages the heart. These numbers help researchers design fair tests for a future strep vaccine."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was one study in two Australian cities. Results may differ elsewhere, and carriers without symptoms can complicate how vaccine trials count infections."
+        }
+      ],
+      "caption": "Researchers followed 503 Australian children aged 3 to 14 for a year, testing their throats and blood. About 15% had a strep throat confirmed by culture, a lab method that grows the bacteria from a swab. Around 13% carried the bacteria without symptoms, which made it harder to tell true infections apart. Infections peaked in children aged 5 to 9. The authors say these figures support using strep throat as an endpoint in future vaccine trials, while noting that asymptomatic carriage must be considered in trial design.",
+      "key_terms": [
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a group of people over time to see who develops an outcome."
+        },
+        {
+          "term": "Asymptomatic carriage",
+          "definition": "Harbouring a germ, here strep bacteria, in the body without having any symptoms."
+        },
+        {
+          "term": "Cumulative incidence",
+          "definition": "The proportion of people who develop a condition during a set period, such as one year."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:48:52.211Z"
+    },
+    {
+      "id": "pubmed-43142293",
+      "source": "PubMed",
+      "journal": "Singapore Medical Journal",
+      "country": "🇸🇬",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142293/",
+      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2026-429",
+      "title": "Classification of suspicious calcifications with or without round calcifications based on the BI-RADS v2025 framework.",
+      "hook": "Tiny round spots may ease some breast scan worries",
+      "plain_summary": "Round calcium spots seen on breast X-rays may make cancer less likely when suspicious specks are also present.",
+      "emoji": "🔬",
+      "specialty": "Oncology",
+      "tags": [
+        "breast cancer",
+        "mammography",
+        "BI-RADS",
+        "calcifications",
+        "radiology",
+        "screening"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "When round calcium spots appeared alongside suspicious specks, cancer was less likely for fine, irregular specks. Every round spot checked was benign."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed past records of 289 women, average age 47, who had breast X-ray calcification findings and tissue test results. This was a look-back study, not a new trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors use these scans to decide whether a biopsy is needed. Knowing round spots lower cancer risk could help avoid unnecessary procedures and sharpen how scans are rated."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a single look-back study of 289 women, so it shows a link, not proof that round spots cause lower cancer risk. Larger studies are needed."
+        }
+      ],
+      "caption": "This retrospective study from the Singapore Medical Journal looked at 289 women who had calcium deposits on mammograms and later had tissue testing. Calcifications were grouped as pure (only suspicious specks) or mixed (suspicious specks plus round spots). Among mixed findings, fine irregular specks were less likely to be cancer than pure ones, and this was strongest for fine pleomorphic calcifications. Round spots did not change the picture for amorphous (cloudy, poorly defined) calcifications. The authors suggest round spots be factored into the BI-RADS v2025 scoring system, but because the study was observational, these associations need confirmation in larger studies.",
+      "key_terms": [
+        {
+          "term": "Positive predictive value (PPV)",
+          "definition": "The share of abnormal findings that turn out to be cancer when tissue is tested."
+        },
+        {
+          "term": "BI-RADS",
+          "definition": "A standard 0 to 6 scale radiologists use to grade breast imaging findings and suggest next steps."
+        },
+        {
+          "term": "Calcifications",
+          "definition": "Tiny calcium deposits seen as white specks on a mammogram, which can be harmless or a sign of cancer."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:48:58.609Z"
+    },
+    {
+      "id": "pubmed-43143606",
+      "source": "PubMed",
+      "journal": "Annals of Saudi Medicine",
+      "country": "🇸🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143606/",
+      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.493",
+      "title": "Improving the safety of anticoagulant use in patients with cardiovascular events in Al Baha region: a cross-sectional multicenter study.",
+      "hook": "Checking how safely patients get blood thinners",
+      "plain_summary": "Doctors in one Saudi region reviewed patient records to see whether blood thinners were used safely.",
+      "emoji": "🩸",
+      "specialty": "Pharmacology",
+      "tags": [
+        "blood thinners",
+        "medication safety",
+        "atrial fibrillation",
+        "apixaban",
+        "Saudi Arabia",
+        "prescribing"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 1 in 4 patients with an irregular heartbeat (atrial fibrillation) got a lower dose than the label recommends (25.4%). Nearly 1 in 10 had no recorded reason for the drug (10.8%), and many records were incomplete."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective chart review, meaning researchers looked back at existing medical records. They examined 167 adults taking apixaban, a blood thinner, at two hospitals in Al Baha, Saudi Arabia."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blood thinners prevent strokes but can cause dangerous bleeding if the dose is wrong. Spotting these gaps helps future doctors check doses, kidney function and bleeding risk before prescribing."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The study only saw what was written down, and it did not measure actual harm to patients. It shows gaps in care, but not that patients were hurt by them."
+        }
+      ],
+      "caption": "This study checked whether patients taking apixaban, a blood thinner, were getting it safely at two hospitals in Saudi Arabia. The researchers reviewed records of 167 adults, most of whom had atrial fibrillation, an irregular heartbeat that raises stroke risk. They found that some patients may have been underdosed, some had no documented reason for the drug, and some were taking other medicines that increase bleeding risk without stomach protection. Important kidney and risk-score information was often missing from the records. The authors plan to use these findings to design a pharmacist-led service to improve anticoagulant safety, but the study did not measure whether patients were actually harmed.",
+      "key_terms": [
+        {
+          "term": "Atrial fibrillation",
+          "definition": "An irregular, often fast heartbeat that raises the risk of blood clots and stroke."
+        },
+        {
+          "term": "Anticoagulant",
+          "definition": "A medicine, often called a blood thinner, that slows down the blood's ability to clot."
+        },
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing records rather than following patients forward in time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:48:58.727Z"
+    },
+    {
+      "id": "pubmed-43137949",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137949/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.47263",
+      "title": "State Medicaid Nutrition Coverage and Food Insecurity Among US Adults With and Without Cancer.",
+      "hook": "Does Medicaid nutrition coverage help with hunger?",
+      "plain_summary": "A US study checked whether Medicaid paying for nutrition services reduced food insecurity, especially for cancer survivors.",
+      "emoji": "🥦",
+      "specialty": "Public Health",
+      "tags": [
+        "Medicaid",
+        "food insecurity",
+        "cancer survivors",
+        "health policy",
+        "nutrition",
+        "US adults"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Overall, the policy was not clearly linked to less food insecurity, and most comparisons were not statistically significant. Among insured cancer survivors in coverage states, food insecurity improved more than in other states, by about 24 percentage points (with a wide uncertainty range)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Using 2022 and 2024 survey data, researchers studied about 185,000 adults aged 18 to 64 in 24 states plus DC. Four states added the coverage; the others did not. They compared changes over time between the two groups."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Medicaid covers many lower-income patients, so policies that pay for nutrition support could matter. Cancer can strain finances, making survivors a group to watch. The evidence is still early."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The cancer result is a subgroup finding from a comparison that does not prove the policy caused the change. The authors say it is uncertain, and follow-up was only about two years."
+        }
+      ],
+      "caption": "This study looked at whether states that added Medicaid coverage for nutrition-related services saw changes in food insecurity, meaning uncertainty about having enough affordable food. It compared four coverage states with 19 states and Washington, DC, using 2022 and 2024 survey data from about 185,000 adults aged 18 to 64. Across the whole group, the policy was not associated with clear improvements. However, Medicaid-insured cancer survivors in coverage states showed more favorable changes than similar survivors elsewhere, even after adjusting for demographics. The authors caution that this may not reflect a direct policy effect, and they call for longer follow-up and larger samples.",
+      "key_terms": [
+        {
+          "term": "Difference-in-differences",
+          "definition": "A method that compares how much things changed over time in one group against how much they changed in a comparison group."
+        },
+        {
+          "term": "Food insecurity",
+          "definition": "Not having reliable access to enough affordable, nutritious food for everyone in a household."
+        },
+        {
+          "term": "Percentage point",
+          "definition": "The difference between two percentages, such as going from 50% to 40% is a 10-point drop."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:48:58.292Z"
+    },
+    {
+      "id": "pubmed-43141305",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141305/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101704",
+      "title": "The double burden of malnutrition, socioeconomic deprivation, and vocabulary acquisition in early childhood: a nationally representative cross-sectional study from Ecuador.",
+      "hook": "Stunting may slow early word learning in toddlers",
+      "plain_summary": "A large Ecuador survey found toddlers who are stunted tend to know fewer words, regardless of family income.",
+      "emoji": "🧒",
+      "specialty": "Public Health",
+      "tags": [
+        "child development",
+        "malnutrition",
+        "early childhood",
+        "vocabulary",
+        "Ecuador",
+        "global health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Toddlers who were stunted (too short for their age) had lower vocabulary scores. Being overweight showed no clear link to vocabulary. Poorer families and less-educated mothers also had lower scores."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used a national Ecuador health survey of about 8,900 children aged 1 to 3.5 years. It was a cross-sectional study: they measured height, weight and word skills at one point in time, without following children over years."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Early language is a key sign of brain development. Future doctors may need to check growth and home conditions together when a young child seems behind in speech."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that poor growth causes weaker vocabulary. A snapshot in time cannot show what happens later, and the reported links are statistical estimates."
+        }
+      ],
+      "caption": "This nationally representative cross-sectional study from Ecuador included 8,873 children aged 12 to 42 months. Stunting, meaning being too short for age, was linked to lower vocabulary percentiles, while overweight was not. Socioeconomic deprivation and maternal education were also independently linked to vocabulary, but they did not change the stunting link. The authors frame these patterns as social determination, where inequities produce and repeat developmental risks across the population. Because the design captures one moment in time, the results show association rather than proven cause.",
+      "key_terms": [
+        {
+          "term": "Stunting",
+          "definition": "Being too short for one's age, measured by height-for-age z-score; it reflects chronic undernutrition over time."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures exposures and outcomes at a single point in time, so it cannot establish cause and effect."
+        },
+        {
+          "term": "Vocabulary percentile",
+          "definition": "A child's rank compared with other children of the same age; for example, the 50th percentile is average."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:49:03.419Z"
+    },
+    {
+      "id": "pubmed-43142270",
+      "source": "PubMed",
+      "journal": "Annals of Medicine",
+      "country": "🇫🇮",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142270/",
+      "doiUrl": "https://doi.org/10.1080/07853890.2026.2771634",
+      "title": "Blast threshold heterogeneity in NPM1-mutated acute myeloid leukemia defines divergent clinical outcomes and mutational landscapes.",
+      "hook": "Not all leukemia cases behave the same way",
+      "plain_summary": "A study of 236 patients found that a bone marrow cell count changes how this leukemia behaves.",
+      "emoji": "🩸",
+      "specialty": "Hematology",
+      "tags": [
+        "leukemia",
+        "AML",
+        "NPM1",
+        "bone marrow",
+        "survival",
+        "blood cancer"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients with fewer than 20% abnormal cells in their bone marrow lived longer and went longer without relapse. They also more often had a favorable risk profile (about 71% versus 43%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study: researchers looked back at records of 236 newly diagnosed patients with NPM1-mutated acute myeloid leukemia, a blood cancer. Patients were grouped by their bone marrow cell percentage and compared."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors use the 20% cutoff to judge risk and plan treatment. This study suggests bone marrow cell counts add useful information beyond the gene change alone."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a look-back study, so it shows links, not proof of cause. Some analyses were exploratory, and the transplant benefit applied to survival without events but not overall survival."
+        }
+      ],
+      "caption": "This retrospective study examined 236 adults newly diagnosed with NPM1-mutated acute myeloid leukemia. Patients with fewer than 20% abnormal blood-forming cells in the bone marrow had different gene mutation patterns and better survival than those with 20% or more. Those in the lower group were more often classed as favorable risk, while the higher group more often had intermediate risk. Allogeneic stem cell transplant was linked to longer event-free survival but not overall survival. Because the study looked back at records, it can show associations but not prove cause. The authors suggest bone marrow cell percentage may complement gene features when assessing risk.",
+      "key_terms": [
+        {
+          "term": "Bone marrow blasts",
+          "definition": "Immature blood-forming cells in the bone marrow. High numbers often signal leukemia."
+        },
+        {
+          "term": "NPM1 mutation",
+          "definition": "A change in the NPM1 gene that is one of the most common genetic changes seen in acute myeloid leukemia."
+        },
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing medical records instead of following patients forward over time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:49:09.973Z"
+    },
+    {
+      "id": "pubmed-43140302",
+      "source": "PubMed",
+      "journal": "The Medical Journal of Australia",
+      "country": "🇦🇺",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140302/",
+      "doiUrl": "https://doi.org/10.5694/mja2.70346",
+      "title": "Our Way, Our Choice: A Cross-Sectional Online Survey of Awareness and Preferences for Cervical Screening Among Aboriginal and Torres Strait Islander Women and People With a Cervix.",
+      "hook": "First Nations women want easier cervical screening",
+      "plain_summary": "A survey found people who rarely get screened would often prefer swabbing themselves for cervical cancer checks.",
+      "emoji": "🧪",
+      "specialty": "Public Health",
+      "tags": [
+        "cervical screening",
+        "HPV self-collection",
+        "Aboriginal and Torres Strait Islander health",
+        "cervical cancer elimination",
+        "Australia"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most participants (79%) had heard of HPV self-swabbing. Only 53% of never-screened people had heard of it, compared with 83% of previous screeners. Those who rarely or never screened were more likely to prefer self-swabbing."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "An online survey of 555 Aboriginal and Torres Strait Islander women and people with a cervix, aged 24 to 74. People were recruited through paid social media ads and community networks. Surveys record what people think and prefer, but do not test a treatment."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Self-swabbing lets people collect their own sample for HPV testing, a virus linked to cervical cancer. Flexible, culturally safe options may help more people stay up to date with screening, supporting efforts to eliminate cervical cancer."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows what people prefer, not whether self-swabbing actually increases screening. Participants were recruited online, so they may not represent everyone in these communities."
+        }
+      ],
+      "caption": "This Australian survey asked 555 Aboriginal and Torres Strait Islander women and people with a cervix about cervical screening. Most had heard of HPV self-swabbing, but people who rarely or never screened were less aware of it. Despite this, they were more likely to prefer self-swabbing, and many said automatic mailed swabs would make them more likely to screen on time. Preferred ways to access self-swabbing varied, including clinic visits, home use and telehealth, so the authors call for flexible, community-led approaches. Because this was a survey rather than a trial, it shows preferences and not whether these options would increase screening rates.",
+      "key_terms": [
+        {
+          "term": "HPV (human papillomavirus)",
+          "definition": "A common virus that can cause cervical cancer; HPV testing checks cervical samples for it."
+        },
+        {
+          "term": "Self-collection (self-swabbing)",
+          "definition": "A method where a person takes their own cervical sample, usually with a swab, instead of a clinician doing it."
+        },
+        {
+          "term": "Cross-sectional survey",
+          "definition": "A study that collects information from a group of people at one point in time, showing patterns but not cause and effect."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:49:08.856Z"
+    },
+    {
+      "id": "pubmed-43115956",
+      "source": "PubMed",
+      "journal": "Asian Biomedicine",
+      "country": "🇹🇭",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115956/",
+      "doiUrl": "https://doi.org/10.2478/abm-2026-0038",
+      "title": "Endovascular aortic arch repair with 3 inner branches: a case series.",
+      "hook": "A new way to fix dangerous arch bulges",
+      "plain_summary": "Doctors in Thailand tried a less invasive repair on three patients with bulging blood vessels near the heart, with promising early results.",
+      "emoji": "🫀",
+      "specialty": "Surgery",
+      "tags": [
+        "aortic arch",
+        "aneurysm",
+        "endovascular repair",
+        "Thailand",
+        "case series"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "All three patients had their bulging aorta fixed through blood vessels, without serious complications in the first 30 days. Two later scans showed no leaks after one year."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case series: a report on three patients in a row treated at one hospital. Each had an aortic arch aneurysm too risky for standard open surgery. No comparison group was used."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Open surgery needs a heart-lung bypass machine and a major operation. A less invasive option could help patients who are too frail for that, so future doctors should know it exists."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Only three patients were treated, and one died four months later from an unrelated illness. This shows the method is possible, not that it is better than open surgery."
+        }
+      ],
+      "caption": "This report describes three patients with aneurysms in the aortic arch, the curved top section of the main artery leaving the heart. Each was too high-risk for standard open surgery and was treated with an endovascular repair, which places a graft through the blood vessels instead of opening the chest. All three procedures were technically successful, with no deaths or major problems in the first 30 days. Two patients had scans at one year showing no leaks around the graft and open arch branch vessels. Because the study covers only three patients with no comparison group, longer follow-up and larger studies are needed before drawing firm conclusions.",
+      "key_terms": [
+        {
+          "term": "Aneurysm",
+          "definition": "A bulge or weak spot in the wall of a blood vessel that can burst if it grows."
+        },
+        {
+          "term": "Endoleak",
+          "definition": "Blood leaking outside a graft placed inside an aneurysm, so pressure is not fully blocked."
+        },
+        {
+          "term": "Case series",
+          "definition": "A study that describes a small group of patients treated in a similar way, without a control group."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:49:03.591Z"
+    },
+    {
+      "id": "pubmed-43143605",
+      "source": "PubMed",
+      "journal": "Annals of Saudi Medicine",
+      "country": "🇸🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143605/",
+      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.478",
+      "title": "MRI reporting turnaround time in acute ischaemic stroke and its impact on thrombolysis decision-making and functional outcome: A retrospective cohort study from Qatar.",
+      "hook": "Faster brain scan reports didn't change clot-buster choices",
+      "plain_summary": "Doctors in Qatar checked how quickly brain scan reports were ready for stroke patients and whether speed affected treatment.",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [
+        "stroke",
+        "MRI",
+        "radiology",
+        "thrombolysis",
+        "Qatar",
+        "retrospective study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most brain scan reports were ready within half an hour, typically in about 25 minutes. Report speed did not predict whether patients got the clot-busting drug."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective cohort study: researchers looked back at records of 130 adults with stroke or mini-stroke at one Qatari hospital, from 2022 to 2024. They tracked report timing and outcomes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Stroke treatment is time-sensitive, so how fast scans are read and passed on matters. Radiologists who reported faster in this study were consultants, which shows staffing grade can affect speed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a single-hospital study with few clot-buster cases. Links with recovery are only exploratory, so they show association, not proof that faster reports cause better outcomes."
+        }
+      ],
+      "caption": "Researchers at a hospital in Doha, Qatar, reviewed 130 adults with stroke or mini-stroke who had brain MRI scans. Median time from scan to report was 25 minutes, and 74.6% of reports were finished within 30 minutes. Report speed was not linked to whether patients received the clot-busting drug tPA, though higher stroke severity scores were. Consultant radiologists reported faster than junior grades. Outcome links, including reports over 30 minutes and poorer recovery, were exploratory, and the study was retrospective and single-centre, so causation cannot be concluded.",
+      "key_terms": [
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing patient records over time to compare groups, rather than assigning treatments in advance."
+        },
+        {
+          "term": "Thrombolysis",
+          "definition": "Treatment that dissolves a blood clot, such as giving a clot-busting drug to restore blood flow in a stroke."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A number comparing how likely an outcome is in one group versus another; above 1 means higher odds, below 1 means lower odds."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:49:14.218Z"
+    },
+    {
+      "id": "pubmed-43136101",
+      "source": "PubMed",
+      "journal": "Journal of Clinical Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136101/",
+      "doiUrl": "https://doi.org/10.1200/JCO-26-01333",
+      "title": "Expanding Therapeutic Strategies in Metastatic Androgen Pathway Modulator-Resistant Prostate Cancer.",
+      "hook": "New prostate cancer treatment options are multiplying fast",
+      "plain_summary": "A review explains how doctors are choosing among newer prostate cancer treatments by looking at each tumour's biology.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "prostate cancer",
+        "review",
+        "biomarkers",
+        "precision medicine",
+        "oncology"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This review finds that treatment for hard-to-treat advanced prostate cancer is becoming more varied. Doctors increasingly use biomarkers, which are measurable signs in the tumour or blood, to pick the best option."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a new experiment. The authors summarised recent research on treatment strategies for prostate cancer that stopped responding to hormone-blocking drugs."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will face more treatment choices and more complex decisions about the order of therapies. Knowing which biomarkers guide those choices will be an essential skill."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a summary of existing work, not a set of new trial results. It does not give specific numbers on how well any treatment works, so the evidence strength needs checking in the original studies."
+        }
+      ],
+      "caption": "This review covers treatment of advanced prostate cancer that no longer responds to standard hormone-blocking therapy. Earlier use of effective drugs is changing the disease, making it more biologically varied. The authors discuss newer strategies, including targeted radiation, antibody-based treatments and approaches aimed at specific DNA repair defects. They argue that biomarkers, such as DNA repair alterations and a protein called PSMA, should increasingly guide which treatment is chosen and in what order. They also note that future trials will need to reflect these biomarker-defined groups.",
+      "key_terms": [
+        {
+          "term": "Biomarker",
+          "definition": "A measurable sign in the body, such as a gene change or protein level, that helps show disease type or predict treatment response."
+        },
+        {
+          "term": "Androgen pathway modulator",
+          "definition": "A drug that blocks male hormones (androgens) to slow prostate cancer growth, such as hormone-blocking therapy."
+        },
+        {
+          "term": "Antibody-drug conjugate",
+          "definition": "A treatment that attaches a chemotherapy drug to an antibody, which carries it to cells that display a specific target."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:49:14.457Z"
+    },
+    {
+      "id": "pubmed-43142169",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Europe",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142169/",
+      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101940",
+      "title": "Effect of adjunctive dronabinol on quality of life in advanced pancreatic cancer: a randomized, double-blind, placebo-controlled phase III trial.",
+      "hook": "Cannabis pill did not help cancer patients feel better",
+      "plain_summary": "A German-Austrian trial tested whether a cannabis-based pill improves life quality for pancreatic cancer patients on chemotherapy. It did not.",
+      "emoji": "🧪",
+      "specialty": "Oncology",
+      "tags": [
+        "pancreatic cancer",
+        "cannabinoids",
+        "dronabinol",
+        "quality of life",
+        "randomised trial",
+        "chemotherapy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Adding dronabinol, a cannabis-based pill, did not improve quality of life more than a dummy pill. The difference was not statistically significant (p = 0.196)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised, double-blind, placebo-controlled trial: patients were split by chance into two groups, and neither patients nor doctors knew who got the real pill. Of 109 patients enrolled, 70 could be evaluated for the main result."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Pancreatic cancer causes heavy symptoms during chemotherapy, so doctors want helpful add-ons. This trial suggests dronabinol is not a clear fix for quality of life."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Only 70 of 109 patients were analysed, and the result is uncertain rather than proof of no effect. The study was not designed to show the drug causes harm."
+        }
+      ],
+      "caption": "This phase III trial in Austria and Germany tested whether adding dronabinol, a cannabis-derived medicine, improves quality of life in adults with advanced pancreatic cancer receiving first-line chemotherapy. Patients were randomly assigned to dronabinol or placebo, and neither they nor their doctors knew which they received. The primary measure, a standardised score of quality of life over the treatment period, showed no statistically significant difference between groups, with a mean difference of -4.5 and a confidence interval that included both benefit and harm. Side effects were similar in both groups. Because only 70 of 109 randomised patients were evaluable for the primary endpoint, the findings should be read with caution.",
+      "key_terms": [
+        {
+          "term": "Randomised, double-blind, placebo-controlled trial",
+          "definition": "A study where patients are assigned by chance to a treatment or a dummy pill, and neither patients nor doctors know which one, to reduce bias."
+        },
+        {
+          "term": "Placebo",
+          "definition": "An inactive pill or treatment given to the control group so it can be compared with the real drug."
+        },
+        {
+          "term": "Confidence interval",
+          "definition": "A range of values likely to contain the true effect; a wide range means the result is uncertain."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:49:14.801Z"
+    },
+    {
+      "id": "pubmed-43139726",
+      "source": "PubMed",
+      "journal": "Journal of the Formosan Medical Association",
+      "country": "🇹🇼",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139726/",
+      "doiUrl": "https://doi.org/10.1016/j.jfma.2026.12.002",
+      "title": "Towards long-acting PrEP in Taiwan: a nationwide survey of PrEP preferences among men who have sex with men.",
+      "hook": "Cost matters most in choosing HIV prevention",
+      "plain_summary": "A survey of 2,432 men in Taiwan found cost mattered most when they chose how to prevent HIV.",
+      "emoji": "💊",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "HIV prevention",
+        "PrEP",
+        "Taiwan",
+        "Survey",
+        "Men who have sex with men",
+        "Health policy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Cost was the biggest factor in these men's choices, ahead of the type of prevention or side effects. Pills taken only around sex, called event-driven PrEP (medicine taken before exposure to prevent HIV), were most preferred."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "An online survey in 2022 asked 2,432 HIV-negative men across Taiwan to repeatedly choose between hypothetical prevention options. This is a discrete choice experiment: people pick their preferred option from several described packages."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "As longer-acting options arrive in Taiwan, planners need to know what people will accept. Cost, familiar options and fewer clinic visits may shape uptake, and long-acting injections may suit some men."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a survey of stated preferences, not real behaviour, and it reached only people who chose to take an online survey, so results may not represent all men. It shows associations, not what will happen if a new option launches."
+        }
+      ],
+      "caption": "This nationwide online survey examined how men who have sex with men in Taiwan weigh different ways of taking PrEP, a medicine used to prevent HIV. Among 2,432 participants, cost was the strongest driver of choice, followed by the type of PrEP and side effects. Oral PrEP taken around sex was most preferred, while implants were least preferred. About a quarter of men fell into a group open to long-acting injections, despite being sensitive to cost. The authors suggest long-acting injectable PrEP could be introduced selectively, but because this was a survey of preferences, its real-world uptake remains to be seen.",
+      "key_terms": [
+        {
+          "term": "Discrete choice experiment",
+          "definition": "A research method where people repeatedly choose their preferred option from sets of described alternatives, revealing which features they value most."
+        },
+        {
+          "term": "Pre-exposure prophylaxis (PrEP)",
+          "definition": "Medicine taken by people who do not have HIV to lower their chance of becoming infected before possible exposure."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:49:20.926Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.01.26369316",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-03",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369316v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.01.26369316",
+      "title": "Integrated fluid management in paediatric dengue care and reduced progression to shock and fluid overload: a 20-year longitudinal study in Nicaragua",
+      "hook": "Fewer children with dengue now develop dangerous shock",
+      "plain_summary": "Nicaraguan hospital data suggest careful fluid drips and close monitoring may keep dengue from getting worse.",
+      "emoji": "🦟",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "dengue",
+        "paediatrics",
+        "fluid therapy",
+        "shock",
+        "Nicaragua",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Among children not in shock on admission, shock fell from 8.1% to 1.1% over 20 years. Fluid overload, too much fluid in the body, fell from 26.7% to 2.1% among children given IV fluids."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed records of hospitalised children aged 6 months to 17 years with confirmed dengue in Nicaragua, from 2004 to 2025. They compared four periods with different triage, monitoring and fluid practices. It was an observational study, not a randomised trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Dengue can become life-threatening when blood pressure drops. This study suggests that early treatment, close monitoring and adjusting fluids as needed may help prevent this progression in children."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. The periods differed in many ways, so the study shows an association, not proof that the fluid changes caused the drop in shock."
+        }
+      ],
+      "caption": "This study followed hospitalised children with dengue in Nicaragua over two decades, from 2004 to 2025. Over time, doctors started IV fluids earlier and used more structured monitoring and more carefully adjusted fluid volumes. Among children who were not in shock when admitted, the share who developed shock fell sharply, from 8.1% to 1.1%. Fluid overload also dropped, and the authors estimated that changes in fluid volume strategy accounted for part of the reduction in shock. Because the data were observational and the work is an unreviewed preprint, these findings suggest links rather than proven cause and effect.",
+      "key_terms": [
+        {
+          "term": "Observational study",
+          "definition": "A study that watches and records what happens to people without randomly assigning them to treatments."
+        },
+        {
+          "term": "Fluid overload",
+          "definition": "Having too much fluid in the body, which can strain the heart and lungs."
+        },
+        {
+          "term": "Shock",
+          "definition": "A life-threatening state where the body's organs do not get enough blood flow to work properly."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:49:29.263Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.01.26367362",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-03",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26367362v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.01.26367362",
+      "title": "Pathway Genetic Risk Scores to Dissect COPD heterogeneity",
+      "hook": "Genes may explain two types of lung damage",
+      "plain_summary": "Researchers used gene scores and lung scans to find biological pathways behind different types of COPD in smokers.",
+      "emoji": "🫁",
+      "specialty": "Respiratory Medicine",
+      "tags": [
+        "COPD",
+        "genetics",
+        "lung CT scans",
+        "emphysema",
+        "airway disease",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Gene-based risk scores for specific biological pathways were linked to two lung changes seen on CT: airway wall thickening and emphysema (air-sac damage). Some pathways matched one type of change, others the other. This was a preprint, not yet peer reviewed."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed about 11,900 smokers from two large COPD cohorts, using genetic data, breathing tests and chest CT scans. This was an observational study: they looked for associations in existing data rather than testing a treatment."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "COPD is not one disease, and it may need different treatments depending on which biological pathway drives it. Pathway-based gene scores could help doctors and researchers sort patients more precisely in the future."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These are statistical associations, so they do not prove that these pathways cause lung damage. The study is also a preprint, and the findings still need confirmation in other studies."
+        }
+      ],
+      "caption": "This preprint studied about 11,900 smokers from two large COPD cohorts, COPDGene and ECLIPSE. The researchers built gene risk scores for 29 biological pathways and compared them with CT measures of airway thickening and emphysema. Many pathways were linked to one or both lung changes, with some involving integrin and extracellular matrix signalling. Proteins such as ITGAV, ITGA2 and AGER were frequently associated with these patterns. Because the work is observational and not yet peer reviewed, it suggests possible mechanisms rather than proven causes.",
+      "key_terms": [
+        {
+          "term": "Polygenic risk score",
+          "definition": "A single number summarising how many small genetic variants linked to a disease a person carries."
+        },
+        {
+          "term": "Emphysema",
+          "definition": "Damage to the tiny air sacs in the lungs, making it harder to breathe out air fully."
+        },
+        {
+          "term": "Meta-analysis",
+          "definition": "A statistical method that combines results from several separate studies to get a more reliable overall estimate."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:49:25.726Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.01.26369420",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-03",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369420v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.01.26369420",
+      "title": "Knowledge, preparedness and educational needs regarding cannabis-based medicine among healthcare professionals and health professions students in Zimbabwe: A cross-sectional survey",
+      "hook": "Are Zimbabwe's health workers ready for cannabis medicine?",
+      "plain_summary": "A survey asked Zimbabwean health workers and students how ready they feel to advise patients about cannabis-based medicines.",
+      "emoji": "🌿",
+      "specialty": "Public Health",
+      "tags": [
+        "cannabis",
+        "medicine",
+        "Zimbabwe",
+        "health workers",
+        "medical education",
+        "survey",
+        "preparedness"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most of the 327 people surveyed think cannabis can help as medicine (86.5%). But only 57.8% feel ready to advise patients, and just 15.4% have had any training."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional survey: a one-time snapshot of people's views. Pharmacists, students, doctors, nurses and wellness therapists completed online or paper questionnaires through networks, clinics and conferences."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Patients may ask future doctors and pharmacists about cannabis products. Knowing the approved uses, possible drug interactions and pregnancy risks helps you give safe, accurate advice."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. It reflects what people say they know and feel, not how well they actually advise patients, and it covers one country."
+        }
+      ],
+      "caption": "This preprint surveyed 327 healthcare professionals and health professions students in Zimbabwe, mostly pharmacists, about cannabis-based medicine. Most agreed cannabis can be useful as medicine, but only 57.8% felt prepared to counsel patients and 15.4% had received training. Knowledge scores were higher among pharmacists than among physicians and nurses, and more respondents were unsure than wrong on many questions. The authors call for better teaching on approved uses, cannabinoid pharmacology, drug interactions, pregnancy safety and national regulations. As a survey that has not yet been peer reviewed, it shows gaps in confidence and training rather than proving how well clinicians perform.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional survey",
+          "definition": "A study that asks many people questions at one point in time, showing what is common but not what causes what."
+        },
+        {
+          "term": "Cannabidiol (CBD)",
+          "definition": "A non-intoxicating chemical from the cannabis plant, sold in products such as oils and supplements."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A number comparing how much more likely an outcome is when a factor is present; above 1 means more likely."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:49:25.426Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.01.26369350",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-03",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369350v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.01.26369350",
+      "title": "Defining intradialytic hypotension: a comparison of four definitions across 107,974 sessions, enabled by on-premise language-model structuring of nursing records",
+      "hook": "Spotting blood pressure dips during dialysis",
+      "plain_summary": "A computer tool read nurses' notes to find which dialysis patients had symptoms with blood pressure drops.",
+      "emoji": "💧",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "dialysis",
+        "blood pressure",
+        "AI",
+        "nursing records",
+        "kidney health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Blood pressure rules alone flagged between 5.5% and 40% of sessions, depending on the cutoff. Counting symptoms and treatments found 7.1%, which was linked to higher death rates."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers studied about 108,000 dialysis sessions from 244 patients at one Japanese clinic. An AI text reader, run on one desktop computer, scanned nursing notes for symptoms and treatments. This was a records review, not a trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Dialysis patients often have blood pressure drops, and the usual rules can miss the ones that cause symptoms. Better definitions could help doctors spot high-risk sessions sooner and compare treatments fairly."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. It is one clinic's records, and the death link shows association, not proof that the blood pressure drops caused the deaths."
+        }
+      ],
+      "caption": "Blood pressure drops during dialysis are common, but there is no single agreed way to measure them, and many large studies use blood pressure alone. This study compared four ways to define them in the same sessions at one Japanese clinic. Two open AI models, run on one desktop computer, read nursing notes for documented symptoms and treatments, and they agreed well with a blinded doctor's review (kappa 0.78 and 0.86, where 1 is perfect). Adding symptoms and treatments identified about 7% of sessions, and many of those were different sessions from those flagged by blood pressure rules alone. In an exploratory analysis, these symptomatic episodes were associated with higher mortality, but this does not prove cause. The preprint has not yet been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Intradialytic hypotension",
+          "definition": "A drop in blood pressure during a dialysis session, sometimes causing symptoms such as dizziness or cramps."
+        },
+        {
+          "term": "Kappa",
+          "definition": "A score from 0 to 1 showing how well two ratings agree, after allowing for chance agreement."
+        },
+        {
+          "term": "Sensitivity",
+          "definition": "The share of true cases that a test or method correctly finds."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-06T14:49:36.058Z"
+    },
     {
       "id": "pubmed-43139047",
       "source": "PubMed",
