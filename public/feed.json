@@ -1,6 +1,1185 @@
 {
-  "updated": "2026-12-06T14:49:36.058Z",
+  "updated": "2026-12-07T17:45:04.895Z",
   "items": [
+    {
+      "id": "pubmed-43146459",
+      "source": "PubMed",
+      "journal": "Circulation",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146459/",
+      "doiUrl": "https://doi.org/10.1161/CIR.0000000000001487",
+      "title": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management: A Scientific Statement From the American Heart Association.",
+      "hook": "Spotting hidden heart inflammation needs several scans",
+      "plain_summary": "Experts explain how combining several heart scans can better detect and track hidden inflammation.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart inflammation",
+        "cardiac imaging",
+        "expert statement",
+        "diagnosis",
+        "heart failure"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Heart inflammation can come from many causes, and no single scan captures it fully. Combining several imaging methods gives a clearer picture of the injury and its effects."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is an American Heart Association scientific statement, not a single trial. Expert writers reviewed existing evidence and reached consensus on how to combine imaging methods."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Heart inflammation can cause scarring, rhythm problems and heart failure, but symptoms are often vague. Better diagnosis helps doctors judge risk and track how the disease changes over time."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is expert guidance summarising existing evidence, not new patient data. It sets out principles rather than proving that any one test or treatment works better."
+        }
+      ],
+      "caption": "This American Heart Association scientific statement looks at immune-mediated myocardial inflammation, meaning inflammation of the heart muscle driven by the immune system. Heart inflammation can result from autoimmune, infectious, ischaemic, haemodynamic and toxic causes, and it contributes to scarring, arrhythmias and heart failure. Diagnosis is difficult because symptoms are nonspecific and blood markers are not very specific. The authors recommend combining several imaging techniques, each measuring different features such as structure, function, tissue changes and inflammatory activity. In selected patients, a small heart muscle biopsy may still be needed for a definitive diagnosis. The statement offers guiding principles rather than new trial results.",
+      "key_terms": [
+        {
+          "term": "Myocardial inflammation",
+          "definition": "Inflammation of the heart muscle, which can damage cells and lead to scarring and weakened pumping."
+        },
+        {
+          "term": "Multimodality imaging",
+          "definition": "Using several different scanning methods together so each one's strengths cover the others' gaps."
+        },
+        {
+          "term": "Endomyocardial biopsy",
+          "definition": "A procedure that takes a tiny sample of heart muscle, usually through a vein, for examination under a microscope."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:18.980Z"
+    },
+    {
+      "id": "pubmed-43147080",
+      "source": "PubMed",
+      "journal": "Polish Archives of Internal Medicine",
+      "country": "🇵🇱",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147080/",
+      "doiUrl": "https://doi.org/10.20452/pamw.17472",
+      "title": "Mitral regurgitation: recent advances in management.",
+      "hook": "A leaky heart valve: newer treatment options",
+      "plain_summary": "This review explains how doctors now choose treatments for a heart valve that lets blood flow backward.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart valve",
+        "mitral regurgitation",
+        "cardiology",
+        "valve repair",
+        "heart failure"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Doctors now treat leaky heart valves more individually, based on the cause and type of leak. Surgical repair is still preferred when patients are fit enough, and a catheter-based clip repair is an option for those at higher surgical risk."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a single experiment. The authors summarized recent research, guidelines and newer devices on managing mitral regurgitation, a condition where the mitral valve lets blood leak backward into the heart's upper chamber."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Mitral regurgitation is common, and its treatment is changing fast. Future doctors need to know how to match the leak's cause to the right option, including timing and team-based decisions."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This review does not add new patient numbers, so it cannot prove which treatment works best. Several questions, including the best approach for atrial-type leaks, remain unresolved."
+        }
+      ],
+      "caption": "This review summarizes recent progress in treating mitral regurgitation, a common heart valve problem in which blood leaks backward through the mitral valve. Care has shifted from simply grading how severe the leak is toward identifying its underlying type and choosing the timing and method of treatment. For primary leaks caused by a problem in the valve itself, surgical repair remains the preferred option in patients who can safely undergo surgery. For secondary leaks, where the valve is damaged by changes in the heart muscle or its chambers, optimized medicines and devices remain the foundation, with a catheter-based repair an option for selected patients. The authors also highlight that atrial-type leaks and some valve anatomies still lack well-established treatments.",
+      "key_terms": [
+        {
+          "term": "Mitral regurgitation",
+          "definition": "A condition in which the mitral valve, between the heart's upper and lower left chambers, does not close fully, so blood leaks backward."
+        },
+        {
+          "term": "Transcatheter edge-to-edge repair",
+          "definition": "A catheter-based procedure, inserted through a blood vessel, that clips the two valve leaflets together to reduce the leak without open surgery."
+        },
+        {
+          "term": "Heart Team",
+          "definition": "A multidisciplinary group of specialists, such as cardiologists and surgeons, who decide together on the best treatment for a patient."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:17.037Z"
+    },
+    {
+      "id": "pubmed-43145111",
+      "source": "PubMed",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "country": "🇨🇳",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145111/",
+      "doiUrl": "https://doi.org/10.1038/s41392-026-03139-9",
+      "title": "Dual-adjuvant lipid nanoparticle vaccine elicits potent antitumor immunity in prostate cancer.",
+      "hook": "A new vaccine shrank prostate tumors in mice",
+      "plain_summary": "Scientists built a tiny fat-bubble vaccine that trained immune cells to attack prostate cancer in mice.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "prostate cancer",
+        "cancer vaccine",
+        "nanoparticles",
+        "immunotherapy",
+        "mouse study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In mice with prostate cancer, the vaccine made tumors disappear completely in about 60% of them. Mice that later got new tumor cells were protected."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a laboratory study in mice with prostate tumors. The team built a tiny fat-particle vaccine carrying two immune boosters and cancer-linked targets, then compared it with standard particles."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It shows one design approach, combining two immune signals on one particle, may help the body fight cancer more strongly. Future doctors may see similar vaccines tested in people."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was done in mice, not people, so results may not carry over. Mouse studies are an early step, and human safety and benefit still need proof in clinical trials."
+        }
+      ],
+      "caption": "Researchers tested a new lipid nanoparticle vaccine against prostate cancer in mice. The vaccine carried two immune-activating signals and prostate cancer targets, and it was more effective than conventional particles at reaching lymph nodes and activating dendritic cells. In about 60% of treated mice, tumors disappeared completely, and the mice showed lasting immune memory that protected them from new tumor challenges. The authors reported high biosafety and identified expanded antitumor T-cell clones. Because all findings come from animal experiments, human testing is needed before any clinical conclusions.",
+      "key_terms": [
+        {
+          "term": "Dendritic cells",
+          "definition": "Immune cells that capture substances from the body or tumors and display them to T cells to start an immune response."
+        },
+        {
+          "term": "Th1 polarization",
+          "definition": "A shift of helper T cells toward a Th1 pattern, which mainly drives attacks against cancer and viruses inside cells."
+        },
+        {
+          "term": "Lymph node",
+          "definition": "A small bean-shaped organ in the immune system where immune cells gather and learn to recognize threats."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:16.682Z"
+    },
+    {
+      "id": "pubmed-43142289",
+      "source": "PubMed",
+      "journal": "Singapore Medical Journal",
+      "country": "🇸🇬",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142289/",
+      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2026-015",
+      "title": "Trends in GPFirst referral patterns and appropriateness: a ten-year retrospective observational study in Singapore.",
+      "hook": "Referred emergency room visits doubled, mostly appropriate",
+      "plain_summary": "A Singapore hospital tracked family doctor-referred emergency visits over ten years; most were appropriate, though inappropriate ones crept up.",
+      "emoji": "🏥",
+      "specialty": "Public Health",
+      "tags": [
+        "emergency care",
+        "primary care",
+        "referrals",
+        "Singapore",
+        "health services"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Referrals from family doctors to one Singapore emergency room nearly doubled from 2014 to 2024. Inappropriate referrals stayed under 5%, but rose from about 2% to over 3.5% by 2024."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed past records of 60,484 referrals to Changi General Hospital's emergency room from 2014 to 2024. Whether each visit was appropriate was judged using set criteria about tests, procedures and what happened next."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The GPFirst scheme aims to keep minor cases out of emergency care. The patterns point to where doctors need clearer referral guidance, such as for younger patients and less experienced family doctors."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is one hospital's records, so it shows links, not proof of cause. Age, diagnosis and doctor experience were associated with inappropriate referrals, but the study does not show they caused them."
+        }
+      ],
+      "caption": "This retrospective study looked at 60,484 GPFirst referrals to Changi General Hospital's emergency department between 2014 and 2024. GPFirst is a Singapore programme that asks patients with mild or non-emergency problems to see a family doctor before going to the emergency department. Referral volume nearly doubled over the decade, and the share judged inappropriate rose from about 2% to over 3.5% by 2024, though it stayed below 5% overall. Younger patients, those referred by doctors with five or fewer years of practice, certain diagnosis groups such as injuries and infections, and referrals after July 2023 were associated with higher odds of inappropriate referral. Because this is an observational study at a single hospital, the findings show associations rather than causes.",
+      "key_terms": [
+        {
+          "term": "Retrospective observational study",
+          "definition": "A study that looks back at existing records to see what happened, without assigning treatments to patients."
+        },
+        {
+          "term": "Adjusted odds ratio (aOR)",
+          "definition": "A measure of how much more or less likely an outcome is for one group than another, after accounting for other factors. A value above 1 means higher odds."
+        },
+        {
+          "term": "Multivariable logistic regression",
+          "definition": "A statistical method that tests several factors at once to see which are linked to a yes-or-no outcome, such as an inappropriate referral."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:22.354Z"
+    },
+    {
+      "id": "pubmed-43143604",
+      "source": "PubMed",
+      "journal": "Annals of Saudi Medicine",
+      "country": "🇸🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143604/",
+      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.469",
+      "title": "Assessment of clinical coding accuracy and associated factors in Ministry of National Guard Health Affairs Hospitals, Saudi Arabia.",
+      "hook": "Hospital bills and records are often coded wrong",
+      "plain_summary": "Hospitals in Saudi Arabia checked whether patient records were coded correctly, and many were not, mostly missing details.",
+      "emoji": "🏥",
+      "specialty": "Public Health",
+      "tags": [
+        "clinical coding",
+        "medical records",
+        "hospital quality",
+        "Saudi Arabia",
+        "health data"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Only about half of the hospital records (52%) were coded correctly. Most errors were missing diagnoses or procedures, not wrong ones. Coders certified by the Saudi health specialties commission did better."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cross-sectional audit: researchers looked at one snapshot of 375 inpatient records from five hospitals over five months. Experts re-coded each record independently and compared the results."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Codes drive hospital payments, disease tracking and resource planning. Future doctors often write the diagnoses that coders use, so clear documentation helps the whole system."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Coder education and experience overlapped, so the study cannot tell which one made the difference. It shows an association, not proof that certification alone improves accuracy."
+        }
+      ],
+      "caption": "Researchers audited 375 inpatient records from five tertiary hospitals run by the Ministry of National Guard Health Affairs in Saudi Arabia. Only 52% of records were coded fully correctly, meaning every principal diagnosis, secondary diagnosis and procedure matched the audit. Most errors were omissions, with missing secondary diagnoses and procedures being the most common. Coders certified by the Saudi Commission for Health Specialties had higher odds of correct coding, even after adjusting for specialty. Because education and experience could not be separated, the authors suggest certification may be one contributing factor rather than the main one.",
+      "key_terms": [
+        {
+          "term": "Clinical coding",
+          "definition": "Turning a patient's diagnoses and procedures into standard codes used for billing, records and statistics."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures a group at one point in time, so it can show links but not cause and effect."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A measure of how much more (or less) likely an outcome is in one group compared with another."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:26.763Z"
+    },
+    {
+      "id": "pubmed-43137948",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137948/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.47291",
+      "title": "Prescription Opioid Continuation, Tapering, or Buprenorphine Switching and Pain Intensity Among US Veterans.",
+      "hook": "Switching off long-term opioids may slightly ease pain",
+      "plain_summary": "Veterans on long-term opioids who switched or tapered later reported slightly less pain than those who stayed on them.",
+      "emoji": "💊",
+      "specialty": "Pharmacology",
+      "tags": [
+        "opioids",
+        "chronic pain",
+        "buprenorphine",
+        "veterans",
+        "pain management",
+        "deprescribing"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Veterans who switched to buprenorphine had a small drop in pain scores (-0.62 points) after 12 to 18 months. Tapering gave a smaller drop, and those who kept taking opioids changed very little."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "3,746 US veterans on long-term opioid pain medicine were tracked using health records from 2014 to 2021. Researchers used target trial emulation: they copied the design of a randomised trial using existing records, rather than running a new trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many people on long-term opioids are at risk of harm. These results suggest tapering or switching may not worsen pain and might slightly help, which future doctors will need to discuss carefully with each patient."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was an observational study using records, so it shows an association, not proof that switching caused the pain change. Pain was self-reported, and the improvements were small."
+        }
+      ],
+      "caption": "This study compared three approaches for veterans at higher risk of opioid-related harm: continuing full-strength opioids, slowly tapering them, or switching to buprenorphine. Pain was rated by patients on a numeric scale over 18 months. Switching to buprenorphine showed the largest improvement, followed by tapering, while continuing opioids showed almost no change. Early differences were not statistically clear and only appeared after 12 months. Because the study used electronic health records and a target trial design, it can suggest links but cannot prove cause and effect. Clinicians should still weigh these small pain changes against individual patient needs.",
+      "key_terms": [
+        {
+          "term": "Buprenorphine",
+          "definition": "A medicine that partly activates opioid receptors, used for pain and opioid dependence; it is a partial agonist."
+        },
+        {
+          "term": "Full agonist opioid",
+          "definition": "A strong opioid, such as morphine, that fully activates opioid receptors in the brain and body."
+        },
+        {
+          "term": "Target trial emulation",
+          "definition": "Analysing existing patient records in a way that mimics the design of a randomised controlled trial."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:32.451Z"
+    },
+    {
+      "id": "pubmed-43146916",
+      "source": "PubMed",
+      "journal": "Annals of Medicine",
+      "country": "🇫🇮",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146916/",
+      "doiUrl": "https://doi.org/10.1080/07853890.2026.2772141",
+      "title": "Venetoclax-azacitidine-cytarabine (VAA) overcomes VA resistance in selected subtypes with superior efficacy and comparable safety in newly diagnosed AML receiving lower-intensity induction: a multicenter real-world study.",
+      "hook": "A new three-drug mix for leukemia patients",
+      "plain_summary": "Adding an old, low-dose chemo drug to a gentler leukemia treatment seemed to help patients get into remission more often.",
+      "emoji": "🩸",
+      "specialty": "Hematology",
+      "tags": [
+        "leukemia",
+        "AML",
+        "venetoclax",
+        "azacitidine",
+        "cytarabine",
+        "real-world study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients given three drugs together were more often in remission (about 87% vs 69%). Their survival looked longer, but the study was not designed to prove that difference."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study, meaning doctors looked back at patient records from several hospitals. Patients were matched by age and compared: 67 got the three-drug mix and 137 got the two-drug mix."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Acute myeloid leukemia is a blood cancer, and many older patients cannot handle intensive chemo. This suggests a gentler option may work better for some of them, and it did not seem to add serious side effects."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Patients were not randomly assigned, so other differences could explain the results. Results also varied by genetic subtype, and some subgroup findings were exploratory only."
+        }
+      ],
+      "caption": "This real-world study compared two gentler treatment combinations for newly diagnosed acute myeloid leukemia, a blood cancer, in patients too frail for intensive chemotherapy. Researchers matched 67 patients who received three drugs with 137 who received two. The three-drug group more often reached complete remission, 86.6% versus 69.3%, with side effects that looked similar. Survival appeared longer, but the median survival was not reached in the three-drug group, and the difference is from a retrospective review. The authors suggest the approach may help certain genetic subsets, though these subgroup results need confirmation in larger, randomised studies.",
+      "key_terms": [
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing medical records rather than following patients forward from the start."
+        },
+        {
+          "term": "Complete remission",
+          "definition": "When signs of leukemia are no longer detectable in blood and bone marrow tests after treatment."
+        },
+        {
+          "term": "Propensity score matching",
+          "definition": "A statistical method that pairs patients with similar characteristics across treatment groups to make comparisons fairer."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:27.260Z"
+    },
+    {
+      "id": "pubmed-43144959",
+      "source": "PubMed",
+      "journal": "Circulation Journal",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144959/",
+      "doiUrl": "https://doi.org/10.1253/circj.CJ-26-0408",
+      "title": "Effects of Providing Estimated Survival Information to Attending Physicians on Advance Care Planning Initiation in Patients With Advanced Heart Failure - A Randomized Clinical Trial.",
+      "hook": "Sharing survival estimates with doctors didn't change planning",
+      "plain_summary": "Researchers tested whether giving doctors estimated survival numbers would prompt more end-of-life planning for heart failure patients. It didn't make a clear difference.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart failure",
+        "advance care planning",
+        "shared decision-making",
+        "randomised trial",
+        "end-of-life care"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Giving doctors estimated survival information did not clearly increase advance care planning. About 39% of patients in that group had it started, versus 30% with usual care, a difference that could be due to chance."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: 77 hospitalised patients with advanced heart failure were split by chance into two groups. One group's attending doctors received survival-based planning recommendations; the other received usual care."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many heart failure patients never discuss their future care. This study suggests that simply handing doctors prognosis data may not be enough, so future doctors may need other ways to start these conversations."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The study was small, with only 77 patients, and was open-label, so staff knew who got the information. Negative results from small trials can miss real effects."
+        }
+      ],
+      "caption": "This small randomised trial in Japan tested whether giving attending physicians estimated survival data from the Seattle Heart Failure Model would encourage advance care planning in hospitalised patients with advanced heart failure. Advance care planning was started in 39% of patients in the information group and 30% in usual care, a difference that was not statistically significant (P=0.438). Patient satisfaction with shared decision-making also showed no significant difference between groups. The authors concluded that providing these recommendations did not significantly change planning or decision-making. The study's 77 participants and open-label design limit how strongly these results can be applied.",
+      "key_terms": [
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to groups by chance, so the groups can be fairly compared."
+        },
+        {
+          "term": "Advance care planning",
+          "definition": "Discussing and recording future medical care wishes, in case a patient later cannot decide for themselves."
+        },
+        {
+          "term": "Open-label",
+          "definition": "A study where both researchers and participants know which treatment or intervention each person receives."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:27.557Z"
+    },
+    {
+      "id": "pubmed-43142285",
+      "source": "PubMed",
+      "journal": "Singapore Medical Journal",
+      "country": "🇸🇬",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142285/",
+      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2025-274",
+      "title": "Exploring the spectroscopic signatures of urine in proliferative glomerulonephritis with monoclonal immunoglobulin deposits: a surface-enhanced Raman spectroscopy-based machine learning approach for biomarker discovery.",
+      "hook": "A urine test might spot a rare kidney disease",
+      "plain_summary": "Scientists tested urine with a light-based method and computer learning to spot a rare kidney disease without a needle biopsy.",
+      "emoji": "🧪",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "kidney disease",
+        "urine test",
+        "machine learning",
+        "non-invasive diagnosis",
+        "rare disease"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A urine test using light scattering and computer analysis could tell this rare kidney disease apart from other kidney conditions. In the small study, the method was very accurate (about 98% correct)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study, meaning researchers looked back at existing records. They included 17 patients with biopsy-confirmed disease and 80 people with other kidney conditions or who were healthy, then compared their urine samples."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "This disease is often misdiagnosed and usually needs a kidney biopsy, a procedure that removes tissue with a needle. A urine test could one day help doctors diagnose it earlier and more safely."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a small, early study from one source, so the test is not ready for clinical use. The results also show association, not proof of how the disease causes harm."
+        }
+      ],
+      "caption": "Proliferative glomerulonephritis with monoclonal immunoglobulin deposits is a rare kidney disease that is often misdiagnosed and usually confirmed by a needle biopsy. Researchers used surface-enhanced Raman spectroscopy, a method that reads the chemical fingerprint of urine with light, combined with machine learning to analyse urine from 17 patients and 80 controls. Two analysis methods distinguished the disease from other kidney conditions with high accuracy, and certain chemical signals linked to protein structure and amino acid metabolism stood out. The study also found that baseline kidney function was the main factor linked to outcomes. Because the sample was small and retrospective, these findings need larger, prospective validation before any clinical use.",
+      "key_terms": [
+        {
+          "term": "Glomerulonephritis",
+          "definition": "Inflammation of the glomeruli, the tiny filters inside the kidney that clean the blood."
+        },
+        {
+          "term": "Machine learning",
+          "definition": "Computer methods that find patterns in data to sort or predict outcomes, such as separating disease from non-disease."
+        },
+        {
+          "term": "Biopsy",
+          "definition": "Removing a small piece of tissue from the body so it can be examined under a microscope."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:37.913Z"
+    },
+    {
+      "id": "pubmed-43143603",
+      "source": "PubMed",
+      "journal": "Annals of Saudi Medicine",
+      "country": "🇸🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143603/",
+      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.457",
+      "title": "Metastases to the thyroid gland diagnosed by fine needle aspiration cytology: a 15-year single-institution case series with emphasis on concurrent presentation.",
+      "hook": "When cancer spreads to the thyroid",
+      "plain_summary": "Doctors in Türkiye reviewed 21 patients whose thyroid lumps turned out to be cancer that started elsewhere.",
+      "emoji": "🦋",
+      "specialty": "Oncology",
+      "tags": [
+        "thyroid",
+        "cancer spread",
+        "needle biopsy",
+        "metastasis",
+        "case series"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A thin-needle test usually identified the spread correctly, in 20 of 21 patients. Most had cancer that began in the lung. Most patients died, with a typical survival of about 9 months."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a look back at 15 years of records at one hospital in Adana, Türkiye. Researchers included 21 patients whose thyroid needle samples showed spread from another cancer, and checked diagnoses with biopsy, scans or genetic tests."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Spread to the thyroid can look like a cancer that started there, so doctors need to recognise it. Most cases were found at the same time as the original cancer, so checking the thyroid early matters."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a small, single-hospital study of past records. The survival comparisons are exploratory, not proof of cause, and the test's accuracy could not be fully measured."
+        }
+      ],
+      "caption": "Researchers reviewed 21 patients whose thyroid gland was affected by cancer that started elsewhere, most often in the lung, breast or digestive tract. A needle test on the thyroid gave the correct diagnosis in 20 of 21 cases, though special stains were needed in most. Most patients (76%) were diagnosed at the same time as their original cancer, and 17 of the 20 patients with known outcomes had died, with a median survival of 9 months. The authors note that the study is small, retrospective and from one centre, so the survival differences between timing groups are only exploratory. The findings suggest that thyroid spread is often advanced when found and that pathologists should consider it when reading thyroid samples.",
+      "key_terms": [
+        {
+          "term": "Fine needle aspiration cytology (FNAC)",
+          "definition": "A procedure that uses a thin needle to pull out cells from a lump, which are then examined under a microscope."
+        },
+        {
+          "term": "Immunocytochemistry",
+          "definition": "A lab stain that uses antibodies to show which proteins cells carry, helping identify where a cancer started."
+        },
+        {
+          "term": "Metachronous presentation",
+          "definition": "When a second cancer is found at a clearly later time than the first one, rather than at the same time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:43.816Z"
+    },
+    {
+      "id": "pubmed-43131010",
+      "source": "PubMed",
+      "journal": "JAMA Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131010/",
+      "doiUrl": "https://doi.org/10.1001/jamaoncol.2026.5015",
+      "title": "Transperineal vs Transrectal Prostate Biopsy: The PREVENT-2 Randomized Clinical Trial.",
+      "hook": "A new prostate biopsy method finds more serious cancers",
+      "plain_summary": "Sampling the prostate through the skin between the scrotum and anus may find more serious cancers than the usual route.",
+      "emoji": "🔬",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "prostate cancer",
+        "biopsy",
+        "infection",
+        "antibiotics",
+        "randomized trial",
+        "urology"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Infections were rare with both methods: none after the skin-route biopsy and 2 of 475 after the rectal biopsy. The skin route found more serious cancers (43% vs 36%) and fewer slow-growing ones (27% vs 37%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomized trial at 17 US centers. 961 men were split by chance into two groups: a skin-route biopsy (through the perineum, between scrotum and anus) without routine antibiotics, or a rectal biopsy with targeted antibiotics."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Rectal biopsies usually need antibiotics to prevent infection. The authors argue the skin route may allow fewer antibiotics and better cancer detection, which could support its wider use for repeat biopsies."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Only 2 infections happened in this trial, so the infection difference was not statistically significant. The skin route also hurt slightly more (3.8 vs 3.2 out of 10). The infection benefit mostly comes from pooling with an earlier trial."
+        }
+      ],
+      "caption": "This randomized trial compared two ways of taking prostate biopsy samples in men on active surveillance or with a prior negative biopsy. The skin-route method, done in an office without routine antibiotics, found more higher-grade cancers and fewer lower-grade ones than the rectal method. Infections were very rare in both groups, and the difference was not statistically significant within this trial alone. Pooling with an earlier trial in first-time biopsies showed fewer infections with the skin route. The skin route caused slightly more procedural pain, which the authors suggest should be reduced. Larger studies will be needed to confirm these results.",
+      "key_terms": [
+        {
+          "term": "Transperineal biopsy",
+          "definition": "A prostate biopsy taken through the skin between the scrotum and anus, instead of through the rectum."
+        },
+        {
+          "term": "Prophylactic antibiotics",
+          "definition": "Antibiotics given before a procedure to prevent infection, even if no infection is present yet."
+        },
+        {
+          "term": "Grade group",
+          "definition": "A 1 to 5 scale that rates how aggressive a prostate cancer looks under the microscope; higher means more aggressive."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:44.938Z"
+    },
+    {
+      "id": "pubmed-43144512",
+      "source": "PubMed",
+      "journal": "Internal and Emergency Medicine",
+      "country": "🇮🇹",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144512/",
+      "doiUrl": "https://doi.org/10.1007/s11739-026-04617-2",
+      "title": "Aligning treatment goals with patient values in transthyretin amyloid cardiomyopathy: a multi-stakeholder survey.",
+      "hook": "Patients and doctors don't rank heart treatment goals the same way",
+      "plain_summary": "Patients, caregivers and heart doctors were asked what matters most in a rare heart disease, and their answers differed.",
+      "emoji": "💬",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart disease",
+        "patient values",
+        "shared decision-making",
+        "gene therapy",
+        "survey"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients and caregivers mostly ranked staying alive as the top goal. Heart doctors ranked fewer hospital stays first, though most still valued survival highly."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a survey, not a treatment trial. 72 patients, 64 caregivers, 34 heart doctors and 14 medical officers rated and ranked treatment goals for a rare heart disease caused by protein build-up."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors should ask patients what they value, since goals chosen by clinicians may not match theirs. This can shape treatment choices and how new trials are designed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows what different groups prefer, not which treatment works best. Answers came from a relatively small group of people, so results may not apply everywhere."
+        }
+      ],
+      "caption": "This survey compared how patients, caregivers, cardiologists and medical officers rate treatment goals for transthyretin amyloid cardiomyopathy, a rare heart disease where abnormal protein builds up in the heart muscle. Patients and caregivers rated survival, symptom relief, independence and avoiding stronger water pills as highly important. Cardiologists gave the highest priority to reducing hospital admissions, while mortality ranked highest for patients, caregivers and medical officers. Most patients and caregivers preferred conventional therapy over gene therapy, though many wanted more time to decide about gene therapy. The authors conclude that shared decision-making should reflect patients' values in both clinical care and trial design.",
+      "key_terms": [
+        {
+          "term": "Cardiomyopathy",
+          "definition": "A disease of the heart muscle that makes it harder for the heart to pump blood effectively."
+        },
+        {
+          "term": "Endpoint",
+          "definition": "A measurable outcome a study or trial uses to judge whether a treatment works, such as survival or hospital admissions."
+        },
+        {
+          "term": "Diuretic",
+          "definition": "A medicine that helps the body get rid of extra fluid through urine, often called a water pill."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:37.564Z"
+    },
+    {
+      "id": "pubmed-43144946",
+      "source": "PubMed",
+      "journal": "Journal of Epidemiology",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144946/",
+      "doiUrl": "https://doi.org/10.2188/jea.JE20260428",
+      "title": "Low physical activity and chronic obstructive pulmonary disease risk in Chinese adults: a prospective cohort study.",
+      "hook": "Being inactive may raise lung disease risk",
+      "plain_summary": "A large Chinese study linked very low daily activity to more cases of a serious lung disease.",
+      "emoji": "🫁",
+      "specialty": "Respiratory Medicine",
+      "tags": [
+        "COPD",
+        "Physical activity",
+        "Cohort study",
+        "China",
+        "Lung health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Adults in the least active group were about 21% more likely to develop COPD than those in the middle group (HR 1.21). The link held for light and vigorous activity, and for work and leisure activity."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cohort study: about 440,000 Chinese adults aged 30 to 79 reported their activity, then were followed for around 12 years. Researchers recorded 11,619 new COPD cases and compared groups."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "COPD is a common, long-term lung disease that is often underdiagnosed. Activity is a modifiable habit, so doctors may need to ask patients about movement as part of prevention."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an observational study, so it shows an association, not proof that inactivity causes COPD. Activity was self-reported, which can be inaccurate."
+        }
+      ],
+      "caption": "This large prospective cohort study followed over 440,000 adults in China for an average of about 11.75 years. Adults in the lowest activity group had a roughly 21% higher risk of developing chronic obstructive pulmonary disease (COPD) than those in the middle group. The association was similar for light and moderate-to-vigorous activity, and for both work and non-work activity. Effects differed somewhat by sex, region and age, with stronger associations in urban residents and men. Because activity was self-reported and the study was observational, the findings suggest a link rather than proven cause.",
+      "key_terms": [
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a group of people over time to see who develops a condition and what they did beforehand."
+        },
+        {
+          "term": "Hazard ratio (HR)",
+          "definition": "A number comparing how quickly an outcome happens in one group versus another; 1.21 means about 21% higher rate."
+        },
+        {
+          "term": "COPD",
+          "definition": "Chronic obstructive pulmonary disease, a long-term lung condition that makes breathing airflow progressively harder, often from smoking or pollution."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:49.854Z"
+    },
+    {
+      "id": "pubmed-43142284",
+      "source": "PubMed",
+      "journal": "Singapore Medical Journal",
+      "country": "🇸🇬",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142284/",
+      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2026-352",
+      "title": "Deep learning reconstruction for triple-low carotid dual-energy computed tomography: quantitative and qualitative assessment of non-calcified plaques.",
+      "hook": "Smarter neck scans with less radiation and dye",
+      "plain_summary": "Software that cleans up blurry images may let doctors use less radiation and dye.",
+      "emoji": "🩻",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "CT scan",
+        "Carotid arteries",
+        "Deep learning",
+        "Radiation dose",
+        "Stroke risk",
+        "Medical imaging"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A lower-dose neck scan used about half the radiation (53% less) of the standard scan. With the strongest AI-based smoothing setting, measurements of plaque iodine matched the standard scan."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Randomised trial: 120 patients were assigned by chance to standard or lower-dose scans. Lower-dose images were rebuilt several ways and compared with standard images."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Carotid scans check the neck arteries for plaque that can lead to strokes. Lower-dose scans could reduce patient exposure, including in patients with higher body weight, while keeping useful detail."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The strongest setting made images look overly smooth and waxy, so doctors rated them less confidently than the medium setting. These results come from one study and need wider confirmation."
+        }
+      ],
+      "caption": "This study tested whether a lower-dose carotid CT scan, using less radiation and less contrast dye, could still produce useful images of plaque in the neck arteries. It compared standard scans with lower-dose scans rebuilt using deep learning software at two strength levels and an older reconstruction method. The lower-dose protocol cut the effective radiation dose by 53%, and the strongest deep learning setting gave plaque measurements similar to the standard scan. Patients with higher body mass index still had good image quality with the strongest deep learning setting, while the older method degraded. However, radiologists felt more confident with the medium setting, because the strongest setting looked overly smooth. The authors suggest choosing the setting based on whether precise measurements or routine visual reading is the priority.",
+      "key_terms": [
+        {
+          "term": "Dual-energy CT",
+          "definition": "A CT scan that uses two X-ray energy levels, helping separate materials such as iodine contrast from tissue."
+        },
+        {
+          "term": "Contrast-to-noise ratio",
+          "definition": "A measure of how clearly a feature, such as plaque, stands out from background grainy noise in an image."
+        },
+        {
+          "term": "Plaque iodine concentration",
+          "definition": "The amount of iodine contrast detected inside a plaque, used to estimate how much blood flows through it."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:55.390Z"
+    },
+    {
+      "id": "pubmed-43143602",
+      "source": "PubMed",
+      "journal": "Annals of Saudi Medicine",
+      "country": "🇸🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143602/",
+      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.416",
+      "title": "Clinical impact of ESBL-producing enterobacterales in adult urinary tract infections: association with recurrence and early microbiological treatment failure.",
+      "hook": "Resistant urine infections often come back",
+      "plain_summary": "A hospital study found drug-resistant germs were linked to repeat urine infections and failed early treatment.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "urinary tract infection",
+        "antibiotic resistance",
+        "ESBL",
+        "infectious disease",
+        "UTI"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 4 in 10 infections involved resistant germs (ESBL producers). These germs were linked to repeat infections and to treatment failing within 3 days, though the failure link came from a smaller subset of patients."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective cohort study: researchers reviewed records of 1,078 adults with lab-confirmed urine infections at one hospital in Türkiye, from 2024 to January 2025. They compared patients with and without resistant germs."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Knowing a patient has risk factors like recent antibiotic use or kidney abnormalities may help doctors choose treatment more carefully from the start. Resistant germs can make standard first-choice antibiotics less reliable."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows links, not proof that resistant germs cause these outcomes. It was done at one hospital with missing data, so results may not apply everywhere."
+        }
+      ],
+      "caption": "This retrospective study looked at 1,078 adults with culture-confirmed urinary tract infections at a secondary referral hospital in Türkiye between January 2024 and January 2025. About 38% of isolates were ESBL-producing Enterobacterales, germs that resist many common antibiotics, and Escherichia coli was the most common bug at 69.4%. Recent antibiotic exposure predicted ESBL positivity, and ESBL positivity was independently associated with recurrent UTI (adjusted OR 2.68). In a complete-case analysis, ESBL positivity was also associated with 72-hour microbiological treatment failure, though this analysis had fewer patients due to missing data. These associations do not prove that the germs cause worse outcomes, and the single-center, retrospective design limits how widely the results can be applied.",
+      "key_terms": [
+        {
+          "term": "ESBL-producing Enterobacterales",
+          "definition": "Gram-negative bacteria, such as E. coli, that make an enzyme (extended-spectrum beta-lactamase) which breaks down many common penicillin-type and cephalosporin antibiotics."
+        },
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing medical records, grouping patients by a factor such as antibiotic use and then checking what happened to them."
+        },
+        {
+          "term": "Adjusted odds ratio",
+          "definition": "A number showing how much more likely an outcome is when a factor is present, after accounting for other factors; values above 1 mean higher odds."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:57.497Z"
+    },
+    {
+      "id": "pubmed-43130528",
+      "source": "PubMed",
+      "journal": "JACC",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130528/",
+      "doiUrl": "https://doi.org/10.1016/j.jacc.2026.10.069",
+      "title": "Moderate Aortic Stenosis With At-Risk Features.",
+      "hook": "Most people with moderate heart valve narrowing show warning signs",
+      "plain_summary": "A huge US hospital database found that most people with a narrowed heart valve had risk signs.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "aortic stenosis",
+        "heart valve",
+        "cardiology",
+        "observational study",
+        "risk stratification"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 4 in 5 people with moderate aortic stenosis had at least one warning sign. Those with warning signs had about twice the 2-year death rate (20% vs 9%) and more heart failure admissions (45% vs 22%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed anonymised records from nearly 54,000 patients at 48 US centres. This was an observational registry study, not a trial, so patients were not randomly assigned to groups."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Warning signs may help doctors decide who needs closer monitoring. Future trials are testing whether earlier valve replacement helps these higher-risk patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that the warning signs cause worse outcomes. Sicker patients may have both the signs and poorer results. The valve narrowing itself progressed to severe disease at similar rates."
+        }
+      ],
+      "caption": "This large US registry study looked at nearly 54,000 patients with moderate or severe aortic stenosis, a narrowing of the aortic valve. About 79% of patients with moderate disease had at least one risk feature, such as symptoms, weak heart pumping, or atrial fibrillation. Over two years, those with risk features had roughly twice the death rate and heart failure hospitalisations of those without. Progression to severe disease was similar in both groups. Because the study was observational, it suggests these features may help identify higher-risk patients but cannot prove they cause harm.",
+      "key_terms": [
+        {
+          "term": "Aortic stenosis",
+          "definition": "Narrowing of the aortic valve, which controls blood flow from the heart into the body, making the heart work harder."
+        },
+        {
+          "term": "Ejection fraction",
+          "definition": "The percentage of blood the left ventricle pumps out with each heartbeat; lower values mean weaker pumping."
+        },
+        {
+          "term": "Registry study",
+          "definition": "A study that collects existing patient records from many sites to look for patterns, without assigning treatments."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:44:53.247Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.02.26369545",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-04",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369545v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.02.26369545",
+      "title": "Evaluation of Outpatient Antibiotic Prescribing Patterns Using the 2023 WHO AWaRe Classification in a Tertiary Care Teaching Hospital in Sana'a, Yemen: A Cross-Sectional Study",
+      "hook": "Antibiotics prescribed at one Yemen clinic raise concerns",
+      "plain_summary": "A Yemen hospital reviewed one month of clinic prescriptions and found many antibiotics were the stronger, riskier kinds.",
+      "emoji": "💊",
+      "specialty": "Public Health",
+      "tags": [
+        "antibiotics",
+        "antimicrobial resistance",
+        "Yemen",
+        "prescribing",
+        "children",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most antibiotics given were from the recommended Access group, but about 41% were broader Watch-group antibiotics. Children got Watch-group antibiotics about 2.8 times as often as adults."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed outpatient prescriptions from one teaching hospital in Sana'a, Yemen, during December 2022, covering 10,686 visits. This was a cross-sectional study: a snapshot of existing records at one point in time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Overusing broad antibiotics can help bacteria become resistant, making common infections harder to treat. Future doctors need to know how prescribing is checked against WHO AWaRe guidance."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a single hospital over one month, and it is a preprint not yet peer reviewed. It shows prescribing patterns, not whether patients were harmed or treated wrongly."
+        }
+      ],
+      "caption": "This preprint examined outpatient antibiotic prescriptions at one tertiary teaching hospital in Sana'a, Yemen, during December 2022. Using the WHO AWaRe classification, which groups antibiotics as Access, Watch, or Reserve, the authors found 57% of classified prescriptions were Access antibiotics, below the WHO target of at least 60%. About 41% were Watch antibiotics, and children were significantly more likely than adults to receive them. The study also reported high rates of multiple drugs per visit and very little generic prescribing. Because it is a retrospective, single-site study that has not yet been peer reviewed, the results describe prescribing patterns rather than proving that care was inappropriate or caused harm.",
+      "key_terms": [
+        {
+          "term": "AWaRe classification",
+          "definition": "A WHO system that sorts antibiotics into Access, Watch, and Reserve groups to guide safer, more sustainable prescribing."
+        },
+        {
+          "term": "Watch group antibiotics",
+          "definition": "Broader-spectrum antibiotics that work against many bacteria and should be used more carefully because they drive resistance."
+        },
+        {
+          "term": "Polypharmacy",
+          "definition": "Prescribing many different medicines to one patient at the same time, which raises the chance of side effects and interactions."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:45:04.895Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.02.26369544",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-04",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369544v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.02.26369544",
+      "title": "Minimum Dietary Diversity and Associated Factors among Pregnant Women in Lamjung District, Nepal: A Community-Based Cross-Sectional Study",
+      "hook": "Most pregnant women in Nepal eat varied diets",
+      "plain_summary": "A Nepal survey found education, earning money, and wealth linked to eating more varied food during pregnancy.",
+      "emoji": "🥗",
+      "specialty": "Public Health",
+      "tags": [
+        "pregnancy",
+        "nutrition",
+        "Nepal",
+        "dietary diversity",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 64% of pregnant women in this Nepal study ate a varied enough diet. Women with more education, cash income, or wealthier households were more likely to eat well."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional study: researchers took a snapshot at one point in time. They interviewed 330 pregnant women face to face, chosen at random from local health facility records. It is a preprint, not yet peer reviewed."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Good nutrition in pregnancy supports both mother and baby. Future doctors should know that money, schooling, and food access shape what patients can eat, not just what they are told."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows links, not cause. Nuts, seeds, and vitamin A-rich produce were eaten by few women, and the study cannot prove that education or income directly caused better diets."
+        }
+      ],
+      "caption": "This preprint surveyed 330 pregnant women in three municipalities of Lamjung district, Nepal, asking about the variety of foods they ate. About 64% reported adequate dietary diversity, with pulses widely eaten but nuts, seeds, and vitamin A-rich fruits and vegetables much less common. Higher education, cash earnings, household wealth, and multivitamin use were associated with better diet diversity in adjusted analyses. The study was cross-sectional, so it shows associations rather than cause and effect. The findings have not yet been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures people and their characteristics at a single point in time, showing links but not cause and effect."
+        },
+        {
+          "term": "Odds ratio (aOR)",
+          "definition": "A measure of how much more likely an outcome is in one group versus another, adjusted for other factors like age or income."
+        },
+        {
+          "term": "Dietary diversity",
+          "definition": "How many different food groups a person eats, used as a rough measure of diet quality."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:45:02.371Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.03.26368813",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-04",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26368813v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.03.26368813",
+      "title": "Development of a daily dietary scoring system and its relationship with the characteristics of older adults: A prospective study",
+      "hook": "A daily food score for older adults",
+      "plain_summary": "Researchers built a simple daily food-balance score for older people and tested it with 30 volunteers over three months.",
+      "emoji": "🥗",
+      "specialty": "Aging & Geriatrics",
+      "tags": [
+        "diet",
+        "older adults",
+        "nutrition",
+        "preprint",
+        "wearables",
+        "daily monitoring"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A daily food-balance score tracked how well older adults ate across five food groups. Skipping breakfast often was linked to lower scores and more day-to-day swings."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "An observational study of 30 community-dwelling older adults, average age 83, over three months. They logged daily meals on a tablet, and wearables tracked activity and sleep."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Food diaries are often inaccurate and hard to keep up. A simple daily score could help doctors and carers monitor eating habits in older people more continuously."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed, and only 30 people took part. The authors say the sample is small, so the results need confirming in larger studies."
+        }
+      ],
+      "caption": "This preprint describes a new daily scoring system, the SV balance score, based on Japan's Food Guide Spinning Top. Thirty community-dwelling older adults, average age 83, recorded their meals on a tablet for three months while wearable devices tracked activity and sleep. Higher daily scores were associated with eating breakfast, lunch and dinner, and skipping breakfast several times a week was linked to lower average scores and greater variability. The authors note the sample was small, so the findings are preliminary and the study has not yet been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has been checked by independent experts (peer review)."
+        },
+        {
+          "term": "Observational study",
+          "definition": "A study that watches and records what happens to people without assigning them a treatment, so it can show links but not prove cause."
+        },
+        {
+          "term": "Standard deviation (SD)",
+          "definition": "A number showing how spread out the values in a group are around the average."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:45:01.818Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.02.26369469",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-04",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369469v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.02.26369469",
+      "title": "Validation of the CARG chemotherapy toxicity tool in a Dutch multicenter cohort of older patients with cancer",
+      "hook": "A chemo side-effect predictor may not work here",
+      "plain_summary": "Researchers tested a tool meant to predict serious chemo side effects in older Dutch cancer patients, and it did poorly.",
+      "emoji": "🧪",
+      "specialty": "Oncology",
+      "tags": [
+        "chemotherapy",
+        "older adults",
+        "cancer",
+        "toxicity prediction",
+        "validation study",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A tool designed to predict serious chemotherapy side effects in older patients did not perform well. Its predictions often did not match what happened, and it could barely separate patients who would have side effects from those who would not."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cohort study: 154 Dutch patients aged 70 or older with solid tumours were followed after starting chemotherapy, from 2015 to 2021. Researchers compared the tool's predicted risk with side effects recorded in medical charts."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors may use risk tools to decide how much chemo an older patient can safely take. This study suggests a tool built in one country may not transfer well to another, so local testing matters."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not been peer reviewed. The sample was fairly small, and the findings still need testing in other groups of patients before any conclusions about clinical use."
+        }
+      ],
+      "caption": "This preprint tested the CARG toxicity tool, developed in the United States, in 154 older Dutch patients with cancer who were starting chemotherapy. Serious side effects (grade 3 to 5) occurred in roughly 43 to 55 percent of patients across low, intermediate and high predicted-risk groups. The tool overestimated risk, especially in the high-risk group, where predicted risk was 83 percent against an observed 55 percent. Its ability to tell patients apart was poor, with an AUC of 0.56, where 0.5 is chance. The authors conclude the tool needs further external validation before use in the Netherlands.",
+      "key_terms": [
+        {
+          "term": "Calibration",
+          "definition": "How well a tool's predicted risks match the risks actually observed in patients."
+        },
+        {
+          "term": "AUC (area under the curve)",
+          "definition": "A 0 to 1 score of how well a test separates patients who will have an outcome from those who will not; 0.5 means no better than chance."
+        },
+        {
+          "term": "Grade 3-5 toxicity",
+          "definition": "Serious side effects of treatment graded on a 1 to 5 severity scale, where grade 3 or higher is considered severe."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-07T17:45:02.606Z"
+    },
     {
       "id": "pubmed-43143094",
       "source": "PubMed",
