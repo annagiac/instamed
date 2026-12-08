@@ -1,6 +1,1185 @@
 {
-  "updated": "2026-12-07T17:45:04.895Z",
+  "updated": "2026-12-08T17:21:51.987Z",
   "items": [
+    {
+      "id": "pubmed-43148585",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148585/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104118",
+      "title": "Compounding risks: conflict, forced displacement, and infectious diseases.",
+      "hook": "War helps infectious diseases spread, experts warn",
+      "plain_summary": "A review says conflict and forced moves of people fuel outbreaks like measles and cholera.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "conflict",
+        "displacement",
+        "outbreaks",
+        "vaccination",
+        "global health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Armed conflict makes outbreaks more likely. It damages health clinics, water systems and disease tracking, so outbreaks are harder to spot and stop. Measles, cholera and malaria control have all slipped in conflict zones."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a patient study. The authors pulled together existing evidence on conflict, displacement and infectious disease, then described the links and the steps that could help."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may work in crisis settings. The paper suggests protecting clinics and water supplies, tracking disease even during fighting, vaccinating pragmatically, and training local leaders to respond."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a summary of evidence, not a new measurement. It shows links between conflict and outbreaks, but does not prove how much each factor causes them."
+        }
+      ],
+      "caption": "This review in The Lancet Global Health looks at how armed conflict and forced displacement raise the risk of infectious diseases. It argues that attacks on health care and water systems, disrupted disease surveillance, low vaccination, and lost funding weaken the ability to prepare for and respond to outbreaks. The authors point to rising rates of measles, diphtheria, cholera, mpox and viral haemorrhagic fevers in recent conflicts. They also note that conflict and climate change have reversed progress against malaria and leishmaniasis, especially among displaced people. The proposed response includes protecting health infrastructure, adapting surveillance to conflict, and giving local and regional groups more leadership. As a review, it synthesises existing evidence rather than testing a new intervention.",
+      "key_terms": [
+        {
+          "term": "Surveillance",
+          "definition": "Ongoing collection and tracking of disease cases so health officials can spot outbreaks early."
+        },
+        {
+          "term": "Zoonotic infection",
+          "definition": "An infection that passes from animals to humans, such as mpox."
+        },
+        {
+          "term": "Vector control",
+          "definition": "Efforts to reduce insects like mosquitoes that carry diseases such as malaria."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:20:58.933Z"
+    },
+    {
+      "id": "pubmed-43152214",
+      "source": "PubMed",
+      "journal": "Circulation",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152214/",
+      "doiUrl": "https://doi.org/10.1161/CIRCULATIONAHA.126.079432",
+      "title": "ACBP Drives Residual Atherosclerotic Risk by Senescence and Inflammation.",
+      "hook": "A protein may drive heart risk beyond cholesterol",
+      "plain_summary": "Scientists found a blood protein linked to artery clogging, even when cholesterol is well controlled, and tested blocking it in mice.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "atherosclerosis",
+        "heart disease",
+        "inflammation",
+        "cholesterol",
+        "biomarker",
+        "mouse study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Higher levels of a blood protein called ACBP were linked to more artery plaque, even after accounting for cholesterol. In mice, blocking ACBP reduced plaque and inflammation without changing cholesterol levels."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers measured ACBP in about 2,600 people across two groups and in 390 patients already on cholesterol-lowering treatment. They also tested an antibody that blocks ACBP in mice, and used genetic analysis to look for cause."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many patients still have heart risk despite good cholesterol control. This suggests ACBP could be a future blood test marker and a possible treatment target, though it is not used in clinics yet."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Most evidence comes from observational links and mouse experiments. The genetic analysis only suggests a possible cause, and no human treatment trial has tested blocking ACBP yet."
+        }
+      ],
+      "caption": "Heart disease can persist even when cholesterol is well controlled, which suggests other causes are involved. This Circulation study identified ACBP, a blood protein, as associated with the extent of atherosclerosis independently of LDL cholesterol. ACBP levels were linked to inflammation and to cellular senescence, a state where cells stop dividing and release harmful signals. In mice, an antibody that neutralised ACBP reduced plaque and macrophage infiltration without changing blood lipids. Human findings are associative and the genetic analysis is only suggestive, so ACBP remains a candidate biomarker and target rather than an established one.",
+      "key_terms": [
+        {
+          "term": "Atherosclerosis",
+          "definition": "Build-up of fatty, inflamed plaque inside artery walls, which can narrow vessels and cause heart attacks or strokes."
+        },
+        {
+          "term": "Mendelian randomization",
+          "definition": "A genetic method that uses inherited gene variants as a natural experiment to test whether a factor may cause a disease."
+        },
+        {
+          "term": "Senescence",
+          "definition": "A state in which cells stop dividing but stay alive and release substances that promote inflammation and tissue damage."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:20:57.264Z"
+    },
+    {
+      "id": "pubmed-43151026",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151026/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101721",
+      "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
+      "hook": "People with a first psychosis episode face higher early death risk",
+      "plain_summary": "A large Chilean study found people after their first psychosis episode were far more likely to die young.",
+      "emoji": "🧠",
+      "specialty": "Psychiatry",
+      "tags": [
+        "psychosis",
+        "mortality",
+        "suicide prevention",
+        "cardiovascular risk",
+        "Chile",
+        "cohort study",
+        "early intervention"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People who had a first psychosis episode died at about 3.5 times the rate of similar people without it. Suicide, heart disease, cancer and other causes were all higher."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used health records of about 14,500 people in Chile's public health system aged 10 to 65. Each was matched to three similar people without the condition, then followed over time. This is a matched cohort study: it compares groups over time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Early psychosis care may need to include suicide prevention and heart disease risk checks from the start. The study is the first large population-based one of its kind in Latin America."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that psychosis itself causes these deaths. It only covers people in the public health system, and other factors may explain some of the difference."
+        }
+      ],
+      "caption": "This population-based matched cohort study from Chile followed people aged 10 to 65 in the public health system after a first psychosis episode. Each person was compared with three matched people without schizophrenia spectrum disorder, matched by age group and sex. People with a first psychosis episode had about 3.5 times the risk of death from any cause, with suicide showing the largest increase. Heart disease, cancer and other causes were also higher, and risk of heart disease death appeared highest in people aged 30 to 39, though that estimate was very uncertain. The authors suggest early psychosis programs should address suicide prevention and cardiovascular risk from the start of illness, but the study shows association rather than proven cause.",
+      "key_terms": [
+        {
+          "term": "First-episode psychosis",
+          "definition": "The first time a person has an episode of psychosis, where they may lose touch with reality through hallucinations or delusions."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how often an event, such as death, happens in one group versus another over time. A value of 3.5 means about 3.5 times the rate."
+        },
+        {
+          "term": "Matched cohort study",
+          "definition": "A study that follows groups of people over time, where each person in one group is paired with similar people from a comparison group."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:00.486Z"
+    },
+    {
+      "id": "pubmed-43151211",
+      "source": "PubMed",
+      "journal": "Pathology & Oncology Research",
+      "country": "🇭🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151211/",
+      "doiUrl": "https://doi.org/10.3389/pore.2026.1612501",
+      "title": "Long-term dosimetric superiority of VMAT over 3D-CRT in pediatric focal brain irradiation: a comprehensive 15-year institutional analysis.",
+      "hook": "Newer radiation method may better protect children's brains",
+      "plain_summary": "Researchers compared two radiation techniques for children's brain tumors, and the newer one hit targets more precisely.",
+      "emoji": "🧠",
+      "specialty": "Oncology",
+      "tags": [
+        "pediatric radiotherapy",
+        "brain tumors",
+        "radiation planning",
+        "neuro-oncology"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The newer technique shaped radiation more tightly around the tumor and sent far less high-dose spill into healthy tissue (0.01% vs 0.78% of volume). Tumor coverage was about the same. Survival did not differ significantly."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A look back at one hospital's records over 15 years. Of 175 children treated, 27 brain-only treatment plans were compared: 13 made with the older method and 14 with the newer one."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Radiation to the brain can affect thinking and hormone levels later in life. Better dose shaping may lower these risks, so future doctors should know this option exists."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The main comparison was computer treatment plans, not patient side effects. The study shows better dose shaping, not proven fewer long-term problems. It used one hospital and few plans."
+        }
+      ],
+      "caption": "This study compared two ways of delivering radiation to children's brains, using treatment plans from one hospital over 15 years. The newer technique, called VMAT, produced a more precise dose that spared more healthy tissue than the older 3D-CRT method. Tumor coverage was similar between the two, and overall survival did not differ significantly. The authors suggest the gentler dose may reduce long-term thinking and hormone problems, but this was not measured directly. Because the sample was small and from a single center, the results need confirmation in larger, prospective studies.",
+      "key_terms": [
+        {
+          "term": "Dosimetry",
+          "definition": "The calculation and measurement of how much radiation a body part receives during treatment."
+        },
+        {
+          "term": "Conformity index",
+          "definition": "A score showing how closely the radiation dose matches the shape of the tumor; higher means a better fit."
+        },
+        {
+          "term": "Organ at risk",
+          "definition": "A healthy structure near a tumor that must receive as little radiation as possible during treatment."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:02.095Z"
+    },
+    {
+      "id": "pubmed-43149645",
+      "source": "PubMed",
+      "journal": "Hypertension Research",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149645/",
+      "doiUrl": "https://doi.org/10.1038/s41440-026-02899-9",
+      "title": "Central adiposity by waist-to-height ratio and cardiovascular risk in older hypertensive adults: a secondary analysis of the STEP trial.",
+      "hook": "Waist size may flag hidden heart risk in seniors",
+      "plain_summary": "Older adults with high blood pressure who carry a lot of belly fat may face more heart problems, though this needs confirming.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "blood pressure",
+        "belly fat",
+        "heart risk",
+        "older adults",
+        "waist-to-height ratio"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Older adults with high blood pressure and a lot of belly fat had a higher chance of heart problems, about one-third higher (hazard ratio 1.33). Milder belly fat was not clearly linked."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a secondary analysis of the STEP trial, a study of 8,175 adults aged 60 to 80 with high blood pressure. Researchers looked back at their waist-to-height ratio and later heart events over follow-up."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Waist-to-height ratio is a simple tape-measure check that may help spot patients who still have heart risk even when their blood pressure is treated."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an exploratory analysis. Results were inconsistent across checks, so it shows a possible link, not proof that belly fat causes heart problems."
+        }
+      ],
+      "caption": "This study looked at whether belly fat, measured as waist-to-height ratio, predicts heart problems in adults aged 60 to 80 with high blood pressure. It used data from the STEP trial, covering 8,175 people. Adults with the highest ratio (0.6 or above) had about a 33% higher chance of a composite of stroke, heart attack-type events, heart failure, procedures, atrial fibrillation, or cardiovascular death, compared with those with low ratios. Body mass index and waist circumference alone were not significantly linked after adjustment. The authors say the findings were inconsistent across sensitivity checks and should be treated as hypothesis-generating rather than conclusive.",
+      "key_terms": [
+        {
+          "term": "Waist-to-height ratio",
+          "definition": "Waist circumference divided by height. A value of 0.5 or higher suggests excess central (belly) fat."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A comparison of how often an event happens in one group versus another over time. A value of 1.33 means about 33% higher rate."
+        },
+        {
+          "term": "Competing risk",
+          "definition": "When another event, such as death from non-heart causes, can prevent the outcome of interest from happening, and must be accounted for in the analysis."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:06.242Z"
+    },
+    {
+      "id": "pubmed-43152799",
+      "source": "PubMed",
+      "journal": "Indian Journal of Medical Research",
+      "country": "🇮🇳",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152799/",
+      "doiUrl": "https://doi.org/10.25259/IJMR_3674_2025",
+      "title": "Burden of high-risk HPV, cervical precancer, and prevention gaps among women living with HIV in India.",
+      "hook": "Cancer checks worked well at a virus clinic",
+      "plain_summary": "In India, women getting virus treatment were tested for a cancer-linked infection, and nearly all finished the follow-up steps.",
+      "emoji": "🧬",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "HPV",
+        "cervical cancer",
+        "screening",
+        "HIV care",
+        "India",
+        "women's health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 1 in 5 women (22.6%) carried high-risk HPV, a virus that can cause cervical cancer. Of the infected women, 16 had precancerous cell changes, and one had cervical cancer."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers followed 327 women receiving HIV treatment at one clinic in India from 2023 to 2025, watching what happened rather than assigning treatments. Women testing positive for HPV had a magnified cervix exam (colposcopy) and a tissue sample (biopsy)."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "HPV testing fit smoothly into routine clinic visits, and 98.2% of women completed the full screening-to-treatment pathway. Women with lower immune counts when starting treatment were more likely to have HPV, so they may need closer checks."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a single clinic, so results may not apply everywhere. The study shows links and patterns, not proof that weak immunity causes HPV. Prevention knowledge was poor in both HPV-positive and HPV-negative women."
+        }
+      ],
+      "caption": "This study looked at 327 women receiving HIV treatment at an Indian clinic, and about 22.6% had high-risk HPV, a virus linked to cervical cancer. Among infected women, 16 had precancerous cervical changes and one had cancer. Women with a CD4 count of 200 or more when starting treatment had lower odds of HPV infection, though the study shows an association rather than proof of cause. Nearly all women (98.2%) completed the path from screening to treatment, suggesting HPV testing can be built into routine HIV clinic care. However, knowledge about cervical cancer prevention was poor, and the study was done at one site, so wider generalization needs caution.",
+      "key_terms": [
+        {
+          "term": "HPV (human papillomavirus)",
+          "definition": "A common virus spread through sexual contact. Some high-risk types can cause cervical cancer over many years."
+        },
+        {
+          "term": "Colposcopy",
+          "definition": "A procedure where a doctor uses a magnifying instrument to closely examine the cervix after an abnormal screening result."
+        },
+        {
+          "term": "CD4 count",
+          "definition": "A blood measure of certain immune cells. Lower counts indicate weaker immunity, which is common in untreated HIV."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:16.184Z"
+    },
+    {
+      "id": "pubmed-43152511",
+      "source": "PubMed",
+      "journal": "Medical Principles and Practice",
+      "country": "🇰🇼",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152511/",
+      "doiUrl": "https://doi.org/10.1159/mpp/adpag043",
+      "title": "Reduced Plasma Bradykinin and an Elevated Angiotensin converting enzyme/Bradykinin Ratio are Associated with Disease Severity in COVID-19: A Retrospective Study of 224 Severity-Stratified Patients.",
+      "hook": "Blood chemical may signal how sick COVID patients get",
+      "plain_summary": "Researchers found a blood chemical that drops as COVID-19 gets more severe, which could help doctors spot risk.",
+      "emoji": "🩸",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "COVID-19",
+        "bradykinin",
+        "biomarker",
+        "severity",
+        "blood test",
+        "retrospective study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In COVID-19 patients, levels of a blood chemical called bradykinin fell as illness got worse. Patients with severe or critical illness had clearly lower levels than those with mild or no symptoms."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study, meaning researchers looked back at stored blood samples. They tested 224 COVID-19 patients across the full range of severity, from no symptoms to critical illness."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The researchers suggest a ratio of two blood markers, ACE to bradykinin, could one day help doctors gauge how severe a COVID-19 case is. Bradykinin is a small protein that widens blood vessels and affects inflammation."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that low bradykinin causes severe disease. The ratio is not yet validated as a clinical test, and the study was from a single retrospective cohort."
+        }
+      ],
+      "caption": "This retrospective study measured plasma bradykinin, a small protein involved in blood vessel widening and inflammation, in 224 COVID-19 patients spanning asymptomatic infection to critical illness. Bradykinin levels decreased progressively as severity increased, with severe and critical patients showing significantly lower levels than asymptomatic and mild patients. The researchers also measured angiotensin converting enzyme (ACE), which breaks down bradykinin, and found that the ACE to bradykinin ratio rose with severity. The authors propose this ratio as a possible marker of disease severity, but the findings show association rather than cause, and prospective validation is needed.",
+      "key_terms": [
+        {
+          "term": "Bradykinin",
+          "definition": "A small peptide produced in the blood that widens blood vessels and increases inflammation and vascular leakage."
+        },
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing records or stored samples rather than following patients forward in time."
+        },
+        {
+          "term": "Biomarker",
+          "definition": "A measurable substance in the body, such as a blood level, that indicates a disease state or its severity."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:06.830Z"
+    },
+    {
+      "id": "pubmed-43148584",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148584/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104123",
+      "title": "The effects of weaponising water, sanitation, and hygiene on communicable diseases.",
+      "hook": "How war damages water and spreads disease",
+      "plain_summary": "A review explains how attacks on clean water and toilets in conflicts help spread illness, especially to children.",
+      "emoji": "🚰",
+      "specialty": "Public Health",
+      "tags": [
+        "conflict",
+        "water and sanitation",
+        "infectious disease",
+        "humanitarian health",
+        "global health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In armed conflicts, water, sanitation and hygiene services are often deliberately attacked, blocked or contaminated. This creates conditions where diseases such as cholera, typhoid and hepatitis spread easily."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a new experiment. The authors examined how conflict parties target water and sanitation systems and how this links to diseases, drawing on existing evidence."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may treat patients from conflict zones or displaced communities. Knowing that damaged water systems drive infection helps explain outbreaks and guides prevention and response."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a review of existing reports, so it cannot measure exact numbers of cases. It shows a strong link between conflict, water damage and disease, but the evidence is descriptive."
+        }
+      ],
+      "caption": "This Review examines how water, sanitation and hygiene services are weaponised in armed conflicts, including through attacks on infrastructure, intentional contamination, and denial of access. Such settings create conditions that favour the spread of diseases including cholera, typhoid, viral hepatitis, diarrhoeal illness, dysentery and skin conditions. Children, women and displaced people are often most affected. The authors link these conditions to illness and death, and call for accountability for such attacks, recognition of clean water and sanitation as a human right, and stronger protection of health and life. As a narrative review, it synthesises existing evidence rather than testing a new intervention.",
+      "key_terms": [
+        {
+          "term": "Weaponisation",
+          "definition": "Deliberately using something, such as water supplies, as a tool of harm during conflict."
+        },
+        {
+          "term": "Morbidity",
+          "definition": "The amount of illness in a population, such as how many people become sick."
+        },
+        {
+          "term": "Displaced populations",
+          "definition": "People forced to leave their homes, often by war, who may live in crowded or unsafe conditions."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:07.465Z"
+    },
+    {
+      "id": "pubmed-43149042",
+      "source": "PubMed",
+      "journal": "CMAJ",
+      "country": "🇨🇦",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149042/",
+      "doiUrl": "https://doi.org/10.1503/cmaj.251555",
+      "title": "The influence of the COVID-19 pandemic on hospital outcomes for medical patients with and without disabilities in Ontario, Canada.",
+      "hook": "Patients with disabilities fared worse in hospital",
+      "plain_summary": "In Ontario, the COVID pandemic hurt hospital outcomes for all patients, and disabled patients were consistently worse off.",
+      "emoji": "🏥",
+      "specialty": "General Medicine",
+      "tags": [
+        "COVID-19",
+        "disability",
+        "hospital care",
+        "Ontario",
+        "health equity",
+        "medical patients"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Deaths in hospital and ICU admissions rose during the pandemic. Patients with disabilities had higher death rates (9.7% vs 7.9%) and longer stays (12.0 vs 7.7 days) throughout."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective cohort study: researchers looked back at records of 639,518 non-COVID adult medical admissions at 16 Ontario hospitals, April 2016 to June 2021. Patients were grouped by disability using diagnosis codes, then compared with expected outcomes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Medical patients with disabilities often need extra support in hospital. Knowing their higher risks helps future doctors spot gaps and push for better care, especially when hospitals are under strain."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an observational study, so it shows an association, not proof that the pandemic or disability caused the differences. Disability was identified using diagnosis-based algorithms, which may miss some people."
+        }
+      ],
+      "caption": "This study looked at adult hospital patients admitted to medical wards at 16 Ontario hospitals with conditions other than COVID-19, comparing the period before the pandemic with the pandemic period. During the pandemic, in-hospital deaths and ICU admissions rose, and average hospital stays got shorter. Patients with physical, sensory, or cognitive disabilities had higher death and ICU rates and longer stays than patients without disabilities in both periods. The gap between the two groups did not grow during the pandemic, so the authors conclude the pandemic affected both groups similarly. The consistent differences still point to a need to improve care for patients with disabilities.",
+      "key_terms": [
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing records of a group of people over time to compare outcomes between those with and without a factor."
+        },
+        {
+          "term": "Unplanned readmission",
+          "definition": "Being admitted to hospital again without a scheduled reason, usually within a set period such as 30 days after discharge."
+        },
+        {
+          "term": "Length of stay (LOS)",
+          "definition": "The number of days a patient stays in hospital during one admission."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:29.137Z"
+    },
+    {
+      "id": "pubmed-43150977",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150977/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101707",
+      "title": "Policy innovations to address Mexico's growing obesogenic food environment: a policy structured review.",
+      "hook": "Mexico's food rules need much more work",
+      "plain_summary": "Researchers reviewed Mexico's food policies and found many gaps in how they are enforced and checked.",
+      "emoji": "🌽",
+      "specialty": "Public Health",
+      "tags": [
+        "obesity",
+        "food policy",
+        "Mexico",
+        "public health",
+        "nutrition"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Mexico has passed 32 national and 35 state food policies aimed at healthier eating. Most focus on what foods are available and how they are promoted, while affordability, quality, sustainability and convenience get far less attention."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a structured policy review: researchers gathered food policies and programmes up to January 2025 from databases, government sources, unpublished reports and public information requests. They then sorted each policy by the food environment areas it targets."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Obesity is a major health problem in Mexico, and the food around people shapes what they eat. Future doctors may be asked to support policies that make healthy choices easier for patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This review counted policies on paper, so it does not show whether they work. Many policies had little information about how they were enforced or evaluated."
+        }
+      ],
+      "caption": "Mexico has a high rate of obesity, partly driven by food surroundings that make unhealthy eating easy. Researchers reviewed national and state food policies up to January 2025 and found 32 national and 35 state-level policies. Most focused on food availability and promotion, with much less attention to affordability, quality, sustainability and convenience. Mexico has shown leadership with taxes on unhealthy products and front-of-pack warning labels. The authors call for stronger regulation, enforcement, evaluation and action across sectors.",
+      "key_terms": [
+        {
+          "term": "Obesogenic food environment",
+          "definition": "The surroundings, such as shops, prices, advertising and labels, that make it easy to eat in ways that lead to weight gain."
+        },
+        {
+          "term": "Structured policy review",
+          "definition": "A systematic search and comparison of existing policies, following a set method so the results can be checked and repeated."
+        },
+        {
+          "term": "Grey literature",
+          "definition": "Research and reports published outside standard journals, such as government documents or organisation reports."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:21.604Z"
+    },
+    {
+      "id": "pubmed-43150996",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Europe",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150996/",
+      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101949",
+      "title": "Multidisciplinary robotic surgery programmes and unplanned conversion to open surgery (CONVERT): a prospective multicentre cohort study from PECROP-0002.",
+      "hook": "Hospitals with more robotic surgery teams may convert fewer operations",
+      "plain_summary": "A large French study suggests hospitals running robotic surgery across more specialties may need to switch to open surgery less often.",
+      "emoji": "🤖",
+      "specialty": "Surgery",
+      "tags": [
+        "robotic surgery",
+        "surgical outcomes",
+        "hospital organisation",
+        "France",
+        "cohort study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Robotic operations were switched to open surgery in about 3 in 100 cases. Hospitals using robots in three or more specialties had lower switch rates, though this link weakened after accounting for hospital differences."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A prospective cohort study followed about 5,500 adults having robotic surgery in 15 French hospitals from 2023 to 2025. Patients were tracked over time, not split into groups by chance, and the analysis compared hospitals by how many specialties used the robot."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Unplanned switches to open surgery were linked to more serious complications and more ICU stays. Future doctors should know that hospital setup, not only the surgeon, may influence how safely robotic operations go."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that more specialties cause fewer switches. Hospital factors it did not measure may explain much of the result, so these are early findings needing further testing."
+        }
+      ],
+      "caption": "This prospective multicentre cohort study followed about 5,500 adults undergoing robotic surgery in urology, gynaecology, general and thoracic surgery across 15 French academic centres between 2023 and 2025. Unplanned conversion to open surgery occurred in 3.0% of procedures and was linked to higher rates of major complications (6.1% vs 2.7%) and ICU admission (7.3% vs 0.8%). Hospitals using robots in at least three specialties had lower conversion risk, and a urology programme was the strongest associated factor, although the three-specialty link lost statistical significance after accounting for differences between centres. The authors describe the findings as hypothesis-generating and say external validation is needed before any organisational targets can be recommended.",
+      "key_terms": [
+        {
+          "term": "Unplanned conversion",
+          "definition": "When a surgeon starts a keyhole or robotic operation but must switch to a larger open operation through a bigger cut during surgery."
+        },
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a group of people over time to see which outcomes develop, comparing those exposed to a factor with those who are not."
+        },
+        {
+          "term": "Multicentre",
+          "definition": "A study carried out across several hospitals or clinics at once, rather than in a single location."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:20.827Z"
+    },
+    {
+      "id": "pubmed-43149607",
+      "source": "PubMed",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "country": "🇨🇳",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149607/",
+      "doiUrl": "https://doi.org/10.1038/s41392-026-03012-9",
+      "title": "Phase 1/2 studies of birelentinib (DZD8586), a novel LYN/BTK dual inhibitor, for relapsed or refractory chronic lymphocytic leukemia/small lymphocytic lymphoma.",
+      "hook": "A new pill for a common blood cancer",
+      "plain_summary": "An early trial suggests a new pill helped many patients whose cancer had stopped responding to treatment.",
+      "emoji": "🩸",
+      "specialty": "Oncology",
+      "tags": [
+        "blood cancer",
+        "leukemia",
+        "targeted therapy",
+        "clinical trial",
+        "drug resistance"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 7 in 10 patients (27 of 38 at the chosen dose) had a clear response to treatment. Responses also appeared in patients whose cancer had resisted other targeted drugs."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Two early-stage trials enrolled 64 patients with a blood cancer that had returned or stopped responding to treatment. Researchers first found a workable daily dose, then tracked results."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Some cancers beat current targeted pills by switching to backup pathways. This drug blocks two of these signals at once, offering a possible option. A larger trial comparing it with standard care is underway."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These were small, early studies with no comparison group, and follow-up was about 11 months. Some subgroups had very few patients, so this shows promise, not proof it works better."
+        }
+      ],
+      "caption": "In two early-stage studies of 64 patients with a relapsed or treatment-resistant blood cancer, a new drug called birelentinib, which blocks two signaling proteins, produced a clear response in about 71% of patients given the chosen 50 mg daily dose. Responses appeared across patient groups, including those with resistance mutations and those who had prior targeted therapies. After a median follow-up of 11.2 months, the median progression-free survival was not yet reached, and about 62% of patients were alive without progression at nine months. The most common serious side effects were low neutrophil counts (35%) and pneumonia (14%), both grade 3 or higher, which were managed with supportive care. No drug-related major bleeding or atrial fibrillation was reported. A randomised phase 3 trial comparing the drug with standard treatment is still ongoing.",
+      "key_terms": [
+        {
+          "term": "Progression-free survival",
+          "definition": "The length of time a patient lives without the cancer getting worse. It is a common way to measure how well a treatment works."
+        },
+        {
+          "term": "Neutropenia",
+          "definition": "A low count of neutrophils, a type of white blood cell that fights infection, which raises the risk of infection."
+        },
+        {
+          "term": "Kinase inhibitor",
+          "definition": "A drug that blocks a kinase, an enzyme that switches cell signals on. Blocking it can slow the growth of cancer cells."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:28.184Z"
+    },
+    {
+      "id": "pubmed-43142282",
+      "source": "PubMed",
+      "journal": "Singapore Medical Journal",
+      "country": "🇸🇬",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142282/",
+      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2026-253",
+      "title": "Large-scale computed tomography zones for preoperative invasiveness prediction of pulmonary adenocarcinoma.",
+      "hook": "A scan tool that spots risky lung growths",
+      "plain_summary": "Researchers built a computer tool that reads lung scans to tell how aggressive a lung tumour is before surgery.",
+      "emoji": "🫁",
+      "specialty": "Respiratory Medicine",
+      "tags": [
+        "lung cancer",
+        "CT scan",
+        "radiomics",
+        "AI prediction",
+        "surgery planning"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A computer model reading CT scans predicted how invasive lung adenocarcinoma was better than standard scan reading. It was accurate in test groups of patients."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed records of 2884 patients with confirmed lung adenocarcinoma, a common lung cancer. Patients were split into a training group, a internal check group and a separate outside group, and the model's predictions were compared with the lab results."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Knowing how aggressive a tumour is before surgery could help doctors decide how much lung to remove. The authors suggest the tool could support individual surgical planning."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a retrospective study, which looks back at existing records rather than testing the tool in a new trial. The model needs wider testing before it is used routinely."
+        }
+      ],
+      "caption": "Researchers developed a multimodal model that combines CT image features from inside and just around lung tumours with clinical details. In a large retrospective study of 2884 patients with lung adenocarcinoma, the model with a 1 mm margin around the tumour predicted invasiveness much better than clinical factors alone. Performance stayed strong across internal and external test groups, and calibration was reliable. The authors propose it as a reproducible preoperative tool, especially for pure ground-glass and part-solid nodules. Prospective validation would still be needed before routine clinical use.",
+      "key_terms": [
+        {
+          "term": "Adenocarcinoma",
+          "definition": "A type of cancer that starts in gland-like cells, and is the most common form of lung cancer."
+        },
+        {
+          "term": "Radiomics",
+          "definition": "Extracting many measurable features from medical images, such as texture and shape, and using them in computer models."
+        },
+        {
+          "term": "AUC (area under the ROC curve)",
+          "definition": "A score from 0 to 1 showing how well a test separates patients with and without the condition; 1 is perfect and 0.5 is no better than chance."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:34.591Z"
+    },
+    {
+      "id": "pubmed-43148557",
+      "source": "PubMed",
+      "journal": "Georgian Medical News",
+      "country": "🇬🇪",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148557/",
+      "doiUrl": null,
+      "title": "VICARIOUS TRAUMA AS A FACTOR IN PROFESSIONAL BURNOUT AMONG SOCIAL WORKERS AND PSYCHOLOGISTS.",
+      "hook": "Helping others can quietly wear you down",
+      "plain_summary": "A study found social workers feel more secondhand trauma and burnout than psychologists do.",
+      "emoji": "🫂",
+      "specialty": "Public Health",
+      "tags": [
+        "burnout",
+        "vicarious trauma",
+        "social workers",
+        "psychologists",
+        "mental health",
+        "workplace stress"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Social workers reported more vicarious trauma, meaning stress picked up from hearing clients' painful experiences, than psychologists did. The difference was moderate in size. Emotional exhaustion was also higher among social workers, but the gap was smaller."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers surveyed social workers and psychologists using standard questionnaires measuring secondhand trauma, burnout and quality of life. They also analysed interviews by grouping common themes. This was a survey-based comparison, not a trial where people were assigned treatments."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors often work alongside social workers and psychologists, and their stress affects the care patients receive. The authors suggest regular supervision and emotional support could help prevent burnout among helping professionals."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that trauma exposure causes burnout. Results come from one set of professionals in one setting, so they may not apply everywhere."
+        }
+      ],
+      "caption": "This study looked at how secondhand trauma relates to burnout among social workers and psychologists. Social workers reported higher levels of vicarious trauma than psychologists, with a moderate difference, and their emotional exhaustion was also somewhat higher. The authors argue that vicarious trauma is a key factor contributing to burnout and recommend regular supervision, psycho-emotional support and preventive measures. The study used questionnaires, correlation analysis and interview themes, so it shows links rather than proof of cause. The findings suggest helping professionals need support to protect their own well-being.",
+      "key_terms": [
+        {
+          "term": "Vicarious trauma",
+          "definition": "Emotional distress that builds up when someone repeatedly hears about or witnesses other people's traumatic experiences."
+        },
+        {
+          "term": "Burnout",
+          "definition": "A state of long-term exhaustion, reduced motivation and detachment caused by ongoing work stress."
+        },
+        {
+          "term": "Effect size (Cohen's d)",
+          "definition": "A number showing how large a difference between two groups is; about 0.5 is moderate and 0.8 is large."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:34.433Z"
+    },
+    {
+      "id": "pubmed-43148583",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148583/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104132",
+      "title": "Effectiveness of the RTS,S/AS01E malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study.",
+      "hook": "Malaria vaccine tied to fewer sick African kids",
+      "plain_summary": "In three African countries, a malaria vaccine was linked to fewer child malaria cases and hospital visits.",
+      "emoji": "🦟",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "malaria",
+        "vaccines",
+        "children",
+        "Africa",
+        "real-world evidence",
+        "public health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Children who got the vaccine had about 16% fewer malaria cases in the first period, and about 25% fewer malaria-related hospital admissions. Over two years after the last dose, the drop was smaller: about 8% fewer cases and 22% fewer admissions."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "About 41,600 children under 18 months in Ghana, Kenya and Malawi were followed during routine rollout. Areas that got the vaccine earlier were compared with areas that got it later. This was an observational study, not a randomised trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "These results come from everyday health services, not only trial conditions. Fewer hospital admissions and less anaemia (low red blood cell count) in hospitalised children matter for clinicians. You may see this vaccine in young patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows a link, not proof of cause, because children were not randomly assigned. Death rates were lower but not statistically significant. The vaccine's maker, GSK, funded the study."
+        }
+      ],
+      "caption": "This study followed children in Ghana, Kenya and Malawi as the RTS,S malaria vaccine was rolled out through routine health care. Vaccinated children had fewer malaria cases and fewer malaria-related hospital admissions than unvaccinated children in areas where the vaccine arrived later. The benefit on cases was smaller over the longer two-year window after the final dose. Anaemia was also less common among hospitalised children who were vaccinated. Deaths were lower too, but the difference was not statistically significant. Because this was an observational study funded by the vaccine's manufacturer, the findings suggest real-world benefit but do not prove cause and effect.",
+      "key_terms": [
+        {
+          "term": "Observational study",
+          "definition": "A study where researchers watch what happens to people without deciding who gets the treatment, so groups may differ in other ways."
+        },
+        {
+          "term": "Incidence rate ratio (IRR)",
+          "definition": "A comparison of how often an event happens in two groups over time. An IRR of 0.84 means about 16% fewer events in the vaccinated group."
+        },
+        {
+          "term": "Anaemia",
+          "definition": "A condition where the blood has too few healthy red blood cells, causing tiredness and pallor."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:41.674Z"
+    },
+    {
+      "id": "pubmed-43148163",
+      "source": "PubMed",
+      "journal": "Annals of Internal Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148163/",
+      "doiUrl": "https://doi.org/10.7326/ANNALS-26-02412",
+      "title": "Mortality Risk From Compound Heat and Fire-Attributable Air Pollution in the Contiguous United States.",
+      "hook": "Hot, smoky days may raise death risk",
+      "plain_summary": "Hot days with wildfire smoke appear to be linked to more deaths than either problem alone, based on US county records.",
+      "emoji": "🔥",
+      "specialty": "Public Health",
+      "tags": [
+        "wildfire smoke",
+        "extreme heat",
+        "air pollution",
+        "mortality",
+        "climate health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "On days with wildfire smoke pollution, deaths rose slightly, about 4% for one pollutant and 3% for ozone. When heat and smoke happened together, the extra risk was higher still."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used death records from about 34.6 million deaths in 3103 US counties, from 2008 to 2020. They compared death counts on hot and smoky days with ordinary days, then combined county results."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Heat and wildfire smoke may often arrive together, so future doctors may see more patients affected by both. Public health plans may need to address these hazards jointly."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows a link between heat, smoke and deaths, not proof that they cause them. It also looked at populations, so it cannot tell any one person's risk."
+        }
+      ],
+      "caption": "This large US study looked at death records from 3103 counties between 2008 and 2020. It found that days with wildfire-related air pollution were linked to a small rise in short-term deaths. Days that were both hot and polluted by smoke were linked to a larger increase than smoke alone. The researchers estimate thousands of deaths each year could be associated with these combined conditions. The study is observational, so it shows association rather than direct cause, and it cannot guide individual decisions.",
+      "key_terms": [
+        {
+          "term": "Relative risk (RR)",
+          "definition": "How much more likely an outcome is in one group compared with another; 1.04 means about 4% higher risk."
+        },
+        {
+          "term": "Time series study",
+          "definition": "A study that tracks how daily changes in exposure, like heat or smoke, line up with daily changes in deaths over time."
+        },
+        {
+          "term": "PM2.5",
+          "definition": "Tiny airborne particles, 2.5 micrometres or smaller, that can enter the lungs and bloodstream."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:34.240Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.04.26369649",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-05",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369649v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369649",
+      "title": "Snakebite, care-seeking and antivenom use among women and men in Nigeria: Evidence from the 2024 Nigeria Demographic and Health Survey",
+      "hook": "Snakebites hit men and poorer rural Nigerians hardest",
+      "plain_summary": "A national survey in Nigeria found many snakebite victims never reach a clinic that can treat them.",
+      "emoji": "🐍",
+      "specialty": "Public Health",
+      "tags": [
+        "snakebite",
+        "Nigeria",
+        "public health",
+        "antivenom",
+        "health care access",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 1 in 150 adults reported a snakebite in the past year. Of 301 bitten people, about two in three sought help, but only 29% reached a health facility."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed a large national household survey, the 2024 Nigeria Demographic and Health Survey. About 39,000 women and 12,000 men were asked whether they had been bitten in the past 12 months. This is a survey, not a trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Hospital records alone miss many snakebites, because many victims never reach care. Knowing who is bitten and where care breaks down helps plan where antivenom should be available."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Snakebites were self-reported, so memory and reporting errors are possible. The 78% antivenom figure is probably overstated. This shows links, not proof of cause, and it is a preprint not yet peer reviewed."
+        }
+      ],
+      "caption": "This preprint used a nationally representative household survey from Nigeria to estimate how often adults are bitten by snakes and what happens next. About 0.67% of adults reported a snakebite in the previous 12 months, with men, rural residents and poorer households more affected. Most victims who sought help did not reach a health facility, and only about 29% of all victims did. The authors suggest the main gap lies between deciding to seek help and reaching a place that can give antivenom. Because the data were self-reported and the study has not been peer reviewed, the findings should be treated as preliminary.",
+      "key_terms": [
+        {
+          "term": "Antivenom",
+          "definition": "A medicine made from antibodies that neutralises the toxins in snake venom and is given to snakebite victims."
+        },
+        {
+          "term": "Prevalence",
+          "definition": "The proportion of a population that has a condition or experience at a given point or period, such as being bitten in the past year."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A measure comparing the odds of an outcome between two groups; a value of 2.6 means the odds are about 2.6 times higher in one group."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:51.987Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.03.26369594",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-05",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369594v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.03.26369594",
+      "title": "Amyloid PET Status Defined by Clinical Read versus Centiloid Quantitation: Discordance as an Indicator of Emergent Pathology",
+      "hook": "Why brain scans for Alzheimer's sometimes disagree",
+      "plain_summary": "Doctors read amyloid brain scans two ways, and the times they disagree may reveal early disease changes.",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [
+        "Alzheimer's disease",
+        "brain imaging",
+        "amyloid PET",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 6% of brain scans gave different answers when read by eye versus measured by number. Scans that disagreed often showed early, low levels of amyloid, a protein linked to Alzheimer's."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed 1,852 brain scans from two Alzheimer's research studies. Experienced readers judged each scan by eye, and the scans were also scored with a numerical measure called centiloids."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Scans falling between clear positive and clear negative can be hard to classify. Future doctors should know a scan read as negative by eye may still show early changes worth monitoring."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been checked by other experts. Only three disagreeing cases had autopsy results, so the findings are preliminary."
+        }
+      ],
+      "caption": "This preprint compared two ways of judging amyloid PET brain scans, one visual and one numerical, in 1,852 people from two Alzheimer's research studies. About 6% of scans were discordant, meaning the two methods disagreed. Women and carriers of the APOE-epsilon4 gene were more common among scans read as positive only by number. The authors suggest discordant scans may reflect amyloid build-up that is just starting, and that white matter brightness may cause false positive measurements. Because the study has not been peer reviewed and autopsy data were limited, the conclusions remain preliminary.",
+      "key_terms": [
+        {
+          "term": "Centiloid",
+          "definition": "A standard 0-100 scale that converts amyloid PET scan brightness into a comparable number."
+        },
+        {
+          "term": "Amyloid PET",
+          "definition": "A brain scan that uses a tracer to detect amyloid, a protein that builds up in Alzheimer's disease."
+        },
+        {
+          "term": "APOE-epsilon4",
+          "definition": "A gene variant that raises a person's risk of developing Alzheimer's disease."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:46.953Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.05.26369693",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-05",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369693v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.05.26369693",
+      "title": "Non-invasive ultrasound modulation of the somato-cognitive action network reduces chronic pain",
+      "hook": "A gentle ultrasound may ease long-term pain",
+      "plain_summary": "Scientists used targeted ultrasound on a brain area to reduce chronic pain in 29 people.",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [
+        "chronic pain",
+        "focused ultrasound",
+        "neuromodulation",
+        "thalamus",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Focused ultrasound aimed at a deep brain hub eased chronic pain faster and more than aiming at a nearby area. In the study, pain relief lasted up to four days."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers treated 29 people with chronic pain using low-intensity focused ultrasound, a sound-wave beam aimed through the skull. They compared two brain targets and tracked pain, brain waves (EEG) and brain scans (fMRI)."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The results point to a specific brain circuit, the SCAN network and the thalamus, as a possible new target for pain treatments. A drop in certain brain waves may also help show whether the target was reached."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been peer reviewed, and the group was small. The link between this brain circuit and pain relief is likely, but not proven."
+        }
+      ],
+      "caption": "Researchers tested low-intensity focused ultrasound, a non-invasive beam of sound waves, on a brain hub called the centromedian thalamus in 29 people with chronic pain. Stimulating this target reduced pain faster and more than stimulating a nearby thalamic area, and the benefit lasted up to four days. The effect was larger for nociceptive pain, which comes from tissue damage, and for pain present for less than 25 years. Brain-wave and brain-scan changes tracked the pain relief, suggesting the effect may run through a motor-related network called SCAN. Because this is an unreviewed preprint with a small sample, the findings are promising but need larger confirmatory studies.",
+      "key_terms": [
+        {
+          "term": "Low-intensity focused ultrasound (LIFU)",
+          "definition": "A method that uses a focused, low-power sound-wave beam to gently affect a small area of the brain without surgery."
+        },
+        {
+          "term": "Thalamus",
+          "definition": "A deep brain structure that relays sensory and motor signals between other brain regions and the cortex."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:51.311Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.03.26369567",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-05",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369567v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.03.26369567",
+      "title": "Dissecting complex distributional genetic effects with the Genomic Method of Quantiles",
+      "hook": "Genes may affect more than just averages",
+      "plain_summary": "Scientists built a new method to find hidden gene effects that simple averages miss, using large genetic datasets.",
+      "emoji": "🧬",
+      "specialty": "Genetics",
+      "tags": [
+        "genetics",
+        "GWAS",
+        "UK Biobank",
+        "preprint",
+        "statistics"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Standard gene studies only check how a gene shifts a trait's average. This new method looks at the whole spread of values and finds extra gene effects hidden behind that average, such as links to liver health, smoking and blood sugar."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed genetic and trait data from the UK Biobank, a large research database, across 21 traits. They used a computer method called quantile analysis, which examines different points across the full range of each trait. This was a computational study, not a trial in patients."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may see that one gene can act differently depending on sex, lifestyle or a hidden condition. Looking beyond averages could help explain why some people respond differently to the same disease or treatment."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been peer reviewed. The method finds patterns linked to genes; it does not prove what causes them or show that they will work in clinical care."
+        }
+      ],
+      "caption": "Most genetic studies only look at the average value of a trait, which can hide important differences. The researchers created the Genomic Method of Quantiles (G-MoQ), a fast tool that examines the full spread of trait values in one analysis. Using UK Biobank data, they found extra gene effects linked to liver disease, body fat, sex differences, smoking and diabetes-related states. The method is scale-free, meaning it is not thrown off by how a measurement is transformed. As a medRxiv preprint, the findings have not yet been peer reviewed, so they should be treated as early results.",
+      "key_terms": [
+        {
+          "term": "Genome-wide association study (GWAS)",
+          "definition": "A study scanning the whole genome to find genetic variants statistically linked to a trait or disease."
+        },
+        {
+          "term": "Quantile",
+          "definition": "A value that splits a set of data into equal parts, such as the median, which is the middle value."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-08T17:21:46.432Z"
+    },
     {
       "id": "pubmed-43146459",
       "source": "PubMed",
