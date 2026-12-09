@@ -1,6 +1,1181 @@
 {
-  "updated": "2026-12-08T17:21:51.987Z",
+  "updated": "2026-12-09T19:34:23.438Z",
   "items": [
+    {
+      "id": "pubmed-43154618",
+      "source": "PubMed",
+      "journal": "BMJ Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154618/",
+      "doiUrl": "https://doi.org/10.1136/bmjgh-2025-022030",
+      "title": "Prevalence of disability, assistive product use and quality of life in ageing populations in Africa.",
+      "hook": "Many older Africans have disabilities but few use aids",
+      "plain_summary": "A large study found many people over 40 in three African countries have hard-to-spot disabilities and rarely use helpful aids.",
+      "emoji": "🦯",
+      "specialty": "Public Health",
+      "tags": [
+        "disability",
+        "ageing",
+        "Africa",
+        "assistive devices",
+        "quality of life"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Disability was far more common when checked by tests than when people simply reported it. Only about 1 in 10 people with a measured impairment used an aid like glasses, hearing aids or a walking aid."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a survey-style study of about 5,300 adults aged 40 and over in rural and urban areas of The Gambia, South Africa and Zimbabwe. Researchers asked questions and also ran hearing, vision and mobility tests."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may miss disability if they only ask patients. Routine checks and easier access to aids could help older people stay independent and improve their quality of life."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a cross-sectional study, a snapshot in time, so it shows links between factors, not that one causes another. Results may not apply to all African countries."
+        }
+      ],
+      "caption": "This population-based cross-sectional study surveyed over 5,000 adults aged 40 and older in rural and urban parts of The Gambia, South Africa and Zimbabwe. Disability was found in 4.6% by a single self-report question and in 22.9% using the Washington Group short set questionnaire. Objective tests found more mobility, hearing and vision impairment than self-report did. Only 9.2% of people with measured impairments used assistive products, and use was linked to older age, wealth, education and self-reported disability. Functional difficulty was associated with lower health-related quality of life, and the authors call for disability-inclusive health services.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures people at one point in time, so it can show associations but not cause and effect."
+        },
+        {
+          "term": "Assistive product",
+          "definition": "A device, such as hearing aids, glasses or a mobility aid, that helps a person perform everyday activities."
+        },
+        {
+          "term": "Health-related quality of life (HRQoL)",
+          "definition": "A measure of how a person's health affects their daily physical, mental and social well-being."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:33:33.965Z"
+    },
+    {
+      "id": "pubmed-43158682",
+      "source": "PubMed",
+      "journal": "JAMA",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158682/",
+      "doiUrl": "https://doi.org/10.1001/jama.2026.24529",
+      "title": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial.",
+      "hook": "A simple cord trick didn't cut newborn deaths",
+      "plain_summary": "A large Indian trial tested squeezing the umbilical cord after birth, and it did not help weak newborns.",
+      "emoji": "👶",
+      "specialty": "Pediatrics",
+      "tags": [
+        "newborns",
+        "umbilical cord",
+        "neonatal resuscitation",
+        "randomised trial",
+        "India"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Squeezing the umbilical cord toward weak newborns did not reduce deaths or brain injury compared with clamping it early. Both groups had similar rates, about 16%."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial across 7 hospitals in India enrolled 3,448 weak late preterm or term babies. Whole hospitals were assigned by chance to either cord milking or early clamping, then switched over time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Milking can be done quickly before resuscitation, so it was tested as an option when delayed clamping is not possible. This evidence suggests it should not be expected to prevent death or brain injury in this group."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Results were not statistically different, so the study cannot rule out a small benefit or harm. Findings apply to weak newborns in similar hospital settings."
+        }
+      ],
+      "caption": "This large randomised trial in seven Indian hospitals tested umbilical cord milking, a quick way to push blood from the cord into weak newborns, against early cord clamping. Among 3,448 nonvigorous late preterm and term infants, about 16% in each group died or developed moderate to severe hypoxic-ischemic encephalopathy, a brain injury from low oxygen. The difference was not statistically significant, with an adjusted odds ratio of 1.10 (95% CI 0.77 to 1.56). Serious adverse events were similar in both groups. The authors concluded that cord milking did not reduce these outcomes, and the uncertainty range leaves room for a modest effect in either direction.",
+      "key_terms": [
+        {
+          "term": "Hypoxic-ischemic encephalopathy",
+          "definition": "Brain injury caused by reduced oxygen and blood flow, often around birth."
+        },
+        {
+          "term": "Cluster-randomised crossover trial",
+          "definition": "A study where groups (here, whole hospitals) are assigned by chance and later switch to the other intervention."
+        },
+        {
+          "term": "Adjusted odds ratio",
+          "definition": "A measure comparing the chance of an outcome between groups, after statistically accounting for other factors; 1 means no difference."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:33:33.252Z"
+    },
+    {
+      "id": "pubmed-43157126",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157126/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101722",
+      "title": "Timely broad genomic profiling is associated with increased delivery of matched therapy in advanced NSCLC: a nationwide real-world study from Brazil.",
+      "hook": "Faster gene testing helps lung cancer patients get targeted treatment",
+      "plain_summary": "In Brazil, lung cancer patients who got gene test results early were more often matched to targeted medicines that worked better.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "lung cancer",
+        "genetic testing",
+        "precision medicine",
+        "Brazil",
+        "targeted therapy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients who started first treatment after their gene test results came back were far more likely to receive a matched, targeted therapy. Among patients with a treatable gene change, nearly 9 in 10 got a matched therapy first."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study, meaning researchers looked back at existing records. They reviewed advanced lung cancer patients in a nationwide Brazilian program from 2020 to 2023, analysing 318 patients with usable outcome data."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Gene testing only helps if results arrive in time to guide the first treatment choice. Future doctors should know that delays in testing can mean patients miss out on targeted options that may help them live longer."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that faster testing caused longer survival. Patients were not randomly assigned, so other differences between groups may explain some of the results."
+        }
+      ],
+      "caption": "This retrospective study from Brazil looked at advanced non-squamous lung cancer patients enrolled in a nationwide genomic testing program. About a third of the 318 evaluable patients had a treatable gene change, and nearly 90% of them received a matched targeted therapy as first treatment. Patients who started treatment after their gene results were available had a higher chance of matched therapy and longer time on treatment. Among patients with gene changes, matched therapy was linked to longer overall survival, though the study cannot prove cause and effect. The authors note that timely broad genomic profiling appears important for precision oncology.",
+      "key_terms": [
+        {
+          "term": "Genomic profiling",
+          "definition": "Testing a tumour's DNA broadly to find gene changes that could be targeted with specific drugs."
+        },
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing medical records rather than following patients forward over time."
+        },
+        {
+          "term": "Time to treatment discontinuation",
+          "definition": "How long a patient stays on a treatment before it is stopped, used as a proxy for how well it works."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:33:34.253Z"
+    },
+    {
+      "id": "pubmed-43158174",
+      "source": "PubMed",
+      "journal": "European Heart Journal",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158174/",
+      "doiUrl": "https://doi.org/10.1093/eurheartj/ehag951",
+      "title": "Vascular calcification in chronic kidney disease: crucial role of tenascin C-positive vascular smooth muscle cells.",
+      "hook": "Protein may drive artery hardening in kidney disease",
+      "plain_summary": "In lab and animal work, blocking this protein reduced artery calcification; it's early and not yet tested in people.",
+      "emoji": "🫀",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "kidney disease",
+        "artery calcification",
+        "heart risk",
+        "lab study",
+        "tenascin C"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Calcium builds up in artery walls, stiffening them. A protein called tenascin C drove this in kidney-disease models. Mice lacking it had less build-up."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a laboratory and animal study, not a trial in people. Rats with reduced kidney function were fed a high-phosphate diet. Genetically altered mice, cultured artery cells and artery rings were also tested."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Calcified arteries raise the risk of heart and blood-vessel problems and death in kidney disease. A protein that drives this points to possible new drug targets. Future doctors should know this link."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These are lab and animal results, so they show a possible pathway, not proof it works in people. The small peptide treatment has not been tested in patients."
+        }
+      ],
+      "caption": "Researchers studied how calcium builds up in the artery walls of people and animals with chronic kidney disease, a condition that greatly raises heart risk. Using rats with reduced kidney function, they found a specific group of artery muscle cells that produce a protein called tenascin C. Levels of this protein were higher in calcified arteries and in cells exposed to high phosphate. Mice without the protein developed less calcification, and a short peptide derived from it disrupted a signalling complex and reduced calcification in tests. The work is preclinical, so it suggests a possible treatment target rather than a proven therapy. Human evidence so far is limited to an association seen in patients with kidney disease.",
+      "key_terms": [
+        {
+          "term": "Vascular calcification",
+          "definition": "Abnormal buildup of calcium salts in the walls of blood vessels, which makes them stiff and less flexible."
+        },
+        {
+          "term": "Tenascin C",
+          "definition": "A protein found in the tissue around cells that helps shape tissue and can drive scarring or vessel damage when overactive."
+        },
+        {
+          "term": "Wnt signalling",
+          "definition": "A chain of signals between cells that controls growth and cell type; here it helped push artery muscle cells to behave like bone-forming cells."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:33:44.830Z"
+    },
+    {
+      "id": "pubmed-43158339",
+      "source": "PubMed",
+      "journal": "The Medical Journal of Australia",
+      "country": "🇦🇺",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158339/",
+      "doiUrl": "https://doi.org/10.5694/mja2.70354",
+      "title": "Quality Indicators for Dementia Care Among Older People: A Scoping Review.",
+      "hook": "How we measure dementia care is missing key parts",
+      "plain_summary": "Researchers checked which dementia care scorecards exist worldwide, and found most only track early steps like diagnosis.",
+      "emoji": "📋",
+      "specialty": "Aging & Geriatrics",
+      "tags": [
+        "dementia",
+        "quality of care",
+        "scoping review",
+        "health policy",
+        "older people"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most dementia quality measures track process steps, like whether assessment happened. Few measure actual outcomes for patients, such as how they fare over time."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a scoping review: researchers searched published papers and reports from 2012 to 2023 for dementia quality measures used across whole populations. They found 714 measures, and 62 from 10 programs in six countries were analysed."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Quality measures shape what services check and improve. If they ignore outcomes, palliative care, carer support or safety, those areas may get less attention in future doctors' practice."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study looked at which measures exist, not whether patients are actually getting better care. It is a map of gaps, so it cannot show that any programme works or fails."
+        }
+      ],
+      "caption": "This scoping review looked at quality indicators, which are measures used to monitor dementia care across populations. Researchers searched literature from 2012 to May 2023 and identified 714 indicators across 69 programs, with 62 indicators from 10 programs in six countries included. Most were process indicators, mainly about assessment and diagnosis, and most focused on effectiveness of care. Outcome indicators and areas such as palliative care, carer support, safety and equity were rarely monitored. The authors suggest future programs add outcome measures and cover more care areas for comprehensive monitoring.",
+      "key_terms": [
+        {
+          "term": "Scoping review",
+          "definition": "A broad literature review that maps what research exists on a topic, rather than testing a specific answer."
+        },
+        {
+          "term": "Process indicator",
+          "definition": "A quality measure that checks whether a care step was done, such as a test being ordered."
+        },
+        {
+          "term": "Outcome indicator",
+          "definition": "A quality measure that tracks the result for the patient, such as health status or quality of life."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:33:49.484Z"
+    },
+    {
+      "id": "pubmed-43152798",
+      "source": "PubMed",
+      "journal": "Indian Journal of Medical Research",
+      "country": "🇮🇳",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152798/",
+      "doiUrl": "https://doi.org/10.25259/IJMR_317_2026",
+      "title": "The bidirectional relationship between sleep and cognition in stroke recovery: A narrative review.",
+      "hook": "Poor sleep and thinking problems may worsen stroke recovery",
+      "plain_summary": "A review of many studies suggests sleep problems and thinking difficulties after stroke may feed into each other.",
+      "emoji": "😴",
+      "specialty": "Neurology",
+      "tags": [
+        "stroke",
+        "sleep",
+        "cognition",
+        "rehabilitation",
+        "narrative review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most stroke patients have sleep problems, and sleep and thinking skills seem to affect each other. Better sleep may help thinking, and the reverse also appears true."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a narrative review: researchers searched three medical databases for studies from 2000 to 2025, including observational studies that watch patients and some trials that test treatments."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Sleep and thinking problems may be treated together during stroke rehabilitation. Future doctors may need to screen for both, since one can worsen the other."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This review shows links, not proof of cause. Major randomised trials, where patients are split by chance into groups, are still lacking to confirm which treatments work."
+        }
+      ],
+      "caption": "This narrative review pulled together existing research on sleep and thinking skills after stroke. More than 70% of stroke patients have sleep disorders, and sleep apnoea, a condition where breathing stops briefly during sleep, is linked to thinking problems. The authors suggest the two problems influence each other through shared biological pathways. Some treatments, such as breathing devices and cognitive training, improved both sleep and thinking in studies. However, the authors note that stronger randomised trials are needed to establish cause and effect.",
+      "key_terms": [
+        {
+          "term": "Narrative review",
+          "definition": "A summary of existing studies that does not follow a strict, fixed method for combining their results."
+        },
+        {
+          "term": "Obstructive sleep apnoea",
+          "definition": "A condition where the airway repeatedly collapses during sleep, causing pauses in breathing."
+        },
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to treatment or comparison groups by chance."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:33:49.438Z"
+    },
+    {
+      "id": "pubmed-43153212",
+      "source": "PubMed",
+      "journal": "Medical Principles and Practice",
+      "country": "🇰🇼",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153212/",
+      "doiUrl": "https://doi.org/10.1159/mpp/adpag039",
+      "title": "Effects of Irrigation Protocols Relevant to Regenerative Endodontics on Root Dentin Gelatinolytic Activity and Matrix Metalloproteinase-2 and -9 Immunolabeling.",
+      "hook": "Dental rinse choice may change tooth tissue",
+      "plain_summary": "Lab study testing which dental rinses best protect tooth root tissue during regenerative root treatment.",
+      "emoji": "🦷",
+      "specialty": "General Medicine",
+      "tags": [
+        "dentistry",
+        "endodontics",
+        "regenerative medicine",
+        "irrigation",
+        "laboratory study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Different rinse protocols changed the activity of enzymes that break down the root's protein scaffold, with effects varying along the root. Rinses with EDTA after sodium hypochlorite produced lower enzyme levels in the apical (deepest) third than the saline-only or other rinse groups. Whether this affects healing is not yet known."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used thirty extracted single-rooted teeth, split at random into five rinse groups of six teeth each. Slices from the top, middle and bottom of each root were examined with lab staining. This was an ex vivo study, meaning it was done on tissue outside the body."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Regenerative root treatment aims to regrow tissue inside a tooth, so the rinse must kill germs without damaging the root's natural scaffold. This study shows that rinse choice can change that scaffold, which future dentists should weigh."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a lab study on extracted teeth, not patients, so it cannot show how rinses perform in living mouths. The study also did not measure whether tooth regrowth actually improved."
+        }
+      ],
+      "caption": "Researchers tested five irrigation (rinsing) protocols on thirty extracted single-rooted teeth used in regenerative endodontics, a treatment that aims to regrow tissue inside a tooth. The rinses affected the root's dentin matrix, a protein scaffold, and the activity of enzymes called matrix metalloproteinases (MMP-2 and MMP-9) that can break it down. Effects differed by protocol and by root section, with the deepest part generally showing lower enzyme activity. The study was randomised and blinded, but it was performed in the lab rather than in patients. The authors state that whether these changes affect regenerative outcomes remains to be determined.",
+      "key_terms": [
+        {
+          "term": "Matrix metalloproteinases (MMPs)",
+          "definition": "Enzymes that break down the protein framework of connective tissue, such as the scaffold inside tooth dentin."
+        },
+        {
+          "term": "Ex vivo",
+          "definition": "Done on tissue taken out of the body, studied outside a living organism."
+        },
+        {
+          "term": "Irrigation (in endodontics)",
+          "definition": "Flushing a tooth's root canal with liquid to clean out germs and debris before filling or healing it."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:33:50.674Z"
+    },
+    {
+      "id": "pubmed-43154165",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154165/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104075",
+      "title": "Burden of disease, injuries, and risk factors in Indonesia and its provinces: a systematic analysis of the Global Burden of Disease Study 2023.",
+      "hook": "Indonesia's health has improved a lot since 1990",
+      "plain_summary": "A large study tracked how long Indonesians live and how healthy those years are, province by province, from 1990 to 2023.",
+      "emoji": "🇮🇩",
+      "specialty": "Public Health",
+      "tags": [
+        "Indonesia",
+        "Global Burden of Disease",
+        "Life expectancy",
+        "Public health",
+        "Provincial inequality"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Indonesians now live about 7.5 years longer than in 1990, reaching around 72.5 years on average. Healthy life expectancy also rose, but big gaps remain between provinces, with Papua lowest and Yogyakarta highest."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used Global Burden of Disease data from 1990 to 2023 across Indonesia's 34 provinces. This was a large analysis of existing health records and estimates, not a trial testing a treatment on patients."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Heart disease, stroke, and diabetes are now the leading causes of death. Smoking and high blood pressure are key risk factors, so future doctors will likely see these conditions often."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a summary of estimates built from imperfect data, and it shows patterns, not the cause of these changes. Some provinces have incomplete records, so numbers carry uncertainty."
+        }
+      ],
+      "caption": "This systematic analysis from The Lancet Global Health looked at health trends across Indonesia and its 34 provinces from 1990 to 2023. Life expectancy rose by 7.5 years nationally, and deaths from infectious diseases fell sharply. Non-communicable diseases such as stroke, heart disease, and diabetes now cause the most deaths. The COVID-19 pandemic caused a temporary setback, and some provinces had not fully recovered by 2023. The authors call for targeted action in lagging provinces and among working-age men.",
+      "key_terms": [
+        {
+          "term": "Life expectancy",
+          "definition": "The average number of years a newborn is expected to live, based on current death rates at each age."
+        },
+        {
+          "term": "Non-communicable diseases (NCDs)",
+          "definition": "Long-lasting conditions such as heart disease, stroke, cancer, and diabetes that are not passed from person to person."
+        },
+        {
+          "term": "Disability-adjusted life-years (DALYs)",
+          "definition": "A measure combining years of life lost to early death and years lived with disability, used to compare disease burden."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:33:49.092Z"
+    },
+    {
+      "id": "pubmed-43158512",
+      "source": "PubMed",
+      "journal": "NEJM",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158512/",
+      "doiUrl": "https://doi.org/10.1056/NEJMoa2611997",
+      "title": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer.",
+      "hook": "A new drug helps untreated advanced breast cancer",
+      "plain_summary": "In a large study in China, a new drug kept cancer from getting worse about twice as long as standard chemo.",
+      "emoji": "💊",
+      "specialty": "Oncology",
+      "tags": [
+        "breast cancer",
+        "cancer drugs",
+        "clinical trial",
+        "oncology",
+        "China study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients on the new drug went about twice as long without their cancer getting worse: about 12 months versus 6 months with chemotherapy."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a randomised trial: 537 patients with untreated advanced breast cancer were split by chance into two groups. One group got the new drug, the other got standard chemotherapy. It was run at 71 centres in China."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "This gives doctors a possible new first-line option for a hard-to-treat cancer. Severe side effects were similar overall, about 54% with the new drug versus 56% with chemotherapy."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an early look from one trial in China, and it shows delayed growth, not yet proof of longer life. Patients and doctors knew which drug was given."
+        }
+      ],
+      "caption": "This phase 3 trial tested sacituzumab tirumotecan, a targeted drug that delivers chemotherapy to cancer cells, in people with advanced triple-negative breast cancer who had not had prior treatment for it. Patients were randomly assigned to the new drug or to chemotherapy chosen by their doctor. The median progression-free survival was 12.1 months with the new drug and 6.0 months with chemotherapy, a meaningful difference. Overall survival data were not yet mature, so it remains unknown whether the drug extends life. Severe side effects were similar in both groups, although eye-surface problems and low neutrophil counts were more common with the new drug. The study was funded by the drug's developer, Sichuan Kelun-Biotech.",
+      "key_terms": [
+        {
+          "term": "Progression-free survival",
+          "definition": "The time from starting treatment until the cancer grows, spreads, or the patient dies, whichever comes first."
+        },
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to treatment groups by chance, so the groups can be fairly compared."
+        },
+        {
+          "term": "Grade 3 or higher adverse events",
+          "definition": "Severe side effects, graded on a scale from 1 (mild) to 5 (death), with 3 meaning serious."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:34:03.116Z"
+    },
+    {
+      "id": "pubmed-43157114",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Europe",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157114/",
+      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101941",
+      "title": "National, regional, and global iodine status in school-age children, adults, and pregnant women, 2009-2024: an analysis of population-representative data.",
+      "hook": "Many pregnant women may not get enough iodine",
+      "plain_summary": "A global check found iodine levels improving, but pregnant women are often still falling short.",
+      "emoji": "🧂",
+      "specialty": "Public Health",
+      "tags": [
+        "iodine",
+        "pregnancy",
+        "public health",
+        "nutrition",
+        "thyroid",
+        "global health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Iodine intake has improved in school-age children since 2003, with fewer countries now showing deficiency. Pregnant women were more often short of iodine than children or adults."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers pooled population surveys from 2009 to 2024 across 194 WHO member countries. They measured iodine in urine, a common way to estimate recent iodine intake, and compared children, adults and pregnant women."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Iodine is needed for thyroid hormones that support a baby's brain development. Doctors may need to pay closer attention to iodine status during pregnancy."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a population-level survey, so it shows patterns, not what happens to any one person. The authors also suggest the current pregnancy cut-off for adequate iodine may need review."
+        }
+      ],
+      "caption": "This analysis pooled urinary iodine measurements from population studies across 194 WHO Member States between 2009 and 2024. Iodine status in school-age children has improved substantially since 2003, with deficiency falling from 30 to seven countries. However, in 2024 only 26 of 62 countries with data had adequate iodine levels in pregnant women. The authors found median iodine levels were strongly linked across groups, and that the predicted level in pregnant women was below the current adequacy threshold. They call for continued surveillance of iodine levels to guide salt iodisation programmes.",
+      "key_terms": [
+        {
+          "term": "Urinary iodine concentration",
+          "definition": "The amount of iodine measured in a urine sample, used to estimate how much iodine a population recently consumed."
+        },
+        {
+          "term": "Iodine deficiency",
+          "definition": "Having too little iodine in the diet, which can impair thyroid hormone production and brain development."
+        },
+        {
+          "term": "Salt iodisation",
+          "definition": "Adding iodine to table salt as a public health measure to prevent iodine deficiency."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:33:54.949Z"
+    },
+    {
+      "id": "pubmed-43157029",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Western Pacific",
+      "country": "🌏",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157029/",
+      "doiUrl": "https://doi.org/10.1016/j.lanwpc.2026.102036",
+      "title": "Lifetime risk of heart failure and age-specific risk factor impact in a multi-ethnic asian population: a prospective cohort study.",
+      "hook": "Heart failure risk differs by ethnicity in Asia",
+      "plain_summary": "Singapore researchers tracked over 12,000 people and found heart failure risk varies by ethnic group.",
+      "emoji": "❤️",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart failure",
+        "Asia",
+        "lifetime risk",
+        "diabetes",
+        "ethnicity",
+        "cohort study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Over about 13 years, Malay participants had the highest lifetime risk of heart failure, about 30% by age 90, versus about 15% for Chinese participants. Men and women had similar risk. Diabetes raised heart failure risk more strongly in younger people."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers followed 12,819 heart-failure-free adults in Singapore's Multi-Ethnic Cohort, a long-term study of a population. Heart failure cases were identified using national health records. This was a prospective cohort: people were tracked forward over time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Heart failure risk is not the same across ethnic groups, so screening and prevention may need to account for ethnicity. Diabetes appears especially important to control early in life, when its relative effect was largest."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows associations, not proof that diabetes or ethnicity directly causes heart failure. The study had 409 heart failure cases, and the wide confidence ranges mean the exact percentages are uncertain."
+        }
+      ],
+      "caption": "This prospective cohort study followed 12,819 heart-failure-free adults in Singapore for a median of 13.5 years, with 409 heart failure events recorded through national health records. Lifetime risk by age 90 was similar for men and women but differed by ethnicity, highest among Malays at 29.5%, then Indians at 23.1%, and Chinese at 15.2%. Diabetes had a much stronger relative effect on heart failure in people under 45 than in those 65 and older. These findings are associations from one population, and confidence intervals are wide.",
+      "key_terms": [
+        {
+          "term": "Prospective cohort study",
+          "definition": "A study that follows a group of people forward over time to see who develops a condition."
+        },
+        {
+          "term": "Lifetime risk",
+          "definition": "The estimated chance a person will develop a condition at some point before a given age, here 90."
+        },
+        {
+          "term": "Hazard ratio (HR)",
+          "definition": "A number comparing how fast events happen in one group versus another; 2 means about twice the rate."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:33:55.734Z"
+    },
+    {
+      "id": "pubmed-43142281",
+      "source": "PubMed",
+      "journal": "Singapore Medical Journal",
+      "country": "🇸🇬",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142281/",
+      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2026-155",
+      "title": "Impact of a health-social integration intervention on individuals with complex psychosocial needs: a pilot pre-post observational study.",
+      "hook": "A new help program for complex patients",
+      "plain_summary": "Singapore tested a program pairing patients with care coaches, and some patients visited emergency rooms less afterwards.",
+      "emoji": "🤝",
+      "specialty": "Public Health",
+      "tags": [
+        "health and social care",
+        "care coordination",
+        "emergency visits",
+        "Singapore",
+        "pilot study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Across all patients, emergency visits, specialist visits and blood pressure did not change significantly after 6 months. Among patients who had at least one emergency visit before, visits dropped significantly. Blood sugar control also improved in patients with diabetes."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers in Singapore looked at patients with complex needs at five polyclinics from 2020 to 2022. They compared each patient's health 6 months after the program with their health before it. There was no separate control group, so this was a pilot, not a trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Patients with social problems, like isolation or money stress, often end up in emergency rooms. This study suggests linking health care with social support might help, which future doctors may see in their own clinics."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Without a control group, the results could be due to chance or to other changes over time. The findings show an association, not proof that the program caused the improvements. Larger studies with comparison groups are still needed."
+        }
+      ],
+      "caption": "This pilot study looked at a program called RELATE, which links health care with social support for patients with complex psychosocial needs, meaning difficulties in their social or emotional lives that affect their health. A care coach was the central role. Researchers in Singapore compared outcomes 6 months after patients joined with their baseline levels across five polyclinics. Overall, emergency visits, specialist visits, polyclinic visits and blood pressure did not change significantly. Among patients with prior emergency visits, emergency visits fell significantly, and among patients with diabetes, blood sugar control improved. Because there was no control group, the authors say further comparison studies are needed to judge clinical and cost-effectiveness.",
+      "key_terms": [
+        {
+          "term": "Pre-post study",
+          "definition": "A study that measures the same patients before and after an intervention, without a separate comparison group."
+        },
+        {
+          "term": "Glycated haemoglobin (HbA1c)",
+          "definition": "A blood test showing average blood sugar over about the past 2 to 3 months, used to monitor diabetes."
+        },
+        {
+          "term": "Psychosocial needs",
+          "definition": "Needs related to a person's mental wellbeing and social circumstances, such as isolation, stress, or financial strain."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:33:55.305Z"
+    },
+    {
+      "id": "pubmed-43148556",
+      "source": "PubMed",
+      "journal": "Georgian Medical News",
+      "country": "🇬🇪",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148556/",
+      "doiUrl": null,
+      "title": "EFFECT OF SILYMARIN (MILK THISTLE) ON HEPATIC FIBROSIS, GLYCEMIC CONTROL AND BIOCHEMICAL PARAMETERS IN TYPE 2 DIABETIC PATIENTS.",
+      "hook": "Milk thistle may help fatty livers in diabetes",
+      "plain_summary": "A plant supplement reduced fat in the liver of diabetes patients, but it did not reverse scarring.",
+      "emoji": "🌿",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "milk thistle",
+        "silymarin",
+        "type 2 diabetes",
+        "fatty liver",
+        "liver scarring"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Milk thistle extract (silymarin) reduced fat build-up in the liver of people with type 2 diabetes. Liver scarring did not improve, and changes in liver enzymes (blood markers of liver stress) were small."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "120 adults with type 2 diabetes, all already on standard medicines, took part in a prospective clinical trial (patients followed forward over time). One group added 480 mg of silymarin daily for 9 months; the other did not."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Fatty liver is a known complication of type 2 diabetes with no proven effective treatment. A cheap, widely available add-on that helps liver fat is worth testing in larger studies."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The abstract does not clearly explain how patients were assigned to groups, and scarring did not improve. These results show an association, not proof that the supplement is safe or works long term."
+        }
+      ],
+      "caption": "This prospective clinical trial followed 120 adults with type 2 diabetes for 9 months. All were already taking standard diabetes, cholesterol and blood sugar medicines. One group also took 480 mg of milk thistle extract (silymarin) daily, while the control group did not. The supplement reduced fat in the liver as measured by FibroScan, a scan that estimates liver fat and stiffness. It did not significantly reduce liver scarring, and kidney function did not change, but lipid levels improved. Because the abstract gives limited detail on design and does not report blood sugar results, the claim that milk thistle is effective and safe needs confirmation in larger, clearly designed trials.",
+      "key_terms": [
+        {
+          "term": "Hepatic fibrosis",
+          "definition": "Scarring of the liver tissue, which can progress over time and impair liver function."
+        },
+        {
+          "term": "Steatosis",
+          "definition": "Abnormal fat build-up inside liver cells, also called fatty liver."
+        },
+        {
+          "term": "Adjuvant (add-on) therapy",
+          "definition": "A treatment given alongside standard medicines rather than instead of them."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:34:12.925Z"
+    },
+    {
+      "id": "pubmed-43158314",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158314/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.48251",
+      "title": "Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing.",
+      "hook": "AI chatbots pass exams but struggle with baby feeding orders",
+      "plain_summary": "Smart AI chatbots did well on written tests but made risky mistakes when writing feeding plans for newborns in intensive care.",
+      "emoji": "🍼",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "AI in medicine",
+        "neonatal care",
+        "medication safety",
+        "large language models",
+        "newborn nutrition"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Four advanced AI chatbots scored about 79% to 83% on written exam questions about feeding newborns through a vein. But when writing real feeding plans, their open-ended answers were clinically correct only about 62% of the time at best."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers tested four large language models on 364 multiple choice and 172 open-ended questions. They also compared three models against 1,000 real feeding orders for newborn patients from one hospital's intensive care unit, and against a specialised computer tool."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Passing exams does not mean an AI can safely prescribe. Future doctors may be asked to check AI suggestions, so they need to know these tools can be confidently wrong on complex, multi-step decisions."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a single hospital study, and one chatbot often changed correct plans when given misleading suggestions. The results show a link between AI use and weaker prescribing, not proof that AI alone causes harm."
+        }
+      ],
+      "caption": "Researchers compared four frontier large language models, which are AI systems trained on large amounts of text, on neonatal parenteral nutrition, meaning intravenous feeding for newborns. The models scored well on multiple choice exams but were much less accurate on open-ended clinical questions, with the best reaching about 62% correctness. When asked to write feeding orders for 1,000 real neonates, the best chatbot agreed with expert prescribing less closely than a domain-specific supervised model did. One model also often changed correct prescriptions when given adversarial suggestions, and it did not meet all nine pharmacy and stability safety criteria. The authors conclude that LLMs used alone without dedicated deterministic safety tools may not yet be safe for complex prescribing.",
+      "key_terms": [
+        {
+          "term": "Parenteral nutrition",
+          "definition": "Feeding nutrients directly into a vein through an IV line, used when a baby cannot feed by mouth or gut."
+        },
+        {
+          "term": "Large language model",
+          "definition": "An AI system trained on huge amounts of text to generate human-like answers to questions."
+        },
+        {
+          "term": "Adversarial suggestion",
+          "definition": "A deliberately misleading hint given to a system to test whether it will wrongly change a correct answer."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:34:07.887Z"
+    },
+    {
+      "id": "pubmed-43155367",
+      "source": "PubMed",
+      "journal": "Irish Journal of Medical Science",
+      "country": "🇮🇪",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155367/",
+      "doiUrl": "https://doi.org/10.1007/s11845-026-04682-8",
+      "title": "Reassessing the necessity of routine 6-week postoperative x-rays following primary total hip and knee arthroplasty: an observational retrospective cohort study.",
+      "hook": "Do we need routine X-rays after hip and knee surgery?",
+      "plain_summary": "A large hospital study found routine six-week X-rays after joint replacement rarely changed care.",
+      "emoji": "🦴",
+      "specialty": "Surgery",
+      "tags": [
+        "orthopaedics",
+        "joint replacement",
+        "X-rays",
+        "retrospective study",
+        "cost"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Six-week X-rays after hip or knee replacement found only two minor issues, and neither needed treatment. Checking patients clinically detected complications just as well."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective cohort study: researchers looked back at records of 1,609 patients from one busy surgical centre. Some got routine X-rays, others were followed without them because of COVID-19 changes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may be asked to order routine scans. This study suggests skipping them in symptom-free patients could save money and reduce radiation without harming outcomes."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a look-back study, not a randomised trial, so the two groups may have differed in ways the researchers could not fully control. It also covers only uncomplicated cases."
+        }
+      ],
+      "caption": "This retrospective observational study compared routine six-week X-rays after primary total hip and knee replacement with clinical follow-up alone. It included 1,609 patients at a high-volume centre between 2017 and 2024, with 836 receiving routine X-rays and 773 followed without early imaging. Routine X-rays found only two incidental findings, neither requiring intervention, and complication detection did not differ significantly between groups (P = 0.514). The authors conclude that selective imaging for high-risk or symptomatic patients may be more appropriate, though the design cannot prove causation and the findings apply mainly to uncomplicated surgeries.",
+      "key_terms": [
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing patient records to compare groups who received different care."
+        },
+        {
+          "term": "Periprosthetic fracture",
+          "definition": "A break in the bone near an artificial joint implant."
+        },
+        {
+          "term": "Prosthetic joint infection (PJI)",
+          "definition": "An infection involving an artificial joint, which can appear months or years after surgery."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:34:07.333Z"
+    },
+    {
+      "id": "pubmed-43155231",
+      "source": "PubMed",
+      "journal": "Hypertension Research",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155231/",
+      "doiUrl": "https://doi.org/10.1038/s41440-026-02912-1",
+      "title": "Dietary salt intake and endothelial function.",
+      "hook": "Too much salt may harm blood vessels early",
+      "plain_summary": "Extra salt may damage blood vessel linings, possibly even before blood pressure rises.",
+      "emoji": "🧂",
+      "specialty": "Cardiology",
+      "tags": [
+        "salt",
+        "blood vessels",
+        "endothelium",
+        "blood pressure",
+        "heart health",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Salt appears to harm the endothelium, the thin inner lining of blood vessels, and this may happen before blood pressure rises. In clinical studies, short-term extra salt reduced how well arteries widen, including in people with normal blood pressure."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review of earlier research in humans, animals and cells, not one new experiment. Human studies tracked artery widening after short-term salt increases, and rodent studies tested high-salt diets. The abstract does not give sample sizes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Salt is a common part of everyday diets. Vessel damage may contribute to stiffer arteries, high blood pressure and heart disease, so the authors argue that salt reduction could protect vessels beyond blood pressure control."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Much of the evidence comes from animal and lab work, and human results vary between studies. The review shows links and possible pathways, not proof that salt directly causes heart disease."
+        }
+      ],
+      "caption": "This review looks at how dietary salt affects the endothelium, the thin inner lining of blood vessels that helps control artery widening. Short-term increases in salt intake reduced flow-mediated vasodilation in some clinical studies, including in people with normal blood pressure. Rodent studies suggest high-salt diets stiffen arteries and increase oxidative stress before blood pressure rises significantly. The proposed mechanisms involve sodium entering endothelial cells, reduced nitric oxide availability, and inflammatory immune responses. Findings comparing salt-sensitive and salt-resistant people were inconsistent, and the authors note that reducing salt appears to partly reverse the damage. Overall, the work supports salt reduction for vascular health, though much of the evidence is experimental.",
+      "key_terms": [
+        {
+          "term": "Endothelium",
+          "definition": "The single layer of cells lining the inside of blood vessels, which helps control artery width and blood flow."
+        },
+        {
+          "term": "Flow-mediated vasodilation",
+          "definition": "A test of how well an artery widens in response to increased blood flow, used to measure endothelial health."
+        },
+        {
+          "term": "Salt-sensitive hypertension",
+          "definition": "High blood pressure that rises noticeably when a person eats more salt, while some people's pressure barely changes."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:34:13.102Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.04.26369668",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-06",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369668v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369668",
+      "title": "Marking computed tomography-Guided Burr-Hole Surgery with Middle Meningeal Artery Coagulation and Severance for Chronic Subdural Hematoma: A Technical Note",
+      "hook": "Better way to guide brain-bleed surgery",
+      "plain_summary": "A new scan-based method helped surgeons reach a blood vessel involved in slow brain bleeds.",
+      "emoji": "🧠",
+      "specialty": "Surgery",
+      "tags": [
+        "neurosurgery",
+        "brain bleed",
+        "chronic subdural hematoma",
+        "surgical technique",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In about 96% of cases, surgeons reached the target blood vessel or a nearby branch. The exact target was hit in about 73% of cases."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "They looked back at records of 22 patients with 26 bleeds. Doctors mapped the vessel on 3D scans, then took an extra scan with a skin marker to fine-tune the drill spot."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Sealing this vessel is one way surgeons try to lower the chance of the bleed returning. This approach found the vessel without special guidance equipment, which may help hospitals with fewer tools."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a small, retrospective review with no comparison group, and it has not been peer reviewed. Safety and recurrence results need larger, controlled studies before firm conclusions."
+        }
+      ],
+      "caption": "Chronic subdural hematoma is a collection of old blood between the brain and its outer covering, often seen in older adults. Surgeons drill a small hole in the skull to drain it, and sometimes also seal the middle meningeal artery, a vessel that feeds the bleed. This preprint describes a method that uses a 3D map of the vessel and an extra scan with a skin marker to position the drill hole. In 22 patients with 26 bleeds, the designated vessel was hit in 73% of cases and a nearby branch in another 23%. No serious complications were recorded, and 92% of bleeds had not returned at 3 months. Because the study looked back at past cases without a comparison group and is not yet peer reviewed, it is an early technical report rather than proof of benefit.",
+      "key_terms": [
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing patient records rather than following patients forward over time."
+        },
+        {
+          "term": "Chronic subdural hematoma",
+          "definition": "A slowly forming collection of blood between the brain and the membrane covering it, usually in older adults."
+        },
+        {
+          "term": "Middle meningeal artery",
+          "definition": "A blood vessel running along the inside of the skull that supplies the outer lining of the brain and feeds some subdural bleeds."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:34:23.438Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.06.26369142",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-06",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369142v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.06.26369142",
+      "title": "Efficacy and Safety of Low-Dose Oral Modafinil (100 mg Daily) for Cancer-Related Fatigue in Patients Undergoing Curative Radiotherapy: A Stratified, Single-Blind, Randomized Placebo-Controlled Trial",
+      "hook": "A pill may ease tiredness during cancer radiation",
+      "plain_summary": "In a small trial, a daily tablet reduced tiredness in radiation patients, but it also raised blood pressure.",
+      "emoji": "😴",
+      "specialty": "Oncology",
+      "tags": [
+        "radiotherapy",
+        "cancer fatigue",
+        "clinical trial",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "On a 0 to 90 tiredness scale, scores in the pill group fell by about 10 points on average. In the dummy pill group, scores rose by about 7 points. Energy and quality of life also improved more with the pill."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a randomised trial: 217 cancer patients getting radiotherapy were split by chance into two groups. One took a daily pill and the other a dummy pill. Patients did not know which they had, and 186 were analysed."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Tiredness is very common during radiotherapy and is often hard to treat. A low-dose option could help patients keep up with daily life, but it needs more testing before it could be used in practice."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an unreviewed preprint from one hospital in India. The pill modestly raised blood pressure, so it would need monitoring. About 1 in 7 patients were left out of the final analysis."
+        }
+      ],
+      "caption": "Researchers tested whether a low daily dose of modafinil, a drug usually used for sleepiness, could reduce fatigue in people receiving curative radiotherapy. Patients were randomly assigned to the pill or a placebo, and neither group knew which they received. Fatigue scores fell in the pill group and rose in the placebo group, with better energy and quality of life reported. The pill also helped patients keep their body weight, but it caused a modest rise in blood pressure. This is a preprint that has not yet been peer reviewed, and the trial was single-centre with some patients excluded from analysis, so the results need confirmation in larger studies.",
+      "key_terms": [
+        {
+          "term": "Placebo",
+          "definition": "An inactive dummy treatment, used so researchers can compare it against the real treatment."
+        },
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to groups by chance, which helps make the groups fairly comparable."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:34:23.410Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.04.26369632",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-06",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369632v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369632",
+      "title": "Certainty-Severity-Celerity: What Shapes Individuals' Protective Behavior in Bacterial Epidemics?",
+      "hook": "Why people choose antibiotics over vaccines",
+      "plain_summary": "A model suggests that how people judge risk and time can push them away from vaccines and toward antibiotics.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "bacterial infection",
+        "vaccination",
+        "antibiotics",
+        "behavior",
+        "epidemic modelling",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In a computer model, people's risk and time biases could make antibiotics win over vaccines, even when vaccines cost less. Strong biases produced the largest burden of severe illness, deaths and resistance."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a mathematical simulation, not a study of real patients. Researchers built a model of how a bacterial disease spreads and how people choose protection based on perceived costs, risks and delays."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Making treatments cheaper may not raise vaccine uptake if people's biases stay the same. Future doctors may need to address how patients perceive risk and time, not just costs."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint that has not been peer reviewed, and it is based on modelled assumptions rather than real-world data. It shows what could happen, not what does happen."
+        }
+      ],
+      "caption": "Researchers built a mathematical model of a bacterial epidemic in which people choose between vaccination, antibiotic treatment, or no protection. The choices are shaped by three biases: overweighting unlikely risks, giving more weight to severity, and preferring immediate rewards over later ones. In the model, strong biases could shift the population from favouring vaccines to favouring antibiotics, and the antibiotic-heavy scenario led to more severe disease, deaths and resistance. The authors conclude that fixing costs alone may not restore vaccine uptake unless these underlying biases are addressed. This is a non-peer-reviewed preprint based on simulation, so the results are theoretical.",
+      "key_terms": [
+        {
+          "term": "Compartmental model",
+          "definition": "A simulation that divides a population into groups, such as susceptible, infected and recovered, and tracks how people move between them."
+        },
+        {
+          "term": "Hyperbolic discounting",
+          "definition": "A tendency to value rewards far more when they arrive sooner, so distant benefits or costs feel smaller than they are."
+        },
+        {
+          "term": "Reproduction number",
+          "definition": "The average number of new infections caused by one infected person; below 1 means an outbreak tends to die out."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:34:18.143Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.04.26369658",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-06",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369658v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369658",
+      "title": "Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing",
+      "hook": "Tracking outbreaks using wastewater germ detection",
+      "plain_summary": "Researchers found a way to estimate how fast viruses spread using simple yes-or-no wastewater testing.",
+      "emoji": "🚰",
+      "specialty": "Public Health",
+      "tags": [
+        "wastewater surveillance",
+        "reproduction number",
+        "metagenomic sequencing",
+        "infectious disease tracking",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Scientists built a method that estimates how fast a virus is spreading using only whether it is detected in sewage. It can also use genetic sequencing read counts. The results broadly matched those from clinical data and quantitative sewage testing."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a computer-based analysis, not a patient trial. Researchers first simulated detections from SARS-CoV-2 sewage measurements in Zurich. They then applied the method to more than 2,400 US wastewater samples from 32 locations across 22 states."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Wastewater can reveal community infections before people see doctors. Public health teams may use this approach to track several viruses, even when labs only report detected or not detected. This could help guide earlier responses."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been checked by independent peer reviewers. Sewage results reflect population trends, not individual infections, and the method's accuracy depends on how the samples were collected and sequenced."
+        }
+      ],
+      "caption": "This preprint describes a Bayesian method for estimating the reproduction number, the average number of people each infected person passes a virus to, over time. Unlike most approaches, it works with simple detected or not-detected wastewater results, and can also use relative read counts from metagenomic sequencing. The authors tested it on SARS-CoV-2 data from Zurich and on more than 2,400 US wastewater samples covering six viruses. Their estimates were compared with droplet digital PCR wastewater measurements and clinical surveillance. Because the work has not yet been peer reviewed, its conclusions should be treated as provisional.",
+      "key_terms": [
+        {
+          "term": "Reproduction number (R)",
+          "definition": "The average number of new infections caused by one infected person. Above 1 means an outbreak is growing; below 1 means it is shrinking."
+        },
+        {
+          "term": "Metagenomic sequencing",
+          "definition": "Reading all the genetic material in a sample at once, so many different microbes can be identified from one test."
+        },
+        {
+          "term": "Bayesian approach",
+          "definition": "A statistical method that updates an estimate as new data arrive, combining prior knowledge with observed results."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-09T19:34:18.671Z"
+    },
     {
       "id": "pubmed-43148585",
       "source": "PubMed",
