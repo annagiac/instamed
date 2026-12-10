@@ -1,6 +1,1189 @@
 {
-  "updated": "2026-12-09T19:34:23.438Z",
+  "updated": "2026-12-10T21:33:43.099Z",
   "items": [
+    {
+      "id": "pubmed-43164535",
+      "source": "PubMed",
+      "journal": "Journal of Clinical Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164535/",
+      "doiUrl": "https://doi.org/10.1200/JCO-26-02543",
+      "title": "Omission of Surgery in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy: The Single-Arm Confirmatory Trial JCOG1806 (AMATERAS-BC).",
+      "hook": "Some breast cancer patients may be able to skip surgery",
+      "plain_summary": "In a single-group study, women whose tumours seemed gone after pre-surgery treatment mostly stayed free of spread without operations.",
+      "emoji": "🎗️",
+      "specialty": "Oncology",
+      "tags": [
+        "breast cancer",
+        "HER2-positive",
+        "surgery omission",
+        "radiotherapy",
+        "clinical trial",
+        "JCOG1806"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Of 195 women whose tumours appeared gone after treatment, skipping breast and armpit surgery was workable. After 3 years, 98.5% had not developed distant spread (about 98 in 100)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A single-arm trial: 342 eligible women aged 20 to 74 with early HER2-positive breast cancer all received chemotherapy plus targeted therapy first. Those with no detectable tumour on exam and scans had surgery omitted."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Surgery is the usual standard, so this suggests some patients may avoid an operation. Future doctors will need to know which patients qualify and how to discuss this option."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "There was no comparison group, so this cannot prove skipping surgery is as safe as having it. Follow-up was about 4 years, which is short for cancer outcomes."
+        }
+      ],
+      "caption": "This Japanese-led (JCOG is the study group's name) multicentre trial tested whether women with early HER2-positive breast cancer could skip breast and armpit surgery after a strong response to pre-surgery treatment. Among 195 women whose tumours appeared gone on physical exam and imaging, 98.5% were free of distant spread at 3 years. Local recurrence was low at 1.5%, and overall survival was 99%. Because every participant received the same approach and there was no comparison group, the results support surgery omission as an option rather than proving it is equivalent to surgery. Longer follow-up and comparison studies are needed.",
+      "key_terms": [
+        {
+          "term": "Primary systemic therapy",
+          "definition": "Drug treatment (such as chemotherapy) given before surgery to shrink a tumour and treat cancer cells throughout the body."
+        },
+        {
+          "term": "Distant metastasis-free survival",
+          "definition": "The time a patient lives without cancer spreading to organs far from the original tumour, such as the lungs or bones."
+        },
+        {
+          "term": "Single-arm trial",
+          "definition": "A study in which all participants receive the same treatment and are compared with past results rather than a separate control group."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:03.622Z"
+    },
+    {
+      "id": "pubmed-43163709",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163709/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101724",
+      "title": "Buprenorphine initiation in substance use disorder specialty clinics versus non-specialty clinics and treatment retention and mortality among US veterans with opioid use disorder: a retrospective cohort study.",
+      "hook": "Where you get opioid addiction medicine may matter",
+      "plain_summary": "Veterans who started addiction medicine at specialist clinics stayed on treatment a bit longer and had slightly fewer deaths.",
+      "emoji": "🩺",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "opioid use disorder",
+        "buprenorphine",
+        "veterans",
+        "addiction treatment",
+        "retrospective cohort",
+        "treatment retention"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Veterans who started buprenorphine at addiction specialty clinics were somewhat less likely to stop treatment within 1 and 3 years. At 3 years, they also had slightly fewer deaths, though the 1-year death difference was not clear."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective cohort study: researchers reviewed past electronic health records of about 32,400 US veterans with opioid use disorder, comparing specialty clinics with general clinics. The groups were adjusted statistically for differences between them."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Buprenorphine is a first-line treatment for opioid addiction, and more of it is now prescribed in general clinics. Knowing where patients do best helps guide care and referrals."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an observational study, so it shows an association, not proof that specialty clinics cause better outcomes. Patients may differ in ways the data did not capture, and stopping treatment was common in both settings."
+        }
+      ],
+      "caption": "This study looked at US veterans with opioid use disorder who started buprenorphine, a first-line medicine for opioid addiction. Using health records from 2006 to 2019, researchers compared those who started at addiction specialty clinics with those who started at general clinics. Patients at specialty clinics were somewhat less likely to stop treatment at 1 and 3 years, and had slightly lower death rates at 3 years. The 1-year death difference was compatible with no difference. Because the study was observational, it shows an association rather than proof of cause, and treatment discontinuation was common in both groups.",
+      "key_terms": [
+        {
+          "term": "Opioid use disorder",
+          "definition": "A medical condition involving problematic, continued opioid use despite harm, often called opioid addiction."
+        },
+        {
+          "term": "Buprenorphine",
+          "definition": "A medicine used to treat opioid addiction by easing cravings and withdrawal, given under medical supervision."
+        },
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing records of a group of people over time to compare outcomes between exposures."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:32:58.817Z"
+    },
+    {
+      "id": "pubmed-43164169",
+      "source": "PubMed",
+      "journal": "Læknablaðið (Icelandic Medical Journal)",
+      "country": "🇮🇸",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164169/",
+      "doiUrl": "https://doi.org/10.17992/lbl.2026.12.926",
+      "title": "[Primary aldosteronism: a common, serious, yet substantially underdiagnosed cause of hypertension].",
+      "hook": "A common, hidden cause of high blood pressure",
+      "plain_summary": "Many people with high blood pressure may have a hidden hormone problem that doctors often miss.",
+      "emoji": "🩺",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "high blood pressure",
+        "hormones",
+        "screening",
+        "primary aldosteronism",
+        "underdiagnosis"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Primary aldosteronism, an overproduction of a hormone that raises blood pressure, is the most common known cause of high blood pressure with a clear underlying reason. Fewer than 1 in 100 cases are diagnosed."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a single new experiment. The authors pulled together earlier studies on how common the condition is, its complications, and its treatment, plus new 2025 guidelines."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Among people with high blood pressure, estimates range from about 5 to 14 percent in primary care. The condition raises the risk of heart attack, stroke, heart failure and kidney disease, and treatment can lower that risk."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a review of existing research, so its conclusions depend on the quality of the studies it summarises. The hormone problem can also be missed because low potassium, once a key clue, is often absent."
+        }
+      ],
+      "caption": "This review article from the Icelandic Medical Journal explains primary aldosteronism, a condition where the adrenal glands release too much of the hormone aldosterone. It is the most common identifiable cause of high blood pressure, yet fewer than 1 percent of cases are diagnosed. The condition is linked to heart attack, stroke, heart failure, kidney disease and diabetes, partly through direct harm to tissues beyond blood pressure. Recent guidelines from the Endocrine Society and the European Society of Cardiology now recommend screening everyone with high blood pressure for it, and the review summarises the 2025 approach.",
+      "key_terms": [
+        {
+          "term": "Aldosterone",
+          "definition": "A hormone made by the adrenal glands that helps the body hold on to salt and water, which raises blood pressure when too much is made."
+        },
+        {
+          "term": "Hypokalemia",
+          "definition": "Abnormally low potassium levels in the blood."
+        },
+        {
+          "term": "Essential hypertension",
+          "definition": "High blood pressure with no single identifiable cause, the most common type."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:32:58.551Z"
+    },
+    {
+      "id": "pubmed-43161438",
+      "source": "PubMed",
+      "journal": "Hypertension Research",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161438/",
+      "doiUrl": "https://doi.org/10.1038/s41440-026-02895-z",
+      "title": "Accelerated post-hypertension cognitive decline in middle-aged and older Chinese adults: evidence from the CHARLS.",
+      "hook": "Blood pressure may speed up thinking decline",
+      "plain_summary": "In a large study of Chinese adults, thinking skills dropped faster after high blood pressure appeared.",
+      "emoji": "🧠",
+      "specialty": "Aging & Geriatrics",
+      "tags": [
+        "hypertension",
+        "cognitive decline",
+        "aging",
+        "China",
+        "blood pressure",
+        "dementia risk",
+        "CHARLS"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "After people developed high blood pressure, their overall thinking scores declined a little faster than before. The drop was small, about 0.016 standard deviations per year."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers followed 7,703 middle-aged and older adults in China over several years. This was a prospective cohort study: people were observed over time, not randomly assigned to groups."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blood pressure may be a target for protecting memory later in life. Doctors may need to consider thinking health when managing high blood pressure, though more research is needed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that high blood pressure causes faster decline. Subgroup differences were exploratory and need confirmation in future studies."
+        }
+      ],
+      "caption": "This study used data from the China Health and Retirement Longitudinal Study to follow middle-aged and older adults over time. Among 7,703 participants, 2,483 developed high blood pressure during follow-up. Their thinking test scores declined faster after the diagnosis, especially for overall cognition and attention and calculation. Some subgroups, such as people diagnosed at ages 55 to 64 and current smokers, seemed to show larger declines, but these results are exploratory. Because this was an observational study, it cannot prove that high blood pressure directly causes cognitive decline.",
+      "key_terms": [
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a group of people over time to see who develops a condition and what factors were linked to it."
+        },
+        {
+          "term": "Standard deviation (SD)",
+          "definition": "A measure of how spread out scores are around the average; a change of 0.016 SD per year is a very small shift."
+        },
+        {
+          "term": "Linear mixed-effects model",
+          "definition": "A statistical method that tracks changes over time within each person while accounting for differences between people."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:02.983Z"
+    },
+    {
+      "id": "pubmed-43152797",
+      "source": "PubMed",
+      "journal": "Indian Journal of Medical Research",
+      "country": "🇮🇳",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152797/",
+      "doiUrl": "https://doi.org/10.25259/IJMR_742_2026",
+      "title": "Comparison of episiotomy outcomes and obstetric anal sphincter injury (OASIS) using Episcissors-60 vs. Busch scissors: A randomised controlled trial.",
+      "hook": "New scissors may reduce serious tears during childbirth",
+      "plain_summary": "A trial of 400 first-time mothers found a special cutting tool caused fewer severe tears.",
+      "emoji": "✂️",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "childbirth",
+        "episiotomy",
+        "perineal tears",
+        "randomised trial",
+        "women's health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Severe tears reaching the anal sphincter were less common with Episcissors-60: about one-third as many as with standard scissors (2.5% vs 7.5% of births)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: 400 first-time mothers giving vaginal birth were split by chance into two groups of 200. One group had cuts made with Episcissors-60, the other with standard Busch scissors."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Severe tears can cause lasting problems with bowel control. Cutting at a better angle may help protect the muscle, which is important for anyone assisting deliveries."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a single study of first-time mothers, and the difference in vaginal tears was not statistically significant. Larger studies are needed to confirm the benefit."
+        }
+      ],
+      "caption": "This randomised controlled trial compared two types of scissors used for episiotomy, a cut made to widen the birth opening. Among 400 first-time mothers, the Episcissors-60 group had a wider, more favourable cutting angle and fewer severe tears involving the anal sphincter (2.5% vs 7.5%). Episiotomy length, birth weight and bleeding after birth did not differ between groups. The authors report a 73.3% risk reduction, but the raw counts given in the abstract work out to about two-thirds, so the exact size of the effect is uncertain. The findings suggest a promising tool, but larger studies are needed before firm practice recommendations.",
+      "key_terms": [
+        {
+          "term": "Episiotomy",
+          "definition": "A surgical cut made in the perineum (the skin between the vagina and anus) to widen the opening for birth."
+        },
+        {
+          "term": "OASIS",
+          "definition": "Obstetric anal sphincter injury: a serious tear during childbirth that reaches the ring of muscle controlling the back passage."
+        },
+        {
+          "term": "Randomised controlled trial",
+          "definition": "A study where participants are assigned to treatment groups by chance, allowing fair comparison between them."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:13.758Z"
+    },
+    {
+      "id": "pubmed-43159316",
+      "source": "PubMed",
+      "journal": "Medical Principles and Practice",
+      "country": "🇰🇼",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159316/",
+      "doiUrl": "https://doi.org/10.1159/mpp/adpag052",
+      "title": "Characteristics of Metabolic Dysfunction Associated Steatotic Liver Disease (MASLD) in a Tertiary-Care Center in Kuwait.",
+      "hook": "Fatty liver is common in people with chronic illness",
+      "plain_summary": "A Kuwait hospital study found fat and scarring in the liver are very common among patients with long-term conditions.",
+      "emoji": "🫀",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "fatty liver",
+        "MASLD",
+        "diabetes",
+        "hypertension",
+        "Kuwait",
+        "liver scarring",
+        "elastography"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About half of the patients had fat in their liver, and about 43% had liver scarring (fibrosis). Diabetes was linked to scarring, while diabetes and high blood pressure were linked to fat in the liver."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional study: researchers checked 320 adults at one hospital in Kuwait at a single point in time. Each person had a painless ultrasound-based scan (elastography) measuring liver fat and stiffness."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The condition is now called MASLD (metabolic dysfunction-associated steatotic liver disease), a newer name for fatty liver linked to metabolic problems. Future doctors should screen patients with diabetes or high blood pressure for it."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows associations, not cause and effect, and it came from one hospital, so results may not apply to everyone. Scarring was estimated by a scan, not a liver biopsy."
+        }
+      ],
+      "caption": "This cross-sectional study at a tertiary care hospital in Kuwait examined 320 adults with chronic medical conditions. Using elastography, researchers found that 49.4% had hepatic steatosis (fat in the liver) and 43.1% had fibrosis (liver stiffness suggesting scarring). Hypertension and diabetes were associated with fat in the liver, and diabetes was associated with liver stiffness, after adjusting for age, sex and BMI. HbA1c levels and triglycerides were also linked to fat accumulation, particularly severe steatosis. Because the design was cross-sectional, these findings show links rather than proof that these conditions cause liver damage.",
+      "key_terms": [
+        {
+          "term": "Steatosis",
+          "definition": "Abnormal build-up of fat inside liver cells. It is the first stage of fatty liver disease."
+        },
+        {
+          "term": "Fibrosis",
+          "definition": "Scarring of the liver tissue that develops over time after repeated injury or inflammation."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures health and exposures in a group at one point in time, so it cannot prove cause and effect."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:08.641Z"
+    },
+    {
+      "id": "pubmed-43159668",
+      "source": "PubMed",
+      "journal": "NEJM",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159668/",
+      "doiUrl": "https://doi.org/10.1056/NEJMoa2600885",
+      "title": "Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.",
+      "hook": "One pill may protect kids from cholera",
+      "plain_summary": "Kids living with a cholera patient were much less likely to catch it after one antibiotic dose.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "cholera",
+        "antibiotics",
+        "children",
+        "Bangladesh",
+        "infection prevention"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Children given one antibiotic dose were much less likely to get cholera: about 9 in 100 caught it, versus about 21 in 100 given a placebo (a dummy pill)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This randomised trial in Bangladesh followed 627 children aged 1 to 15 who lived with cholera patients. Households were split by chance into two groups; neither families nor researchers knew who got the antibiotic."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Cholera spreads quickly within families, so protecting close contacts could help limit outbreaks. Before doctors act on this, larger studies and official guidelines would need to confirm it."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Gut bacteria carried more antibiotic-resistance genes right after the dose, but this faded by 6 months. Longer-term effects on resistance and wider use are still unclear."
+        }
+      ],
+      "caption": "Researchers in Bangladesh tested whether a single dose of the antibiotic azithromycin could prevent cholera in children who lived with someone sick with the disease. In this randomised, placebo-controlled trial, children whose households received the antibiotic were far less likely to be infected with the cholera bacterium than those given a placebo. Among children who did not have the bacterium at the start, the difference was especially large. No infections caused by antibiotic-resistant bacteria were seen. The antibiotic briefly changed resistance genes in children's stool, but these changes appeared temporary. The trial was funded by a US government institute and registered as NCT04326478.",
+      "key_terms": [
+        {
+          "term": "Placebo",
+          "definition": "An inactive dummy treatment given to one group so it can be compared with the real treatment."
+        },
+        {
+          "term": "Antimicrobial resistance",
+          "definition": "When bacteria or other microbes change so that antibiotics or other drugs no longer work against them."
+        },
+        {
+          "term": "Culture-confirmed",
+          "definition": "Proven by growing the bacteria in a lab dish from a patient sample, not just by symptoms or a quick test."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:14.445Z"
+    },
+    {
+      "id": "pubmed-43164094",
+      "source": "PubMed",
+      "journal": "Biomolecules & Biomedicine",
+      "country": "🇧🇦",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164094/",
+      "doiUrl": "https://doi.org/10.17305/bb.2026.15132",
+      "title": "R2-R3 versus R2-R4 thoracoscopic sympathectomy for severe facial blushing.",
+      "hook": "A surgery for face blushing: which version works better?",
+      "plain_summary": "Doctors compared two nerve-cutting operations for severe facial blushing, and the milder-extent one looked better.",
+      "emoji": "😳",
+      "specialty": "Surgery",
+      "tags": [
+        "facial blushing",
+        "sympathectomy",
+        "thoracoscopic surgery",
+        "compensatory sweating",
+        "retrospective study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most patients had their blushing fully resolve after the smaller operation (R2-R3): 82%, versus 43% after the larger one (R2-R4). But after accounting for when surgery was done, the gap was no longer statistically significant."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study, meaning researchers looked back at past records. They reviewed 53 patients at one hospital over ten years: 39 had the smaller operation and 14 had the larger one."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Sweating elsewhere on the body is a common side effect of this surgery. The results suggest cutting nerves more widely may bring more sweating without clearly more benefit, which should guide future surgeon choices."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Patients were not randomly assigned, and the larger operation was used only in earlier years. This shows an association, not proof that the smaller operation is better; a prospective trial is needed."
+        }
+      ],
+      "caption": "This retrospective study compared two extents of thoracoscopic sympathectomy, a keyhole surgery that interrupts nerves controlling sweating and blushing, in 53 patients with severe facial blushing. At six months, complete blushing relief was reported by 82% after the smaller R2-R3 procedure versus 43% after R2-R4, but this difference was not statistically significant once calendar period was adjusted for. Compensatory sweating, a known side effect, was more frequent and more intense after R2-R4, though some of these comparisons were also affected by timing. Because the groups were confounded by era and the sample was small, the authors could not confirm an advantage for R2-R3 and found no support for extending the procedure to R4. Prospective studies are needed.",
+      "key_terms": [
+        {
+          "term": "Sympathectomy",
+          "definition": "Surgery that cuts or interrupts part of the sympathetic nerve chain, which controls involuntary functions such as sweating and blood vessel widening."
+        },
+        {
+          "term": "Compensatory sweating",
+          "definition": "Excess sweating in other parts of the body, such as the chest or back, that can follow nerve-interrupting surgery."
+        },
+        {
+          "term": "Confounding",
+          "definition": "When a second factor, such as the year of surgery, distorts the apparent link between the treatment and the outcome."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:09.109Z"
+    },
+    {
+      "id": "pubmed-43161291",
+      "source": "PubMed",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "country": "🇨🇳",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161291/",
+      "doiUrl": "https://doi.org/10.1038/s41392-026-03014-7",
+      "title": "Dynamic oncogene activity metabolically reprograms the tryptophan-kynurenine-AHR axis driving immune evasion and tumor progression in Ewing sarcoma.",
+      "hook": "A cancer's gene switch may help it hide from immunity",
+      "plain_summary": "Scientists found a chain of chemical signals that may help a bone cancer dodge the immune system and spread.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "Ewing sarcoma",
+        "cancer metabolism",
+        "immune evasion",
+        "kynurenine",
+        "AHR pathway",
+        "bone cancer"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "When a key cancer gene switch is turned down, tumors break down tryptophan into kynurenine. This molecule seems to weaken natural killer immune cells and may help tumors grow and spread. These links were seen in patient tumors and lab models."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed primary Ewing sarcoma tumors from patients, measuring chemical levels and gene activity. They then tested the pathway in lab cells, in mice with tumors, and in a model of spread to other sites. The study type is laboratory and animal research, not a trial in patients."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blocking the receptor that kynurenine activates reduced tumor growth and improved immune cell killing in experiments. This suggests a possible future treatment target. A future doctor should know this pathway could be relevant to aggressive bone cancers."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These results come from cell, mouse and patient tumor data, so they do not prove the same effect in people. Patient links show association, not that the pathway directly causes worse outcomes. Human treatment trials would be needed."
+        }
+      ],
+      "caption": "This study looked at Ewing sarcoma, a bone and soft-tissue cancer that mostly affects young people. The researchers found that tumors with lower activity of a driver gene complex showed more activity in a pathway that turns tryptophan into kynurenine. Kynurenine activates a receptor called AHR, which appeared to suppress natural killer immune cells. In lab and mouse experiments, blocking AHR improved immune killing and reduced tumor growth and spread. The work is early and preclinical, so it points to a possible target rather than a ready treatment.",
+      "key_terms": [
+        {
+          "term": "Natural killer (NK) cells",
+          "definition": "Immune cells that can directly destroy cancer cells or virus-infected cells without prior sensitisation."
+        },
+        {
+          "term": "Xenograft model",
+          "definition": "An experiment where human tumor cells are implanted into an animal, usually a mouse, to study growth and treatment."
+        },
+        {
+          "term": "Aryl hydrocarbon receptor (AHR)",
+          "definition": "A protein inside cells that switches on genes in response to certain molecules, including kynurenine."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:20.405Z"
+    },
+    {
+      "id": "pubmed-43142279",
+      "source": "PubMed",
+      "journal": "Singapore Medical Journal",
+      "country": "🇸🇬",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142279/",
+      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2026-250",
+      "title": "Large language model-based clinical decision support system in primary care: a case study of iterative development, failure mode analysis and physician experience.",
+      "hook": "A clinic's AI helper made fewer errors after upgrade",
+      "plain_summary": "Doctors tested an AI helper that reads old patient records, and bigger AI cut some mistakes.",
+      "emoji": "🩺",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "AI in medicine",
+        "primary care",
+        "clinical decision support",
+        "patient safety",
+        "large language models"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "After switching to a larger AI model, the helper missed far fewer details (13 down to 1) and made fewer medication mix-ups (6 down to 1). Doctors' acceptance of its suggestions, adjusted for errors, rose from about 73% to 81%."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Six primary care doctors tested an AI tool that reads 20 years of patient records. They ran 247 interactions involving 145 patients, comparing two versions of the AI model, and sorted each error by type."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It shows AI helpers for routine care can be built and checked for safety in a real clinic. It also suggests combining AI with fixed clinical guidelines may be more reliable than just using a bigger AI."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a single-clinic case study with no control group and small numbers. It did not test whether patients got better, and the running cost depends on how many people use it."
+        }
+      ],
+      "caption": "Researchers in Singapore tested a large language model based clinical decision support system in a primary care clinic. The tool used 20 years of patient records to help six physicians across 247 interactions involving 145 patients. When the team upgraded to a larger AI model, omissions and medication mix-ups dropped sharply, and physician acceptance rose after errors were excluded. The authors conclude the system is technically feasible, but its economic value depends on interaction volume and needs prospective testing at scale. They also argue that hybrid designs combining AI with guideline-based logic may be more reliable than simply scaling up the model.",
+      "key_terms": [
+        {
+          "term": "Large language model",
+          "definition": "An AI system trained on huge amounts of text that can read and generate written language."
+        },
+        {
+          "term": "Clinical decision support system",
+          "definition": "A software tool that gives clinicians information or suggestions to help them make care decisions."
+        },
+        {
+          "term": "Hallucination",
+          "definition": "When an AI produces confident-sounding information that is false or not supported by the source data."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:22.171Z"
+    },
+    {
+      "id": "pubmed-43148555",
+      "source": "PubMed",
+      "journal": "Georgian Medical News",
+      "country": "🇬🇪",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148555/",
+      "doiUrl": null,
+      "title": "ASSOCIATION OF PCSK9 WITH INFLAMMATORY STATUS, LDL COUPLING, AND EARLY CAROTID WALL THICKENING IN PATIENTS STRATIFIED BY CLINICAL FAMILIAL HYPERCHOLESTEROLEMIA RISK.",
+      "hook": "A blood marker tracks cholesterol and inflammation",
+      "plain_summary": "Researchers checked a blood protein against cholesterol and inflammation in heart-risk patients, in a small study.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "cholesterol",
+        "heart disease",
+        "inflammation",
+        "PCSK9",
+        "carotid arteries",
+        "familial hypercholesterolemia"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Higher levels of a blood protein called PCSK9 went with higher inflammation markers. In one higher-risk group, it also rose along with LDL cholesterol, the 'bad' cholesterol."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cross-sectional study: 50 adults with existing heart or artery disease and high cholesterol, at one centre. Researchers took one snapshot of blood tests and neck artery ultrasounds. Only 32 people had the protein measured."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It hints at a possible link between a family-history-based cholesterol risk score, inflammation and early artery thickening. For future doctors, it is a lead for research, not a change to practice yet."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Only 32 of 50 people had this test, and the study is small and exploratory. Cholesterol-lowering statins may explain some links, so this shows association, not cause."
+        }
+      ],
+      "caption": "This small single-centre study looked at 50 adults with established atherosclerotic heart and blood vessel disease and high cholesterol. Researchers measured a blood protein called PCSK9, along with LDL cholesterol and C-reactive protein, a marker of inflammation. PCSK9 was higher in people with higher inflammation and rose with LDL cholesterol in a group with a higher score for inherited high cholesterol. The link with early carotid artery wall thickening was borderline. The authors say larger studies are needed, and cholesterol-lowering statins and LDL burden may explain some of the differences.",
+      "key_terms": [
+        {
+          "term": "PCSK9",
+          "definition": "A protein made mainly by the liver that reduces the liver's ability to remove LDL cholesterol from the blood."
+        },
+        {
+          "term": "C-reactive protein (CRP)",
+          "definition": "A blood marker the liver releases when the body has inflammation, used as a general sign of it."
+        },
+        {
+          "term": "DLCN score",
+          "definition": "The Dutch Lipid Clinic Network score, a points system estimating how likely someone is to have inherited high cholesterol."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:23.822Z"
+    },
+    {
+      "id": "pubmed-43159525",
+      "source": "PubMed",
+      "journal": "Diabetes Care",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159525/",
+      "doiUrl": "https://doi.org/10.2337/dc26-1634",
+      "title": "Phenotypic Diabetes Clusters and Durability of Glycemic Control With Glucose-Lowering Therapies in the GRADE Comparative Effectiveness Trial.",
+      "hook": "Diabetes types may not predict which pill works",
+      "plain_summary": "Researchers sorted type 2 diabetes patients into groups, but the groups did not reliably predict who would need a different treatment.",
+      "emoji": "🩺",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "type 2 diabetes",
+        "diabetes subtypes",
+        "GRADE trial",
+        "blood sugar control",
+        "treatment response"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People with type 2 diabetes fell into five groups. Blood sugar control slipped at different speeds across groups, but sorting people this way did not predict treatment failure better than standard clinical measures."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A post hoc analysis of a large randomised trial of 4,777 adults already taking metformin. A randomised trial splits patients by chance into treatment groups. Researchers compared how long blood sugar stayed controlled."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may be tempted to use diabetes subtypes to choose drugs. This study suggests these groups describe differences between patients but should not yet guide which second-line medicine to pick."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a secondary analysis of one trial, not a prespecified test. Results may not apply to everyone, and the groups did not improve predictions beyond routine blood tests."
+        }
+      ],
+      "caption": "This analysis of the GRADE trial grouped 4,777 adults with type 2 diabetes into five clusters based on age at diagnosis, body weight, islet antibodies, HbA1c and insulin-related measures. The largest group had obesity-related diabetes, and the smallest had insulin-deficient diabetes. Blood sugar control failed earliest in the insulin-deficient group and latest in the insulin-resistant group. Only one comparison, liraglutide versus sitagliptin, differed by cluster, with a benefit seen only in the mild obesity-related group. The authors conclude that clusters describe patient variation rather than predicting failure or guiding drug choice.",
+      "key_terms": [
+        {
+          "term": "HbA1c",
+          "definition": "A blood test showing average blood sugar over about three months; higher values mean poorer long-term control."
+        },
+        {
+          "term": "Post hoc analysis",
+          "definition": "An analysis of existing trial data performed after the study ended, not one planned in advance, so findings are more exploratory."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A measure comparing how quickly an event happens in two groups; a value below 1 means the event happens more slowly in the treated group."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:18.999Z"
+    },
+    {
+      "id": "pubmed-43163587",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Europe",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163587/",
+      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101950",
+      "title": "Clinical utility of whole-genome and transcriptome sequencing in children with solid tumours: a nationwide population-based cohort study.",
+      "hook": "A deep gene test for children's tumours",
+      "plain_summary": "Sweden tested a full genetic scan on sick children's tumours, and it often helped doctors understand the cancer.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "childhood cancer",
+        "genetic testing",
+        "genome sequencing",
+        "Sweden",
+        "paediatric oncology"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Across Sweden, a full genome scan of children's tumours gave useful information for most patients, about 93%. It changed treatment for about 1 in 10 (10%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers looked at nearly 1,000 children with suspected solid tumours over 40 months at all six Swedish children's cancer centres. Around 520 had the detailed tumour scan. This was a population study: it tracked everyone in a defined group, not a comparison trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will increasingly order genetic scans at diagnosis. Finding treatment targets, such as drugs aimed at specific gene changes, can guide care, and about 36% of children had a potential target."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Only about 1 in 10 treatments actually changed, so the benefit is real but modest. The study shows what the scans found, not that they improved survival."
+        }
+      ],
+      "caption": "This nationwide Swedish study tested whole-genome and transcriptome sequencing, which reads a tumour's DNA and its active genes, in children with suspected solid tumours. Of about 520 children scanned, roughly 93% had clinically relevant findings and 54% gained information beyond standard tests. Potential treatment targets were found in 36%, and treatment was changed in 10%, mostly through precision drugs or protocol changes. Added value was highest in peripheral neuroblastic tumours. The authors conclude that genomic diagnostics are feasible and worth wider use, but the study does not directly measure long-term outcomes.",
+      "key_terms": [
+        {
+          "term": "Whole-genome sequencing",
+          "definition": "A method that reads the entire genetic code (DNA) of a sample to look for changes that may drive disease."
+        },
+        {
+          "term": "Transcriptome sequencing",
+          "definition": "A method that reads which genes are actively switched on in a sample, showing how cells are behaving."
+        },
+        {
+          "term": "Germline",
+          "definition": "Genetic material inherited from parents, present in every cell of the body, as opposed to changes that appear only in a tumour."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:28.382Z"
+    },
+    {
+      "id": "pubmed-43161235",
+      "source": "PubMed",
+      "journal": "Cancer Science",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161235/",
+      "doiUrl": "https://doi.org/10.1111/cas.70615",
+      "title": "Spatial Niches in the Tumor Microenvironment of Subcutaneous Panniculitis-Like T-Cell Lymphoma.",
+      "hook": "Mapping the immune neighborhood of a rare lymphoma",
+      "plain_summary": "Scientists mapped where immune cells sit inside a rare skin-fat cancer, to find clues for future treatments.",
+      "emoji": "🗺️",
+      "specialty": "Oncology",
+      "tags": [
+        "lymphoma",
+        "tumor microenvironment",
+        "spatial imaging",
+        "immune cells",
+        "rare cancer"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Immune cells that attack the tumor sat close to certain inflammatory immune cells. The team found 4 tumor-linked clusters of neighboring cells, with signalling molecules that may be possible drug targets."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used a detailed imaging method on tissue samples from 3 patients with this lymphoma and 3 normal skin samples. They analysed about 540,000 individual cells, looking at where each cell sat."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "This lymphoma is rare and poorly understood. Knowing which cells cluster together and how they talk to each other may point future doctors toward new treatment targets."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Only 3 patients were studied, so results may not apply to everyone. These are candidate pathways only; the study does not prove they cause the disease or that treating them will help."
+        }
+      ],
+      "caption": "This study looked at subcutaneous panniculitis-like T-cell lymphoma, a rare cancer that grows in the fat layer under the skin. Using a high-detail imaging method on tissue from three patients and three control skin samples, the researchers mapped the position of about 540,000 cells. They found tumor-associated groups of immune cells, called spatial niches, enriched in cytotoxic T cells and macrophages, with active interferon and inflammatory signals. The team nominated several chemical signalling pathways, including CXCL9/10-CXCR3 and CCL5/8-CCR1, as candidate targets. Because the sample was very small and the work is descriptive, these pathways need testing in larger studies before any clinical conclusions.",
+      "key_terms": [
+        {
+          "term": "T-cell lymphoma",
+          "definition": "A cancer that starts in T cells, a type of white blood cell that helps the immune system fight infection."
+        },
+        {
+          "term": "Tumor microenvironment",
+          "definition": "The mix of normal cells, immune cells and signalling molecules surrounding a tumor, which can help or hinder its growth."
+        },
+        {
+          "term": "Spatial niche",
+          "definition": "A small region of tissue where particular cell types sit together and likely interact with one another."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:28.823Z"
+    },
+    {
+      "id": "pubmed-43152791",
+      "source": "PubMed",
+      "journal": "Indian Journal of Medical Research",
+      "country": "🇮🇳",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152791/",
+      "doiUrl": "https://doi.org/10.25259/IJMR_729_2026",
+      "title": "Recombinant proteins in the serodiagnosis of visceral leishmaniasis: Current status and future directions.",
+      "hook": "Better tests for a deadly parasite disease",
+      "plain_summary": "Researchers reviewed studies on new lab-made protein tests for a parasite disease that is hard to diagnose.",
+      "emoji": "🦟",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "visceral leishmaniasis",
+        "diagnosis",
+        "recombinant proteins",
+        "neglected tropical disease",
+        "scoping review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Lab-engineered protein antigens promise more accurate detection of visceral leishmaniasis, a serious parasite disease. Combined 'chimeric' versions appeared to perform best."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a scoping review, a broad survey of existing studies, covering 2000 to 2025 across PubMed, Scopus and Web of Science. Of 686 studies found, 32 used a lab-made protein and tested human samples."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Visceral leishmaniasis can be fatal if missed, and current tests are often inadequate in affected regions. Better tests could speed diagnosis and help limit spread."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Results vary by region, and the tests may be less sensitive in people with weakened immune systems. Many approaches are still being developed and are not yet in routine use."
+        }
+      ],
+      "caption": "Visceral leishmaniasis is a serious tropical parasite disease that is often diagnosed late, especially in poorer endemic areas. This scoping review looked at published studies using lab-engineered Leishmania protein antigens to detect the disease in people. Of 686 studies identified, 32 met the criteria, and the authors suggest that chimeric antigens may offer the highest sensitivity and specificity. The review also notes challenges such as regional differences, coinfections, cost and sample collection risks. Reduced sensitivity in immunocompromised patients remains a limitation. Emerging multi-epitope, multiplex, AI-guided and point-of-care approaches are highlighted as promising directions.",
+      "key_terms": [
+        {
+          "term": "Recombinant protein",
+          "definition": "A protein made in the lab using genetic engineering, often by inserting a gene into bacteria or yeast to produce it."
+        },
+        {
+          "term": "Chimeric antigen",
+          "definition": "A single engineered molecule combining pieces of several different parasite proteins, designed to be recognised by the immune system."
+        },
+        {
+          "term": "Endemic",
+          "definition": "Present in a particular region or population on an ongoing basis, rather than only occasionally arriving from elsewhere."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:31.807Z"
+    },
+    {
+      "id": "pubmed-43143601",
+      "source": "PubMed",
+      "journal": "Annals of Saudi Medicine",
+      "country": "🇸🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143601/",
+      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.405",
+      "title": "Long-term outcomes and adrenal recovery in critically ill patients with corticosteroid insufficiency: a regional retrospective cohort study.",
+      "hook": "Stress hormone shortage common in intensive care patients",
+      "plain_summary": "Many critically ill patients had low stress hormone levels, and few were rechecked after leaving hospital.",
+      "emoji": "🩺",
+      "specialty": "Emergency & Critical Care",
+      "tags": [
+        "critical care",
+        "adrenal function",
+        "steroids",
+        "intensive care",
+        "hormones",
+        "retrospective study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About a third of tested patients (118 of 364) had low levels of the body's stress hormone, cortisol. This was more common in people with brain or nerve conditions and those on breathing machines."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective cohort study: researchers looked back at the records of 390 adult intensive care patients at one Riyadh hospital who were treated with steroids for suspected low stress hormone, from 2016 to 2024."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Critically ill patients may need stress hormone checks and steroid treatment. Yet after discharge, only 25 of 168 living patients (about 15%) were formally tested, so long-term effects remain unclear."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was one hospital looking back at records, so it shows links, not proof of cause. Few patients were retested later, and small numbers limit some of the analyses."
+        }
+      ],
+      "caption": "This study from King Abdulaziz Medical City in Riyadh reviewed 390 adult intensive care patients who were treated with steroids for suspected low cortisol, a condition called critical illness-related corticosteroid insufficiency. About one in three patients with a cortisol test met the criteria for this condition. It was more common in patients with neurological conditions and in those needing mechanical ventilation. Only a small fraction of survivors were formally assessed afterwards, so whether their adrenal glands recovered is still largely unknown. Because the design was retrospective and single-center, the findings describe associations rather than causes.",
+      "key_terms": [
+        {
+          "term": "Corticosteroid insufficiency",
+          "definition": "When the body does not make enough of its natural steroid hormones, such as cortisol, to cope with severe stress like critical illness."
+        },
+        {
+          "term": "HPA axis",
+          "definition": "The hypothalamus, pituitary gland and adrenal glands working together as a chain that controls cortisol release."
+        },
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing medical records of a group of patients over time to compare outcomes."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:32.810Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.04.26369682",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-07",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369682",
+      "title": "Generative Large Language Models for Automated Pathology Report Error Detection",
+      "hook": "AI may catch mistakes in cancer lab reports",
+      "plain_summary": "Researchers tested AI tools for catching mistakes in lab reports that describe biopsy results.",
+      "emoji": "🔬",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "AI",
+        "pathology",
+        "medical errors",
+        "language models",
+        "patient safety",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The best AI tool correctly spotted errors about 92% of the time on a 0-to-1 score of 0.92. It beat an older AI model (0.79). Gains were clearest for changes over time and negated findings."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers built 1,322 pairs of lab reports: one correct version and one with a planted error. Most came from a real cancer data archive, and the rest were AI-generated. Models were then tested on new reports."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Mistakes in pathology reports can affect treatment decisions. Automated checks could flag errors before they reach patients, helping doctors trust their records."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been peer reviewed. Many errors were planted, not real-world mistakes, so results in busy hospitals may differ."
+        }
+      ],
+      "caption": "This preprint tested large language models, the AI systems behind chatbots, on finding four kinds of errors in pathology reports: wrong left or right side, changes over time, negated findings, and typing mistakes. The team built 1,322 pairs of correct and error-containing reports, using real cancer archive reports and AI-generated ones. Two expert reviewers agreed with the planted error labels for 88.9% of 198 synthetic reports. The top model scored 0.92 on a macro F1 score, outperforming a smaller older model that scored 0.79. Because the study has not been peer reviewed and used mostly planted errors, its real-world value still needs testing.",
+      "key_terms": [
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted online before it has been checked by independent experts through peer review."
+        },
+        {
+          "term": "Zero-shot prompting",
+          "definition": "Asking an AI model to do a task with only instructions and no worked examples first."
+        },
+        {
+          "term": "Macro F1 score",
+          "definition": "A 0-to-1 accuracy measure that balances precision and recall, averaged across all error types; higher is better."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:41.641Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.04.26369667",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-07",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369667v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369667",
+      "title": "Measurement of performance bias in an AI based Type II Diabetes co-morbidity decision support tool",
+      "hook": "An AI tool may work worse for poorer patients",
+      "plain_summary": "A new study found an AI diabetes tool made more mistakes for patients from less affluent areas.",
+      "emoji": "⚖️",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "AI bias",
+        "type 2 diabetes",
+        "health inequality",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "An AI tool that helps doctors spot other conditions in people with type 2 diabetes made more wrong predictions for the most deprived patients. Overall accuracy looked good, but the errors were uneven across groups."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers built two versions of the AI using patient records, including each patient's area deprivation score. They tested both versions on a set of patients split into the most deprived and more affluent groups, then counted false alarms and missed cases."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "A tool can look reliable on average while quietly serving some patients worse. Future doctors should ask how an AI was tested across different groups before trusting its suggestions."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been checked by other experts. It also shows a difference in performance, not the reason behind it, and the AI was not tested in real clinics."
+        }
+      ],
+      "caption": "Researchers tested an AI decision support tool for type 2 diabetes patients with other health conditions. They compared its performance between the most deprived and more affluent patients, using two versions of the model. The tool made more false positive and false negative predictions for the most deprived group, and this gap was larger in the version that filled in missing data. The authors argue that AI tools should be transparently reported for uneven performance and that better data collection, especially from deprived patients, could reduce bias. This work is a non-peer-reviewed preprint.",
+      "key_terms": [
+        {
+          "term": "False negative",
+          "definition": "A test result that says a condition is absent when the patient actually has it."
+        },
+        {
+          "term": "False positive",
+          "definition": "A test result that says a condition is present when the patient actually does not have it."
+        },
+        {
+          "term": "Data imputation",
+          "definition": "Filling in missing values in a dataset using estimates, so the data can be used for analysis."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:37.001Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.04.26369602",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-07",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369602v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369602",
+      "title": "The Association Between Pollution and Hypertrophic Cardiomyopathy Prevalence",
+      "hook": "Pollution near factories linked to thick heart muscle",
+      "plain_summary": "A Maryland study found more nearby industrial pollution went with more people having a thickened heart muscle.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "pollution",
+        "heart muscle",
+        "environment",
+        "preprint",
+        "Maryland",
+        "hypertrophic cardiomyopathy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Areas with more nearby pollution tended to have more people with a thickened heart muscle. The link was weak overall, but somewhat stronger in people without a known gene change."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed records of 884 adults with this condition in one Maryland health system, from 2016 to 2024. They compared patients' home areas with 663 regulated pollution sites. It was an observational study, not a trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors usually treat this condition as purely inherited. If the environment adds to the risk, it could change how we screen patients and which exposures we advise them to avoid."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows a link, not proof that pollution causes the disease. It is a preprint that has not yet been peer reviewed, and the link was weak."
+        }
+      ],
+      "caption": "This preprint analysed 884 adults with hypertrophic cardiomyopathy, a thickening of the heart wall, from a Maryland health system. Places with more nearby regulated pollution sites tended to have higher rates of the condition, though the overall correlation was weak. The link was somewhat stronger in patients without a known disease-linked gene variant. Researchers also identified inorganic nitrate, a pollutant abundant near these facilities, which tracked with disease rates. Separate heart tissue samples showed nitrate-related pathways connected to genes involved in the condition. The study is not peer reviewed and shows an association only, not a cause.",
+      "key_terms": [
+        {
+          "term": "Hypertrophic cardiomyopathy",
+          "definition": "A condition where the heart muscle wall becomes abnormally thick, which can make it harder for the heart to fill or pump blood."
+        },
+        {
+          "term": "Prevalence",
+          "definition": "The share of people in a group who have a condition at a given point in time."
+        },
+        {
+          "term": "Genotype-negative",
+          "definition": "Describes a person in whom no known disease-linked gene variant has been found."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:42.726Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.04.26369635",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-07",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369635v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369635",
+      "title": "A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India",
+      "hook": "Sewage samples revealed shifting coronavirus variants in India",
+      "plain_summary": "Scientists sequenced virus genes from 28 sewage samples to follow which coronavirus versions spread in Rajasthan.",
+      "emoji": "🚰",
+      "specialty": "Public Health",
+      "tags": [
+        "wastewater surveillance",
+        "SARS-CoV-2",
+        "Omicron",
+        "India",
+        "genomic surveillance",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Over seven months, the dominant Omicron-family coronavirus versions in sewage shifted from earlier types (BA.1.1 and BA.2) toward newer XBB types. This broadly matched clinical surveillance reports."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed 28 untreated sewage samples from Rajasthan, India, collected December 2022 to June 2023. They sequenced each sample's virus genetic code to identify which variant lineages (related virus families) were present."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Sewage sequencing can show community-wide virus changes without testing every person. It may help health teams notice new variants early, as a complement to clinical testing."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. Accuracy depended on sequencing quality and depth, and rare variants may be missed."
+        }
+      ],
+      "caption": "This preprint analysed 28 sewage samples from Rajasthan, India, collected between December 2022 and June 2023. Using long-read genetic sequencing, the researchers identified which versions of the SARS-CoV-2 virus were present over time. The dominant variants shifted from earlier Omicron lineages (BA.1.1 and BA.2) toward newer XBB lineages, a pattern broadly consistent with clinical surveillance reports. The authors found that how much genetic data could be recovered from each sample strongly affected how confidently variants could be identified. The study suggests wastewater sequencing could complement clinical surveillance, though it has not yet been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Lineage",
+          "definition": "A family tree grouping of closely related virus versions that share common genetic changes."
+        },
+        {
+          "term": "Sequencing depth",
+          "definition": "How many times a given stretch of genetic code is read; higher depth gives more reliable results."
+        },
+        {
+          "term": "Recombinant",
+          "definition": "A virus formed when two different variants swap genetic segments within the same host."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-10T21:33:43.099Z"
+    },
     {
       "id": "pubmed-43154618",
       "source": "PubMed",
