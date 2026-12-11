@@ -1,6 +1,1189 @@
 {
-  "updated": "2026-12-10T21:33:43.099Z",
+  "updated": "2026-12-11T22:35:29.905Z",
   "items": [
+    {
+      "id": "pubmed-43170720",
+      "source": "PubMed",
+      "journal": "JAMA",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170720/",
+      "doiUrl": "https://doi.org/10.1001/jama.2026.23982",
+      "title": "Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.",
+      "hook": "Chilled saline during stroke surgery may help recovery",
+      "plain_summary": "In a trial in China, cooling blood during clot removal was linked to more people living independently.",
+      "emoji": "🧊",
+      "specialty": "Neurology",
+      "tags": [
+        "stroke",
+        "thrombectomy",
+        "neuroprotection",
+        "randomized trial",
+        "China"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 55% of patients given cooled saline were functionally independent at 90 days, versus about 40% given room-temperature saline."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomized trial at 26 Chinese stroke centers enrolled 262 adults with a blocked large brain artery. Chance decided who got cold saline (129) or room-temperature saline (133)."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Clot removal is standard for large-artery stroke, yet nearly half of patients stay dependent on others. A simple add-on that protects brain tissue could improve everyday recovery if confirmed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is one trial and needs independent confirmation before use. Doctors and patients knew which treatment was given, and pneumonia was more common in the cooled group (43% vs 38%)."
+        }
+      ],
+      "caption": "Researchers tested whether cooling the blood supply to the brain during endovascular thrombectomy, a procedure that removes a blood clot through a catheter, improves recovery after stroke. In this randomized trial of 262 adults, 54.7% of those receiving cooled saline were functionally independent at 90 days, compared with 39.8% receiving room-temperature saline. Serious bleeding and death were not clearly different between groups. Pneumonia was more frequent in the cooled group. The trial was open-label, so the treatment was not hidden, and the authors state that independent confirmation is required before clinical adoption.",
+      "key_terms": [
+        {
+          "term": "Endovascular thrombectomy",
+          "definition": "A procedure where a thin catheter is threaded through the arteries to pull out a blood clot blocking blood flow to the brain."
+        },
+        {
+          "term": "Modified Rankin Scale",
+          "definition": "A 0 to 6 scale measuring how dependent a person is after stroke, where 0 to 2 means largely independent."
+        },
+        {
+          "term": "Intention-to-treat",
+          "definition": "An analysis that counts every patient in the group they were assigned to, even if they later changed or dropped out."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:34:54.436Z"
+    },
+    {
+      "id": "pubmed-43170023",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170023/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101692",
+      "title": "Epidemiological, economic and budgetary effects of expanding the screening for hepatitis C virus in Brazil: a modeling study.",
+      "hook": "Should all Brazilians get hepatitis C tests?",
+      "plain_summary": "A computer model suggests testing everyone in Brazil for hepatitis C could save money and lives.",
+      "emoji": "🩸",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "hepatitis C",
+        "screening",
+        "Brazil",
+        "public health",
+        "cost-effectiveness",
+        "modelling study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In a computer model, testing all adults aged 18 to 80 was the cheapest option and gave the most extra years of life. The model also projected about 65,900 hidden infections found over five years."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a modelling study, not a trial with real patients. Researchers used a Markov model, a computer simulation that moves virtual people between health states over time, to compare three screening approaches."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Hepatitis C often causes no symptoms for years, so many people never know they have it. Wider testing could help Brazil move toward eliminating the virus, but the authors say screening must speed up and prices must fall."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Results come from assumptions, such as every person found being linked to care and treated. The study estimates outcomes and costs rather than observing them in real people."
+        }
+      ],
+      "caption": "Researchers asked whether Brazil should expand hepatitis C screening beyond people at high risk. Using a computer model of the general population aged 18 to 80, they compared current practice, risk-based screening with testing everyone aged 40 and over, and universal testing for all adults. Universal screening came out as the lowest-cost option, with the most life years and the fewest disability-adjusted life years. The model suggests reaching World Health Organization targets by 2030 would need screening coverage of at least 68 percent, and it estimates about 18.5 million dollars in added spending over five years. The authors conclude that the strategy is promising but depends on faster screening and lower prices, and that the results are model estimates rather than real-world outcomes.",
+      "key_terms": [
+        {
+          "term": "Markov model",
+          "definition": "A computer simulation that tracks virtual people as they move between health states, such as healthy, infected, or treated, over time."
+        },
+        {
+          "term": "Disability-adjusted life years (DALY)",
+          "definition": "A measure of lost health that combines years of life lost to early death with years lived with illness or disability."
+        },
+        {
+          "term": "Linkage to care",
+          "definition": "The step of connecting a person who tests positive with the medical follow-up and treatment they need."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:34:54.143Z"
+    },
+    {
+      "id": "pubmed-43170560",
+      "source": "PubMed",
+      "journal": "Annals of Medicine",
+      "country": "🇫🇮",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170560/",
+      "doiUrl": "https://doi.org/10.1080/07853890.2026.2775290",
+      "title": "Can surgeon education alone promote utilization of lowest cost alternatives in ureteroscopy with laser lithotripsy? A single institution study.",
+      "hook": "Telling surgeons about costs didn't change much",
+      "plain_summary": "A hospital tried emailing surgeons cost info about kidney stone tools, and very few changed what they used.",
+      "emoji": "🩺",
+      "specialty": "Surgery",
+      "tags": [
+        "surgery",
+        "operating room costs",
+        "kidney stones",
+        "medical education",
+        "health economics"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Sharing cost sheets with surgeons barely changed which equipment they chose. Only one of seven surgeons switched to the cheapest options. Wire costs fell about 17%, but basket costs rose about 8%."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers at one hospital looked at kidney stone laser surgery (ureteroscopy). They compared three months before and three months after emailing cost sheets and posting them in the operating room, tracking 143 cases."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Disposable equipment adds a lot to surgery bills. Future doctors should know that simply informing surgeons about costs may not be enough to change habits."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a single hospital, over a short time, with only seven surgeons evaluated. Results may not apply elsewhere, and the study cannot prove cost information was the only reason anything changed."
+        }
+      ],
+      "caption": "This study looked at whether telling surgeons about the cost of disposable tools would lead them to choose cheaper options during kidney stone surgery using a laser, called ureteroscopy with laser lithotripsy. The team tracked 143 cases at one institution, comparing the periods before and after cost sheets were emailed to surgeons and posted in the operating room. Only one of the seven surgeons who worked in both periods increased use of the lowest-cost wires and baskets. Wire costs dropped by about 17%, while basket costs rose by about 8%, so the overall effect was mixed. The authors concluded that education alone had minimal impact and that broader, system-level strategies may be needed.",
+      "key_terms": [
+        {
+          "term": "Ureteroscopy",
+          "definition": "A procedure where a thin scope is passed through the urinary tract to reach and treat stones, often in the kidney or ureter."
+        },
+        {
+          "term": "Lithotripsy",
+          "definition": "A method of breaking up stones into smaller pieces so they can pass or be removed, here using a laser."
+        },
+        {
+          "term": "Disposable equipment",
+          "definition": "Single-use tools, such as wires and baskets, that are thrown away after one operation rather than being sterilised and reused."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:34:49.432Z"
+    },
+    {
+      "id": "pubmed-43170477",
+      "source": "PubMed",
+      "journal": "The Medical Journal of Australia",
+      "country": "🇦🇺",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170477/",
+      "doiUrl": "https://doi.org/10.5694/mja2.70361",
+      "title": "Expanding Opioid Agonist Treatment Options in Australia.",
+      "hook": "Australia may need more addiction medicine choices",
+      "plain_summary": "Experts argue Australia should offer more medicines for opioid addiction, to help the most vulnerable stay in treatment.",
+      "emoji": "💊",
+      "specialty": "Public Health",
+      "tags": [
+        "opioids",
+        "addiction treatment",
+        "Australia",
+        "health policy",
+        "methadone",
+        "buprenorphine"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This is an opinion piece, not a new study. It argues Australia has only two medicines for opioid addiction, while other countries use more options."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "It is a perspective article: the authors make an argument based on the situation and reasoning, rather than testing patients. No new trial or patient numbers are reported."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Opioid agonist treatment, a long-term medicine that replaces street opioids, is the standard care. Fewer options may leave some people, especially the most vulnerable, unable to stay in treatment."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an argument, not evidence that new medicines would work better in Australia. Their benefits and safety would still need to be tested locally."
+        }
+      ],
+      "caption": "This perspective article from the Medical Journal of Australia looks at how people with opioid use disorder are treated in Australia. Opioid agonist treatment is considered the gold standard, but only methadone and buprenorphine are currently available there. The authors argue that additional treatment options could help the most vulnerable patients stay engaged in these life-saving treatments. The article does not present new patient data, so its points are based on argument and reasoning rather than a study's results. Its main value for medical students is as a prompt to think about how access to treatment shapes outcomes.",
+      "key_terms": [
+        {
+          "term": "Opioid agonist treatment",
+          "definition": "A long-term treatment that gives a regulated medicine to replace harmful street opioids, reducing cravings and withdrawal."
+        },
+        {
+          "term": "Buprenorphine",
+          "definition": "A medicine used for opioid addiction that partly activates the same brain receptors as opioids, with a lower risk of overdose."
+        },
+        {
+          "term": "Perspective article",
+          "definition": "A journal piece where experts give an opinion or argument on an issue, rather than reporting new research results."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:34:52.500Z"
+    },
+    {
+      "id": "pubmed-43168041",
+      "source": "PubMed",
+      "journal": "Journal of the Pakistan Medical Association",
+      "country": "🇵🇰",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168041/",
+      "doiUrl": "https://doi.org/10.47391/JPMA.26-85",
+      "title": "Integrative Lifestyle Medicine Approaches to Fibromyalgia and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: A Mini-Review.",
+      "hook": "Lifestyle habits may ease chronic pain and fatigue",
+      "plain_summary": "A review of studies suggests diet, exercise, sleep and support may help fibromyalgia and ME/CFS.",
+      "emoji": "🧘",
+      "specialty": "Immunology & Rheumatology",
+      "tags": [
+        "fibromyalgia",
+        "ME/CFS",
+        "lifestyle medicine",
+        "chronic pain",
+        "chronic fatigue",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The authors propose a structured lifestyle plan for fibromyalgia and ME/CFS: anti-inflammatory eating, graded exercise, mind-body practices, better sleep with cognitive-behavioural therapy (a talking therapy that changes unhelpful thought patterns), and peer support."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a mini-review, not a new trial. The authors summarised recent existing research on these conditions. No new patients were enrolled, and the abstract reports no specific numbers."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Fibromyalgia and ME/CFS are a major global health burden and are often hard to treat. Future doctors will need practical, multidisciplinary options that address both body and daily function."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a summary of existing evidence, so it shows what may help, not proof that lifestyle changes cure these conditions. The abstract gives no effect sizes or trial results."
+        }
+      ],
+      "caption": "This mini-review, published in the Journal of the Pakistan Medical Association, looks at lifestyle medicine as a way to manage fibromyalgia and ME/CFS. These conditions cause widespread pain, persistent fatigue and poor sleep, and their causes are complex, involving nervous system sensitivity, immune changes and mitochondrial problems. The authors suggest combining anti-inflammatory diets, graded exercise, mind-body practices, sleep improvement with cognitive-behavioural strategies, and peer support into individualised, multidisciplinary programmes. Because the paper synthesises existing research rather than reporting a new study, it cannot confirm how well these approaches work. The authors also identify research and clinical gaps that still need to be addressed.",
+      "key_terms": [
+        {
+          "term": "Central sensitization",
+          "definition": "A state in which the nervous system becomes overly responsive, amplifying pain signals even without a new injury."
+        },
+        {
+          "term": "Graded exercise",
+          "definition": "A programme that starts with gentle activity and increases it slowly, to build tolerance without causing a crash in symptoms."
+        },
+        {
+          "term": "Mitochondrial abnormalities",
+          "definition": "Problems in mitochondria, the parts of a cell that produce energy, which may contribute to fatigue."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:03.799Z"
+    },
+    {
+      "id": "pubmed-43148554",
+      "source": "PubMed",
+      "journal": "Georgian Medical News",
+      "country": "🇬🇪",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148554/",
+      "doiUrl": null,
+      "title": "EPIDEMIOLOGY OF NEUROLOGICAL DISEASES AND SYNDROMES ACCOMPANIED BY NEUROPATHIC PAIN.",
+      "hook": "Nearly half of nerve-pain patients may be missed",
+      "plain_summary": "A large study in Kazakhstan found that almost half of neurology clinic patients with pain had nerve-related pain.",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [
+        "neuropathic pain",
+        "neurology",
+        "epidemiology",
+        "Kazakhstan",
+        "screening",
+        "chronic pain"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 48% of neurology outpatients with pain screened positive for nerve-type pain (neuropathic pain, caused by damage to nerves). Most of these cases were central, meaning they came from the brain or spinal cord. Diagnosis codes alone did not reveal who had it."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional study: researchers took a snapshot of patients at one point in time. They screened 1,705 adults seen by neurologists in the Turkestan region of Kazakhstan, from 2015 to 2024, using questionnaires and medical record checks."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Nerve pain can be hard to recognise from a diagnosis label alone. Future doctors may need to ask screening questions at the clinic. Patients with this pain also reported lower quality of life in the study."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a snapshot study, so it shows how common nerve pain is, not what causes it. Results come from one region and rely on questionnaires, so they may not apply everywhere."
+        }
+      ],
+      "caption": "Researchers studied 1,705 adults with pain who visited neurologists in the Turkestan region of Kazakhstan between 2015 and 2024. Using screening questionnaires and checks of medical records and tests, they found that about 48% had a neuropathic component, meaning pain caused by nerve damage or dysfunction. Central nerve pain, from the brain or spinal cord, was more common than peripheral pain. Cerebrovascular disease, other nervous system disease and herpes zoster were leading underlying conditions. The authors conclude that neuropathic pain cannot be identified from routine diagnosis codes and recommend point-of-care screening. As a cross-sectional study, it shows prevalence and associations rather than cause and effect.",
+      "key_terms": [
+        {
+          "term": "Neuropathic pain",
+          "definition": "Pain caused by damage to or malfunction of the nervous system, often described as burning, electric or shooting."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures health and exposures in a group at a single point in time, so it cannot prove cause and effect."
+        },
+        {
+          "term": "Allodynia",
+          "definition": "Pain produced by a stimulus that normally does not hurt, such as light touch."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:34:59.237Z"
+    },
+    {
+      "id": "pubmed-43170459",
+      "source": "PubMed",
+      "journal": "JACC",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170459/",
+      "doiUrl": "https://doi.org/10.1016/j.jacc.2026.08.038",
+      "title": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
+      "hook": "New guidelines on preventing heart disease",
+      "plain_summary": "Doctors have a new rulebook for stopping heart disease before it starts, covering people of all ages.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "Heart health",
+        "Prevention",
+        "Clinical guideline",
+        "Cardiovascular disease",
+        "Lifelong health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A new expert guideline replaces the 2019 version on preventing heart and blood vessel disease. It aims to protect heart health at every age, from childhood onward."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a guideline, not a single trial. Experts searched major medical databases for studies published since 2018 in English, with the search run from April to October 2025, then wrote recommendations for doctors."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It gives clinicians updated advice on preventing atherosclerotic disease, the hardening and narrowing of arteries that can lead to heart attacks and strokes. Future doctors will use it across the whole lifespan."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Guidelines summarise existing evidence and expert judgement rather than presenting new trial results. The authors describe it as a living document that will be updated as knowledge changes."
+        }
+      ],
+      "caption": "This is a new clinical practice guideline from the American College of Cardiology and the American Heart Association, with input from many other medical groups. It replaces the 2019 guideline on preventing cardiovascular disease. Its main goal is to help people achieve good heart health and avoid atherosclerotic cardiovascular disease throughout life, from children to older adults. The authors based it on a literature search of studies published since August 2018. Because it is designed as a living document, it is meant to be updated as new evidence appears. The abstract does not report specific numbers or new trial results.",
+      "key_terms": [
+        {
+          "term": "Primary prevention",
+          "definition": "Steps taken to stop a disease from developing in someone who has not had it yet, such as healthy eating or treating high blood pressure early."
+        },
+        {
+          "term": "Atherosclerotic cardiovascular disease",
+          "definition": "Heart and blood vessel disease caused by fatty plaques building up inside arteries, which can lead to heart attacks and strokes."
+        },
+        {
+          "term": "Clinical practice guideline",
+          "definition": "A set of evidence-based recommendations written by expert panels to help doctors make decisions about patient care."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:04.000Z"
+    },
+    {
+      "id": "pubmed-43169012",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169012/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101720",
+      "title": "Alcohol, cannabis use, and depression histories as markers of suicide attempts and medically serious suicide attempts: a longitudinal cohort study in Brazil.",
+      "hook": "Teen drinking, cannabis and depression linked to suicide attempts",
+      "plain_summary": "A long Brazilian study followed young people and found that teen drinking, cannabis use and depression were each linked to later suicide attempts.",
+      "emoji": "🧭",
+      "specialty": "Psychiatry",
+      "tags": [
+        "suicide prevention",
+        "adolescent mental health",
+        "alcohol",
+        "cannabis",
+        "depression",
+        "Brazil",
+        "longitudinal study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Teens who drank alcohol, used cannabis, or had depression were more likely to attempt suicide by age 23. Cannabis was also linked to more serious attempts. These are links, not proven causes."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cohort study: researchers followed about 2,300 Brazilian children from around age 10 over 13 years, checking in four times. They compared people who had these experiences with those who did not."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may meet teens who drink, use cannabis or feel depressed. The authors argue these should be routinely screened for in adolescent care, so risk can be spotted early."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Most information came from self-reports and parent reports, and serious attempts were rare (91 cases). The study shows an association, not that these things directly cause suicide attempts."
+        }
+      ],
+      "caption": "This longitudinal cohort study followed about 2,300 Brazilian participants from around age 10 into their early twenties. Teens who reported alcohol use, cannabis use, or a history of depression were roughly twice as likely to make a first suicide attempt by age 23, after adjusting for the other factors. Cannabis use was also associated with medically serious attempts, though these were rare and the estimate was less certain. Because the data relied largely on self- and parent-reports, and the sample came from public schools in two cities, results may not generalise widely. The authors conclude that routine screening for alcohol use, cannabis use and depression in adolescent care is supported, but the findings show associations rather than proof of cause.",
+      "key_terms": [
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a group of people over time to see who develops an outcome, such as an illness."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how quickly an event happens in one group versus another; above 1 means a higher risk."
+        },
+        {
+          "term": "Multiple imputation",
+          "definition": "A statistical method that fills in missing data using estimates based on the information that is available."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:34:59.595Z"
+    },
+    {
+      "id": "pubmed-43170347",
+      "source": "PubMed",
+      "journal": "Biomolecules & Biomedicine",
+      "country": "🇧🇦",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170347/",
+      "doiUrl": "https://doi.org/10.17305/bb.2026.14943",
+      "title": "Growth-factor composition and exploratory in vitro effects of SHED-conditioned medium collected after 1 and 5 days.",
+      "hook": "Dental baby-tooth cells may make a healing soup",
+      "plain_summary": "Researchers tested whether liquid from baby-tooth stem cells helps cells heal and build bone in a lab dish.",
+      "emoji": "🦷",
+      "specialty": "Hematology",
+      "tags": [
+        "stem cells",
+        "tooth regeneration",
+        "growth factors",
+        "wound healing",
+        "lab study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Liquid collected after 5 days had more of one growth factor (FGF-2, about 306 to 413 ng/mL) and closed lab wounds faster at 6 hours than the 1-day liquid. By 24 hours the two were similar."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a lab experiment, not a study in people. Cells from baby teeth were grown in a liquid for 1 or 5 days, then the liquid was tested on scratched cell layers and on bone-forming cells."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may hear about stem-cell liquids for dental and bone repair. This early work suggests timing of collection changes what the liquid contains, but it is far from treatment."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These are exploratory lab results only. They do not show the liquid works in patients or is safe, and the testing methods still need further validation."
+        }
+      ],
+      "caption": "Researchers compared liquid from baby-tooth stem cells collected after 1 day and after 5 days. The 5-day liquid had more FGF-2, a growth factor that helps cells grow, and closed scratches in lab cell layers faster at 6 hours. Differences in bone-like mineral formation were seen in some conditions, but the 1-day and 5-day liquids did not differ significantly. The study was small, done only in lab dishes, and used exploratory measurements. The authors state the findings do not establish clinical benefit, so this cannot yet guide treatment.",
+      "key_terms": [
+        {
+          "term": "Growth factor",
+          "definition": "A protein that signals cells to grow, divide, or move, helping tissues repair."
+        },
+        {
+          "term": "ELISA",
+          "definition": "A lab test that uses antibodies to measure how much of a specific protein is present in a sample."
+        },
+        {
+          "term": "In vitro",
+          "definition": "Latin for 'in glass'; experiments done in lab dishes or tubes rather than in living people or animals."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:08.274Z"
+    },
+    {
+      "id": "pubmed-43170111",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Western Pacific",
+      "country": "🌏",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170111/",
+      "doiUrl": "https://doi.org/10.1016/j.lanwpc.2026.102047",
+      "title": "Centre-level preference for initial surgical management versus conservative management in chronic subdural haematoma: a nationwide, multicentre, registry-based instrumental variable analysis.",
+      "hook": "Surgery or wait? Doctors in China disagree",
+      "plain_summary": "Hospitals in China often chose different first treatments for a brain blood clot, and surgery did not clearly lead to better recovery.",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [
+        "chronic subdural haematoma",
+        "neurosurgery",
+        "instrumental variable",
+        "registry study",
+        "China",
+        "stroke-like outcomes"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Hospitals varied a lot in whether they chose surgery first for a slow-growing blood collection on the brain. Choosing surgery more often at a hospital was not clearly linked to better recovery after 6 months."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a registry study: records from 2271 adults with a chronic subdural haematoma (blood pooling between the brain and its outer covering) across 28 Chinese centres. Researchers used each centre's typical surgery rate as a comparison tool."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will face this decision often, as these clots become more common with age. The study shows that practice varies widely, and better trials are needed to show which first treatment works best."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an observational analysis, not a randomised trial, so hidden differences between patients may still affect results. The findings show no clear benefit from surgery, not proof that surgery is useless."
+        }
+      ],
+      "caption": "This study looked at how patients with chronic subdural haematoma, a blood collection between the brain and its covering that is more common in older adults, were first treated across 28 hospitals in China. Treatment choice varied substantially between centres, with surgery chosen for about 71% of patients overall, and this variation persisted after accounting for patient characteristics. Hospitals that chose surgery more often did not have patients with detectably better functional recovery at 6 months. Because the study used registry data and a statistical comparison method, it cannot prove cause and effect, and residual confounding is possible. The results highlight the need for well-designed randomised trials to guide the initial choice between surgery and conservative care.",
+      "key_terms": [
+        {
+          "term": "Chronic subdural haematoma",
+          "definition": "A slow-forming collection of blood between the surface of the brain and its outer covering, often after a minor head injury, most common in older adults."
+        },
+        {
+          "term": "Modified Rankin Scale",
+          "definition": "A 0 to 6 scale doctors use to rate how much help a person needs with daily activities after a brain problem, where 0 is no symptoms and 6 is death."
+        },
+        {
+          "term": "Instrumental variable",
+          "definition": "A statistical method that uses a factor, like a hospital's usual treatment habits, that influences the treatment received but not the outcome directly, to reduce hidden bias."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:09.146Z"
+    },
+    {
+      "id": "pubmed-43152790",
+      "source": "PubMed",
+      "journal": "Indian Journal of Medical Research",
+      "country": "🇮🇳",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152790/",
+      "doiUrl": "https://doi.org/10.25259/IJMR_3195_2025",
+      "title": "Serological and molecular detection of Mycoplasma pneumoniae in patients with community-acquired pneumonia.",
+      "hook": "A germ behind many pneumonias is often missed",
+      "plain_summary": "Doctors may miss a common pneumonia germ, but combining two blood and swab tests finds more cases.",
+      "emoji": "🫁",
+      "specialty": "Respiratory Medicine",
+      "tags": [
+        "pneumonia",
+        "Mycoplasma pneumoniae",
+        "diagnostic testing",
+        "Kashmir",
+        "infectious disease"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Mycoplasma pneumoniae, a germ that causes lung infection, was found in about 27% of pneumonia patients (71 of 260) using combined tests. Using both tests found more cases than either test alone."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a prospective hospital study of 260 adults and children with community-acquired pneumonia (lung infection caught outside hospital) in Kashmir, India. Researchers used throat or airway swab DNA tests and blood antibody tests, then compared the results."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "This germ is often underdiagnosed, so future doctors may need to think about it when treating pneumonia. Combining a swab test with a blood test may catch more infections than either alone."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The swab test missed most cases that the blood test found, and this was a single hospital study in one region. Results may not apply everywhere, and the study shows detection, not treatment outcomes."
+        }
+      ],
+      "caption": "This hospital study in Kashmir, North India, looked at 260 people with community-acquired pneumonia to check how often Mycoplasma pneumoniae was behind their illness. Researchers combined a DNA swab test with blood antibody tests, which together found the germ in 27.3% of patients. Adults were positive more often than children (31.9% versus 16.7%). The combined approach was more accurate than either test alone, though the DNA test alone missed many cases that antibody testing detected. The authors conclude the germ contributes substantially to pneumonia in this setting and that combined testing improves diagnosis.",
+      "key_terms": [
+        {
+          "term": "Community-acquired pneumonia",
+          "definition": "A lung infection caught outside a hospital, as opposed to one picked up during a hospital stay."
+        },
+        {
+          "term": "PCR",
+          "definition": "Polymerase chain reaction, a lab method that copies tiny amounts of a germ's DNA so it can be detected."
+        },
+        {
+          "term": "Sensitivity",
+          "definition": "The share of people who truly have a disease that a test correctly flags as positive."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:08.676Z"
+    },
+    {
+      "id": "pubmed-43143600",
+      "source": "PubMed",
+      "journal": "Annals of Saudi Medicine",
+      "country": "🇸🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143600/",
+      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.448",
+      "title": "Pelvic floor and urinary incontinence after vaginal hysterectomy with vNOTES lateral suspension: transperineal ultrasound assessment.",
+      "hook": "A keyhole surgery for prolapse, checked by ultrasound",
+      "plain_summary": "Doctors looked at scans of 35 women after a keyhole-style womb removal and repair, checking how well their pelvic supports worked.",
+      "emoji": "🩺",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "pelvic organ prolapse",
+        "hysterectomy",
+        "keyhole surgery",
+        "bladder control",
+        "ultrasound",
+        "women's health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Ultrasound scans showed the bladder and urethra sat in a clearly better position after surgery. Bladder neck movement fell from 18 to 12 mm, and urethral rotation fell from 51 to 35 degrees. However, overall urine leaking did not improve significantly."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective cohort study: researchers looked back at records of 35 women at one referral centre. Each woman had a pelvic ultrasound before surgery and about two months after. The scans were compared to measure changes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Pelvic prolapse is common and surgery is a frequent treatment, so doctors need reliable ways to check results. This study suggests ultrasound can measure how well support has been restored. Future doctors should also counsel patients that new bladder urgency can appear after surgery."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a small, single-centre study without long follow-up, so results may not apply everywhere. It looked at scans and symptoms, not long-term outcomes. Improved scan measurements do not guarantee better bladder control for every patient."
+        }
+      ],
+      "caption": "This retrospective study reviewed 35 women with advanced pelvic organ prolapse who had a keyhole-style vaginal hysterectomy with lateral suspension, a repair that lifts and supports the pelvic organs. Transperineal ultrasound, which images the pelvic floor through the perineum, was used before surgery and at two months afterwards. Measurements of bladder neck mobility, urethral rotation and cystocele (bladder bulging) improved significantly, suggesting better anatomical support. Urinary continence overall did not change significantly, and 18% of women developed new incontinence after surgery, mostly urgency-type symptoms. The small size, single centre and short follow-up limit how far these findings can be generalised.",
+      "key_terms": [
+        {
+          "term": "Pelvic organ prolapse",
+          "definition": "When pelvic organs such as the bladder, womb or bowel slip down from their normal position and bulge into the vagina."
+        },
+        {
+          "term": "Transperineal ultrasound",
+          "definition": "An ultrasound scan done through the area between the vagina and anus to view the pelvic floor muscles and organs."
+        },
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing medical records of a group of patients to compare outcomes over time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:10.687Z"
+    },
+    {
+      "id": "pubmed-43165851",
+      "source": "PubMed",
+      "journal": "Diabetes Care",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165851/",
+      "doiUrl": "https://doi.org/10.2337/dc26-1829",
+      "title": "Hippuric Acid, Fiber Intake, Gut Microbiome, and Cardiometabolic Health in U.S. Populations.",
+      "hook": "Gut bacteria may link fiber to lower diabetes risk",
+      "plain_summary": "Gut germs that process fiber may be linked to a lower chance of type 2 diabetes.",
+      "emoji": "🦠",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "diabetes",
+        "gut microbiome",
+        "dietary fiber",
+        "hippuric acid",
+        "biomarker"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People with more of a certain fiber-linked substance in their blood had a lower risk of type 2 diabetes. Gut bacteria appear to help explain part of this link with fiber."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed gut bacteria and blood samples from thousands of U.S. adults, mostly from large long-running health studies. Many were followed over years to see who later developed diabetes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Hippuric acid could become a simple blood marker showing how diet and gut bacteria affect diabetes risk. It also points to gut bacteria as a possible target for prevention."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These studies show associations, not proof that gut bacteria or this substance cause fewer cases of diabetes. Heart disease was not clearly linked, and the findings need more testing."
+        }
+      ],
+      "caption": "This study looked at hippuric acid, a substance made partly by gut bacteria when they process fiber from food. Across several groups of U.S. adults, higher levels of hippuric acid were linked to a lower risk of type 2 diabetes and slightly less weight gain. About two-thirds of the link between fiber and this substance appeared to run through gut bacteria. However, no clear link was found with heart disease, and the data show association rather than cause. Hippuric acid may be useful as a marker of diet and gut health, but more research is needed.",
+      "key_terms": [
+        {
+          "term": "Gut microbiome",
+          "definition": "The community of bacteria and other microbes living in the digestive tract."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how fast an event happens in one group versus another over time; below 1 means lower risk."
+        },
+        {
+          "term": "Biomarker",
+          "definition": "A measurable substance in the body, such as in blood, that signals a health condition or process."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:14.896Z"
+    },
+    {
+      "id": "pubmed-43170248",
+      "source": "PubMed",
+      "journal": "Acta Clinica Belgica",
+      "country": "🇧🇪",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170248/",
+      "doiUrl": "https://doi.org/10.1080/17843286.2026.2777698",
+      "title": "Fatal CMV-associated necrotizing vasculitis with small intestinal ischemia in an apparently immunocompetent adult: a case report.",
+      "hook": "A common virus caused fatal bowel damage",
+      "plain_summary": "A healthy 59-year-old man died after a common virus damaged blood vessels feeding his small intestine.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "Cytomegalovirus",
+        "Case report",
+        "Bowel ischemia",
+        "Vasculitis",
+        "Healthy adults",
+        "Sepsis"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A healthy 59-year-old man infected with cytomegalovirus, a common virus, developed inflammation of his blood vessels that cut blood flow to his small intestine. He later died from failure of several organs."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case report: a detailed write-up of one patient, not a group study. Doctors tracked his symptoms, blood tests, and a tissue sample from his gut, which showed the virus."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors usually link this virus to weakened immune systems. This case shows it can, rarely, cause severe harm in people who seem healthy, so it belongs on the list of possible causes of sudden gut problems."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a single patient, so it cannot show how often this happens. The report links the virus to the damage, but many other complications also occurred, so it does not prove the virus alone caused everything."
+        }
+      ],
+      "caption": "This case report describes a healthy 59-year-old man who first had mild flu-like symptoms caused by cytomegalovirus, a common virus that is usually harmless in healthy adults. Days later he developed severe shock, with much of his small intestine starved of blood because the virus had inflamed its blood vessels. Despite antiviral drugs, surgery, and intensive care, he developed clots, infections, breathing failure, and eventually multiple organ failure, and he died. The authors conclude that the virus can rarely cause this damage even in people with normal immune systems. Because it describes only one patient, the report cannot tell us how common this is or fully prove cause and effect.",
+      "key_terms": [
+        {
+          "term": "Cytomegalovirus",
+          "definition": "A common herpes-family virus that most people catch in life; it usually causes no symptoms in healthy adults but can cause serious disease when immunity is weak."
+        },
+        {
+          "term": "Vasculitis",
+          "definition": "Inflammation of blood vessel walls, which can narrow or block them and reduce blood flow to the tissues they supply."
+        },
+        {
+          "term": "Ischemia",
+          "definition": "A shortage of blood and oxygen to a body tissue, which can damage or kill that tissue if it lasts long enough."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:19.772Z"
+    },
+    {
+      "id": "pubmed-43168515",
+      "source": "PubMed",
+      "journal": "Hong Kong Medical Journal",
+      "country": "🇭🇰",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168515/",
+      "doiUrl": "https://doi.org/10.12809/hkmj2514357",
+      "title": "Perioperative outcomes of robotic versus open partial nephrectomy for localised renal cell carcinoma.",
+      "hook": "A keyhole robot kidney surgery may help you recover faster",
+      "plain_summary": "Robot-assisted kidney cancer surgery in Hong Kong looked easier on patients than traditional open surgery, in one hospital study.",
+      "emoji": "🤖",
+      "specialty": "Surgery",
+      "tags": [
+        "Kidney cancer",
+        "Robotic surgery",
+        "Partial nephrectomy",
+        "Hong Kong",
+        "Recovery"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Robot-assisted surgery to remove part of a kidney tumour led to shorter hospital stays, about 1.7 days less (3.9 vs 5.6 days), and smaller blood count drops. Surgery took slightly less time. However, the robot group had a longer period without blood flow to the kidney during surgery."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective study: researchers looked back at records of 120 patients with early kidney cancer at Queen Mary Hospital, 2019 to 2023. Patients were grouped by surgery type: 66 had robot surgery and 54 had open surgery."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Robot surgery is spreading, and this local data helps doctors compare it with open surgery. It suggests faster recovery for suitable patients, which could shape how future surgeons choose treatment."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was not a randomised trial, so patients were not assigned by chance. The groups may differ in ways that affect results. Cancer returns and kidney function were similar, but longer studies are needed."
+        }
+      ],
+      "caption": "This retrospective study compared robot-assisted and open surgery to remove part of a kidney tumour in 120 patients with early kidney cancer at one Hong Kong hospital. Robot surgery was linked to shorter operations, shorter hospital stays, and smaller drops in haemoglobin, a blood protein that carries oxygen. The robot group had longer periods with blood flow stopped to the kidney. Readmission, transfusion, and kidney function outcomes were similar. Because patients were not randomly assigned, the findings show associations rather than proof that the robot itself caused the benefits.",
+      "key_terms": [
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing medical records rather than following patients forward from the start."
+        },
+        {
+          "term": "Warm ischaemia time",
+          "definition": "The period during surgery when blood flow to the organ is blocked while it is still warm, at body temperature."
+        },
+        {
+          "term": "Partial nephrectomy",
+          "definition": "Surgery to remove only the tumour and a small margin of tissue, leaving the rest of the kidney in place."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:15.253Z"
+    },
+    {
+      "id": "pubmed-43142278",
+      "source": "PubMed",
+      "journal": "Singapore Medical Journal",
+      "country": "🇸🇬",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142278/",
+      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2026-040",
+      "title": "Causal association between body mass index and gout: a Mendelian randomisation study and global disease burden projections to 2050.",
+      "hook": "Higher body weight may raise gout risk",
+      "plain_summary": "Genetic clues suggest carrying extra weight may directly push people toward painful gout, and cases are rising worldwide.",
+      "emoji": "🦶",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "gout",
+        "body weight",
+        "obesity",
+        "Mendelian randomisation",
+        "global health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People genetically predisposed to higher body mass index had about 76% higher odds of gout (odds ratio 1.76). Global gout burden also rose sharply from 1990 to 2021."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used Mendelian randomisation, a method that uses inherited gene variants as a natural experiment, and combined it with global disease data from the Global Burden of Disease study to track gout trends."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Gout is a painful form of arthritis. This suggests weight is a real, modifiable cause, so weight management may help prevent it, and future burden may grow without action."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows a link, not proof of cause in every person. The future projections are estimates based on models, and the global data cannot show individual outcomes."
+        }
+      ],
+      "caption": "This study used genetic data to test whether higher body mass index directly causes gout. Genetically predicted higher BMI was linked to a 1.76-fold increase in gout odds. Global Burden of Disease data show gout burden in disability-adjusted life-years rose by about 238% from 1990 to 2021, with males and older adults most affected. The researchers project a further small rise in age-standardised burden by 2050. The authors conclude that high BMI is a robust causal risk factor and call for targeted prevention.",
+      "key_terms": [
+        {
+          "term": "Mendelian randomisation",
+          "definition": "A study method that uses inherited genetic variants as a stand-in for a exposure, helping test whether it causes a disease rather than just being associated with it."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A measure of how much more likely an outcome is in one group compared with another; 1.76 means about 76% higher odds."
+        },
+        {
+          "term": "Disability-adjusted life-years (DALYs)",
+          "definition": "A unit combining years of life lost to early death and years lived with disability, used to measure total disease burden."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:15.182Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.11.30.26369328",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-08",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369328v1",
+      "doiUrl": "https://doi.org/10.64898/2026.11.30.26369328",
+      "title": "Ibogaine-Induced Reward Circuit Changes Associated with Reduced Alcohol Consumption",
+      "hook": "A psychedelic may help people drink less alcohol",
+      "plain_summary": "A small study suggests ibogaine, a plant-based psychedelic, was linked to fewer drinking days in veterans.",
+      "emoji": "🧠",
+      "specialty": "Psychiatry",
+      "tags": [
+        "alcohol use disorder",
+        "ibogaine",
+        "psychedelics",
+        "brain imaging",
+        "veterans",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Veterans with brain injuries and alcohol problems drank on fewer days one month after ibogaine treatment. The fewer drinking days lasted in those followed up at 12 months."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a re-analysis of an open-label study, meaning everyone knew they got treatment. Only 15 veterans with alcohol use disorder were included, and 11 were followed for a year. Brain scans at rest tracked activity changes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Alcohol use disorder causes many deaths and treatment options are limited. Ibogaine may be a future option, so doctors should watch this research closely."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. With no comparison group and so few people, it shows a link, not proof that ibogaine caused the drop in drinking."
+        }
+      ],
+      "caption": "This preprint reports a secondary analysis of an open-label study in veterans with traumatic brain injury who received ibogaine paired with magnesium. Among the 15 participants with alcohol use disorder, drinking days fell one month after treatment, and the reduction held at 12 months in the 11 who were followed up. Brain imaging suggested changes in reward and salience circuits, particularly in the left anterior insula, and the strength of this change was associated with fewer drinking days. Because the study was small, uncontrolled and not yet peer reviewed, these findings are preliminary and need confirmation in randomised trials.",
+      "key_terms": [
+        {
+          "term": "Open-label study",
+          "definition": "A trial where both researchers and participants know who receives the treatment, which can bias results."
+        },
+        {
+          "term": "Resting-state fMRI",
+          "definition": "A brain scan that measures activity patterns while a person lies still and does not perform a task."
+        },
+        {
+          "term": "Effective connectivity",
+          "definition": "How strongly one brain region influences another, showing the direction of signal flow between them."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:23.679Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.05.26369742",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-08",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369742v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.05.26369742",
+      "title": "Circulating angiopoietin-2 and thrombomodulin in acute pulmonary embolism: a cohort study",
+      "hook": "Blood tests may not reliably spot lung clots",
+      "plain_summary": "A blood test study found two markers rose in lung clot patients but didn't reliably tell clots apart.",
+      "emoji": "🫁",
+      "specialty": "Emergency & Critical Care",
+      "tags": [
+        "pulmonary embolism",
+        "biomarkers",
+        "thrombomodulin",
+        "angiopoietin-2",
+        "emergency medicine",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Thrombomodulin levels were higher in patients with lung clots than in healthy people, and rose with how severe the clot was. A second marker, angiopoietin-2, was raised in both clot and non-clot patients, so it could not reliably tell them apart."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This preprint study took place at one Swedish hospital between 2019 and 2022. 196 people with shortness of breath were tested with a blood sample and a CT scan. 89 had a lung clot and 107 did not. It was a cohort study: patients were followed and measured, not randomly assigned."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Lung clots can be deadly and their symptoms are often vague, so doctors need faster, more reliable tests. These markers might help judge how serious a clot is, though the study suggests they are not good at diagnosing it."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been checked by other experts. The markers were not good at separating clot from non-clot patients, and the links to severity and survival show association, not proof that they cause harm."
+        }
+      ],
+      "caption": "Researchers in Uppsala, Sweden, measured blood markers in 196 people who came to the emergency department with shortness of breath and suspected lung clots. They found that thrombomodulin was higher in people with clots and tended to rise with severity, while angiopoietin-2 was raised in both clot and non-clot patients. Neither marker worked well enough to diagnose lung clots on its own. Thrombomodulin was also linked to survival, but only based on a cutoff chosen from the data. Because this is an unreviewed preprint, these results should be treated as early and needing confirmation.",
+      "key_terms": [
+        {
+          "term": "Biomarker",
+          "definition": "A measurable substance in the blood or body that signals a disease process or how a disease is progressing."
+        },
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows and measures a group of people over time to see how exposures or conditions relate to outcomes, without assigning treatments by chance."
+        },
+        {
+          "term": "Endothelial",
+          "definition": "Relating to the thin layer of cells that lines the inside of blood vessels."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:29.905Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.06.26369765",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-08",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369765v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.06.26369765",
+      "title": "The experiences of sexual health promotion and the barriers and facilitators in following sexual health recommendations amongst LGBTQ+ inclusion health groups",
+      "hook": "Why LGBTQ+ people struggle to get sexual health help",
+      "plain_summary": "A small London study asked LGBTQ+ people facing homelessness, prison, or substance use about getting sexual health support.",
+      "emoji": "🩺",
+      "specialty": "Public Health",
+      "tags": [
+        "LGBTQ+",
+        "sexual health",
+        "health inequalities",
+        "qualitative study",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People in these groups often faced stigma and poor access to sexual health care. Some professionals lacked LGBTQ+ awareness, and many said services were not inclusive enough."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers ran one-to-one interviews with 34 LGBTQ+ people in London and southeast England who also had experience of homelessness, prison, sex work, or substance use. They then grouped the answers into common themes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors need to know that stigma can stop people from seeking care. Inclusive, tailored services may help reduce health gaps and support HIV prevention goals."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been checked by peer review. Interviews capture personal experiences from a small group, so the results may not apply everywhere."
+        }
+      ],
+      "caption": "This qualitative study explored how LGBTQ+ people who also belong to other inclusion health groups experience sexual health support in London and southeast England. Researchers interviewed 34 participants, most of whom had experience of homelessness, criminal justice involvement, sex work, or substance use. Common barriers included stigma, poor professional knowledge of LGBTQ+ issues, and a lack of tailored safer sex advice. Participants called for more accessible and inclusive services. The work is a preprint and has not been peer reviewed, and its findings come from interviews rather than measured outcomes.",
+      "key_terms": [
+        {
+          "term": "Qualitative study",
+          "definition": "Research that explores people's experiences through interviews or observation, rather than counting outcomes with numbers."
+        },
+        {
+          "term": "Thematic analysis",
+          "definition": "A method of finding repeated patterns or themes across interview transcripts."
+        },
+        {
+          "term": "Inclusion health groups",
+          "definition": "People who face severe disadvantage, such as homelessness or prison involvement, and often have poorer access to healthcare."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:23.899Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.05.26369739",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-08",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369739v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.05.26369739",
+      "title": "Implementation of a virtual delivery model for rapid genomic sequencing in safety-net NICUs",
+      "hook": "A new way to test sick babies' genes quickly",
+      "plain_summary": "Hospitals serving many low-income families tried a remote system to run fast gene tests on newborns, and most babies got their results.",
+      "emoji": "🧬",
+      "specialty": "Genetics",
+      "tags": [
+        "genomics",
+        "newborns",
+        "NICU",
+        "health equity",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most eligible babies (about 7 in 10) went through the full fast gene test, from testing to getting results. The test found a cause in about 3 in 10 babies. Results usually came back in about three weeks."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers worked with 9 neonatal intensive care units (NICUs, where sick newborns are cared for) that serve many Hispanic and Black families. Doctors referred babies with suspected genetic conditions, and a central team handled testing and reports remotely. This was an implementation study, which tests how a program works in practice rather than comparing treatments."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Fast genetic testing can guide treatment for critically ill babies, but it is often only available at large specialist hospitals. This model may help more families, including those who speak Spanish, get the same care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been checked by other experts. It also did not measure whether the test changed babies' outcomes, and only some doctors' surveys reported how useful results were."
+        }
+      ],
+      "caption": "Researchers tested a virtual model that lets safety-net newborn intensive care units, which serve many minority and low-income families, order rapid genome sequencing for babies with suspected genetic conditions. Of 315 eligible infants, 225 (71.4%) completed the full process, and this rate did not differ by mother's race, ethnicity, language, or hospital. A genetic cause was found in 30.5% of tested infants, and results were returned after a median of 23 days. Clinical usefulness was reported for 42% of infants based on the study's reports, and 46.1% based on doctor surveys. This is a non-peer-reviewed preprint, so the findings should be treated as preliminary.",
+      "key_terms": [
+        {
+          "term": "Rapid genomic sequencing",
+          "definition": "A fast test that reads a person's full genetic code to look for the cause of an illness."
+        },
+        {
+          "term": "Diagnostic yield",
+          "definition": "The share of tested patients in whom the test finds a clear genetic cause for their condition."
+        },
+        {
+          "term": "Penetration",
+          "definition": "The percentage of eligible patients who actually complete every step of a program, here from referral to receiving results."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-11T22:35:24.601Z"
+    },
     {
       "id": "pubmed-43164535",
       "source": "PubMed",
