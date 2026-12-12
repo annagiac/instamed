@@ -1,6 +1,1189 @@
 {
-  "updated": "2026-12-11T22:35:29.905Z",
+  "updated": "2026-12-12T21:12:03.533Z",
   "items": [
+    {
+      "id": "pubmed-43172368",
+      "source": "PubMed",
+      "journal": "Gastroenterology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172368/",
+      "doiUrl": "https://doi.org/10.1053/j.gastro.2026.11.021",
+      "title": "Distinct Gut Viral Alterations as Biomarkers for Colorectal Cancer Diagnosis.",
+      "hook": "Gut viruses in stool may help spot bowel cancer",
+      "plain_summary": "Scientists found patterns in gut viruses that may help tell bowel cancer apart from healthy guts, using a simple stool sample.",
+      "emoji": "🦠",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "bowel cancer",
+        "gut viruses",
+        "stool test",
+        "colorectal cancer",
+        "biomarkers",
+        "screening"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A pattern of gut viruses in stool helped separate people with bowel cancer from healthy people. In the main group the score was 90.9% (AUC, where 100% is perfect), and 72.6% to 85.2% in four other groups."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers sequenced viruses from stool samples of 11 people with bowel cancer and 10 healthy people. They then checked the pattern in 419 and 554 more people, a diagnostic study comparing groups."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Stool tests are easier than colonoscopy, so gut-based markers could one day support non-invasive screening. Gut viruses may also interact with bacteria linked to cancer, a link worth exploring."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The first group was very small, so results need larger studies. This shows an association, not proof that gut viruses cause cancer, and it is not yet a usable test."
+        }
+      ],
+      "caption": "This study examined the viruses living in the gut, called the virome, using very detailed genetic sequencing of stool samples. The researchers identified over 22,000 viral genomes, including more than 5,000 never described before. They found that gut viruses differed between people with bowel cancer and healthy people, and that certain viruses were linked to bacteria already associated with colorectal cancer. Using 19 viral markers plus age, a scoring model distinguished cancer from healthy status reasonably well across several separate groups. However, the initial comparison involved only 21 people, so the findings are preliminary and need larger validation before any clinical use.",
+      "key_terms": [
+        {
+          "term": "Virome",
+          "definition": "The full collection of viruses living in a sample, such as the gut."
+        },
+        {
+          "term": "Bacteriophage (phage)",
+          "definition": "A virus that infects and multiplies inside bacteria."
+        },
+        {
+          "term": "AUC (area under the curve)",
+          "definition": "A score from 0 to 100% showing how well a test separates two groups; 100% is perfect and 50% is no better than chance."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:25.457Z"
+    },
+    {
+      "id": "pubmed-43171699",
+      "source": "PubMed",
+      "journal": "Clinics",
+      "country": "🇧🇷",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171699/",
+      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101255",
+      "title": "Predictors of significant post-treatment coombs microagglutination titer decline in human brucellosis: a retrospective cohort study.",
+      "hook": "Recovered patients can still test positive",
+      "plain_summary": "In 120 people with brucellosis, blood antibody levels often stayed high after recovery, and a few factors predicted who saw them drop.",
+      "emoji": "🩸",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "brucellosis",
+        "blood tests",
+        "antibodies",
+        "treatment recovery",
+        "lymphocytes",
+        "retrospective study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About two in three patients (81 of 120) had a clear antibody drop after treatment. Younger patients and those with more lymphocytes (white blood cells) were more likely to show it."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective cohort study: researchers reviewed past records of adults treated for brucellosis (an infection spread from animals) who had recovered. They compared patients whose antibody levels fell with those whose levels did not."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blood tests can stay positive for a long time even when patients feel well. Doctors should not call this treatment failure without matching symptoms, and should read test results alongside the clinical picture."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a look-back study of records, so it shows links, not proof of cause. Unpasteurised (untreated) dairy and older age were linked to a smaller antibody drop."
+        }
+      ],
+      "caption": "Brucellosis is an infection people can catch from animals or unpasteurised dairy products. Doctors often use blood tests to track it, but antibody levels can remain positive after patients have clearly recovered. This retrospective study reviewed 120 adults treated for brucellosis and found that 67.5 percent had a significant antibody decline after treatment. Higher baseline lymphocyte counts were linked to a greater chance of decline, while older age and unpasteurised dairy consumption were linked to a lower chance. The authors conclude that persistent positive results should not be read as treatment failure without matching clinical findings, and that test results should always be interpreted alongside the patient's condition.",
+      "key_terms": [
+        {
+          "term": "Brucellosis",
+          "definition": "A bacterial infection usually caught from infected animals or unpasteurised dairy, causing fever and tiredness."
+        },
+        {
+          "term": "Titer (antibody titer)",
+          "definition": "A measure of how much antibody is in the blood, found by testing samples diluted step by step until the reaction stops."
+        },
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing medical records of a group of people to compare outcomes between them."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:27.950Z"
+    },
+    {
+      "id": "pubmed-43177920",
+      "source": "PubMed",
+      "journal": "Pathology & Oncology Research",
+      "country": "🇭🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177920/",
+      "doiUrl": "https://doi.org/10.3389/pore.2026.1612654",
+      "title": "Chronic gastritis as an indication for reflex molecular testing in histologically negative gastric biopsies: detection of Helicobacter pylori infection and assessment of clarithromycin susceptibility in formalin-fixed, paraffin-embedded tissues.",
+      "hook": "Hidden stomach bugs may be found with new test",
+      "plain_summary": "Gastric biopsies missed some stomach infections, so researchers tested a more sensitive DNA method on old tissue samples.",
+      "emoji": "🔬",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "H. pylori",
+        "stomach biopsy",
+        "gastritis",
+        "PCR testing",
+        "antibiotic resistance",
+        "pathology"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A new DNA test found Helicobacter pylori bacteria in 25 of 101 stomach samples that looked negative under the microscope, when those patients had chronic gastritis (long-term stomach lining inflammation). The older test found 12. Only 3 of 100 samples without gastritis tested positive."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a lab study of stored stomach biopsy tissue. Researchers compared a new PCR test (a method that copies DNA to detect it) against an older PCR test and a fluorescence method, using 309 samples in total."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Some infections are missed by standard microscope checks. When gastritis is present, a doctor may order this extra test, and it can also indicate whether the common antibiotic clarithromycin is likely to work."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a lab comparison on preserved tissue, not a trial of patient outcomes. It shows the test detects infection better, but does not prove that treating these hidden infections improves health."
+        }
+      ],
+      "caption": "Researchers studied whether stomach biopsies that look clear under the microscope can still contain Helicobacter pylori bacteria. They tested a new, shorter DNA-based PCR method on preserved tissue from 309 patients and compared it with an older PCR test and a fluorescence technique. The new test found substantially more infections, especially in patients with chronic gastritis, and it also showed agreement with the fluorescence method on clarithromycin susceptibility. The study was conducted on stored samples, so it does not show how patient care or outcomes change. The authors suggest the test could help guide targeted antibiotic treatment.",
+      "key_terms": [
+        {
+          "term": "Chronic gastritis",
+          "definition": "Long-lasting inflammation of the stomach lining, often linked to infection or other ongoing irritation."
+        },
+        {
+          "term": "PCR (polymerase chain reaction)",
+          "definition": "A lab method that copies a small piece of DNA many times so it can be detected, even in tiny amounts."
+        },
+        {
+          "term": "Clarithromycin susceptibility",
+          "definition": "Whether a bacterium is sensitive to the antibiotic clarithromycin, meaning the drug is likely to kill it."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:22.182Z"
+    },
+    {
+      "id": "pubmed-43173263",
+      "source": "PubMed",
+      "journal": "Hypertension Research",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173263/",
+      "doiUrl": "https://doi.org/10.1038/s41440-026-02918-9",
+      "title": "Successful blood pressure control using a digital therapeutic application after discontinuation of antihypertensive medication in a woman with hypertensive disorders of pregnancy.",
+      "hook": "A phone app controlled blood pressure after birth",
+      "plain_summary": "A single new mother stopped blood pressure pills, and a phone app helped keep her pressure healthy.",
+      "emoji": "📱",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "pregnancy",
+        "high blood pressure",
+        "preeclampsia",
+        "digital health",
+        "postpartum care",
+        "case report"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "After stopping her blood pressure pill, one woman's home readings were mildly high. Adding a smartphone app and lifestyle changes brought them down, to about 112/71 in the morning."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case report: one woman in her 30s who developed preeclampsia (pregnancy-related high blood pressure) and had an emergency cesarean birth. Her home blood pressure was tracked over time, so there was no comparison group."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Pregnancy high blood pressure is linked to later heart and blood vessel disease, so support after birth matters. This suggests a phone app could help some women, and it is worth testing in larger studies."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is one patient, so it cannot prove the app caused the improvement or that it works for others. The result is a starting point, not proof."
+        }
+      ],
+      "caption": "This case report describes a woman in her 30s who developed preeclampsia during pregnancy and gave birth by emergency cesarean section. After delivery, her mild high blood pressure persisted once she stopped her medication at her own request. Her doctors introduced CureApp HT, a smartphone-based digital therapeutic, to support lifestyle changes and home blood pressure monitoring. She used the app more than 90% of the time, and her readings improved and stayed controlled without restarting medication. Because this is a single patient with no comparison group, the findings suggest a possible role for digital tools but cannot establish that the app caused the improvement.",
+      "key_terms": [
+        {
+          "term": "Preeclampsia",
+          "definition": "A pregnancy complication with high blood pressure, usually after 20 weeks, that can affect the liver and kidneys."
+        },
+        {
+          "term": "Digital therapeutic",
+          "definition": "A smartphone or software program used to treat or manage a medical condition, often alongside other care."
+        },
+        {
+          "term": "Postpartum",
+          "definition": "The period after childbirth, when the mother's body recovers and blood pressure often needs monitoring."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:26.346Z"
+    },
+    {
+      "id": "pubmed-43168040",
+      "source": "PubMed",
+      "journal": "Journal of the Pakistan Medical Association",
+      "country": "🇵🇰",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168040/",
+      "doiUrl": "https://doi.org/10.47391/JPMA.26-84",
+      "title": "Patellar Metastasis from Prostate Adenocarcinoma Detected on Whole-Body Ga-68 PSMA PET/CT.",
+      "hook": "A rare kneecap spread of prostate cancer",
+      "plain_summary": "Doctors found prostate cancer had spread to a kneecap in one patient, using a whole-body scan.",
+      "emoji": "🦴",
+      "specialty": "Oncology",
+      "tags": [
+        "prostate cancer",
+        "PET scan",
+        "bone metastasis",
+        "kneecap",
+        "case report"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Prostate cancer spread to a kneecap (the patella) in a patient, a site that is extremely unusual for this cancer. A whole-body PSMA scan detected it."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case report, describing one patient. Doctors used a whole-body scan (PET/CT) that tracks prostate cancer cells, and reviewed the existing published cases."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Spread to unusual bones can change how far the cancer is staged and how it is managed. Missing it may delay treatment and risks pain, limited movement, or a broken bone."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a single case, so it cannot show how common this spread is or how well treatment works for it. It shows what is possible, not what is typical."
+        }
+      ],
+      "caption": "This report describes a patient whose prostate cancer had spread to the kneecap, a very rare site for this cancer. The kneecap has little bone marrow and few blood vessels, which may explain why it is seldom affected. The cancer was found with a whole-body PSMA PET/CT scan, a test that highlights prostate cancer cells throughout the body. The authors argue that spotting such unusual sites matters because they can change staging, prognosis and treatment, and delayed diagnosis can cause pain, reduced mobility or fracture. As a single case report, the findings cannot establish how frequent this spread is.",
+      "key_terms": [
+        {
+          "term": "Metastasis",
+          "definition": "When cancer cells spread from where they started to a different part of the body and grow there."
+        },
+        {
+          "term": "PET/CT scan",
+          "definition": "An imaging test combining a PET scan, which shows active cells using a tracer, with a CT scan, which gives detailed body pictures."
+        },
+        {
+          "term": "Staging",
+          "definition": "Determining how far a cancer has spread, which guides treatment choices and outlook."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:31.747Z"
+    },
+    {
+      "id": "pubmed-43148553",
+      "source": "PubMed",
+      "journal": "Georgian Medical News",
+      "country": "🇬🇪",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148553/",
+      "doiUrl": null,
+      "title": "EDUCATIONAL PROCESS MODERNIZATION IN TRAINING OF MEDICAL STUDENTS WITH SPECIAL EDUCATIONAL NEEDS FOR ENSURING EQUAL ACCESS TO QUALITY MEDICAL EDUCATION.",
+      "hook": "Helping students with health limits learn medicine",
+      "plain_summary": "A study tested teaching changes so medical students with physical limits can learn on fairer terms.",
+      "emoji": "🎓",
+      "specialty": "General Medicine",
+      "tags": [
+        "medical education",
+        "special educational needs",
+        "accessibility",
+        "simulation training",
+        "student wellbeing"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Students who got the new, individual teaching style scored higher on practical knowledge, 87 points versus 75 for the comparison group. The authors link this mainly to how much material each group covered."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers taught 110 students with musculoskeletal problems or injury-related limits using a modernised approach, and compared them with 28 students who were taught the usual way. The study was a formative experiment, meaning the teaching was tried out and measured as it was delivered."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will work with colleagues and patients who have physical limits, and schools need ways to make training fair for them. The study suggests tutors, simulation practice and attention to wellbeing can help."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The comparison group was much smaller, and the groups may have differed in other ways, so this cannot prove the new approach caused the better scores. The abstract also gives little detail on how results were measured."
+        }
+      ],
+      "caption": "This study looked at whether changing how medical school is taught can give students with special educational needs, such as those with musculoskeletal disorders or temporary injury-related limits, equal access to good training. The experimental group of 110 students used an individual learning format with tutor support, accessible theory materials, and simulation training for practical skills and wellbeing. Students in this group scored 87 points on practical knowledge, compared with 75 points in a smaller group of 28 taught the usual way. The authors found that the ability to analyse patient complaints was most closely linked to overall professionalism, and they argue the findings can guide how to adapt training for students with special needs. Because the groups were unequal in size and the study design is limited, the results should be read as promising rather than conclusive.",
+      "key_terms": [
+        {
+          "term": "Formative experiment",
+          "definition": "A study where a new teaching approach is tried out and measured while it is being used, rather than tested as a fixed, controlled trial."
+        },
+        {
+          "term": "Musculoskeletal disorders",
+          "definition": "Conditions affecting muscles, bones, joints, ligaments and tendons, such as back problems or arthritis."
+        },
+        {
+          "term": "Simulation training",
+          "definition": "Practice on realistic models, mannequins or role-played scenarios so students can build clinical skills safely before working with real patients."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:32.923Z"
+    },
+    {
+      "id": "pubmed-43171547",
+      "source": "PubMed",
+      "journal": "Journal of Clinical Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171547/",
+      "doiUrl": "https://doi.org/10.1200/JCO-25-02931",
+      "title": "Circulating Tumor Cells as a Prognostic Biomarker in Newly Diagnosed Light-Chain Amyloidosis.",
+      "hook": "Blood test may spot high-risk amyloidosis patients",
+      "plain_summary": "Stray cancer cells in the blood may help predict how amyloidosis patients will do over time.",
+      "emoji": "🩸",
+      "specialty": "Oncology",
+      "tags": [
+        "amyloidosis",
+        "blood cancer",
+        "prognosis",
+        "biomarker",
+        "circulating tumor cells"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Cancer cells floating in the blood were found in more than half of newly diagnosed amyloidosis patients. These cells gave useful extra information about prognosis, beyond standard risk factors."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers checked blood from 218 untreated patients, then confirmed results in a second group of 269. This was an observational study that followed patients over time and compared outcomes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may use this blood test to find patients who need more intensive treatment. It might help refine how patients are sorted into risk groups."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that the cells cause worse outcomes. The study was observational, so more trials are needed before the test is used in routine care."
+        }
+      ],
+      "caption": "This study looked at circulating tumor cells, which are abnormal plasma cells found in the blood, in people newly diagnosed with AL amyloidosis, a disease where abnormal proteins build up in organs. Cells were detected in 56% of 487 patients. Detection was linked to worse event-free and overall survival, even after accounting for established risk factors, and the link was reproduced in a validation cohort of 269 patients. Patients with these cells were also less likely to reach minimal residual disease negativity, a very low level of leftover disease. Because the study was observational, the results suggest a prognostic marker rather than a proven cause of poorer outcomes.",
+      "key_terms": [
+        {
+          "term": "Circulating tumor cells",
+          "definition": "Cancer cells that break away from a tumor or blood cancer and travel in the bloodstream."
+        },
+        {
+          "term": "Prognostic biomarker",
+          "definition": "A measurable sign in the body that helps predict how a disease is likely to progress."
+        },
+        {
+          "term": "Minimal residual disease (MRD)",
+          "definition": "Very small amounts of disease left after treatment that can only be detected with sensitive tests."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:32.233Z"
+    },
+    {
+      "id": "pubmed-43177711",
+      "source": "PubMed",
+      "journal": "Annals of Medicine",
+      "country": "🇫🇮",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177711/",
+      "doiUrl": "https://doi.org/10.1080/07853890.2026.2775171",
+      "title": "Multi-center pathologist consistency and single-center validation of AI-assisted PD-L1 scoring in NSCLC.",
+      "hook": "A computer tool for reading lung cancer tests",
+      "plain_summary": "Researchers checked whether pathologists and an AI tool agree on a key lung cancer test result, and found AI is not yet reliable enough.",
+      "emoji": "🔬",
+      "specialty": "Oncology",
+      "tags": [
+        "lung cancer",
+        "AI",
+        "pathology",
+        "PD-L1",
+        "immunotherapy",
+        "diagnostic accuracy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Pathologists agreed well with the expert reference on a wide-range panel of nine slides. The AI tool was not reliable at the key cut-off points (1% and 50%) that decide treatment eligibility."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Pathologists from 38 hospitals scored nine lung tumour slides, with AI results shown alongside. Separately, the AI was tested on 280 lung cancer cases from one hospital, looking back at past records."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The PD-L1 test helps decide who gets immunotherapy. AI results used for treatment still need a pathologist to check them before doctors act on them."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The high agreement on the nine-slide panel reflects its wide range of scores, not near-perfect accuracy. The AI data come from one centre and a looking-back design, so results may differ elsewhere."
+        }
+      ],
+      "caption": "This study looked at how consistently pathologists score PD-L1, a protein test used to guide immunotherapy in non-small cell lung cancer. Pathologists from 38 hospitals scored nine slides and agreed well with an expert reference, though the wide range of scores on that panel makes this agreement look better than it may be in routine practice. An AI scoring system, approved in China, was tested separately on 280 cases from one hospital. At the 1% and 50% cut-offs that decide treatment, the AI was not reliable enough, and it missed many true positives or negatives. The authors conclude that pathologists must still confirm AI-derived results used for treatment decisions.",
+      "key_terms": [
+        {
+          "term": "PD-L1",
+          "definition": "A protein on cancer cells that can switch off immune cells; tests measuring it help predict whether immunotherapy may work."
+        },
+        {
+          "term": "Inter-observer variability",
+          "definition": "The amount two or more doctors reading the same test disagree with each other."
+        },
+        {
+          "term": "Sensitivity",
+          "definition": "How often a test correctly flags people who truly have the condition."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:32.674Z"
+    },
+    {
+      "id": "pubmed-43173091",
+      "source": "PubMed",
+      "journal": "Journal of the Formosan Medical Association",
+      "country": "🇹🇼",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173091/",
+      "doiUrl": "https://doi.org/10.1016/j.jfma.2026.12.009",
+      "title": "A structural equation modeling analysis of adolescent delinquency: Investigating the role of gender and family dysfunction.",
+      "hook": "Family troubles may shape teen delinquency differently by gender",
+      "plain_summary": "A Taiwanese study of 830 referred teens found home problems linked to abuse, depression and offending, differently for boys and girls.",
+      "emoji": "🧩",
+      "specialty": "Public Health",
+      "tags": [
+        "adolescence",
+        "delinquency",
+        "family dysfunction",
+        "gender",
+        "mental health",
+        "Taiwan"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Troubled home life was linked to abuse history in both boys and girls. Abuse history was linked to depression in both. Some pathways differed by gender: in boys, abuse was tied to reoffending, and depression to alcohol use."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed records of 830 teenagers referred to a juvenile guidance committee in Taipei City in 2020. They used a statistical method called structural equation modeling, which maps how several factors connect to each other. This shows associations, not a trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Teen offending often involves mental health and family history together. The authors suggest interventions should consider gender, so future doctors may need to screen for both depression and past abuse in young patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows links between factors, not proof that one causes another. It used records from one city, so the results may not apply to all teenagers elsewhere."
+        }
+      ],
+      "caption": "This study looked at records of 830 adolescents referred to a juvenile guidance committee in Taipei City in 2020. Using statistical modeling, the researchers found that family dysfunction was associated with abuse history, and abuse history with depression, in both boys and girls. Some links differed by gender: in boys, abuse was associated with reoffending and depression with alcohol use, while in girls depression was associated with an earlier age of first offending, though this was not statistically clear. The authors conclude that gender-sensitive approaches may help address delinquency and related mental health problems. Because the data are observational, these findings describe associations rather than cause and effect.",
+      "key_terms": [
+        {
+          "term": "Structural equation modeling",
+          "definition": "A statistical method that tests several connected relationships between factors at once, such as family life, abuse and mental health."
+        },
+        {
+          "term": "Recidivism",
+          "definition": "Returning to offending or being re-arrested after a previous offence."
+        },
+        {
+          "term": "Confirmatory factor analysis",
+          "definition": "A statistical check that confirms whether a set of questions reliably measures the same underlying idea, such as family dysfunction."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:38.758Z"
+    },
+    {
+      "id": "pubmed-43152788",
+      "source": "PubMed",
+      "journal": "Indian Journal of Medical Research",
+      "country": "🇮🇳",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152788/",
+      "doiUrl": "https://doi.org/10.25259/IJMR_860_2026",
+      "title": "Addressing gaps in mass drug administration: Reaching never-treated populations for elimination of lymphatic filariasis in India.",
+      "hook": "Some villagers never get the worm-prevention drugs",
+      "plain_summary": "India's campaign to wipe out a worm infection may be missing people who never get treated.",
+      "emoji": "💊",
+      "specialty": "Public Health",
+      "tags": [
+        "Public Health",
+        "Mass drug administration",
+        "India",
+        "Lymphatic filariasis",
+        "Global health",
+        "Neglected tropical disease"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The authors argue that some people never receive the drugs in repeated community campaigns, even after several rounds. Standard tracking methods may not reveal these people."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a commentary, not a trial. It draws on field observations and independent coverage surveys from India's filariasis programme. The abstract reports no counts or percentages."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "These campaigns aim to treat whole communities each year. Finding and reaching the missed people could make coverage fairer and help India reach its elimination goal."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a viewpoint, so the size of the never-treated group is unknown. The suggested fixes, such as better planning and follow-up, are proposed rather than tested."
+        }
+      ],
+      "caption": "This short perspective from the Indian Journal of Medical Research looks at India's programme to eliminate lymphatic filariasis, a mosquito-spread worm infection. The programme gives yearly community-wide drug rounds, called mass drug administration, and it has cut transmission in many districts. The authors point out that usual tracking measures, like how many people were covered, may hide a group who never took the drugs in any round. They suggest calling these people 'zero-dose' or never-treated and reaching them through better planning, community engagement, and targeted follow-up. The abstract does not measure how many people this affects, so the scale of the gap remains an open question.",
+      "key_terms": [
+        {
+          "term": "Mass drug administration",
+          "definition": "Giving medicine to everyone in a community at once, whether or not they show symptoms, to stop an infection spreading."
+        },
+        {
+          "term": "Lymphatic filariasis",
+          "definition": "A parasitic worm infection spread by mosquito bites that can cause severe swelling of the limbs over time."
+        },
+        {
+          "term": "Zero-dose",
+          "definition": "Describes people who have not received any dose of a recommended treatment, even after several chances to get it."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:40.961Z"
+    },
+    {
+      "id": "pubmed-43143599",
+      "source": "PubMed",
+      "journal": "Annals of Saudi Medicine",
+      "country": "🇸🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143599/",
+      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.429",
+      "title": "Five-year surveillance of bacterial uropathogens and antimicrobial resistance at a secondary care hospital in southwestern Saudi Arabia.",
+      "hook": "Bacteria causing bladder infections are getting harder to treat",
+      "plain_summary": "A hospital in Saudi Arabia tracked urine infection bacteria for five years and found more drug-resistant germs.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "urinary tract infection",
+        "antibiotic resistance",
+        "Saudi Arabia",
+        "surveillance",
+        "E. coli"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most urine infection germs were E. coli and Klebsiella. About 6 in 10 of these germs resisted several antibiotics at once. E. coli resisting carbapenem antibiotics rose each year."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective study: researchers reviewed lab records from one hospital in 2017 to 2021. They looked at 609 urine samples, one per patient aged 16 or older, and tested which antibiotics each germ resisted."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors often prescribe antibiotics before lab results return. Knowing which germs are common and resistant in your area helps choose treatments that are more likely to work."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was one hospital, and it only tested germ resistance in the lab. It cannot show why resistance happened or which antibiotic is best for patients."
+        }
+      ],
+      "caption": "Researchers reviewed five years of urine culture results from Al-Qunfudhah General Hospital in southwestern Saudi Arabia, covering 609 patients aged 16 and older. E. coli and Klebsiella pneumoniae were the most common bacteria, and many showed resistance to multiple antibiotics. Among E. coli, resistance to carbapenem antibiotics, a last-line drug class, increased over the study years. The study is a single-centre retrospective review, so its results reflect this hospital and cannot prove causes or guide a single best treatment.",
+      "key_terms": [
+        {
+          "term": "Multidrug resistance (MDR)",
+          "definition": "When a germ resists three or more different classes of antibiotics at the same time."
+        },
+        {
+          "term": "Retrospective observational study",
+          "definition": "A study that looks back at existing records rather than assigning treatments to patients going forward."
+        },
+        {
+          "term": "Carbapenem",
+          "definition": "A powerful, broad-spectrum antibiotic class often reserved for serious infections when other drugs fail."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:37.483Z"
+    },
+    {
+      "id": "pubmed-43171096",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171096/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.48093",
+      "title": "Coconut Oil Skin Care and Late-Onset Sepsis in Extremely Preterm Infants: A Cluster-Randomized Clinical Trial.",
+      "hook": "Coconut oil on newborn skin didn't prevent infections",
+      "plain_summary": "Researchers checked whether coconut oil skin care stops serious infections in very premature babies, and it didn't.",
+      "emoji": "🥥",
+      "specialty": "Pediatrics",
+      "tags": [
+        "neonatal care",
+        "premature babies",
+        "sepsis",
+        "coconut oil",
+        "clinical trial",
+        "infection prevention"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Coconut oil did not reduce serious late infections in extremely premature babies. About one in four babies got the infection in both groups (25.3% with oil, 24.2% with usual care)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cluster randomized trial: whole neonatal units, not single babies, were split by chance into oil or usual care. Across 17 units in Australia and New Zealand, 1,479 babies born before 28 weeks were analyzed."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Coconut oil is commonly used in neonatal units, so this tests a routine practice. The results suggest routine coconut oil is not needed to prevent these infections, and no product-related side effects were reported."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Staff knew which units were using the oil, which could influence care. The findings apply to well-resourced units, so results may differ in other settings."
+        }
+      ],
+      "caption": "This trial tested whether applying coconut oil to the skin of extremely premature babies from birth prevents late-onset sepsis, a serious bloodstream infection that appears after the first two days of life. Seventeen neonatal intensive care units in Australia and New Zealand were randomly assigned to either routine skin care or routine coconut oil care, and 1,479 babies were included in the main analysis. Sepsis occurred in 24.2% of control babies and 25.3% of babies receiving coconut oil, a difference that was not statistically significant. The researchers concluded that routine coconut oil skin care does not reduce sepsis in high-resource units and reported no product-related adverse events. Because staff knew which treatment their unit was using, the trial was open-label, which is a potential limitation.",
+      "key_terms": [
+        {
+          "term": "Late-onset sepsis",
+          "definition": "A serious infection in the bloodstream that is caused by germs and appears after the first 48 hours of life."
+        },
+        {
+          "term": "Cluster randomized trial",
+          "definition": "A study where groups (here, whole hospital units) rather than individual patients are assigned to treatments by chance."
+        },
+        {
+          "term": "Preterm",
+          "definition": "Born before the usual 37 weeks of pregnancy; extremely preterm means born before 28 weeks."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:42.872Z"
+    },
+    {
+      "id": "pubmed-43173276",
+      "source": "PubMed",
+      "journal": "Nature Medicine",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173276/",
+      "doiUrl": "https://doi.org/10.1038/s41591-026-04766-z",
+      "title": "Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings.",
+      "hook": "Single blood tests miss many future tuberculosis cases",
+      "plain_summary": "Researchers checked whether blood tests could spot which close contacts of tuberculosis patients would get sick.",
+      "emoji": "🩸",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "tuberculosis",
+        "blood tests",
+        "prediction",
+        "preventive treatment",
+        "cohort study",
+        "global health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "No single blood test was good enough at predicting who would develop tuberculosis. Pairing two tests caught more future cases (about three in four) but also flagged more people who would not get sick."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cohort study: 3,031 household members of confirmed tuberculosis patients were tracked forward for 12 months in several countries, and 66 developed the disease. Blood tests were compared with who later got sick."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Preventive treatment for tuberculosis is a global priority, but giving it to everyone exposed is costly. Better risk tests could help doctors target treatment to those most likely to get sick."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows prediction, not proof that the tests cause or prevent disease. Only 66 cases occurred, so the results are uncertain, and no test met the World Health Organization target on its own."
+        }
+      ],
+      "caption": "This study looked at whether three blood-based tests could predict which people exposed to tuberculosis would develop the disease within the following year. The researchers followed 3,031 household contacts of people with confirmed tuberculosis across several countries, and 66 of them became ill during 12 months. No single test was accurate enough to meet the World Health Organization's target profile for a prediction tool. Combining the Xpert MTB Host Response test with C-reactive protein caught more future cases, about 76%, but at the cost of more false alarms. The authors conclude that single markers are not enough and that multi-marker risk prediction deserves further development, though these results describe prediction, not proof that testing improves outcomes.",
+      "key_terms": [
+        {
+          "term": "Sensitivity",
+          "definition": "The share of people who really go on to get the disease that a test correctly flags as at risk."
+        },
+        {
+          "term": "Specificity",
+          "definition": "The share of people who stay healthy that a test correctly labels as low risk."
+        },
+        {
+          "term": "Incident tuberculosis",
+          "definition": "A new case of tuberculosis that appears during the follow-up period, not one already present at the start."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:54.656Z"
+    },
+    {
+      "id": "pubmed-43170307",
+      "source": "PubMed",
+      "journal": "The Medical Journal of Australia",
+      "country": "🇦🇺",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170307/",
+      "doiUrl": "https://doi.org/10.5694/mja2.70352",
+      "title": "Assessing the Feasibility of Scaling Existing Quality Indicators to Monitor Care Provided to Older People Across Care Settings in Australia.",
+      "hook": "Only a third of older-care checks work in Australia",
+      "plain_summary": "Researchers checked whether Australia's existing health records can track how well older people are cared for.",
+      "emoji": "📋",
+      "specialty": "Public Health",
+      "tags": [
+        "aged care",
+        "quality indicators",
+        "Australia",
+        "health data",
+        "older people"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Only about 30% of 467 high-quality measures for older people's care (142 measures) could be tracked using Australia's current data. Most hospital and care-transition measures were trackable, but dementia care measures were not."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers checked each of 467 quality measures against national government records and clinical registries (databases of patient information) across nine care settings. A measure counted as usable if it could be calculated for at least 80% of the relevant population."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Quality measures only help if the data exists to calculate them. Future doctors will rely on this kind of information to spot gaps in care for older patients and push for improvements."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a check of data availability, not a test of whether care itself is good or bad. It shows what can be measured today, not how older patients actually fare."
+        }
+      ],
+      "caption": "Australia has many quality measures for older people's care, but only 142 of 467 can currently be tracked with existing data. Hospital care and care transitions are the best covered, while home care, dementia care and patient experience have large gaps. The most common reasons measures could not be used were that the data was not routinely collected, was in formats that were hard to extract, or did not cover enough of the population. The authors say better registries, standard clinical measures and improved linking of records across settings are needed. The study assesses data feasibility rather than the quality of care itself.",
+      "key_terms": [
+        {
+          "term": "Quality indicator",
+          "definition": "A measurable standard used to judge whether a health service is delivering good care."
+        },
+        {
+          "term": "Clinical registry",
+          "definition": "A organised database that records patient information for a specific condition or treatment."
+        },
+        {
+          "term": "Data linkage",
+          "definition": "Combining separate records about the same person, such as hospital and aged care records, into one linked dataset."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:47.119Z"
+    },
+    {
+      "id": "pubmed-43168039",
+      "source": "PubMed",
+      "journal": "Journal of the Pakistan Medical Association",
+      "country": "🇵🇰",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168039/",
+      "doiUrl": "https://doi.org/10.47391/JPMA.26-83",
+      "title": "The Tumour Immune Microenvironment in Glioblastoma: Implications for Immunotherapy Failure and Future Directions.",
+      "hook": "Why brain cancer resists new immune treatments",
+      "plain_summary": "A review explaining why immune therapies often fail against a deadly brain tumour, and what might come next.",
+      "emoji": "🧠",
+      "specialty": "Oncology",
+      "tags": [
+        "glioblastoma",
+        "brain tumour",
+        "immunotherapy",
+        "cancer research",
+        "review article"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Immune-boosting treatments have had limited success against glioblastoma, an aggressive brain tumour. The review says the tumour creates surroundings that help it dodge the immune system."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a new experiment. The authors summarised existing research on the tumour's immune environment and past treatment attempts. No new patient numbers are reported."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Glioblastoma makes up about 14.5% of brain and spinal cord tumours, so understanding why treatments fail matters. Future doctors may see combined approaches, such as viruses that kill tumour cells, tested in patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a review, so it summarises existing work rather than testing new treatments. The newer approaches it mentions, like virus therapy and nanoparticle delivery, are still being studied."
+        }
+      ],
+      "caption": "Glioblastoma is an aggressive tumour of the central nervous system, accounting for about 14.5% of such tumours. Immune treatments such as checkpoint inhibitors and CAR-T cell therapy have shown limited clinical effectiveness so far. The review attributes this partly to the tumour's ability to build an immune environment that supports its growth, exhausts T cells and activates suppressive myeloid-derived cells. The authors point toward multimodal approaches, including oncolytic virotherapy and nanoparticle-based delivery, as future directions. As a review, it synthesises existing knowledge rather than reporting new trial results.",
+      "key_terms": [
+        {
+          "term": "Checkpoint inhibitors",
+          "definition": "Drugs that release the brakes on immune cells, letting them attack cancer cells more effectively."
+        },
+        {
+          "term": "T-cell exhaustion",
+          "definition": "A state where immune T cells become worn out and lose their ability to fight, often due to long exposure to cancer."
+        },
+        {
+          "term": "Myeloid-derived suppressor cells",
+          "definition": "Immune cells that normally calm inflammation but, in cancer, can block the body's attack on the tumour."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:50.215Z"
+    },
+    {
+      "id": "pubmed-43148552",
+      "source": "PubMed",
+      "journal": "Georgian Medical News",
+      "country": "🇬🇪",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148552/",
+      "doiUrl": null,
+      "title": "DYNAMICS OF PAIN AND MEDIAN NERVE CROSS-SECTIONAL AREA DURING PERSONALIZED REHABILITATION FOR CARPAL TUNNEL SYNDROME.",
+      "hook": "A new way to treat wrist numbness pain",
+      "plain_summary": "Patients with a pinched wrist nerve got a multi-part rehab plan, and their pain dropped much more than with usual care.",
+      "emoji": "🖐️",
+      "specialty": "Neurology",
+      "tags": [
+        "carpal tunnel",
+        "wrist pain",
+        "rehabilitation",
+        "nerve health",
+        "physical therapy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients with carpal tunnel syndrome, a pinched nerve in the wrist, had much less pain after two months on a personalized rehab plan. Their pain fell by about 80%, versus about 53% with standard care. The nerve also shrank more."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a controlled comparison study of 107 adults aged 30 to 65. One group got a tailored plan of splints, taping, injections, electrical stimulation and exercise, and another group got usual treatment. Patients were not randomly assigned to groups."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Carpal tunnel is very common, and wrist pain often brings patients to clinic. Seeing how a combined plan affects both pain and nerve swelling gives future doctors a useful option to consider."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Because patients were not randomly assigned, the groups may have differed in ways that affected the results. The study also used several treatments together, so it cannot show which one actually helped."
+        }
+      ],
+      "caption": "This study compared two months of personalized rehabilitation with standard conservative treatment in 107 adults with carpal tunnel syndrome. The rehabilitation group had a larger drop in pain on a 0-10 scale, falling by 5.8 points versus 3.6 points. Their median nerve, measured by ultrasound, also became less swollen, shrinking by about 2.8 square millimetres versus 1.1. The study was not randomized and used several treatments at once, so it suggests an association rather than proof that any single part works. The authors note that the findings do not establish the efficacy of any individual component.",
+      "key_terms": [
+        {
+          "term": "Carpal tunnel syndrome",
+          "definition": "Numbness, tingling and pain in the hand caused by pressure on the median nerve as it passes through the wrist."
+        },
+        {
+          "term": "Non-randomized study",
+          "definition": "A study where patients are assigned to groups by means other than chance, so the groups may differ in important ways."
+        },
+        {
+          "term": "Visual analogue scale (VAS)",
+          "definition": "A pain rating where patients mark a point on a line from 0 (no pain) to 10 (worst pain imaginable)."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:47.596Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.07.26369791",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-09",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369791v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.07.26369791",
+      "title": "Processing Pipelines for Tracking Longitudinal -FDG PET Decline in Neurodegenerative Dementias",
+      "hook": "Choosing a brain scan method can change results",
+      "plain_summary": "Researchers compared several ways of analysing brain PET scans to see which best track dementia over time.",
+      "emoji": "🧠",
+      "specialty": "Neurology",
+      "tags": [
+        "dementia",
+        "PET scan",
+        "brain imaging",
+        "Alzheimer disease",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Different analysis pipelines gave very similar brain scan results. For strong Alzheimer-type decline, the choice of method had little effect. The longitudinal MCALT pipeline showed the lowest measurement noise."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cohort of 396 people, including healthy adults and patients with Alzheimer disease or Lewy body dementia, had repeated brain MRI and PET scans. Four processing methods were compared across 74 brain regions."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future studies tracking dementia need to choose their scan analysis carefully. Better precision could mean fewer participants needed to detect a real change in brain activity."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been peer reviewed. Results for weaker patterns, such as Lewy body dementia, differed more between methods."
+        }
+      ],
+      "caption": "This preprint compared cross-sectional and longitudinal processing pipelines for FDG-PET brain scans, which measure glucose use in the brain. Four pipelines were tested in 396 people, including cognitively unimpaired adults and patients with Alzheimer disease or dementia with Lewy bodies. Regional measurements agreed very closely across pipelines, and all detected widespread decline in Alzheimer disease. The MCALT longitudinal pipeline showed the lowest variability, which would reduce the number of participants needed in future trials. Differences between pipelines were more noticeable for subtler patterns in Lewy body dementia. As a non-peer-reviewed preprint, the findings should be confirmed in further work.",
+      "key_terms": [
+        {
+          "term": "FDG-PET",
+          "definition": "A scan that uses a radioactive sugar tracer to show how much glucose different brain areas use."
+        },
+        {
+          "term": "Longitudinal study",
+          "definition": "A study that follows the same people over time with repeated measurements."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:58.820Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.09.26369822",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-09",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26369822v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.09.26369822",
+      "title": "Five Wearable Inertial Measurement Units Estimate Cumulative Internal Knee Load in Early Knee Osteoarthritis in Real Time",
+      "hook": "A wearable sensor might track knee wear in real time",
+      "plain_summary": "Researchers tested whether sensors worn on the body can estimate the load on your knee during everyday movement.",
+      "emoji": "🦵",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "knee osteoarthritis",
+        "wearable sensors",
+        "gait analysis",
+        "knee load",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Five wearable sensors estimated knee load in real time. The total load over a step cycle tracked well with a lab reference, and changes within a person were detected. The peak force estimate was less reliable."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Ten people with early knee osteoarthritis wore five motion sensors during daily activities. Their estimates were compared with a reference measurement taken during the same activities. This was a small method-comparison study, not a trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Knee load is a factor that can be changed, but it is usually only measured in a lab. Home sensors could one day help doctors track it between visits and guide advice on activity."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint that has not been peer reviewed, and it included only ten people. It shows the sensors can estimate load, not that they can detect disease progression yet."
+        }
+      ],
+      "caption": "Researchers tested whether five wearable inertial sensors could estimate the force on the knee during daily activities in ten people with early knee osteoarthritis. The sensor-based estimates were compared with an ambulatory reference measurement. The stance-phase impulse, a measure of cumulative load over each step, agreed reasonably well with the reference and detected within-person changes, while the peak force agreed poorly. The system worked in real time with a short delay and remained usable with a shorter calibration. The authors conclude that the impulse is the more useful measure to follow, but whether these sensors can detect disease progression still needs testing in a longer study at home. This work is a preprint and has not yet been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Osteoarthritis",
+          "definition": "A long-term condition where the cartilage cushioning a joint gradually wears down, causing pain and stiffness."
+        },
+        {
+          "term": "Inertial measurement unit (IMU)",
+          "definition": "A small sensor with accelerometers and gyroscopes that measures movement and orientation of the body part it is attached to."
+        },
+        {
+          "term": "Intraclass correlation",
+          "definition": "A statistic that measures how consistently two methods or repeated measures agree, with values closer to 1 meaning better agreement."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:59.011Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.07.26369905",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-09",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.07.26369905v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.07.26369905",
+      "title": "UPFinder-beta, a large language model to automatically classify food processing levels and identify ultra-processed foods in NHANES according to the Nova framework: a cross-sectional validation study",
+      "hook": "A computer program can now sort foods by how processed they are",
+      "plain_summary": "Researchers trained an AI tool to label foods as ultra-processed, and it matched human labelers closely.",
+      "emoji": "🤖",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "ultra-processed food",
+        "AI",
+        "nutrition",
+        "NHANES",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "An AI tool sorted foods by processing level with about 94 to 98% agreement with human experts. It also linked higher ultra-processed food intake to obesity, high blood pressure, and diabetes."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used food diaries from large US national health surveys. Human experts first labeled the foods, then an AI model was trained on those labels and tested on new foods and survey years."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Labeling foods by hand is slow, so an accurate tool could speed up nutrition research. Future doctors may see more studies using this kind of automated food sorting."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been checked by other experts. The health links show association, not proof that ultra-processed food causes these conditions."
+        }
+      ],
+      "caption": "This preprint describes UPFinder-beta, a large language model fine-tuned to classify foods in 24-hour dietary recalls using the Nova framework, which groups foods by how processed they are. Human experts manually labeled foods from two US National Health and Nutrition Examination Survey cycles, and the AI matched those labels with roughly 94 to 98% overall accuracy, both within and across survey years. The researchers also found that higher energy intake from ultra-processed foods was associated with greater odds of obesity, metabolic syndrome, hypertension, and diabetes, though not chronic kidney disease. These are observational associations, and the study has not been peer reviewed. The authors suggest the tool could accelerate future research on ultra-processed foods.",
+      "key_terms": [
+        {
+          "term": "Large language model",
+          "definition": "An AI system trained on huge amounts of text, here adapted to read and classify food descriptions."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that takes a snapshot of a population at one point in time, so it can show links but not cause and effect."
+        },
+        {
+          "term": "Odds",
+          "definition": "The chance of an outcome happening compared with it not happening; higher odds mean a higher likelihood of the condition."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:11:59.194Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.08.26369506",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-09",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369506v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.08.26369506",
+      "title": "The prevalence and determinants of silicosis among current and ex-gemstone miners in Mererani, northern Tanzania: a cross-sectional study",
+      "hook": "Lung scarring common among Tanzanian gemstone miners",
+      "plain_summary": "A study in Tanzania found many gem miners have silica-related lung scarring, even former miners.",
+      "emoji": "⛏️",
+      "specialty": "Respiratory Medicine",
+      "tags": [
+        "silicosis",
+        "occupational lung disease",
+        "mining",
+        "silica dust",
+        "Tanzania",
+        "cross-sectional study",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 1 in 8 current miners (13%) had silicosis, a lung scarring disease caused by breathing in rock dust. Former miners had it far more often, about 1 in 3 (36%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers examined 1,341 people in Mererani, Tanzania, between March and June 2024, using chest X-rays. This was a cross-sectional study: a one-time snapshot comparing people at a single point in time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Silicosis can be permanent and worsen over time, so screening should include former miners and people panning mine waste. Using water to damp down dust looks cheap and is worth testing in a proper trial."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Participants were not fully representative of all miners, and a snapshot study shows links, not proof of cause. This is also a preprint that has not yet been peer reviewed."
+        }
+      ],
+      "caption": "This preprint studied silicosis in gemstone miners, former miners and people who pan through mine waste in Mererani, Tanzania. Among 1,341 eligible people, about 13% of current miners had silicosis, while 36% of former miners did, and 8% of waste panners did. Risk rose as people had worked longer and breathed more silica. Miners at mines that never used water for dust control, and those with a past history of TB (tuberculosis) treatment, had higher odds of silicosis. The authors note the sample may not represent all miners, and the cross-sectional design cannot prove cause, so water dust control and the TB link need further trials and studies.",
+      "key_terms": [
+        {
+          "term": "Silicosis",
+          "definition": "A lasting lung scarring disease caused by breathing in fine crystalline silica dust over time."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures exposures and outcomes in a group at one point in time, so it shows links but not cause."
+        },
+        {
+          "term": "Respirable crystalline silica",
+          "definition": "Tiny silica dust particles small enough to reach deep into the lungs."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-12T21:12:03.533Z"
+    },
     {
       "id": "pubmed-43170720",
       "source": "PubMed",
