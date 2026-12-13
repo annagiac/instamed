@@ -1,6 +1,1188 @@
 {
-  "updated": "2026-12-12T21:12:03.533Z",
+  "updated": "2026-12-13T20:32:26.597Z",
   "items": [
+    {
+      "id": "pubmed-43180180",
+      "source": "PubMed",
+      "journal": "JAMA Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180180/",
+      "doiUrl": "https://doi.org/10.1001/jamaoncol.2026.5351",
+      "title": "Daratumumab Plus KRd in Newly Diagnosed Myeloma: The ADVANCE Randomized Clinical Trial.",
+      "hook": "A new add-on treatment for a blood cancer",
+      "plain_summary": "Adding one more drug to standard myeloma treatment cleared more cancer cells in a trial of about 290 people.",
+      "emoji": "🩸",
+      "specialty": "Oncology",
+      "tags": [
+        "multiple myeloma",
+        "blood cancer",
+        "clinical trial",
+        "minimal residual disease",
+        "cancer treatment"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Adding daratumumab, an antibody drug, to standard treatment left about twice as many patients with no detectable myeloma cells (54.7% vs 27.9%). Patients also went longer before the cancer worsened."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a randomised trial: 288 newly diagnosed myeloma patients were split by chance into two groups. One group got the standard three-drug treatment plus daratumumab, and the other got only the standard treatment."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Clearing cancer cells deeply may help patients stay well for longer. Future doctors may need to know this option, which could apply to patients who are and are not fit for a stem cell transplant."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Doctors and patients knew who got the extra drug, and the cancer-worsening results rest on few events with short follow-up. Longer studies are needed to confirm benefit and survival."
+        }
+      ],
+      "caption": "This phase 2 randomised trial compared adding daratumumab to a standard three-drug regimen (KRd) with the regimen alone in 288 adults with newly diagnosed multiple myeloma. The add-on group had about twice the rate of minimal residual disease negativity, meaning no detectable cancer cells at a very sensitive test, at the end of treatment (54.7% vs 27.9%). Event-free survival, which tracks treatment failure, death or progression, was also better with the add-on, and progression-free survival appeared better but was based on very few events. Severe low white blood cell counts were more common with the add-on (19.9% vs 13.4%), while stopping treatment due to side effects was similar. The trial was open-label and followed patients for about 27 months, so the authors note that longer follow-up is needed to confirm the benefit and assess overall survival.",
+      "key_terms": [
+        {
+          "term": "Minimal residual disease (MRD)",
+          "definition": "Cancer cells too few to see on a standard scan but still detectable by a very sensitive lab test after treatment."
+        },
+        {
+          "term": "Progression-free survival (PFS)",
+          "definition": "The time a patient lives without the cancer growing or spreading, measured from the start of treatment."
+        },
+        {
+          "term": "Open-label",
+          "definition": "A trial in which both the doctors and the patients know which treatment is being given."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:31:48.782Z"
+    },
+    {
+      "id": "pubmed-43179893",
+      "source": "PubMed",
+      "journal": "Clinics",
+      "country": "🇧🇷",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179893/",
+      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101259",
+      "title": "The application of stool DNA testing for multi-target methylation analysis in the early screening of colorectal cancer and precancerous lesions.",
+      "hook": "A stool test may spot bowel cancer early",
+      "plain_summary": "Researchers tested whether a poo sample's DNA could help find bowel cancer and early warning growths.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "colorectal cancer",
+        "stool test",
+        "early screening",
+        "DNA methylation",
+        "colonoscopy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A panel of four DNA markers in stool detected most bowel cancers, about 88 in 100 cases. It also caught about 64 in 100 advanced adenomas, which are growths that can turn into cancer."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers tested stool samples from 215 people in China who also had a colonoscopy, a camera exam of the bowel. They checked how the four genes were chemically switched on or off. This was a diagnostic accuracy study, not a treatment trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Stool tests are easy and non-invasive, so they could help more people get screened. Future doctors may see such tests used alongside, or before, colonoscopy to decide who needs one."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a single hospital study with a modest number of people. The test was weaker at finding low-risk lesions, so it should not replace colonoscopy."
+        }
+      ],
+      "caption": "This study looked at whether a stool test checking four genes for abnormal chemical marks, called methylation, could help detect bowel cancer and advanced adenomas. Stool samples from 215 people, all of whom also had a colonoscopy at one hospital in China, were analysed. The four-gene panel found most cancers and a majority of advanced adenomas, and outperformed single-gene tests. However, it was less reliable at identifying lower-risk lesions, and the study was limited to one centre. Larger studies across different populations are needed before it is used in routine screening.",
+      "key_terms": [
+        {
+          "term": "Methylation",
+          "definition": "A chemical tag added to DNA that can switch genes off; abnormal patterns are linked to cancer."
+        },
+        {
+          "term": "Adenoma",
+          "definition": "A non-cancerous growth in the bowel lining that can develop into cancer over time."
+        },
+        {
+          "term": "Colonoscopy",
+          "definition": "A procedure where a thin camera is passed through the rectum to view the entire large bowel."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:31:45.971Z"
+    },
+    {
+      "id": "pubmed-43180839",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Europe",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180839/",
+      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101885",
+      "title": "Socioeconomic and geographical disparities in heat-related mortality in Italy: a nationwide small-area study.",
+      "hook": "Summer heat kills more older people in some Italian towns",
+      "plain_summary": "A big Italian study found hot summers hit older people harder in poorer areas with less green space.",
+      "emoji": "🌡️",
+      "specialty": "Public Health",
+      "tags": [
+        "heat",
+        "climate",
+        "older adults",
+        "health inequality",
+        "Italy",
+        "mortality"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Heat caused more deaths among people aged 65 and over in some parts of Italy than others. The south and southeast were hit hardest. Nationally, heat was linked to about 17,800 deaths in 2022."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used death records for older adults across Italy's towns during summers from 2011 to 2023. They compared deaths on hotter days with cooler days, using a statistical model that spreads information across many small areas."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Heat risk is not the same everywhere. Towns with less education, fewer jobs, less green space and more obesity showed more heat deaths, so doctors may need to target help to the most vulnerable communities."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that these factors cause the extra deaths. Other differences between towns could also play a role."
+        }
+      ],
+      "caption": "This nationwide Italian study looked at deaths among people aged 65 and over during summers from 2011 to 2023. Using temperature data for each municipality, researchers estimated how much heat raised death rates in small areas. Rates were highest in parts of southern and southeastern Italy, and some areas had more than 80 extra deaths per 10,000 residents. Towns with higher average temperatures, less green space, more obesity and more residents aged 85 or over had higher heat-related mortality. Education and employment were among the strongest factors linked to these differences, suggesting that socioeconomic deprivation makes heat more dangerous. The authors note that these are associations, and they call for adaptation strategies that address social inequality.",
+      "key_terms": [
+        {
+          "term": "Mortality",
+          "definition": "The number of deaths in a population over a set period, often expressed as a rate."
+        },
+        {
+          "term": "Socioeconomic deprivation",
+          "definition": "A lack of money, education, job security or other resources that affects a person's health and living conditions."
+        },
+        {
+          "term": "Bayesian hierarchical model",
+          "definition": "A statistical method that estimates results for many small groups while borrowing information across them, making estimates more stable."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:31:46.204Z"
+    },
+    {
+      "id": "pubmed-43180950",
+      "source": "PubMed",
+      "journal": "The Medical Journal of Australia",
+      "country": "🇦🇺",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180950/",
+      "doiUrl": "https://doi.org/10.5694/mja2.70343",
+      "title": "National Patterns of α-Gal Sensitisation and Implications for the Prevalence of Mammalian Meat Allergy in Australia: Laboratory Surveillance of α-Gal-Specific IgE Testing, 2014-2024.",
+      "hook": "Tick bites may trigger a meat allergy across Australia",
+      "plain_summary": "Australian lab records show a tick-linked meat allergy is rising, mostly on the east coast.",
+      "emoji": "🕷️",
+      "specialty": "Immunology & Rheumatology",
+      "tags": [
+        "allergy",
+        "ticks",
+        "meat allergy",
+        "Australia",
+        "public health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Of 14,075 people tested, 35.7% had antibodies linked to a meat allergy. Testing more people explains most of the rise in cases, but not all of it."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective analysis: researchers reviewed anonymised blood test records from 2014 to 2024. Records came from people across Australia, with locations mapped by postcode."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Most positive tests clustered along the east coast, within the range of the paralysis tick. This suggests public health teams could target tick-exposed areas efficiently."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Lab records cannot show whether the allergy is truly becoming more common or just more often tested for. This shows a link, not proof of cause."
+        }
+      ],
+      "caption": "This national study looked at blood test records from Australian laboratories between 2014 and 2024. Among 14,075 people tested, 35.7% showed antibodies linked to a meat allergy triggered by tick bites. The number of positive results rose sharply in recent years, and most of that rise matches the large increase in testing. Positive results were concentrated along the east coast, where the paralysis tick lives. The authors say prospective studies are needed to confirm whether the allergy is genuinely becoming more common.",
+      "key_terms": [
+        {
+          "term": "IgE antibody",
+          "definition": "An immune protein the body can make when it reacts to a substance, such as a tick-bite-related sugar, which can drive allergic reactions."
+        },
+        {
+          "term": "Sensitisation",
+          "definition": "When the immune system has been primed to react to a substance, so a later exposure can trigger an allergy, even with no symptoms yet."
+        },
+        {
+          "term": "Retrospective analysis",
+          "definition": "A study that looks back at existing records rather than following people forward over time, so it can show links but not prove cause."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:31:49.629Z"
+    },
+    {
+      "id": "pubmed-43168038",
+      "source": "PubMed",
+      "journal": "Journal of the Pakistan Medical Association",
+      "country": "🇵🇰",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168038/",
+      "doiUrl": "https://doi.org/10.47391/JPMA.26-82",
+      "title": "Renotude.",
+      "hook": "A new way to sort kidney disease patients",
+      "plain_summary": "Researchers suggest grouping kidney patients by their thoughts, feelings and habits, though it is untested.",
+      "emoji": "🫘",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "chronic kidney disease",
+        "psychosocial care",
+        "patient coping",
+        "conceptual framework",
+        "precision medicine"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The authors propose a new framework called Renotude. It sorts people with chronic kidney disease into groups based on how they think, feel and cope with their illness."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a conceptual paper, not a patient study. It reports no new data, no number of participants and no test results. It sets out an idea for future testing."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "People with the same kidney disease often do very differently. If validated, this approach could help explain those differences and guide more tailored emotional and practical support."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The framework is unproven. The authors themselves say it needs clinical validation, meaning it must be tested in real patients before it can guide care."
+        }
+      ],
+      "caption": "This paper introduces Renotude, a proposed framework for grouping people with chronic kidney disease by their cognitive, emotional and behavioural patterns. The authors suggest these groups, which they call sapiopsychetypes, might explain why patients adapt, stick to treatment and fare differently. The abstract reports no patient data, so the framework's usefulness is still unknown. The authors describe it as a step toward more precise psychosocial care that still needs clinical testing.",
+      "key_terms": [
+        {
+          "term": "Psychosocial",
+          "definition": "Relating to both psychological factors (thoughts, emotions) and social factors (relationships, environment) that affect health."
+        },
+        {
+          "term": "Phenotype",
+          "definition": "A group of observable traits or characteristics, here patterns of thinking, feeling and behaviour, that define a type of patient."
+        },
+        {
+          "term": "Clinical validation",
+          "definition": "Testing a new tool or idea in real patients to check that it is accurate and useful before routine use."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:31:57.430Z"
+    },
+    {
+      "id": "pubmed-43148551",
+      "source": "PubMed",
+      "journal": "Georgian Medical News",
+      "country": "🇬🇪",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148551/",
+      "doiUrl": null,
+      "title": "SERUM IRISIN AND GHRELIN LEVELS IN PATIENTS WITH TYPE 2 DIABETES MELLITUS: A CASE CONTROL STUDY.",
+      "hook": "Two blood hormones are lower in diabetes patients",
+      "plain_summary": "Researchers found lower levels of two body hormones in people with type 2 diabetes, compared with healthy people.",
+      "emoji": "🩸",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "type 2 diabetes",
+        "irisin",
+        "ghrelin",
+        "blood hormones",
+        "case-control study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People with type 2 diabetes had lower blood levels of irisin and ghrelin than healthy people. Their blood sugar markers were higher, and the differences were statistically significant."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case-control study: 50 patients with type 2 diabetes were compared with 50 healthy controls from Iraq. Blood samples were tested for both hormones and for blood sugar measures."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Irisin and ghrelin are linked to muscle, fat, appetite and blood sugar control. Future doctors may see these hormones discussed as possible markers of diabetes, though they are not used clinically yet."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not cause. The groups were small, the study was in one population, and the authors say the hormones' usefulness for diagnosis still needs testing in other groups."
+        }
+      ],
+      "caption": "This small case-control study compared blood levels of irisin and ghrelin in 50 people with type 2 diabetes and 50 healthy controls in Iraq. Irisin is a hormone released by muscle during exercise, and ghrelin is a hormone from the stomach that stimulates appetite. Both hormone levels were lower in the diabetes group, and they tended to move opposite to blood sugar measures. Because the design only looks at association at one point in time, it cannot show whether the hormones cause diabetes or result from it. The authors call for further studies in independent populations before these markers could be used for diagnosis.",
+      "key_terms": [
+        {
+          "term": "Case-control study",
+          "definition": "A study that compares people who already have a condition (cases) with similar people who do not (controls), looking backward at possible causes."
+        },
+        {
+          "term": "Irisin",
+          "definition": "A hormone released by muscles and fat tissue during physical activity, thought to have anti-inflammatory effects."
+        },
+        {
+          "term": "HbA1c",
+          "definition": "Glycated hemoglobin, a blood test showing average blood sugar over about the past two to three months."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:31:54.355Z"
+    },
+    {
+      "id": "pubmed-43180696",
+      "source": "PubMed",
+      "journal": "Pan African Medical Journal",
+      "country": "🌍",
+      "region": "Africa",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180696/",
+      "doiUrl": "https://doi.org/10.11604/pamj.2026.54.58.51195",
+      "title": "Sports participation and injury prevalence among medical students in Mauritius: a cross-sectional pilot study.",
+      "hook": "Sports injuries are common among medical students",
+      "plain_summary": "About one in four medical students in Mauritius were hurt playing sport, mostly in football and cricket.",
+      "emoji": "⚽",
+      "specialty": "Public Health",
+      "tags": [
+        "sports injuries",
+        "medical students",
+        "injury prevention",
+        "Mauritius",
+        "football",
+        "cricket",
+        "sports medicine"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 1 in 4 students (26%) had a sports injury. Football, cricket and basketball caused the most injuries. Strains were most common, and about half of injuries affected the legs."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional pilot study at one medical college in Mauritius, run from September to November 2025. Students were asked about their sports and any injuries at a single point in time. Most participants were men (80.8%)."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will treat sports injuries in young, active patients. The authors say these results support better prevention and awareness programmes, such as safer training and warm-ups for high-risk sports."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a small snapshot from one college, so it cannot prove cause and effect. Some links, such as women reporting more load-related injuries, are very uncertain given the wide range of the estimate."
+        }
+      ],
+      "caption": "This small pilot study looked at sports injuries among medical students at one college in Mauritius between September and November 2025. About one in four students (26%) reported a sports injury in the period studied. Football, cricket and basketball were the sports most linked to injuries, and strains, grazes and bruises were the most common types. Half of the injuries affected the lower limb, and overuse and sudden impact were the main causes. The study is a one-time survey, so it shows links rather than proof of cause, but it supports the need for injury prevention and awareness among students who play sport.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that collects information from a group at one point in time, showing how common something is but not what caused it."
+        },
+        {
+          "term": "Prevalence",
+          "definition": "The share of a group who have a condition or experience at a given time, such as the 26% who had a sports injury."
+        },
+        {
+          "term": "Odds ratio (OR)",
+          "definition": "A number comparing how likely an outcome is in one group versus another; a value well above 1 suggests a stronger link, but wide ranges mean less certainty."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:31:57.827Z"
+    },
+    {
+      "id": "pubmed-43179919",
+      "source": "PubMed",
+      "journal": "Journal of Clinical Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179919/",
+      "doiUrl": "https://doi.org/10.1200/JCO-26-02942",
+      "title": "Personalized Genome-Informed Prediction of Acute Myeloid Leukemia Relapse.",
+      "hook": "A blood test may spot leukemia relapse early",
+      "plain_summary": "Researchers tested a personalized blood check that predicts which leukemia patients are likely to relapse after transplant.",
+      "emoji": "🩸",
+      "specialty": "Hematology",
+      "tags": [
+        "leukemia",
+        "blood test",
+        "relapse",
+        "transplant",
+        "MRD testing"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients whose blood tested negative for leftover leukemia before transplant were far less likely to relapse. Only 1% relapsed within a year, versus 22% of those who tested positive. The test flagged 34 of 35 first-year relapses."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a multi-center study at 18 US cancer centers, enrolling 255 adults with AML in remission. Blood samples were tested for tiny traces of the patients' own leukemia DNA. It was a non-randomized protocol, so patients were not split by chance."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many leukemia patients look cured under the microscope but may still relapse. A sensitive blood test could help doctors identify who needs closer monitoring or extra treatment after transplant."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Patients were not randomly assigned, and follow-up was only about 18 months. This shows the test predicts relapse, but it does not prove that acting on the results would improve survival."
+        }
+      ],
+      "caption": "This nationwide US study followed 255 adults with acute myeloid leukemia who were in remission and about to receive a stem cell transplant. Each patient had a personalized blood test, built from their own genome, to look for leftover leukemia cells. Patients who tested negative before transplant had much lower relapse rates and better survival than those who tested positive. The test identified most early relapses, and repeated testing after transplant caught some later relapses that the first test missed. Because the study was non-randomized and short-term, larger trials are needed before this changes routine care.",
+      "key_terms": [
+        {
+          "term": "Measurable residual disease (MRD)",
+          "definition": "Tiny amounts of cancer cells that remain after treatment and can be detected by sensitive lab tests, even when the patient looks healthy."
+        },
+        {
+          "term": "Allogeneic hematopoietic cell transplant",
+          "definition": "A procedure where a patient receives blood-forming stem cells from a donor, usually to replace diseased bone marrow."
+        },
+        {
+          "term": "Cumulative incidence of relapse",
+          "definition": "The proportion of patients whose disease returns by a given time, counting over the follow-up period."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:31:54.469Z"
+    },
+    {
+      "id": "pubmed-43179892",
+      "source": "PubMed",
+      "journal": "Clinics",
+      "country": "🇧🇷",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179892/",
+      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101252",
+      "title": "Population diversity in myelodysplastic neoplasm genomics: A critical review of variant architecture, molecular classification, and model transportability.",
+      "hook": "Do gene differences in blood cancer depend on ancestry?",
+      "plain_summary": "A review checks whether gene findings in a blood disorder apply equally to people of all backgrounds.",
+      "emoji": "🧬",
+      "specialty": "Genetics",
+      "tags": [
+        "myelodysplastic neoplasms",
+        "genomics",
+        "population diversity",
+        "health equity",
+        "prognosis"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Some gene changes in a blood disorder seem to differ between Asian and Western patient groups. The review cannot yet say whether ancestry, environment, or study methods cause these differences."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a narrative review, meaning the authors summarised existing published studies rather than running a new experiment. They looked at genetic ancestry, race, geography, and genetic testing across many adult studies."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors use gene results to predict how a patient's disease will progress. If these tools were built mostly on certain populations, they may be less accurate for others."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The included studies were often small, used different testing methods, and were not repeated independently. This means the evidence is not yet strong enough to draw firm conclusions."
+        }
+      ],
+      "caption": "This narrative review examined how well genomic findings in myelodysplastic neoplasms, a group of bone marrow disorders, apply across different populations. Published studies report some differences in common gene mutations between Asian and Western cohorts, but these findings are inconsistent and limited. The authors could not determine whether the differences reflect genetic ancestry, clinical or environmental factors, cohort selection, or technical variation. A prognostic scoring system called IPSS-M has shown predictive value in several settings, but its accuracy across diverse groups is not well characterised. The authors call for harmonised, ancestry-aware studies and independent external validation.",
+      "key_terms": [
+        {
+          "term": "Myelodysplastic neoplasms",
+          "definition": "A group of disorders in which bone marrow produces abnormal blood cells, which can progress to leukaemia."
+        },
+        {
+          "term": "Prognostic model",
+          "definition": "A tool that uses patient features to estimate how a disease is likely to progress."
+        },
+        {
+          "term": "Germline variant",
+          "definition": "A genetic change inherited from a parent that is present in every cell of the body."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:32:02.071Z"
+    },
+    {
+      "id": "pubmed-43179928",
+      "source": "PubMed",
+      "journal": "The Lancet",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179928/",
+      "doiUrl": "https://doi.org/10.1016/S0140-6736(26)02411-6",
+      "title": "Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.",
+      "hook": "A new myeloma pill may delay cancer's return",
+      "plain_summary": "A large trial found a new three-drug combination kept myeloma from getting worse for much longer than the current standard.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "multiple myeloma",
+        "blood cancer",
+        "clinical trial",
+        "progression-free survival",
+        "iberdomide"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients taking the new combination went a median of 42 months before their myeloma progressed, versus about 20 months on the standard treatment. Progression means the cancer started growing again."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a randomised trial: 800 adults with relapsed or refractory myeloma (cancer that returned or stopped responding to treatment) were split by chance into two groups of 400. The trial was open-label, so doctors and patients knew which treatment was given."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The result suggests the new pill combination could become a treatment option as early as the first relapse. Future doctors will likely need to know when to choose it and how to manage its side effects."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The new combination caused more serious side effects, such as low white blood cell counts, with 95% of patients having grade 3 or 4 side effects (severe, on a scale of 1 to 4). Longer-term survival data are not yet available."
+        }
+      ],
+      "caption": "This phase 3 trial compared a new three-drug regimen containing iberdomide with a standard regimen containing bortezomib in adults with relapsed or refractory multiple myeloma. Patients on the new regimen lived without disease progression for a median of 42.1 months, compared with 19.7 months on the standard regimen. The hazard ratio of 0.49 indicates that the risk of progression was roughly halved in the new group. Serious side effects were more common with the new regimen, and the trial is still ongoing, so overall survival results are still pending.",
+      "key_terms": [
+        {
+          "term": "Progression-free survival",
+          "definition": "The length of time a patient lives with a disease without it getting worse, measured from the start of treatment."
+        },
+        {
+          "term": "Phase 3 trial",
+          "definition": "A large late-stage study that compares a new treatment against the current standard to test whether it works better."
+        },
+        {
+          "term": "Neutropenia",
+          "definition": "A low count of neutrophils, a type of white blood cell that fights infection, which raises the risk of infections."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:32:02.316Z"
+    },
+    {
+      "id": "pubmed-43173089",
+      "source": "PubMed",
+      "journal": "Journal of the Formosan Medical Association",
+      "country": "🇹🇼",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173089/",
+      "doiUrl": "https://doi.org/10.1016/j.jfma.2026.12.008",
+      "title": "Sng medicine initiative: A paradigm shift from pain medicine.",
+      "hook": "Doctors may be missing a common soreness",
+      "plain_summary": "A Taiwanese team says a distinct soreness feeling is often mislabelled as pain and should get its own clinical term.",
+      "emoji": "🩹",
+      "specialty": "General Medicine",
+      "tags": [
+        "chronic pain",
+        "sensation",
+        "medical records",
+        "Taiwan",
+        "position paper"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The authors argue that a heavy, sore ache called \"sng\" is different from pain and is often wrongly grouped with it. They suggest it involves specific nerve signalling and is common in chronic pain conditions."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a position paper, not a study with patients or numbers. The Taiwan Sng Society worked with doctors and clinics to urge that \"sng\" be recorded as a medical term in electronic health records."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Patients may report this soreness often, yet it can go untreated when doctors have no specific name for it. A shared term could help clinicians record and address it more consistently."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an opinion-style paper proposing a new idea. Its claims that sng is a separate sensation still need independent research and larger studies before doctors adopt them."
+        }
+      ],
+      "caption": "This paper, published in the Journal of the Formosan Medical Association, proposes that a Taiwanese term, \"sng,\" describes a sore or aching sensation that differs from ordinary pain. The authors say it is often misclassified as a mild form of pain, and that it is common in conditions such as fibromyalgia, chronic low-back pain, and degenerative spine disease without being properly treated. They suggest some evidence links it to proprioceptive neurons, which sense body position and movement, but the abstract does not present new trial data. The Taiwan Sng Society is campaigning for the term to be added to clinical practice and electronic medical records. Readers should treat this as a call for discussion and further research rather than established clinical guidance.",
+      "key_terms": [
+        {
+          "term": "Nociceptive pain",
+          "definition": "Pain caused by nerve endings detecting actual or threatened tissue damage."
+        },
+        {
+          "term": "Proprioceptive",
+          "definition": "Relating to the body's sense of its own position, movement and muscle effort."
+        },
+        {
+          "term": "Somatosensory",
+          "definition": "Relating to the senses of touch, temperature, pain and body position, carried by nerves in the body."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:32:07.263Z"
+    },
+    {
+      "id": "pubmed-43152787",
+      "source": "PubMed",
+      "journal": "Indian Journal of Medical Research",
+      "country": "🇮🇳",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152787/",
+      "doiUrl": "https://doi.org/10.25259/IJMR_379_2026",
+      "title": "Prevalence of renal impairment in urban adults: A community-based study from Kerala, India.",
+      "hook": "Many Kerala city adults may have weaker kidneys",
+      "plain_summary": "A large local check in Kerala found reduced kidney function is common, especially with age, high blood pressure, and belly fat.",
+      "emoji": "🫘",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "kidney health",
+        "renal impairment",
+        "eGFR",
+        "India",
+        "community study",
+        "blood pressure",
+        "obesity",
+        "preventive screening"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Between about 25% and 44% of adults studied had lowered kidney filtering function (low eGFR). Older age, a past high blood pressure diagnosis, belly fat and being unmarried were linked to it."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional study: researchers took a one-time snapshot of 1,031 adults aged 30 and over in Kerala, India, chosen in local clusters, and measured kidney function with blood and urine tests."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Kidney damage often causes no symptoms early. Spotting reduced kidney function early could help prevent progression toward end-stage kidney failure, which is far harder to treat."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "A snapshot shows links, not proof that these factors cause kidney damage. It covers one region of India, and the prevalence range is wide."
+        }
+      ],
+      "caption": "This community study from Kerala, India, looked at kidney function in 1,031 adults aged 30 and over. Depending on the measure used, between about 25% and 44% had low eGFR, a sign of reduced kidney filtering. The researchers found that older age, a past hypertension diagnosis, abdominal obesity and being unmarried, widowed or divorced were associated with reduced kidney function. Because the study took a single snapshot in time, it shows associations rather than proven cause and effect. The authors argue that early detection could help prevent progression to end-stage kidney disease.",
+      "key_terms": [
+        {
+          "term": "eGFR",
+          "definition": "Estimated glomerular filtration rate, a blood-test-based estimate of how well the kidneys filter waste from the blood."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures people at one point in time, so it can show links but not what caused what."
+        },
+        {
+          "term": "Albuminuria",
+          "definition": "Albumin, a blood protein, leaking into the urine, which can signal kidney damage."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:32:06.731Z"
+    },
+    {
+      "id": "pubmed-43143598",
+      "source": "PubMed",
+      "journal": "Annals of Saudi Medicine",
+      "country": "🇸🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143598/",
+      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.505",
+      "title": "Adjunct low-dose intracoronary thrombolysis during primary PCI for STEMI: An updated agent-stratified meta-analysis of randomized trials.",
+      "hook": "Extra clot-busters don't clearly help heart attack patients",
+      "plain_summary": "Adding a clot-buster directly into the artery didn't clearly prevent new heart problems, and caused more bleeding.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart attack",
+        "stent procedure",
+        "clot-busting drugs",
+        "meta-analysis",
+        "bleeding risk"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Adding a low dose of clot-busting drug into the heart artery did not significantly reduce death, repeat heart attacks, or major bleeding. Any bleeding was significantly higher. Some heart-recovery markers improved slightly."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers pooled 10 randomised trials with about 2,000 patients who had a heart attack and were treated with a stent. Patients were split by chance to get the extra drug or standard care alone, or a placebo."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "This suggests routine use of this extra step is not supported yet. Future doctors should look at the overall outcomes for patients, not only lab or scan measures."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Most trials were small or had some bias concerns. All six trials of one clot-buster were in China, so its apparent benefit may reflect local practice rather than the drug itself."
+        }
+      ],
+      "caption": "This meta-analysis combined 10 randomised trials testing a low dose of clot-dissolving medicine delivered directly into the coronary artery during a stent procedure for a severe type of heart attack. Across about 2,000 patients, the treatment did not significantly reduce death, repeat heart attacks, heart failure, or major bleeding. Any bleeding was significantly higher with the drug. Some surrogate measures, such as ECG recovery and a small improvement in pumping strength, favored the treatment, but these did not clearly translate into better patient outcomes. The authors conclude that routine use is not supported, and that the apparent benefit seen with one clot-buster in Chinese trials cannot be separated from differences in practice and trial quality.",
+      "key_terms": [
+        {
+          "term": "STEMI",
+          "definition": "ST-elevation myocardial infarction, a severe type of heart attack caused by a complete blockage of a coronary artery."
+        },
+        {
+          "term": "Meta-analysis",
+          "definition": "A study that statistically combines results from several separate trials to get a more reliable overall answer."
+        },
+        {
+          "term": "Fibrinolysis",
+          "definition": "The body's process of dissolving blood clots, which can also be triggered with clot-busting drugs."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:32:16.878Z"
+    },
+    {
+      "id": "pubmed-43180686",
+      "source": "PubMed",
+      "journal": "Pan African Medical Journal",
+      "country": "🌍",
+      "region": "Africa",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180686/",
+      "doiUrl": "https://doi.org/10.11604/pamj.2026.54.60.50883",
+      "title": "Ambulatory blood pressure monitoring phenotypes and circadian blood pressure patterns among adults referred for diagnostic evaluation at Aga Khan University Hospital, Nairobi, Kenya: a retrospective cross-sectional study.",
+      "hook": "Blood pressure often spikes at night in Kenyan patients",
+      "plain_summary": "Most adults sent for a 24-hour blood pressure check at a Nairobi hospital had high pressure, especially overnight.",
+      "emoji": "🩺",
+      "specialty": "Cardiology",
+      "tags": [
+        "blood pressure",
+        "hypertension",
+        "Kenya",
+        "ambulatory monitoring",
+        "cardiovascular risk"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Of 180 adults checked with a 24-hour blood pressure monitor, 95% had hypertension (high blood pressure). Most showed raised pressure at night, and 77% did not drop normally overnight."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective cross-sectional study: researchers looked back at existing records from 2022 to 2024 at one hospital in Nairobi. They included adults referred for diagnostic testing, excluding those already treated for hypertension."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Office readings alone can miss high pressure that shows up over a full day. Night-time high pressure is linked to greater risk of heart problems, so doctors may need to monitor patients for longer."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study looked at one hospital, with no comparison group and no follow-up. It shows a pattern, not that these patterns cause heart problems."
+        }
+      ],
+      "caption": "This retrospective study reviewed 24-hour blood pressure monitoring records from 180 adults referred to Aga Khan University Hospital in Nairobi, Kenya, between January 2022 and June 2024. Hypertension was confirmed in 95% of patients, and nocturnal (night-time) hypertension was more common than daytime hypertension. About 77% showed non-dipping or reverse-dipping patterns, meaning their pressure did not fall normally at night. Although no factors reached statistical significance, higher body weight (BMI) and diabetes showed a trend toward these patterns. The authors highlight these as high-risk groups, but the single-centre design limits how widely the results apply.",
+      "key_terms": [
+        {
+          "term": "Non-dipping",
+          "definition": "When blood pressure does not fall by the normal amount during sleep, which is linked to higher cardiovascular risk."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures people at one point in time, showing associations but not cause and effect."
+        },
+        {
+          "term": "Nocturnal hypertension",
+          "definition": "High blood pressure measured during the night, while a person is sleeping."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:32:11.950Z"
+    },
+    {
+      "id": "pubmed-43171095",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171095/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.48310",
+      "title": "Hypertension Management Among People Living With HIV: A Stepped-Wedge Cluster Randomized Clinical Trial.",
+      "hook": "Nurse-run blood pressure care works in African clinics",
+      "plain_summary": "A trial in Nigeria found nurses could run blood pressure care for patients with HIV.",
+      "emoji": "🩺",
+      "specialty": "Public Health",
+      "tags": [
+        "Hypertension",
+        "HIV",
+        "Primary care",
+        "Nigeria",
+        "Nurse-led care",
+        "Clinical trial"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Nurses in clinics followed the blood pressure protocol almost every time, with either approach. Adding coaching gave a small extra drop in blood pressure, about 3 mm Hg more, but blood pressure control did not clearly improve."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a stepped-wedge trial: 30 primary health centres in Nigeria switched, in a random order, from self-directed care to coaching. 954 adults with HIV and high blood pressure were followed for about 12 months."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It suggests nurses can run a structured blood pressure program inside routine HIV care. This could help future doctors plan care in busy clinics with limited specialists."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Coaching gave only a small extra benefit, and the control result was not statistically clear. The study was done in one country, so results may differ elsewhere."
+        }
+      ],
+      "caption": "This trial tested two ways of bringing a nurse-led blood pressure program into HIV care at 30 primary health centres in Nigeria. Both approaches achieved near-universal use of the protocol, meaning nurses consistently completed the key steps. Coaching and feedback produced a modest additional fall in systolic blood pressure, about 2.8 mm Hg more than self-directed care. Blood pressure control rates were higher with coaching, but the difference was not clearly significant, and viral load stayed undetectable throughout. The findings support integrating this model into routine care in similar African settings, though the study was limited to one country.",
+      "key_terms": [
+        {
+          "term": "Stepped-wedge trial",
+          "definition": "A study where groups (here, clinics) switch to the new approach at different times, in a random order, so everyone eventually gets it."
+        },
+        {
+          "term": "Practice facilitation",
+          "definition": "Structured coaching and feedback given to staff to help them put a new care program into daily practice."
+        },
+        {
+          "term": "Systolic blood pressure",
+          "definition": "The top number in a blood pressure reading, measuring pressure when the heart beats."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:32:17.315Z"
+    },
+    {
+      "id": "pubmed-43179214",
+      "source": "PubMed",
+      "journal": "Annals of Medicine",
+      "country": "🇫🇮",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179214/",
+      "doiUrl": "https://doi.org/10.1080/07853890.2026.2772710",
+      "title": "HPV genotype and colposcopic underestimation of CIN2+: a single-centre retrospective cohort study.",
+      "hook": "A common cervical test can miss serious cell changes",
+      "plain_summary": "Doctors' colposcopy exams sometimes miss serious cervical changes, especially in certain HPV types, a study found.",
+      "emoji": "🔬",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "cervical cancer screening",
+        "HPV",
+        "colposcopy",
+        "women's health",
+        "retrospective study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In women with serious cervical cell changes, colposcopy often looked normal or mild. About 80% of those with non-16/18 HPV and normal-looking cytology were missed this way. HPV16 was linked to fewer misses."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective cohort: researchers looked back at records of 15,408 HPV-positive women referred for colposcopy in Fujian, China, from 2019 to 2025. About 2,344 women with confirmed results were analysed."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors should know a normal or mild colposcopy result does not rule out serious disease. Testing for HPV type can help decide when a closer look or repeat check is needed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a single-centre, retrospective study, so it cannot prove cause and may not apply everywhere. It shows an association between HPV type and missed diagnoses, not a proven mechanism."
+        }
+      ],
+      "caption": "This retrospective study from a single centre in Fujian, China, looked at whether the HPV genotype affects how often colposcopy misses serious cervical changes (CIN2+). Among women with confirmed CIN2+, most of those with non-16/18 HPV and normal-looking cytology had a normal or low-grade colposcopy impression. HPV16 and HPV16/18 co-infection were associated with lower odds of being missed, while prior cervical surgery, a type 3 transformation zone and postmenopausal status were associated with higher odds. Because the design is retrospective and observational, these findings show associations rather than proof of cause and should be interpreted cautiously.",
+      "key_terms": [
+        {
+          "term": "Colposcopy",
+          "definition": "A magnified examination of the cervix using a special microscope, often followed by biopsy, to look for abnormal cells."
+        },
+        {
+          "term": "CIN2+",
+          "definition": "Cervical intraepithelial neoplasia grade 2 or worse: moderate to severe precancerous changes in the cervix lining."
+        },
+        {
+          "term": "HPV genotype",
+          "definition": "A specific type of human papillomavirus, identified by its number, such as HPV16 or HPV18."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:32:11.977Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.08.26369484",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-10",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369484v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.08.26369484",
+      "title": "AI facial phenotyping informs variant classification in syndromic inborn errors of immunity",
+      "hook": "Face photos may help diagnose rare immune diseases",
+      "plain_summary": "A computer tool matched patient photos to known conditions, hinting it could speed up diagnosis.",
+      "emoji": "🧬",
+      "specialty": "Genetics",
+      "tags": [
+        "rare diseases",
+        "immune system",
+        "facial recognition",
+        "genetic testing",
+        "diagnosis",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In about 28 of every 100 patients, the tool's top guess was the correct condition. In about 65 of every 100, the correct condition was in its top ten guesses."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used front-facing photos of 606 patients with 22 rare immune conditions from 15 countries. A computer tool compared each face with 253 other genetic disorders it had not been trained on immune conditions."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Genetic tests often return unclear results about whether a gene change (variant) causes disease. A standardised face-based score could add evidence to that decision and may shorten the wait for a diagnosis."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not been checked by other experts yet. The tool matched faces to conditions in photos; it has not been shown to diagnose patients in real clinics."
+        }
+      ],
+      "caption": "Researchers tested whether an AI tool that analyses facial features could help identify rare immune conditions that have a syndrome, meaning several body features occur together. Using photos from 606 patients across 22 conditions, the tool ranked the correct condition first in 28.5% of cases and in its top ten in 64.9%. The authors say these matches could be converted into standard evidence strength used when labelling unclear gene changes. They found the results depended on how consistent each condition's facial pattern was, rather than on the biological pathway involved. This is a preprint that has not been peer reviewed, and the findings need confirmation in larger, real-world clinical studies.",
+      "key_terms": [
+        {
+          "term": "Variant of uncertain significance",
+          "definition": "A gene change found in a genetic test whose effect on health is not yet known."
+        },
+        {
+          "term": "Syndromic",
+          "definition": "A condition that affects several parts of the body at once, often with a recognisable pattern of features."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has been reviewed by independent experts."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:32:25.571Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.08.26369809",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-10",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.08.26369809v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.08.26369809",
+      "title": "Genome-wide phasing in routine diagnostic samples using long-read sequencing",
+      "hook": "A cheaper way to read our genetic instructions",
+      "plain_summary": "Researchers tested whether long DNA reads using nanopore sequencing can reliably sort gene variants onto the right chromosome copy.",
+      "emoji": "🧬",
+      "specialty": "Genetics",
+      "tags": [
+        "genetics",
+        "long-read sequencing",
+        "nanopore",
+        "haplotype phasing",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Long-read nanopore sequencing sorted gene variants onto the correct chromosome copy about 97% of the time in a reference sample, and about 96% in clinical samples. Around 86% of autosomal DNA in clinical samples could be phased."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers sequenced a well-characterised reference person's DNA and 34 clinical samples using nanopore sequencing. They compared the results with known phased variant sets to check accuracy. This was a laboratory accuracy study, not a patient outcomes trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Knowing which variants sit on the same chromosome copy helps doctors judge whether two gene changes can cause a recessive disease. This method may fit into routine diagnostic testing without special protocols."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been peer reviewed. It is also not a full replacement for trio sequencing, where parents' DNA is used to phase variants directly."
+        }
+      ],
+      "caption": "This preprint tested whether nanopore long-read sequencing can determine which gene variants lie on the same chromosome copy, a step called haplotype phasing. In a well-characterised reference sample, about 97% of variant pairs and 99% of individual variants were phased correctly, with slightly lower but similar accuracy in clinical samples. Across clinical samples, median phasing completeness was about 86% of autosomal DNA, and completeness improved with longer read lengths and higher heterozygosity. The authors conclude that the method is not a full replacement for trio sequencing but could support routine clinical genomic workflows. As a preprint, these findings have not yet been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Haplotype phasing",
+          "definition": "Working out which gene variants sit together on the same copy of a chromosome, which matters for understanding inherited disease."
+        },
+        {
+          "term": "Recessive disease",
+          "definition": "A condition that appears only when a person inherits two faulty copies of a gene, one from each parent."
+        },
+        {
+          "term": "Long-read sequencing",
+          "definition": "A DNA reading method that reads long stretches at once, making it easier to link distant variants together."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:32:22.245Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.09.26370030",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-10",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370030v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.09.26370030",
+      "title": "Depression liability has a shared psychiatric and an adiposity-linked somatic component: a cross-system Mendelian randomisation phenome map",
+      "hook": "Depression genes track mental illness and weight-linked disease",
+      "plain_summary": "Using genetic data, researchers mapped which physical diseases share genetic links with depression.",
+      "emoji": "🧬",
+      "specialty": "Psychiatry",
+      "tags": [
+        "depression",
+        "genetics",
+        "Mendelian randomisation",
+        "preprint",
+        "mental health",
+        "body weight"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The strongest links were with anxiety and bipolar disorder, and these also worked in the reverse direction. Physical links were weaker, such as migraine and osteoporosis, and some heart and diabetes links were linked to body weight."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used genetic variants linked to depression from about 800,000 people. They checked these variants against 36 health conditions in another large dataset, using a method called Mendelian randomisation to look for possible cause-and-effect patterns."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It suggests depression's genetic overlap with the body is mainly shared with mental illness and, for some conditions, with body weight. This may help doctors think about why depression and physical illness often occur together."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been checked by expert peer review. Genetic links show patterns, not proof that depression causes these illnesses, and the results may not apply to everyone."
+        }
+      ],
+      "caption": "This preprint used genetic data from about 800,000 people to map how genetic liability to depression relates to 36 physical and mental health conditions. The strongest associations were with anxiety, generalised anxiety, bipolar disorder and alcohol dependence, and several of these held up when the analysis was run in reverse. Physical associations were generally smaller, with migraine and osteoporosis among the clearer examples. Body mass index accounted for much of the heart and diabetes overlap and some of the psoriasis link, while rheumatoid arthritis, inflammatory bowel disease and multiple sclerosis showed little or no link. The authors conclude that depression's genetic overlap is mainly psychiatric, with a smaller physical part shaped by body weight, but as a non-peer-reviewed preprint these findings need confirmation.",
+      "key_terms": [
+        {
+          "term": "Mendelian randomisation",
+          "definition": "A method that uses inherited genetic variants as natural experiments to test whether one factor may cause another."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A study shared publicly before it has been checked by independent expert reviewers through peer review."
+        },
+        {
+          "term": "Body mass index (BMI)",
+          "definition": "A measure of body weight relative to height, calculated as weight in kilograms divided by height in metres squared."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:32:25.754Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.09.26370017",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-10",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.09.26370017v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.09.26370017",
+      "title": "Effectiveness of typhoid conjugate vaccine among children after national introduction in Malawi: a test-negative design study",
+      "hook": "A typhoid vaccine cut cases in Malawi kids",
+      "plain_summary": "One dose of a new typhoid vaccine appeared to protect children in Malawi, early real-world results suggest.",
+      "emoji": "💉",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "typhoid",
+        "vaccines",
+        "Malawi",
+        "global health",
+        "preprint",
+        "children"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Children who had one dose had about 59% lower odds of blood-confirmed typhoid than similar children without it. The true effect could plausibly be anywhere from about 15% to 80%."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers in Blantyre, Malawi, looked at children under 15 who came in with fever. They compared children with typhoid to children with fever from other causes, and checked vaccination by records or caregiver reports."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It suggests the vaccine works in routine national programmes, not just controlled trials. This supports continuing vaccination and monitoring its impact in countries where typhoid is common."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. Only 37 children had typhoid, so the range is wide. It shows an association in real-world data, not proof of how well the vaccine works in every setting."
+        }
+      ],
+      "caption": "Researchers in Malawi studied children who came to hospital with fever between mid 2023 and mid 2025. Blood tests identified 37 children with typhoid, and their vaccination status was compared with children whose fever had other causes. Children with typhoid were less likely to have been vaccinated, and after accounting for factors such as age, the estimated protection stayed at about 59%. When only children with documented vaccination were counted, the estimate rose to about 80%, though with a wide range. This study has not yet been peer reviewed, and its small number of cases means the estimates are uncertain.",
+      "key_terms": [
+        {
+          "term": "Test-negative design",
+          "definition": "A study method comparing people who test positive for a disease with those who have similar symptoms but test negative, to estimate how well a vaccine works."
+        },
+        {
+          "term": "Blood culture",
+          "definition": "A lab test that grows bacteria from a blood sample to identify whether an infection, such as typhoid, is present."
+        },
+        {
+          "term": "Vaccine effectiveness",
+          "definition": "How much a vaccine lowers the chance of getting a disease in real-world use, measured in everyday conditions rather than controlled trials."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-13T20:32:26.597Z"
+    },
     {
       "id": "pubmed-43172368",
       "source": "PubMed",
