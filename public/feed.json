@@ -1,6 +1,1189 @@
 {
-  "updated": "2026-12-14T23:44:31.977Z",
+  "updated": "2026-12-16T01:41:58.320Z",
   "items": [
+    {
+      "id": "pubmed-43191931",
+      "source": "PubMed",
+      "journal": "Journal of Clinical Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191931/",
+      "doiUrl": "https://doi.org/10.1200/JCO-26-00204",
+      "title": "Rethinking Clinical Trials (REaCT)-Hold Bone-Modifying Agent (BMA): A Randomized Trial of Continuing Versus De-Escalating BMAs After More Than 2 Years for Bone Metastases From Breast or Castration-Resistant Prostate Cancer.",
+      "hook": "Can bone cancer drug doses be spaced further apart?",
+      "plain_summary": "A trial found that stretching out bone-strengthening infusions for cancer patients did not hurt how well they functioned.",
+      "emoji": "🦴",
+      "specialty": "Oncology",
+      "tags": [
+        "bone metastases",
+        "breast cancer",
+        "prostate cancer",
+        "clinical trial",
+        "bone-modifying agents",
+        "quality of life"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Giving bone-protecting drugs every 24 weeks worked about as well as the usual every 4 or 12 weeks. Patients kept their physical function and daily activity levels, and skeletal complications were similar."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: 240 patients with cancer spread to bone, mostly breast cancer, were split by chance into two groups. One kept the usual schedule, the other was spaced out to every 24 weeks, and they were followed for about two years."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Patients who have already had at least two years of these drugs may be able to take fewer doses. That could mean fewer hospital visits and less treatment burden, without losing benefit."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The trial was open-label, so patients and doctors knew which schedule was used. Only 22 men were included, so the results mainly apply to women with breast cancer."
+        }
+      ],
+      "caption": "This multicentre trial tested whether patients with bone metastases from breast or prostate cancer who had already received at least two years of bone-modifying agents could safely move to dosing every 24 weeks. Two hundred and forty patients were randomly assigned to standard dosing or the less frequent schedule. The researchers measured physical function and functional interference from bone pain, and both were non-inferior to standard care, meaning they were not meaningfully worse. Rates of skeletal events, quality of life and drug side effects were also comparable. Because most participants had breast cancer and the trial was open-label, the findings should be confirmed in larger and more diverse groups.",
+      "key_terms": [
+        {
+          "term": "Bone-modifying agents",
+          "definition": "Drugs given by infusion or injection that strengthen bone and reduce fractures and other complications in people whose cancer has spread to bone."
+        },
+        {
+          "term": "Noninferiority trial",
+          "definition": "A study designed to show a new approach is not meaningfully worse than the standard one, rather than proving it is better."
+        },
+        {
+          "term": "Symptomatic skeletal events",
+          "definition": "Painful bone problems such as fractures, spinal cord compression, or the need for radiation or surgery to treat bone disease."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:21.520Z"
+    },
+    {
+      "id": "pubmed-43191690",
+      "source": "PubMed",
+      "journal": "Acta Clinica Belgica",
+      "country": "🇧🇪",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191690/",
+      "doiUrl": "https://doi.org/10.1080/17843286.2026.2777700",
+      "title": "Redefining sepsis biomarkers: from conventional to NETs-integrated multi-biomarker approach and a proposed EHR-Based clinical decision-support framework.",
+      "hook": "A better way to spot deadly sepsis early",
+      "plain_summary": "Doctors are testing combinations of blood markers, plus a computer alert idea, to catch sepsis sooner than single tests allow.",
+      "emoji": "🧪",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "sepsis",
+        "biomarkers",
+        "NETs",
+        "clinical decision support",
+        "electronic health records",
+        "diagnosis"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Common sepsis blood tests often lack specificity, meaning they can be raised for reasons other than sepsis. Combining them with markers from neutrophil traps (NETs) may improve diagnosis and risk prediction."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a review, not a new trial. The authors searched PubMed, Web of Science and Scopus for published studies, then summarised the evidence on single versus combined markers."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Sepsis is a major cause of death worldwide, so faster, more accurate diagnosis could help. Future doctors may need to understand how multi-marker tests and electronic record alerts could support decisions."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The authors say the proposed framework still needs prospective clinical validation, meaning it must be tested in real patients before use. This is a hypothesis, not a proven tool."
+        }
+      ],
+      "caption": "This review examined why standard sepsis markers such as C-reactive protein, procalcitonin and lactate have limited specificity. It summarised published evidence that NET-derived biomarkers relate to disease severity, organ dysfunction and mortality. The authors suggest that combining conventional and NET-based markers may improve diagnostic accuracy and risk stratification compared with a single marker. They also outline a conceptual electronic health record decision-support framework, which they state requires prospective validation before implementation.",
+      "key_terms": [
+        {
+          "term": "Specificity",
+          "definition": "How well a test correctly identifies people who do not have the condition; low specificity means many false positives."
+        },
+        {
+          "term": "NETs (neutrophil extracellular traps)",
+          "definition": "Web-like structures released by white blood cells called neutrophils that can trap microbes but also contribute to tissue damage."
+        },
+        {
+          "term": "Biomarker",
+          "definition": "A measurable substance in the blood or body that signals a disease process, infection or risk of worsening."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:20.948Z"
+    },
+    {
+      "id": "pubmed-43191416",
+      "source": "PubMed",
+      "journal": "Cancer Science",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191416/",
+      "doiUrl": "https://doi.org/10.1111/cas.70617",
+      "title": "PSMA-BEND4 Axis Promotes Vasculogenic Mimicry in Prostate Cancer.",
+      "hook": "A protein may help prostate tumors build fake blood vessels",
+      "plain_summary": "Scientists found a protein that may help prostate tumors form channels that carry blood, possibly making treatment harder.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "prostate cancer",
+        "tumor blood vessels",
+        "PSMA",
+        "BEND4",
+        "cancer research"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In lab cells, removing a protein called PSMA made prostate cancer cells form far fewer fake blood-vessel-like channels. Patient samples showed higher PSMA linked to more of these channels."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Mostly lab work on prostate cancer cells, plus analysis of patient tumor samples and a large public cancer gene database. The study looked at whether PSMA levels tracked with these channels and with a second gene, BEND4."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Tumors can feed themselves through these channels, which may help them survive treatment. Blocking this PSMA-BEND4 pathway could be a future way to limit tumor blood supply."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was mainly cell and sample work, not tests in patients. It shows a link between PSMA, BEND4 and channel formation, but not yet proof that blocking them would help treat cancer."
+        }
+      ],
+      "caption": "This study examined how prostate cancer tumors may form channels lined by cancer cells themselves, a process called vasculogenic mimicry. Researchers found that removing the protein PSMA from prostate cancer cells reduced these channels in the lab. In patient samples, higher PSMA levels were linked to higher tumor grade and more channels. The team also linked PSMA to another gene, BEND4, and showed that BEND4 boosted channel formation in cells. The findings suggest a possible treatment target, but they are based mainly on lab and sample studies and do not yet prove benefit for patients.",
+      "key_terms": [
+        {
+          "term": "Vasculogenic mimicry",
+          "definition": "A process where cancer cells form channels that look like blood vessels and can carry blood, without normal blood vessel cells."
+        },
+        {
+          "term": "Knockout",
+          "definition": "A lab method that switches off a specific gene so researchers can see what that gene normally does."
+        },
+        {
+          "term": "Tumor grade",
+          "definition": "A score describing how abnormal cancer cells look under a microscope, often indicating how aggressive the cancer may be."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:21.053Z"
+    },
+    {
+      "id": "pubmed-43168035",
+      "source": "PubMed",
+      "journal": "Journal of the Pakistan Medical Association",
+      "country": "🇵🇰",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168035/",
+      "doiUrl": "https://doi.org/10.47391/JPMA.26-79",
+      "title": "Axiocrinology: The Intersection of Axiology and Endocrinology.",
+      "hook": "Can your values be shaped by hormones?",
+      "plain_summary": "A commentary argues that the study of personal values and the study of hormones can inform each other.",
+      "emoji": "🧠",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "Endocrinology",
+        "Axiology",
+        "Hormones",
+        "Person-centred care",
+        "Medical ethics",
+        "Commentary"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This article is a conceptual commentary, not a study with results. It proposes that values and hormones influence each other, and that this link could help guide person-centred care."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "The article did not run an experiment or collect patient data. It is a short written discussion of ideas from two fields: axiology (the study of values) and endocrinology (the study of hormones)."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors deal with patients' beliefs and priorities as well as their bodies. The authors suggest that understanding hormones and chemical messengers may help explain how people's values form."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an opinion-style piece with no data or testing. The claim that hormones shape values is a proposal, not an established fact, and needs research before it can be relied on."
+        }
+      ],
+      "caption": "This short commentary from the Journal of the Pakistan Medical Association links two fields that rarely meet: axiology, the study of values, and endocrinology, the study of hormones. The authors argue that each can inform the other. Knowledge of values can guide person-centred care, which focuses on each patient's own priorities. Knowledge of hormones and neurotransmitters, the chemical messengers in the brain, may help explain how values are shaped. The article contains no experiments or patient data, so its points are ideas to explore rather than proven findings.",
+      "key_terms": [
+        {
+          "term": "Axiology",
+          "definition": "The branch of philosophy that studies values and what people consider good, right or worthwhile."
+        },
+        {
+          "term": "Person-centred care",
+          "definition": "An approach in which care is planned around the patient's own preferences, values and goals."
+        },
+        {
+          "term": "Neurotransmitters",
+          "definition": "Chemical messengers that carry signals between nerve cells in the brain and body."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:20.612Z"
+    },
+    {
+      "id": "pubmed-43191804",
+      "source": "PubMed",
+      "journal": "Medical Principles and Practice",
+      "country": "🇰🇼",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191804/",
+      "doiUrl": "https://doi.org/10.1159/mpp/adpag053",
+      "title": "Beyond Conventional Lipids: Role of Atherogenic Indices in Cardiovascular Risk Assessment in Chronic Kidney Disease.",
+      "hook": "Kidney disease may hide a heart risk in blood fats",
+      "plain_summary": "A study found blood fat patterns worsen as kidneys fail, and they track with heart strain.",
+      "emoji": "🫀",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "chronic kidney disease",
+        "cholesterol",
+        "heart risk",
+        "dialysis",
+        "atherogenic index"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "As kidney function declined, blood fat markers worsened, with the highest levels in dialysis patients. Heart thickening or stiffening rose from about 30% in early disease to about 73% in patients on dialysis."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cross-sectional study: researchers measured blood fats and heart scans in 139 kidney disease patients at one point in time. Patients were grouped by disease stage, including dialysis."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Standard cholesterol tests can look normal in kidney patients while their blood fat pattern still signals risk. Doctors may need to look beyond routine numbers when assessing heart risk."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows associations at a single point in time, not that these fats cause heart damage. Whether the index predicts future heart events still needs testing in prospective studies."
+        }
+      ],
+      "caption": "This cross-sectional study of 139 people with chronic kidney disease examined blood fat markers and heart ultrasound findings across disease stages. Triglycerides, the atherogenic coefficient and the atherogenic index of plasma (AIP) rose, and good HDL cholesterol fell, as kidney function declined, with the highest levels in dialysis patients. Heart abnormalities also became more common in later stages, and AIP was linked to kidney function, inflammation and urine protein loss. Because the study was a snapshot, it cannot show cause or predict future heart events, and the authors call for prospective validation.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures people and their conditions at one single point in time, so it shows links but not cause and effect."
+        },
+        {
+          "term": "Atherogenic index of plasma (AIP)",
+          "definition": "A calculated ratio of triglycerides to HDL cholesterol, used as a rough marker of fatty plaque risk in arteries."
+        },
+        {
+          "term": "Dialysis",
+          "definition": "A treatment that filters waste and extra fluid from the blood when the kidneys can no longer do this job well."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:26.473Z"
+    },
+    {
+      "id": "pubmed-43180668",
+      "source": "PubMed",
+      "journal": "Pan African Medical Journal",
+      "country": "🌍",
+      "region": "Africa",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180668/",
+      "doiUrl": "https://doi.org/10.11604/pamj.2026.54.57.39430",
+      "title": "[Statistics of occupational accidents reported to the National Social Insurance Institute of Mali from 2014 to 2019].",
+      "hook": "Most work injuries in Mali happen on the commute",
+      "plain_summary": "A records review in Mali found most workplace injuries happened while people travelled to or from work, often on motorcycles.",
+      "emoji": "🛵",
+      "specialty": "Public Health",
+      "tags": [
+        "occupational health",
+        "road safety",
+        "Mali",
+        "injury prevention",
+        "workplace accidents"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most reported work accidents, about 65.6%, happened while commuting. Of those, 80.5% involved motorcycles, and over a third occurred between 6 and 9 a.m."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed 1,516 work accident forms filed with Mali's national social insurance institute from 2014 to 2019. This was a retrospective study: they looked back at existing records rather than following people forward."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Prevention plans may work better if they focus on safer travel to work, especially during rush hour, not only on machines in workplaces. Doctors treating injured workers should ask how the injury happened."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These are only reported claims, so minor or unreported accidents are likely missing. The study shows patterns, not the exact causes behind them."
+        }
+      ],
+      "caption": "This study looked at 1,516 work accidents reported to Mali's national social insurance institute between 2014 and 2019, about 253 per year. Most were commuting accidents, meaning injuries on the trip between home and work, and 92% of these happened on that route. Motorcycles were involved in 80.5% of commuting accidents, and more than a third of all accidents happened between 6 and 9 a.m. Among accidents at the workplace itself, 25.9% involved a machine or work tool. The authors suggest prevention policies should address commuting and rush-hour travel. Because the data came only from reported claims, the true number of accidents is likely higher.",
+      "key_terms": [
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing records to find patterns, rather than following people forward over time."
+        },
+        {
+          "term": "Commuting accident",
+          "definition": "An injury that happens while travelling between home and work, which may still count as a work injury for insurance purposes."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:25.904Z"
+    },
+    {
+      "id": "pubmed-43191790",
+      "source": "PubMed",
+      "journal": "PLOS Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191790/",
+      "doiUrl": "https://doi.org/10.1371/journal.pmed.1005297",
+      "title": "Allocative efficiency analysis for optimizing resources to end the HIV epidemic in Zimbabwe: A modelling study.",
+      "hook": "A smarter way to fund HIV prevention",
+      "plain_summary": "Researchers modelled how Zimbabwe could spend its HIV budget to hit its 2030 infection-reduction goal.",
+      "emoji": "💰",
+      "specialty": "Public Health",
+      "tags": [
+        "HIV",
+        "Zimbabwe",
+        "Public health",
+        "Health economics",
+        "Modelling study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "At today's spending, Zimbabwe is unlikely to reach its 2030 HIV goal. Spending about $220 million a year on the most effective programmes could reach it, averting about 38,000 infections."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a computer modelling study, not a trial with patients. Researchers built a model of HIV spread in Zimbabwe, using local data and expert input, and tested different budget choices from 2025 to 2030."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Health budgets are limited, so deciding where money goes matters. This study shows how a country can compare prevention and treatment programmes to get the most infections prevented per dollar."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These are predictions, not real-world results. Some effect estimates came from trials in other countries, so actual outcomes in Zimbabwe could differ."
+        }
+      ],
+      "caption": "This modelling study from Zimbabwe looked at how to spend HIV money more efficiently. Using a computer model of HIV transmission built with the Ministry of Health and Child Care, the researchers compared combinations of prevention and treatment programmes. They found that the current spending would not meet the 2030 target for reducing new HIV infections. Scaling up the most effective programmes at about $220 million a year could reach the target, while a cheaper reallocation of existing funds would avert about half the target's infections. Because some effect estimates came from studies outside Zimbabwe, the results are predictions rather than confirmed outcomes.",
+      "key_terms": [
+        {
+          "term": "Modelling study",
+          "definition": "Research that uses a computer simulation, built from existing data and assumptions, to predict what might happen under different choices."
+        },
+        {
+          "term": "Incidence",
+          "definition": "The number of new cases of a disease that occur in a population over a set period of time."
+        },
+        {
+          "term": "Quality-adjusted life years (QALYs)",
+          "definition": "A measure of health gained that combines how many extra years someone lives with how good those years are, on a scale where one year in full health equals one QALY."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:25.629Z"
+    },
+    {
+      "id": "pubmed-43191343",
+      "source": "PubMed",
+      "journal": "European Heart Journal",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191343/",
+      "doiUrl": "https://doi.org/10.1093/eurheartj/ehag918",
+      "title": "Heart failure with preserved ejection fraction and atrial fibrillation: diagnosis and treatment.",
+      "hook": "Two common heart problems often occur together",
+      "plain_summary": "A review on why an irregular heartbeat and a stiff heart often occur together, and how to treat them.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart rhythm",
+        "heart failure",
+        "atrial fibrillation",
+        "review",
+        "cardiology"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This review of existing research reports no new trial results. It notes that having both conditions together brings more symptoms, hospital stays and shorter survival than either alone."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review: experts pulled together and summarised existing studies rather than testing patients themselves. It covers causes, diagnosis and treatment advice."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The review notes these conditions are rising with ageing, obesity and multiple illnesses, and diagnosis is tricky. Doctors need to recognise both together, whichever was diagnosed first."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The review itself notes high-quality randomised evidence in people with both conditions is limited. Whether newer treatments help this group is still uncertain, so treat its advice as a guide, not settled proof."
+        }
+      ],
+      "caption": "This state-of-the-art review looks at atrial fibrillation, an irregular heartbeat, and heart failure with preserved ejection fraction, where the heart pumps normally but fills and relaxes poorly. Having both conditions together is linked to more symptoms, more hospital admissions and reduced survival than having either alone. The authors say these conditions are becoming more common as populations age and obesity and multiple illnesses increase. Newer treatments such as catheter ablation are being studied in wider heart rhythm patients, but whether they help people with both conditions is still unclear. The review offers practical guidance for diagnosis and care across specialties, while noting that strong randomised trial evidence in this group is limited.",
+      "key_terms": [
+        {
+          "term": "Atrial fibrillation",
+          "definition": "An irregular heartbeat in which the upper chambers of the heart quiver instead of contracting in a steady rhythm."
+        },
+        {
+          "term": "Heart failure with preserved ejection fraction",
+          "definition": "A condition where the heart muscle is stiff and fills poorly, though it still pumps a normal amount with each beat."
+        },
+        {
+          "term": "Randomised trial",
+          "definition": "A study in which participants are assigned to treatment groups by chance, so the groups can be fairly compared."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:33.031Z"
+    },
+    {
+      "id": "pubmed-43188908",
+      "source": "PubMed",
+      "journal": "Hong Kong Medical Journal",
+      "country": "🇭🇰",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188908/",
+      "doiUrl": "https://doi.org/10.12809/hkmj2514697",
+      "title": "Knowledge, attitudes, and practices for solid waste recycling among Hong Kong intensive care unit healthcare professionals.",
+      "hook": "Hospital staff want ICU recycling, but few do it",
+      "plain_summary": "A Hong Kong survey asked intensive care staff about recycling, and found strong support but patchy action.",
+      "emoji": "♻️",
+      "specialty": "Aging & Geriatrics",
+      "tags": [
+        "recycling",
+        "intensive care",
+        "hospital waste",
+        "Hong Kong",
+        "healthcare staff",
+        "survey"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most ICU staff believe a recycling programme should be set up, but only 59% had recycled in the ICU. Only 28.5% said their ICU had a programme."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cross-sectional survey: a one-time questionnaire given to 267 valid responders from 14 Hong Kong hospitals' ICUs, asking about knowledge, attitudes and habits. It shows associations, not cause and effect."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Much ICU waste could be recycled. Knowing that nurses and staff with more ICU experience recycle more helps hospitals decide where to focus training and programme planning."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Answers were self-reported, so people may have said what looked good (social desirability bias). Staff who chose to respond may also differ from those who did not."
+        }
+      ],
+      "caption": "This cross-sectional survey examined knowledge, attitudes and practices about recycling among 267 healthcare professionals working in Hong Kong intensive care units across 14 hospitals. Although 93.6% believed an ICU recycling programme should be implemented, only 59.2% reported recycling in the ICU and 28.5% said their unit had a programme. Being a nurse and having more ICU experience were significantly associated with recycling. Among behaviour-model factors, only automatic motivation, meaning habitual and instinctive drive, was linked to higher recycling frequency. The authors suggest these findings support building ICU recycling programmes, while noting possible response biases and self-selection.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional survey",
+          "definition": "A study that collects information from a group at a single point in time, showing associations but not cause and effect."
+        },
+        {
+          "term": "Social desirability bias",
+          "definition": "The tendency for people to give answers they think are socially acceptable rather than fully accurate."
+        },
+        {
+          "term": "Self-selection bias",
+          "definition": "Distortion that occurs when people who choose to take part differ in important ways from those who do not."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:37.237Z"
+    },
+    {
+      "id": "pubmed-43152785",
+      "source": "PubMed",
+      "journal": "Indian Journal of Medical Research",
+      "country": "🇮🇳",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152785/",
+      "doiUrl": "https://doi.org/10.25259/IJMR_419_2026",
+      "title": "Fibrotic remodelling in pterygium: Multi-omics insights and statin-mediated modulation.",
+      "hook": "Eye growth study hints at cholesterol pills",
+      "plain_summary": "Scientists looked at tissue from eye growths and found clues about how they grow, plus a possible drug lead.",
+      "emoji": "👁️",
+      "specialty": "Eyes, Ears & Nose",
+      "tags": [
+        "pterygium",
+        "eye surface",
+        "fibrosis",
+        "statins",
+        "multi-omics",
+        "gene expression",
+        "proteomics",
+        "laboratory study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Pterygium tissue showed 1,342 genes and 152 proteins with changed activity compared with normal eye surface tissue. Many were linked to scar-like tissue building. In lab cells, statins, cholesterol-lowering drugs, calmed this scar-making response."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a laboratory study. Tissue removed during surgery was analysed: gene activity in 8 pterygium and 5 normal samples, and proteins in 4 versus 4. Cells grown in dishes were then treated with statins to see what changed."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Pterygium is common in outdoor workers, and surgery is the only current treatment. These findings point to possible non-surgical drug options. Doctors-in-training should know this is early-stage research."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The tissue samples were small, and the statin work was done in cells, not in patients. This shows a possible link and direction for future research, not proof that statins treat pterygium."
+        }
+      ],
+      "caption": "Pterygium is a growth of tissue on the surface of the eye, most common in people who work outdoors in sunny regions. Surgery is currently the only treatment, so researchers are looking for non-surgical options. This study compared gene and protein activity in pterygium tissue with normal tissue and found many changes linked to scar-like tissue formation. The researchers also treated lab-grown cells with statins, cholesterol-lowering drugs that have shown anti-scarring effects elsewhere, and saw reduced cell activity. However, the sample sizes were small and the drug testing was done in cells, not people. The results suggest possible treatment pathways but do not yet show that statins would help patients.",
+      "key_terms": [
+        {
+          "term": "Pterygium",
+          "definition": "A non-cancerous growth of tissue that spreads over the white of the eye, often linked to sun exposure."
+        },
+        {
+          "term": "Myofibroblast",
+          "definition": "A cell that behaves like a fibroblast but contracts and produces large amounts of scar-like tissue during healing or disease."
+        },
+        {
+          "term": "Statin",
+          "definition": "A class of drugs that lowers cholesterol by blocking a liver enzyme, and that may also have effects on inflammation and scarring."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:42.045Z"
+    },
+    {
+      "id": "pubmed-43180656",
+      "source": "PubMed",
+      "journal": "Pan African Medical Journal",
+      "country": "🌍",
+      "region": "Africa",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180656/",
+      "doiUrl": "https://doi.org/10.11604/pamj.2026.54.56.50787",
+      "title": "Prevalence and factors associated with primary and secondary infertility among married or cohabiting women in Zambia: analysis of the 2018 Zambia Demographic and Health Survey.",
+      "hook": "About one in four Zambian women face infertility",
+      "plain_summary": "A large national survey in Zambia looked at how common trouble conceiving is among married or cohabiting women, and what goes along with it.",
+      "emoji": "🤰",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "infertility",
+        "Zambia",
+        "women's health",
+        "sexual and reproductive health",
+        "public health",
+        "secondary infertility"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 1 in 4 married or cohabiting women in Zambia reported infertility (trouble becoming pregnant). Nearly all of these cases (24.4% of women) were secondary infertility, meaning they had given birth or been pregnant before but struggled to conceive again."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used a national health survey from 2018 covering 7,432 women aged 18 to 49. This was a cross-sectional study: it took a snapshot of women at one point in time, comparing those with and without infertility."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Infertility is common, and some linked factors can be prevented or treated. Clinicians should ask about sexually transmitted infections, past abortions and abdominal surgery, and strengthening reproductive health services may help."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows associations, not proof that these factors cause infertility. Infertility was estimated from survey answers, so some cases may have been reported imperfectly."
+        }
+      ],
+      "caption": "This analysis used data from the 2018 Zambia Demographic and Health Survey, covering 7,432 married or cohabiting women aged 18 to 49. About 25.7% reported infertility, mostly secondary infertility (24.4%), with only 1.3% reporting primary infertility. Secondary infertility was linked to older age, previous abortion, previous pelvic or abdominal surgery, and a sexually transmitted infection in the past year. Primary infertility was linked to a recent sexually transmitted infection. Because this is a cross-sectional survey, the results show links rather than causes.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that collects data from a group of people at a single point in time, showing what is common but not what causes what."
+        },
+        {
+          "term": "Secondary infertility",
+          "definition": "Difficulty becoming pregnant again after having a previous pregnancy or birth."
+        },
+        {
+          "term": "Adjusted odds ratio (aOR)",
+          "definition": "A number showing how much more likely an outcome is with a factor, after accounting for other factors; above 1 means higher likelihood."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:37.046Z"
+    },
+    {
+      "id": "pubmed-43191520",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191520/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.49055",
+      "title": "Milrinone and Oxygenation in Congenital Diaphragmatic Hernia: A Randomized Clinical Trial.",
+      "hook": "A heart drug didn't help newborns' breathing",
+      "plain_summary": "A heart medicine given to newborns with a serious lung-and-hernia condition did not improve their oxygen levels or survival.",
+      "emoji": "🫁",
+      "specialty": "Pediatrics",
+      "tags": [
+        "neonatology",
+        "congenital diaphragmatic hernia",
+        "milrinone",
+        "randomized trial",
+        "newborn breathing",
+        "clinical trial"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Milrinone did not improve oxygen levels in babies with this condition over 24 hours compared with a placebo. Survival without ECMO was also not clearly better: 64% versus 58%, a difference that could easily be chance."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: 66 newborns with a hole in the diaphragm and very low oxygen were split by chance. One group got milrinone, the other a harmless dextrose placebo, for up to 72 hours across 26 hospitals."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Milrinone was tested because it may relax lung blood vessels and support the heart. This negative result tells future doctors not to expect quick benefit from it in this setting."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a small pilot study, so it may miss real effects. Deaths were 7 versus 2, but the wide range of uncertainty means the result is not clear either way."
+        }
+      ],
+      "caption": "This pilot randomised trial tested whether milrinone, a heart medicine that also widens blood vessels in the lungs, could help newborns with congenital diaphragmatic hernia, a condition where abdominal organs push into the chest and affect breathing. Sixty-six infants with very low oxygen levels were randomly assigned to milrinone or placebo across 26 centres in the United States. The drug did not significantly improve oxygenation at 24 hours, and survival without extracorporeal life support was similar in both groups. Because the trial was small and deaths were uncommon, the results are inconclusive rather than proof that the drug is useless. Larger studies would be needed to draw firm conclusions.",
+      "key_terms": [
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to treatment groups by chance, which helps make the groups fairly comparable."
+        },
+        {
+          "term": "Placebo",
+          "definition": "An inactive substance given in place of a real drug, used as a comparison to test whether the drug itself has an effect."
+        },
+        {
+          "term": "Oxygenation index",
+          "definition": "A score combining how much oxygen a baby needs and how well it gets into the blood; higher values mean more severe breathing failure."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:37.597Z"
+    },
+    {
+      "id": "pubmed-43191136",
+      "source": "PubMed",
+      "journal": "Deutsches Ärzteblatt International",
+      "country": "🇩🇪",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191136/",
+      "doiUrl": "https://doi.org/10.3238/arztebl.m2026.0217",
+      "title": "Studies With External Controls. Part 40 of a Series on the Evaluation of Scientific Publications.",
+      "hook": "Adding old data to tiny medical trials",
+      "plain_summary": "A methods article explaining when borrowing data from past studies can help small clinical trials, and when it can mislead.",
+      "emoji": "🧪",
+      "specialty": "General Medicine",
+      "tags": [
+        "clinical trials",
+        "research methods",
+        "rare diseases",
+        "statistics",
+        "evidence-based medicine"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Adding data from earlier studies to a control group can strengthen small trials. But it only helps if the old and new patients are reliably similar in how they respond."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a methods review, not a patient study. The authors reviewed selected publications on trial design and walked through practical examples of combining internal and external control data."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Rare and childhood diseases have few patients, so large trials are often impossible. Future doctors will read results from these smaller designs and need to judge whether the borrowed data is trustworthy."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Patients in old studies can differ over time in ways that change outcomes, called drift. This article describes methods and assumptions, not proof that any specific treatment works."
+        }
+      ],
+      "caption": "This article from Deutsches Ärzteblatt International discusses how medical researchers can add external control data, such as past studies or patient registries, to small randomized trials. This matters most for rare diseases and children, where enrolling enough patients is difficult. The authors explain that external patients must be sufficiently similar to the trial's own control group, and that differences over time, called drift, can distort results. Bayesian and adaptive methods can limit how much outside data is used. The authors conclude that clinicians and statisticians must transparently agree on these assumptions.",
+      "key_terms": [
+        {
+          "term": "Randomized controlled trial",
+          "definition": "A study where patients are assigned to treatment or control groups by chance, which helps make the groups comparable."
+        },
+        {
+          "term": "Statistical power",
+          "definition": "The probability that a study will detect a real effect if one exists. Small studies often have low power."
+        },
+        {
+          "term": "Drift",
+          "definition": "Systematic differences in outcomes between external and internal control groups over time or across settings, even when patients look alike."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:46.158Z"
+    },
+    {
+      "id": "pubmed-43188771",
+      "source": "PubMed",
+      "journal": "The Medical Journal of Australia",
+      "country": "🇦🇺",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188771/",
+      "doiUrl": "https://doi.org/10.5694/mja2.70342",
+      "title": "Tailored Approaches to Breast Cancer Screening in Australia: A Narrative Review.",
+      "hook": "Breast screening may soon fit your personal risk",
+      "plain_summary": "This review argues Australia should tailor breast cancer checks to each woman's risk, not just her age.",
+      "emoji": "🩺",
+      "specialty": "Oncology",
+      "tags": [
+        "breast cancer",
+        "screening",
+        "Australia",
+        "personalised medicine",
+        "mammography",
+        "narrative review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Australia's current breast screening uses only age and family history to decide who is checked and how often. This review says risk-based screening could work better, using factors like breast density and genetic risk scores."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a narrative review, meaning the authors summarised existing research and policy rather than running a new experiment. They did not test a new screening method on patients."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "About one in seven Australian women will be diagnosed with breast cancer in their lifetime. Future doctors may need to assess each patient's risk and recommend screening that fits it."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a review of ideas and policy, not a trial showing risk-based screening saves lives. The benefits, costs and best approach still need to be tested in practice."
+        }
+      ],
+      "caption": "This narrative review from the Medical Journal of Australia looks at how breast cancer screening could be personalised. Currently, BreastScreen Australia sets screening start age and frequency based on age and family history alone. The authors argue that adding breast density and polygenic risk scores, which combine many small genetic effects, could sort women into risk groups more accurately. Mammographic density can hide cancers on a scan, so it matters for detection. The authors call for national guidelines, primary care tools and education for doctors and women before any change is made.",
+      "key_terms": [
+        {
+          "term": "Mammographic density",
+          "definition": "How much dense, white-looking tissue appears on a mammogram. Dense tissue can hide tumours and is also linked to higher breast cancer risk."
+        },
+        {
+          "term": "Polygenic risk score",
+          "definition": "A score that adds up the small effects of many common genetic variants to estimate a person's inherited cancer risk."
+        },
+        {
+          "term": "Narrative review",
+          "definition": "A summary of existing published research on a topic, without a new experiment of its own."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:46.028Z"
+    },
+    {
+      "id": "pubmed-43168034",
+      "source": "PubMed",
+      "journal": "Journal of the Pakistan Medical Association",
+      "country": "🇵🇰",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168034/",
+      "doiUrl": "https://doi.org/10.47391/JPMA.30194",
+      "title": "Thyrotoxic periodic paralysis with bone metabolism disruption: A case report.",
+      "hook": "A rare thyroid problem can also weaken bones",
+      "plain_summary": "A young man had sudden muscle paralysis from an overactive thyroid, and his bones had also thinned significantly.",
+      "emoji": "🦴",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "thyroid",
+        "bone health",
+        "paralysis",
+        "case report",
+        "osteoporosis"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A 20-year-old man with an overactive thyroid had episodes of muscle paralysis and significant bone loss. The report suggests long-term thyroid overactivity may weaken bones, not just muscles."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case report, which describes one patient in detail rather than comparing groups. Doctors treated him with potassium, antithyroid medicine, and alendronate, a drug used to slow bone loss."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Bone health can be overlooked in people with an overactive thyroid. Checking bone density early may help prevent osteoporosis, a condition where bones become fragile and break easily."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is only one patient, so it cannot show how common this problem is or prove that the treatment caused the improvement."
+        }
+      ],
+      "caption": "This case report describes a 20-year-old man whose overactive thyroid caused a rare condition called thyrotoxic periodic paralysis, which produces sudden muscle weakness. He also had significant bone loss, which the authors link to prolonged thyroid overactivity. He was treated with potassium, antithyroid medicine, and alendronate to address bone health. The authors argue that doctors should watch bone health in these patients to reduce the risk of osteoporosis. Because it describes a single patient, the findings are a starting point for awareness rather than proof of a general rule.",
+      "key_terms": [
+        {
+          "term": "Thyrotoxic periodic paralysis",
+          "definition": "Sudden, temporary muscle weakness or paralysis caused by an overactive thyroid, usually linked to low potassium levels in the blood."
+        },
+        {
+          "term": "Hypokalaemia",
+          "definition": "An abnormally low level of potassium in the blood, which can disrupt normal muscle and nerve function."
+        },
+        {
+          "term": "Bone mineral density",
+          "definition": "A measure of how much mineral (mainly calcium) is packed into bone; lower values mean weaker, more fragile bone."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:49.263Z"
+    },
+    {
+      "id": "pubmed-43180617",
+      "source": "PubMed",
+      "journal": "Pan African Medical Journal",
+      "country": "🌍",
+      "region": "Africa",
+      "peerReviewed": true,
+      "date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180617/",
+      "doiUrl": "https://doi.org/10.11604/pamj.2026.54.59.50082",
+      "title": "[Assessment of the early warning system preparedness level in the Central African Republic in the context of Mpox endemicity, 2025].",
+      "hook": "Can Central African Republic spot outbreaks early?",
+      "plain_summary": "Researchers checked how well one country's disease alert system is ready to catch outbreaks like mpox.",
+      "emoji": "🚨",
+      "specialty": "Public Health",
+      "tags": [
+        "Mpox",
+        "Early warning systems",
+        "Public health surveillance",
+        "Central African Republic",
+        "Outbreak response",
+        "Africa"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Tracking of known diseases was in place at all visited sites, but systems for spotting unusual events ran at only 44% of sites. Outbreak response kits were often short, and teamwork between sectors was rated weak by most respondents."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional study, meaning a snapshot taken at one point in time. In September 2025, researchers visited 18 sites in 11 health districts, checked facilities and interviewed 38 key staff."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Early warning systems are how health teams catch outbreaks before they spread. Gaps in staff, supplies and coordination can slow the response to diseases like mpox."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a single snapshot based on observations and interviews. It shows where gaps existed in 2025, but it cannot show how the system performs over several years."
+        }
+      ],
+      "caption": "This study looked at how prepared the national early warning system in the Central African Republic was in 2025, a time when mpox is already present in the country. Researchers visited 18 sites across 11 health districts and combined direct observation with interviews with 38 key informants. Routine tracking of expected diseases was in place at all sites, but systems for detecting unusual events, alert tracing and emergency response teams were often incomplete. Only 40% of districts had a working rapid response team, and response kits for diseases such as cholera and meningitis were critically low. The authors conclude that the system is fragile and call for stronger staffing, logistics, digital tools and community involvement. Because this was a one-time snapshot, the findings describe gaps at that moment rather than long-term trends.",
+      "key_terms": [
+        {
+          "term": "Early warning system",
+          "definition": "A set of tools and teams that detect and report possible disease outbreaks quickly so they can be controlled early."
+        },
+        {
+          "term": "Event-based surveillance",
+          "definition": "Monitoring for unusual reports, such as rumours or clusters of illness, rather than only tracking known diseases."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that collects data at a single point in time, showing what exists now but not how things change over time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:49.796Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.11.26370207",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-13",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370207v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.11.26370207",
+      "title": "Tourette syndrome and associated comorbidities: Phenomenology and associated risk factors",
+      "hook": "Mapping what else often comes with Tourette",
+      "plain_summary": "Australian researchers are planning to track which other conditions tend to occur alongside tics in kids.",
+      "emoji": "🧩",
+      "specialty": "Neurology",
+      "tags": [
+        "Tourette syndrome",
+        "tic disorders",
+        "ADHD",
+        "comorbidity",
+        "children",
+        "Australia",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This is a study plan, so it has no results yet. It aims to map which other conditions, such as ADHD (attention-deficit/hyperactivity disorder, which affects focus and restlessness), occur alongside Tourette."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A planned study of about 250 Australian children aged 4 to 18 with tics, plus parents. They'll complete questionnaires and some will have clinical interviews. Statistics will then sort children into groups by their condition patterns."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Tics often come with other conditions that affect daily life and school. Knowing which pairings are common could help doctors spot and support these children earlier."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed, and it describes a plan rather than results. Future findings will show patterns and links, not proof that one condition causes another."
+        }
+      ],
+      "caption": "This preprint describes a planned Australian study of children and adolescents aged 4 to 18 with Tourette syndrome or other chronic tic disorders. Tics often occur with conditions such as ADHD, obsessive-compulsive disorder, anxiety, depression, sleep problems and migraine. The researchers will collect questionnaires, clinical interviews and an optional saliva sample from about 250 child and parent pairs. They plan to use latent profile analysis to identify subgroups with similar comorbidity patterns and compare their features. Because no data have been collected or reported yet, the study cannot say which conditions are most common or what causes them.",
+      "key_terms": [
+        {
+          "term": "Comorbidity",
+          "definition": "When two or more medical conditions occur in the same person at the same time."
+        },
+        {
+          "term": "Latent profile analysis",
+          "definition": "A statistical method that groups people into hidden subgroups based on patterns in their answers or measurements."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:58.320Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.11.26369919",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-13",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26369919v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.11.26369919",
+      "title": "Immune-Kynurenine Transcriptional Coupling in Major Depressive Disorder With and Without Generalized Anxiety Disorder: A Whole-Blood Transcriptomic Analysis",
+      "hook": "Immune signals and mood: a blood clue",
+      "plain_summary": "Researchers checked blood gene activity to see if immune signals link to a metabolic pathway in depression, with or without anxiety.",
+      "emoji": "🧬",
+      "specialty": "Psychiatry",
+      "tags": [
+        "depression",
+        "anxiety",
+        "immune system",
+        "kynurenine",
+        "blood transcriptomics",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In people with depression, higher immune activity in blood went along with higher activity in two kynurenine-pathway genes. This link looked similar whether or not anxiety was also present. The difference between the two groups was not statistically significant."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "They reanalysed existing public blood gene-activity data from 189 people, 126 of whom had major depression. This was an observational study: researchers measured gene activity and looked for patterns, without assigning any treatment."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may see depression and anxiety as overlapping conditions with shared biology. Blood-based markers could eventually help researchers understand, though not yet diagnose, who has these immune-related changes."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. It shows a link between gene activity patterns, not proof that immune signals cause depression. The findings still need replication with direct measurements."
+        }
+      ],
+      "caption": "This preprint reanalysed public whole-blood gene-activity data from 189 participants, including 126 with major depressive disorder. The researchers built scores for an interferon-gamma immune response and for two kynurenine-pathway genes, KMO and KYNU. Higher immune scores were linked to higher kynurenine-pathway scores in depressed people both with and without generalized anxiety disorder. The difference between these two groups was not statistically significant, and results varied across batches and dropped after adjusting for cell-type composition. Because this is an unreviewed preprint based on correlations, it cannot show that immune activity causes changes in kynurenine metabolism.",
+      "key_terms": [
+        {
+          "term": "Interferon-gamma",
+          "definition": "A signalling protein released by immune cells, such as T cells, that helps coordinate the body's response to infection and inflammation."
+        },
+        {
+          "term": "Kynurenine pathway",
+          "definition": "A series of chemical reactions that breaks down the amino acid tryptophan, and which is linked to immune activity and brain chemistry."
+        },
+        {
+          "term": "Transcriptomic",
+          "definition": "Relating to the study of all the gene messages (RNA) a cell or tissue is actively producing, used to measure which genes are switched on."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:54.354Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.10.26370189",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-13",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370189v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.10.26370189",
+      "title": "Resting-State Network Connectivity Correlates of Basic-Self Disturbance in Clinical High-Risk for Psychosis",
+      "hook": "A brain pattern linked to early psychosis warning signs",
+      "plain_summary": "Researchers looked at brain scans of young people at high risk of psychosis to find links with odd feelings about the self.",
+      "emoji": "🧠",
+      "specialty": "Psychiatry",
+      "tags": [
+        "psychosis",
+        "brain imaging",
+        "resting-state fMRI",
+        "basic self disturbance",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People at high risk of psychosis who reported more unusual self-experiences showed weaker separation between two brain networks. A link was found, but it is not proof of cause."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A study of 109 people at clinical high risk for psychosis, compared with 79 community controls. Participants lay in a brain scanner at rest for 20 minutes while their brain activity was recorded."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Subtle changes in self-experience may be an early warning sign of psychosis. Understanding their brain basis could help doctors spot and monitor people at risk sooner."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not been peer reviewed. The findings are exploratory, the design shows links rather than cause, and most of the main results were not tested against a strict threshold."
+        }
+      ],
+      "caption": "This preprint studied 109 young people at clinical high risk for psychosis using a questionnaire on unusual self-experiences called basic self disturbance. Researchers scanned their resting brain activity and compared connections between brain networks with questionnaire scores. Greater disturbance was linked to weaker separation between a visual network and a central executive network, and some limbic-cerebellar connections also differed from controls. The default-mode network showed no link that survived correction for multiple comparisons. Because the analysis was exploratory and not yet peer reviewed, these results should be seen as hypotheses for future research.",
+      "key_terms": [
+        {
+          "term": "Clinical high risk (CHR) for psychosis",
+          "definition": "People showing early warning signs of psychosis, such as unusual thoughts or perceptions, who have not yet developed the full condition."
+        },
+        {
+          "term": "Resting-state fMRI",
+          "definition": "A brain scan that measures activity patterns while a person lies still and does nothing, showing which brain regions work together."
+        },
+        {
+          "term": "Default-mode network",
+          "definition": "A set of brain regions that is typically more active when a person is resting and thinking about themselves or the past and future."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:54.084Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.11.26370208",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-13",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370208v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.11.26370208",
+      "title": "Inequalities Between Families in Survival and Longevity Are Partially Explained by Socioeconomic Position",
+      "hook": "Why family lifespan and money seem linked",
+      "plain_summary": "Dutch records suggest families who live longer also tend to have more money and schooling, which links to longer lives.",
+      "emoji": "🧬",
+      "specialty": "Public Health",
+      "tags": [
+        "lifespan",
+        "socioeconomic status",
+        "family health",
+        "Netherlands",
+        "population register",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Children from families with longer lifespans tended to earn more and gain more education. Higher income and schooling were linked to living longer, and income mattered more than education. Income and education together explained about 18% of the family link to survival."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used national population register records from the Netherlands, covering about 1.33 million people, followed for up to 28 years. This was an observational study: they compared existing records rather than assigning people to treatments."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors should know that family history and social factors are tangled together. Money and schooling can shape health alongside genes, so care plans may need to address both."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been peer reviewed. The study shows associations, not proof that money causes longer life, and most of the family link remained unexplained."
+        }
+      ],
+      "caption": "This preprint used Dutch population register data on about 1.33 million people to examine how lifespan clusters within families. Children from families with longer-lived parents and siblings tended to have higher income and education, and higher socioeconomic position was consistently linked to better survival. Income showed stronger links than education, especially when comparing siblings within the same family. Income and education together accounted for roughly 18% of the association between parental lifespan and offspring survival. Because the study is observational and not yet peer reviewed, these findings show patterns rather than cause and effect.",
+      "key_terms": [
+        {
+          "term": "Observational study",
+          "definition": "A study that watches and records people without assigning them a treatment or exposure."
+        },
+        {
+          "term": "Socioeconomic position",
+          "definition": "A person's social and economic standing, usually measured by income, education, or occupation."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted publicly before it has been checked by expert peer reviewers."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-16T01:41:53.866Z"
+    },
     {
       "id": "pubmed-43186068",
       "source": "PubMed",
@@ -16516,1172 +17699,6 @@
       "aiSummary": true,
       "model": "claude-haiku-5-5",
       "addedAt": "2026-11-30T17:38:43.322Z"
-    },
-    {
-      "id": "pubmed-43103416",
-      "source": "PubMed",
-      "journal": "The Lancet Global Health",
-      "country": "🌐",
-      "region": "Global health",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43103416/",
-      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104120",
-      "title": "Resilience for whom? An obligation ledger for health system resilience.",
-      "hook": "Is 'health system resilience' always fair?",
-      "plain_summary": "A Sierra Leone public health leader argues that bouncing back during crises must also ask who paid the costs.",
-      "emoji": "⚖️",
-      "specialty": "Public Health",
-      "tags": [
-        "health systems",
-        "global health",
-        "resilience",
-        "Sierra Leone",
-        "health policy",
-        "ethics"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "This is a commentary, not a trial. It argues that health systems should not be judged resilient just because they kept running during crises. The author proposes a five-part \"obligation ledger\" to ask who carried the costs and what is owed."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "No patients were studied and no data were collected. The author writes from direct experience at Sierra Leone's National Public Health Agency during its first 30 months, a period with several emergencies, and builds a framework from existing research."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors and health leaders often inherit systems that survived hardship on the backs of overworked staff. This paper asks you to look beyond whether services continued and check who was harmed, who decided, and whether repair followed."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is one author's reflective argument based on one agency's experience, not a measured result. It describes a way of thinking about fairness; it does not prove that any specific health policy works or fails."
-        }
-      ],
-      "caption": "This commentary from The Lancet Global Health questions the idea that a health system is successful simply because it keeps delivering services during crises such as Ebola and COVID-19. Written by a author working inside Sierra Leone's National Public Health Agency, it argues that resilience must be judged by how it was achieved. The author proposes an obligation ledger with five entries: the actors involved, who gave authority for trade-offs, the costs and sacrifices borne, how benefits and losses were distributed, and what repair followed. The central claim is that survival does not cancel the debt created to achieve it. The piece is reflective and based on one setting, so it offers a framework for judging fairness rather than measured evidence.",
-      "key_terms": [
-        {
-          "term": "Health system resilience",
-          "definition": "A health system's ability to absorb shocks, such as outbreaks, and keep providing essential care while adapting."
-        },
-        {
-          "term": "Obligation",
-          "definition": "A moral or legal duty to act, such as to compensate people who were harmed by a decision."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:04.225Z"
-    },
-    {
-      "id": "pubmed-43084643",
-      "source": "PubMed",
-      "journal": "Science Translational Medicine",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084643/",
-      "doiUrl": "https://doi.org/10.1126/scitranslmed.aei0487",
-      "title": "Reprogramming insulin receptor activation with a de novo agonist to overcome severe preclinical insulin resistance.",
-      "hook": "A new designed molecule may help severe insulin resistance",
-      "plain_summary": "Scientists built a new designed molecule that switches on the insulin receptor in mice where insulin fails.",
-      "emoji": "🧬",
-      "specialty": "Endocrinology & Diabetes",
-      "tags": [
-        "insulin resistance",
-        "diabetes",
-        "protein design",
-        "mouse study",
-        "preclinical"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In mice with a rare insulin receptor mutation, the new molecule lowered blood sugar and eased related damage, while insulin did not. It also lasted longer in the body than insulin."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers tested the designed molecule, called RF-409, in healthy mice, diabetic mice without insulin, and mice carrying a patient-derived receptor mutation. This was a laboratory study in animals, not a trial in people."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Severe insulin resistance can be life-threatening and has few long-term treatments. This shows that designed molecules might switch on receptors that normal hormones cannot reach, a new route to explore."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "These results come from mice and cell experiments. Safety and effectiveness in humans are still unknown, so this is an early step, not a treatment."
-        }
-      ],
-      "caption": "Researchers designed a new molecule, RF-409, that activates the insulin receptor in a different way than natural insulin. In healthy mice it stayed in circulation longer than insulin and kept lowering blood glucose during repeated dosing, without obvious harm to body composition or liver function. In mice with a severe insulin resistance mutation, it lowered blood sugar and improved several related problems, whereas insulin had no such effect. Cell experiments suggested it triggers insulin-like signalling, with some differences in timing. Because all evidence comes from animals and cells, human benefit and safety remain untested.",
-      "key_terms": [
-        {
-          "term": "Insulin receptor",
-          "definition": "A protein on the surface of cells that insulin binds to, telling the cell to take up glucose from the blood."
-        },
-        {
-          "term": "Insulin resistance",
-          "definition": "A state in which cells respond poorly to insulin, so blood sugar stays high and the body needs more insulin."
-        },
-        {
-          "term": "Agonist",
-          "definition": "A molecule that binds a receptor and switches it on, producing a biological response like the natural signal would."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:02.080Z"
-    },
-    {
-      "id": "pubmed-43105874",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Europe",
-      "country": "🇪🇺",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43105874/",
-      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101928",
-      "title": "National and subnational burden of musculoskeletal disorders in Italy, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023.",
-      "hook": "Back and joint pain is rising across Italy",
-      "plain_summary": "A large study found more Italians now live with back, neck, and joint problems, mostly because the population is getting older.",
-      "emoji": "🦴",
-      "specialty": "Public Health",
-      "tags": [
-        "Italy",
-        "musculoskeletal",
-        "back pain",
-        "arthritis",
-        "population ageing",
-        "global burden of disease"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 20 million people in Italy had musculoskeletal problems in 2023, up from 15 million in 1990. Once age is accounted for, the rate barely changed, rising by about 2.5%."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used Global Burden of Disease 2023 estimates covering Italy's 19 regions and two autonomous provinces. They tracked conditions like low back pain, neck pain, osteoarthritis, and gout, by sex and age, across 1990 to 2023."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Low back pain caused the most disability. Future doctors will see these conditions often, and the study suggests health planning must account for population ageing and regional differences."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a population estimate built from modelled data, not a trial of treatments. It shows how common these problems are and how they changed, but cannot explain why they changed."
-        }
-      ],
-      "caption": "This study estimated the burden of musculoskeletal disorders, meaning conditions affecting muscles, bones, and joints, across Italy from 1990 to 2023. The number of people affected rose from about 15.1 million to 20.0 million, and years lived with disability rose by about a quarter. Much of this increase reflects an ageing population, since age-standardised rates, which adjust for age, rose only slightly. Women had higher burden than men, and northern regions had slightly higher crude rates, though these differences mostly disappeared after age adjustment. The authors argue that health strategies should account for demographic and regional variation.",
-      "key_terms": [
-        {
-          "term": "Age-standardized rate",
-          "definition": "A rate adjusted to a standard age structure, so comparisons over time or between places are not distorted by differences in how old the population is."
-        },
-        {
-          "term": "Years lived with disability (YLDs)",
-          "definition": "A measure of time spent living in a state of reduced health due to a condition, weighted by how severe the disability is."
-        },
-        {
-          "term": "Uncertainty interval (UI)",
-          "definition": "A range showing how precise an estimate is; the true value is likely to fall somewhere within it."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:03.500Z"
-    },
-    {
-      "id": "pubmed-43107479",
-      "source": "PubMed",
-      "journal": "Cancer Science",
-      "country": "🇯🇵",
-      "region": "Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43107479/",
-      "doiUrl": "https://doi.org/10.1111/cas.70609",
-      "title": "Impact of Renal Criteria on Pemetrexed-Based Immunotherapy Outcomes in Non-Small Cell Lung Cancer.",
-      "hook": "Kidney tests may change how a lung cancer drug works",
-      "plain_summary": "A kidney-test method may affect how well a common lung cancer treatment works for some patients.",
-      "emoji": "🫘",
-      "specialty": "Oncology",
-      "tags": [
-        "lung cancer",
-        "kidney function",
-        "immunotherapy",
-        "chemotherapy",
-        "pemetrexed",
-        "creatinine clearance"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In lung cancer patients with low PD-L1, a chemo-immunotherapy regimen with pemetrexed kept the disease from worsening longer, about 9 months versus 7 months. The benefit looked smaller in patients with weaker kidney function by one kidney test."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a retrospective study, meaning researchers looked back at existing medical records. It included 352 patients treated from 2018 to 2023. Kidney function was measured with two lab methods and compared across patient groups."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Pemetrexed is cleared by the kidneys, so kidney function affects dosing and safety. Future doctors should know that different kidney tests can classify the same patient differently, which may influence treatment decisions."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The authors call these findings exploratory and hypothesis-generating. The study does not prove the benefit differs by kidney function, and larger studies are needed to confirm the results."
-        }
-      ],
-      "caption": "This retrospective study looked at 352 patients with advanced non-squamous non-small cell lung cancer and low PD-L1 expression, treated between 2018 and 2023. Pemetrexed-based chemo-immunotherapy was associated with longer progression-free survival than non-pemetrexed regimens, at 8.9 versus 6.9 months. The apparent advantage was less clear in patients whose kidney function was classified as impaired by the Jaffe creatinine method. The authors stress these results are exploratory and do not establish differences in treatment benefit across kidney function groups. Larger validation studies are needed.",
-      "key_terms": [
-        {
-          "term": "Retrospective study",
-          "definition": "A study that looks back at existing patient records rather than following patients forward over time."
-        },
-        {
-          "term": "Progression-free survival",
-          "definition": "The time a patient lives without their cancer growing or spreading."
-        },
-        {
-          "term": "Creatinine clearance",
-          "definition": "An estimate of how well the kidneys filter waste from the blood, measured in mL/min."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:03.312Z"
-    },
-    {
-      "id": "pubmed-43106016",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Americas",
-      "country": "🌎",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43106016/",
-      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101710",
-      "title": "Real-world impact and effectiveness of universal respiratory syncytial virus vaccination during pregnancy on infant hospitalisations in Buenos Aires: a multicentre retrospective cohort study across two consecutive seasons (2024-2025).",
-      "hook": "A shot in pregnancy may protect newborns",
-      "plain_summary": "Babies in Buenos Aires hospitals needed fewer RSV admissions after mothers were offered a vaccine during pregnancy.",
-      "emoji": "👶",
-      "specialty": "Public Health",
-      "tags": [
-        "RSV",
-        "maternal vaccination",
-        "infant health",
-        "Argentina",
-        "hospitalisation"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In Buenos Aires, RSV hospital stays for babies under 6 months dropped by about 35% in 2024 and about 60% in 2025. The 2025 drop was bigger, when the vaccine window was extended."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers reviewed records from four children's hospitals over several years. They compared infant RSV admissions after vaccination started with earlier years, and used a test-negative design to estimate how well the vaccine worked."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Maternal RSV vaccination appears to protect very young infants, who are most at risk of severe lung infection. Future doctors may see it used more widely, so knowing how it works and where evidence is strongest helps."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a retrospective study of records, not a randomised trial, so it shows a strong association rather than proof of cause. Other changes over time could also have influenced the results."
-        }
-      ],
-      "caption": "This retrospective cohort study looked at RSV hospital admissions for infants under 6 months in four Buenos Aires paediatric hospitals from 2018 to 2025. After Argentina offered RSV vaccination to pregnant women in 2024, and extended the window in 2025, RSV-related admissions fell substantially compared with pre-vaccine years. Estimated vaccine effectiveness was about 74% for infants under 6 months and about 79% for those under 3 months, pooled across both seasons. Because the design was observational, the findings suggest strong protection but cannot fully rule out other explanations.",
-      "key_terms": [
-        {
-          "term": "Retrospective study",
-          "definition": "A study that looks back at existing records rather than following people forward in time."
-        },
-        {
-          "term": "Test-negative design",
-          "definition": "A method comparing vaccinated and unvaccinated people who were all tested for the same illness, to estimate how well a vaccine works."
-        },
-        {
-          "term": "Vaccine effectiveness",
-          "definition": "How much a vaccine lowers the chance of getting sick under real-world conditions."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:08.930Z"
-    },
-    {
-      "id": "pubmed-43101884",
-      "source": "PubMed",
-      "journal": "Eastern Mediterranean Health Journal",
-      "country": "🌍",
-      "region": "Africa & Middle East",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43101884/",
-      "doiUrl": "https://doi.org/10.26719/2026.32.10.734",
-      "title": "Establishment and impact of the Hypertension Research Center in Islamic Republic of Iran.",
-      "hook": "A city's blood pressure program that changed national care",
-      "plain_summary": "A review looks at how one Iranian city built a research center that helped tackle high blood pressure over three decades.",
-      "emoji": "🫀",
-      "specialty": "Public Health",
-      "tags": [
-        "blood pressure",
-        "hypertension",
-        "Iran",
-        "public health",
-        "community health",
-        "guidelines"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Local research in Isfahan, Iran, found many people had high blood pressure but few knew it or kept it under control. This led to a dedicated center that later helped shape national guidelines and community programs."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a review, not a trial. Researchers checked institutional records, old documents, reports and published studies, and interviewed staff who helped build the center. No patient groups were compared."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "High blood pressure is a major cause of heart disease and stroke, especially in lower-income countries. This example shows how local evidence, clinics, and community work can improve prevention and control."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a descriptive account written by people involved in the center, so it cannot prove which activities caused the improvements. It describes efforts and milestones rather than measured health outcomes."
-        }
-      ],
-      "caption": "This paper describes the creation and growth of the Hypertension Research Center in Isfahan, Iran, which was set up as a department in 1996 and upgraded to a research center in 2010. The authors reviewed records, documents, published work and interviews covering about three decades of activity. Early local studies had shown high blood pressure with low awareness and poor treatment and control, which drove the center's work. The center supported community programs, a hypertension clinic, training, public campaigns, national guidelines and partnerships with nongovernment groups. The authors conclude that locally generated evidence, teamwork, community involvement and tailored guidelines may help other low- and middle-income countries, though the study does not measure outcomes directly.",
-      "key_terms": [
-        {
-          "term": "Hypertension",
-          "definition": "The medical name for high blood pressure, where the force of blood against artery walls stays too high over time."
-        },
-        {
-          "term": "Cardiovascular morbidity and mortality",
-          "definition": "How often heart and blood vessel diseases occur in a population (morbidity) and how often they cause death (mortality)."
-        },
-        {
-          "term": "Prevalence",
-          "definition": "The share of a population that has a particular condition at a given time."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:08.511Z"
-    },
-    {
-      "id": "pubmed-43098678",
-      "source": "PubMed",
-      "journal": "BMJ Global Health",
-      "country": "🌐",
-      "region": "Global health",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098678/",
-      "doiUrl": "https://doi.org/10.1136/bmjgh-2025-022632",
-      "title": "Post-conflict and post-accord interventions to reduce violence: a multidisciplinary scoping review.",
-      "hook": "Stopping war doesn't always stop violence",
-      "plain_summary": "A review of 26 studies looked at what helps reduce violence in places after wars have officially ended.",
-      "emoji": "🕊️",
-      "specialty": "Public Health",
-      "tags": [
-        "violence prevention",
-        "post-conflict",
-        "scoping review",
-        "public health",
-        "global health"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Even after peace deals are signed, violence often continues. The review found that programmes working at several levels at once, like home, community and society, seemed most useful."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A scoping review: researchers searched academic journals and other reports, then mapped 26 studies that measured violence 5 to 20 years after a peace agreement."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors may see the effects of violence in patients from these areas. Understanding what reduces it helps when thinking about wider health and community care."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a map of existing studies, not a test of which programme works best. Few studies looked at big societal changes, so the evidence there is thin."
-        }
-      ],
-      "caption": "This scoping review looked at studies of efforts to reduce violence in fragile settings that had moved past armed conflict, using both academic papers and grey literature such as reports. It included 26 studies that measured violence 5 to 20 years after a peace accord. The authors found that interventions working across several levels, from individuals and families to communities, often seemed effective. However, they reported major gaps, especially in tackling structural causes of violence at the societal level. The authors argue for combined strategies that link everyday behaviour change with lasting policy and institutional reform. As a scoping review, this work maps the evidence rather than measuring how well any single approach works.",
-      "key_terms": [
-        {
-          "term": "Scoping review",
-          "definition": "A study that maps out what research exists on a topic, rather than testing a specific treatment or answering one narrow question."
-        },
-        {
-          "term": "Ecological model",
-          "definition": "A way of understanding health by looking at layers of influence, from the individual and family up to community and society."
-        },
-        {
-          "term": "Grey literature",
-          "definition": "Research material published outside traditional journals, such as government or organisation reports, reports, and theses."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:09.575Z"
-    },
-    {
-      "id": "pubmed-43084640",
-      "source": "PubMed",
-      "journal": "PLOS Medicine",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084640/",
-      "doiUrl": "https://doi.org/10.1371/journal.pmed.1005306",
-      "title": "Pre-eclampsia: Time to focus on delivery rather than discovery.",
-      "hook": "A deadly pregnancy condition still needs better care",
-      "plain_summary": "Pre-eclampsia is still a major killer of mothers, and experts say we know how to help more than we do.",
-      "emoji": "🤰",
-      "specialty": "Obstetrics & Gynecology",
-      "tags": [
-        "pre-eclampsia",
-        "maternal health",
-        "antenatal care",
-        "global health",
-        "pregnancy"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Efforts to lower deaths of mothers have stalled over the past five years. Pre-eclampsia, a dangerous blood pressure disorder in pregnancy, remains a leading cause of death."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a commentary, not a study with patients or numbers. The authors review the situation and argue that existing, proven care should be delivered more widely."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Pre-eclampsia can be managed with regular antenatal checks and timely planned delivery. Future doctors need to know that access to this care, not only new discoveries, can save lives."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is an opinion piece, so it does not test any new treatment. Its claims rest on the authors' judgement of existing evidence rather than new data."
-        }
-      ],
-      "caption": "This PLOS Medicine commentary argues that progress in reducing maternal deaths has stalled in recent years. Pre-eclampsia, a pregnancy condition marked by high blood pressure and organ strain, remains a leading cause of maternal death. The authors contend that the priority should shift from finding new treatments to delivering what already works. In particular, they call for reliable access to good quality antenatal care and planned early birth when needed. The piece offers a viewpoint rather than new trial data, so its recommendations reflect the authors' judgement.",
-      "key_terms": [
-        {
-          "term": "Pre-eclampsia",
-          "definition": "A pregnancy complication involving high blood pressure and possible damage to organs such as the liver or kidneys, usually after 20 weeks."
-        },
-        {
-          "term": "Antenatal care",
-          "definition": "Medical check-ups and monitoring during pregnancy, before the baby is born."
-        },
-        {
-          "term": "Maternal mortality",
-          "definition": "Deaths of women during pregnancy, childbirth, or within six weeks after the birth."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:08.368Z"
-    },
-    {
-      "id": "pubmed-43100181",
-      "source": "PubMed",
-      "journal": "Eurosurveillance",
-      "country": "🇪🇺",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43100181/",
-      "doiUrl": "https://doi.org/10.2807/1560-7917.ES.2026.31.47.2600193",
-      "title": "A true and large increase in pertussis incidence in 2025 based on an assessment of the national surveillance data, Japan, 2018 to 2025.",
-      "hook": "Whooping cough surged in Japan in 2025",
-      "plain_summary": "Japan reported far more whooping cough cases in 2025, and researchers checked whether this was real or just a reporting quirk.",
-      "emoji": "🤧",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "pertussis",
-        "whooping cough",
-        "Japan",
-        "surveillance",
-        "public health",
-        "infectious disease"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Japan recorded about 89,000 whooping cough cases in 2025, far above the usual yearly count. Researchers concluded the rise was real, not just better reporting, though the true increase was smaller than raw numbers suggested."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a retrospective study: researchers looked back at national surveillance records from 2018 to 2025. They checked reporting speed, severe cases, deaths, and clinics that reported consistently, using several indicators together."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Whooping cough can be serious in infants, and this study shows why doctors need to watch case trends closely. Early detection of outbreaks helps protect babies who are too young for full vaccination."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Surveillance data only include reported cases, so the true number is uncertain. The study also cannot fully separate real spread from changes in testing or reporting habits."
-        }
-      ],
-      "caption": "Japan saw a sharp rise in reported whooping cough cases in 2025, with about 89,387 cases compared with a yearly average of roughly 5,400 in 2018 to 2024. The researchers used national surveillance data and several checks, including severe cases, deaths, and consistently reporting clinics, to test whether the rise was real. They concluded that incidence truly increased, although crude case-rate comparisons likely overstated its size. The findings highlight the need for timely, multi-indicator monitoring of this infection.",
-      "key_terms": [
-        {
-          "term": "Surveillance",
-          "definition": "Ongoing systematic collection and tracking of disease reports to spot trends and outbreaks."
-        },
-        {
-          "term": "Incidence",
-          "definition": "The number of new cases of a disease that appear in a population during a given time period."
-        },
-        {
-          "term": "Retrospective study",
-          "definition": "A study that looks back at existing records or past data rather than following people forward in time."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:13.653Z"
-    },
-    {
-      "id": "pubmed-43106991",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Western Pacific",
-      "country": "🌏",
-      "region": "Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43106991/",
-      "doiUrl": "https://doi.org/10.1016/j.lanwpc.2026.102035",
-      "title": "Patient profile, treatment exposure, and disease burden in myasthenia gravis: a baseline cross-sectional analysis of the MG-China cohort.",
-      "hook": "Why some myasthenia gravis patients struggle more",
-      "plain_summary": "Researchers in China tracked 1,199 myasthenia gravis patients to see who struggles most with daily life.",
-      "emoji": "🧬",
-      "specialty": "Neurology",
-      "tags": [
-        "myasthenia gravis",
-        "neurology",
-        "China",
-        "cohort study",
-        "disease burden"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Older patients whose symptoms began at age 65 or later, and patients with hard-to-control disease, had more ongoing symptoms and heavier disease burden when they joined the study."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a cross-sectional analysis: a snapshot taken at enrolment. It included 1,199 patients from 32 tertiary hospitals across China, with some past medical records added."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Myasthenia gravis causes muscle weakness that can be hard to treat. Knowing which patients carry more burden helps doctors think about who may need closer care or stronger treatment."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a snapshot, not a follow-up, so it cannot show what causes the extra burden or whether treatment changes outcomes. Patients came from specialist hospitals, so results may not match all patients."
-        }
-      ],
-      "caption": "This study describes 1,199 people with myasthenia gravis, a condition causing muscle weakness, enrolled at 32 tertiary hospitals in China between September 2024 and June 2025. Patients whose symptoms started at age 65 or later, and those with refractory disease that is hard to control, had higher scores on standard weakness and daily-function measures and lower quality-of-life scores. Patients with these features were also more likely to receive targeted biologic treatments. Because this was a baseline snapshot from a referral-based cohort, it cannot prove why these groups have more burden. The authors plan prospective follow-up to examine how treatment choices and timing relate to long-term outcomes.",
-      "key_terms": [
-        {
-          "term": "Cross-sectional analysis",
-          "definition": "A study that looks at data from one point in time, like a single snapshot, rather than following people over years."
-        },
-        {
-          "term": "Refractory",
-          "definition": "Describes a disease that does not respond well to standard treatments."
-        },
-        {
-          "term": "Biologics",
-          "definition": "Treatments made from living cells or proteins, often given by injection or infusion, that target specific parts of the immune system."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:13.955Z"
-    },
-    {
-      "id": "pubmed-43085220",
-      "source": "PubMed",
-      "journal": "Clinics",
-      "country": "🇧🇷",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085220/",
-      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101246",
-      "title": "The choice of first-line treatment options for follicular lymphoma: A single-center retrospective real-world study.",
-      "hook": "A blood cancer treatment comparison favors one option",
-      "plain_summary": "Hospital records from 318 lymphoma patients suggest one treatment shrank tumors more often, though survival looked similar.",
-      "emoji": "🩸",
-      "specialty": "Oncology",
-      "tags": [
-        "lymphoma",
-        "cancer treatment",
-        "follicular lymphoma",
-        "retrospective study",
-        "chemotherapy",
-        "survival"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Patients given bendamustine with an antibody drug were more likely to respond: 98% versus 84%, after matching the groups for similar traits. Survival times did not differ clearly between the two treatments."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a retrospective study: doctors reviewed past records of 318 newly diagnosed patients treated at one cancer hospital between 2014 and 2023. Patients were not randomly assigned, so the groups were compared after statistical matching."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Follicular lymphoma is a slow-growing blood cancer, and the first treatment can shape early outcomes. This study adds real-world evidence that future doctors may weigh when choosing between options."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was one hospital looking back at records, so it shows an association, not proof that one treatment is better. The authors call for larger prospective studies, where patients are followed forward, to confirm the results."
-        }
-      ],
-      "caption": "This retrospective study looked at 318 people newly diagnosed with follicular lymphoma, a slow-growing blood cancer, treated at one cancer hospital between 2014 and 2023. It compared two first-line regimens: an antibody drug plus CHOP chemotherapy, and an antibody drug plus bendamustine. After statistical matching, the bendamustine combination had a higher overall response rate, 98% versus 83.7%. Progression-free survival and overall survival did not differ significantly between the groups. Because the data came from one center and were collected retrospectively, the authors say larger prospective trials are needed before drawing firm conclusions.",
-      "key_terms": [
-        {
-          "term": "Follicular lymphoma",
-          "definition": "A slow-growing cancer of the lymph system, a part of the immune system, made of white blood cells called B cells."
-        },
-        {
-          "term": "Retrospective study",
-          "definition": "A study that looks back at existing medical records, rather than enrolling patients and following them forward."
-        },
-        {
-          "term": "Overall response rate",
-          "definition": "The share of patients whose tumors shrank or disappeared after treatment, as judged by scans and tests."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:18.738Z"
-    },
-    {
-      "id": "pubmed-43080682",
-      "source": "PubMed",
-      "journal": "Pan African Medical Journal",
-      "country": "🌍",
-      "region": "Africa & Middle East",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080682/",
-      "doiUrl": "https://doi.org/10.11604/pamj.2026.54.50.53025",
-      "title": "Evaluation of the multidrug-resistant tuberculosis surveillance system in the Centre Region, Cameroon, 2020-2021.",
-      "hook": "Tracking drug-resistant tuberculosis reporting in one Cameroon region",
-      "plain_summary": "Researchers checked how well one region in Cameroon records and reports hard-to-treat tuberculosis cases.",
-      "emoji": "🫁",
-      "specialty": "Public Health",
-      "tags": [
-        "tuberculosis",
-        "drug resistance",
-        "Cameroon",
-        "public health surveillance",
-        "disease reporting"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Only about 8% of reports arrived on time, and none were checked by a second person before being sent. Records were mostly complete (86%), but the reporting system was judged complex, unstable and poor quality."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers pulled 2020 to 2021 national records and surveyed 33 staff from 12 treatment centres, including doctors, nurses and lab technicians. It was an evaluation of the reporting system, not a test of a treatment."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Accurate case reporting shows where drug-resistant tuberculosis is spreading and whether patients are being found and treated. The authors suggest staff training, regular supervision and machine maintenance could help."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This covers one region over two years and relies on staff questionnaires, so results may not apply elsewhere. It shows problems with reporting but does not directly measure how many cases were missed."
-        }
-      ],
-      "caption": "This study evaluated the system used to track multidrug-resistant tuberculosis in the Centre region of Cameroon in 2020 and 2021. Researchers combined national database records with questionnaires given to staff at 12 diagnosis and treatment centres. They found that reports were often late, rarely double-checked, and that only about a quarter of staff could correctly define a suspected case. Only 2 of the 12 centres had a dedicated person responsible for surveillance of this disease. The authors conclude that staff training, regular supervision and maintaining diagnostic machines could improve case detection and control, though the findings come from a single region.",
-      "key_terms": [
-        {
-          "term": "Surveillance system",
-          "definition": "An organised way of collecting, recording and tracking data about a disease so that health authorities can spot and respond to cases."
-        },
-        {
-          "term": "Presumptive case",
-          "definition": "A patient who is suspected of having a disease based on symptoms or early tests, but whose diagnosis is not yet confirmed."
-        },
-        {
-          "term": "Multidrug-resistant tuberculosis",
-          "definition": "A form of tuberculosis caused by bacteria that resist at least two of the main first-line antibiotic drugs, making it harder to treat."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:20.790Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.24.26368791",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-11-26",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368791v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.24.26368791",
-      "title": "B-Cell Activation Reflects Psychiatric Symptom Severity Amid Multi-Lineage Peripheral Immune Activation in Pediatric Acute-Onset Neuropsychiatric Syndrome",
-      "hook": "Blood signs may track a rare childhood brain-inflammation illness",
-      "plain_summary": "Researchers looked for immune changes in children's blood during flares of a sudden, severe psychiatric condition.",
-      "emoji": "🧠",
-      "specialty": "Immunology & Rheumatology",
-      "tags": [
-        "PANS",
-        "immune system",
-        "B cells",
-        "children's mental health",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "During flares, children with PANS had more activated immune cells in their blood than healthy children or the same children during recovery. Higher activation of B-cells, a type of antibody-making immune cell, was linked to worse mood symptoms and daily functioning."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a prospective cohort study at one US centre: 20 children with PANS and 20 matched healthy children. Blood was measured in flare and recovery, and symptoms were scored with standard questionnaires and clinician ratings."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "If confirmed, a blood marker could help doctors judge how active the illness is and track treatment. Future clinicians may need to recognise PANS as an immune-linked condition rather than only a psychiatric one."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a small preprint that has not been peer reviewed. It shows an association, not proof that B-cells cause symptoms, and the blood marker is not ready for clinical use."
-        }
-      ],
-      "caption": "This small preprint studied 20 children with pediatric acute-onset neuropsychiatric syndrome (PANS), a condition where sudden obsessive, anxious or behavioural symptoms appear, and 20 healthy children. Blood samples taken during flares showed higher levels of activated immune cells, including B-cells, CD4 T-cells, monocytes and NK cells, than in healthy children or during recovery. Among these, only the B-cell activation ratio was linked to more severe psychiatric symptoms and greater impairment in daily life. The authors suggest this ratio may be a candidate marker worth testing in other groups. Because the study was observational, single-centre and not peer reviewed, the findings do not establish cause or clinical use.",
-      "key_terms": [
-        {
-          "term": "B-cell",
-          "definition": "A white blood cell that can become activated and produce antibodies, which are proteins that target specific threats."
-        },
-        {
-          "term": "Cohort study",
-          "definition": "A study that follows a group of people over time and compares outcomes between those with and without an exposure or condition."
-        },
-        {
-          "term": "Biomarker",
-          "definition": "A measurable substance or feature in the body, such as a blood level, that signals a disease state or its activity."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:26.797Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.24.26368867",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-11-26",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.24.26368867v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.24.26368867",
-      "title": "Estimating the prevalence of undiagnosed Long COVID using health insurance claims data",
-      "hook": "Many people may have Long COVID undiagnosed",
-      "plain_summary": "A computer model using insurance records suggests many Coloradans with lingering COVID symptoms never got a diagnosis.",
-      "emoji": "🧩",
-      "specialty": "Public Health",
-      "tags": [
-        "Long COVID",
-        "undiagnosed illness",
-        "health insurance data",
-        "machine learning",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "The model estimated about 8% of Colorado adults have Long COVID that was never diagnosed, roughly 7 undiagnosed cases for every diagnosed one. Younger adults, men and city residents appeared more often among the undiagnosed."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used Colorado insurance claims records. They trained a computer model on about 38,000 adults, comparing people with the Long COVID code to matched people without it, then applied it to 2.1 million adults."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Long COVID is hard to diagnose, so official counts may miss many people. Knowing who goes undiagnosed can help doctors look more carefully at patients with lingering symptoms and frequent visits."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, not yet checked by peer reviewers. The 8% is a model estimate, not a count of confirmed cases, and the data come from insured people in one state."
-        }
-      ],
-      "caption": "This preprint used Colorado insurance claims data to estimate how many adults have Long COVID without a diagnosis. Researchers trained a machine learning model on adults with and without the Long COVID code, matched by age, sex and insurer. The model predicted about 8% of adults in the state may have undiagnosed Long COVID, around seven undiagnosed cases for each diagnosed case. Predictors included heavy healthcare use and respiratory symptoms, while some conditions helped rule the illness out. Because the study is not yet peer reviewed and relies on estimates from insured patients in one state, the findings should be treated as preliminary.",
-      "key_terms": [
-        {
-          "term": "Machine learning",
-          "definition": "A computer method that finds patterns in large datasets to make predictions, here estimating who likely has an illness."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper posted publicly before it has been checked by independent expert reviewers."
-        },
-        {
-          "term": "Claims data",
-          "definition": "Records of healthcare services and prescriptions that insurers collect when they pay for care."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:25.147Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.25.26368973",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-11-26",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368973v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.25.26368973",
-      "title": "Proteogenomic analysis provides insights into the effect of physical activity on cancers",
-      "hook": "How exercise may lower cancer risk",
-      "plain_summary": "Researchers traced how physical activity might change proteins in the blood that could influence cancer risk.",
-      "emoji": "🏃",
-      "specialty": "Oncology",
-      "tags": [
-        "exercise",
-        "cancer",
-        "proteins",
-        "genetics",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Being more active was linked to changes in many blood proteins, and some of these proteins were also linked to cancer risk. For prostate cancer, less sitting and more light activity were linked to changes in proteins that may lower risk."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used existing large genetic datasets rather than new patients. They used a method called Mendelian randomization, which uses inherited genetic differences as a stand-in for behaviour, to test possible cause-and-effect links."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Proteins that respond to activity could become targets for future prevention or treatment. This study points to a shortlist worth testing in lab and clinical research."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, so it has not been peer reviewed. Genetic methods suggest links but cannot fully prove that exercise itself causes the protein changes or the cancer effects."
-        }
-      ],
-      "caption": "This preprint used a genetic research method called Mendelian randomization to explore how physical activity may affect cancer through proteins in the blood. The team analysed data on 22 measures of activity and about 2,940 blood proteins. They found 687 links between activity and proteins, and 213 of the 503 involved proteins also showed effects on at least one cancer. Prostate cancer was highlighted as an example, with the protein MSMB and TNF proposed as possible links. Because the work has not been peer reviewed and relies on genetic estimates, the findings should be treated as hypotheses rather than proof.",
-      "key_terms": [
-        {
-          "term": "Mendelian randomization",
-          "definition": "A method that uses inherited genetic variants as a natural experiment to test whether a factor, like activity, may cause an outcome."
-        },
-        {
-          "term": "Proteome",
-          "definition": "The full set of proteins present in a cell, tissue, or body fluid such as blood plasma."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:25.025Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.25.26368954",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-11-26",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368954v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.25.26368954",
-      "title": "Facilitators for green behaviour change during GP consultations: a qualitative study",
-      "hook": "How some family doctors are making visits greener",
-      "plain_summary": "Some Dutch family doctors have found ways to make their appointments kinder to the planet, and researchers asked how.",
-      "emoji": "🌱",
-      "specialty": "General Medicine",
-      "tags": [
-        "sustainable healthcare",
-        "family doctors",
-        "green medicine",
-        "qualitative study",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Doctors who already prescribe in greener ways said a few things helped them change. Key helpers were realising healthcare's environmental impact, seeing benefits, a supportive workplace, and a network of like-minded colleagues."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers interviewed 12 Dutch family doctors (GPs) who were already known for green habits. They used a qualitative study: open conversations about three realistic examples, then looked for common themes."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Family doctors see a huge number of patients, so everyday choices add up. Understanding what helps doctors change could guide future training and clinic set-ups to make the greener option the easier one."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a small preprint, not yet peer reviewed, and only 12 doctors from one country took part. The results describe their experiences and do not prove what would work elsewhere."
-        }
-      ],
-      "caption": "Family doctor appointments have a real environmental footprint, including the medicines prescribed and how much is ordered per visit. This Dutch qualitative study interviewed 12 GPs who already practise sustainably and asked what helped them change. The main facilitators were realising the impact of healthcare on the planet, focusing on benefits, a supportive green workplace, and a green professional network. The authors suggest that changing care environments, not just individual willpower, may help more doctors choose greener options. As a preprint that has not been peer reviewed and involved a small group in one country, the findings should be treated as early and exploratory.",
-      "key_terms": [
-        {
-          "term": "Qualitative study",
-          "definition": "Research that explores people's experiences and views through interviews or observation, rather than measuring numbers."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
-        },
-        {
-          "term": "Thematic analysis",
-          "definition": "A method of finding recurring patterns or themes across interview transcripts."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-11-29T22:37:25.932Z"
-    },
-    {
-      "id": "pubmed-43085813",
-      "source": "PubMed",
-      "journal": "The BMJ",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085813/",
-      "doiUrl": "https://doi.org/10.1136/bmj-2026-085090",
-      "title": "Advances in the management of myasthenia gravis.",
-      "hook": "A muscle-weakness disease is becoming far more treatable",
-      "plain_summary": "Experts reviewed how new antibody discoveries and many new drugs are changing care for myasthenia gravis.",
-      "emoji": "💪",
-      "specialty": "Neurology",
-      "tags": [
-        "myasthenia gravis",
-        "autoimmune",
-        "neuromuscular junction",
-        "review",
-        "immunotherapy"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Myasthenia gravis, where the immune system attacks the nerve-muscle connection, has shifted from a often disabling, sometimes deadly disease to one that is increasingly manageable, thanks to antibody discoveries and many new treatments."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a review, not a new experiment: experts summarised existing research on who gets the disease, its causes, diagnosis, and treatments, from older drugs and thymus removal to newer antibody-targeting medicines."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Doctors now have many options, including drugs that block complement (an immune attack system) or speed antibody removal. Choosing well, including in pregnancy or crisis, and communicating clearly with patients improves outcomes."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "A review summarises others' work and reports no new data. The authors note newer drugs still need more robust evidence on safety and on which patients benefit most."
-        }
-      ],
-      "caption": "This BMJ review gives an overview of myasthenia gravis, an autoimmune disease causing fluctuating muscle weakness that worsens with use. Identifying different antibody subtypes has helped classify patients and guide treatment. Established therapies include acetylcholinesterase inhibitors, steroids, immunosuppressants, IV immunoglobulin, plasma exchange, B cell depleting drugs, complement inhibitors, FcRn inhibitors and thymectomy. The authors also cover emerging treatments, pregnancy, myasthenic crisis and personalised care. They stress that good doctor-patient communication supports adherence, and that more data and better treatment algorithms are still needed.",
-      "key_terms": [
-        {
-          "term": "Neuromuscular junction",
-          "definition": "The synapse where a motor nerve releases acetylcholine to make a muscle fibre contract."
-        },
-        {
-          "term": "Myasthenic crisis",
-          "definition": "A dangerous flare where breathing muscles weaken enough that a patient may need help breathing."
-        },
-        {
-          "term": "Thymectomy",
-          "definition": "Surgical removal of the thymus, an immune gland in the chest linked to the disease."
-        }
-      ],
-      "aiSummary": true,
-      "addedAt": "2026-11-29T21:27:55.539Z"
-    },
-    {
-      "id": "pubmed-43085809",
-      "source": "PubMed",
-      "journal": "The BMJ",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085809/",
-      "doiUrl": "https://doi.org/10.1136/bmj-2026-101239",
-      "title": "Preconception antidepressant use in fathers and risk of metabolic disorders in offspring: Danish population based cohort study.",
-      "hook": "Dads on antidepressants: is baby's health affected?",
-      "plain_summary": "Kids of dads taking antidepressants before conception had slightly more metabolic problems, but likely due to dad's depression, not the pills.",
-      "emoji": "👨‍🍼",
-      "specialty": "Pharmacology",
-      "tags": [
-        "antidepressants",
-        "fathers",
-        "preconception",
-        "metabolic disorders",
-        "obesity",
-        "cohort study",
-        "Denmark"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Children whose fathers took antidepressants in the 3 months before pregnancy had about a fifth higher risk of metabolic problems. But compared with kids of dads who took them only during pregnancy, there was no extra risk."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A cohort study using Danish national records: about 1.4 million babies born 2000–2023 were followed for around 12 years on average, comparing kids by whether and when their fathers used antidepressants."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Men needing antidepressants may worry about harming future children. These results suggest the medicine itself probably isn't the cause, offering reassurance so fathers aren't pushed to stop treatment they need."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is observational: it shows links, not proof. Dad's underlying mental health, genes or lifestyle likely explain the small extra risk, and records may miss milder cases like untreated overweight."
-        }
-      ],
-      "caption": "Researchers asked whether fathers taking antidepressants while sperm are forming (about three months before pregnancy) affects their children's risk of type 2 diabetes, high blood pressure, high cholesterol or obesity. Using Danish registers covering over 1.3 million children, they found a slightly higher risk overall (hazard ratio 1.20), mostly driven by high blood pressure. However, when exposed children were compared with kids whose fathers started antidepressants only during the pregnancy, a group with similar paternal mental health, the extra risk disappeared. The authors conclude the small increase is probably explained by fathers' underlying mental health conditions rather than the drugs. This is reassuring for men treated with antidepressants before conception, though observational data cannot fully prove cause.",
-      "key_terms": [
-        {
-          "term": "Spermatogenesis",
-          "definition": "The process of making sperm, taking roughly three months, so drugs taken then could in theory affect sperm."
-        },
-        {
-          "term": "Hazard ratio",
-          "definition": "Compares how often an event happens over time in one group versus another; 1.20 means about 20% higher rate."
-        },
-        {
-          "term": "Propensity score weighting",
-          "definition": "A statistical method that balances groups on measured traits (like age or income) to make comparisons fairer in non-randomised studies."
-        }
-      ],
-      "aiSummary": true,
-      "addedAt": "2026-11-29T21:27:56.331Z"
-    },
-    {
-      "id": "pubmed-43085471",
-      "source": "PubMed",
-      "journal": "Gastroenterology",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085471/",
-      "doiUrl": "https://doi.org/10.1053/j.gastro.2026.10.388",
-      "title": "A Multicenter Randomized Open-Label Trial of On-Demand Direct Oral Anticoagulant Cessation in Colonoscopic Polypectomy (The MADOWAZU Trial).",
-      "hook": "Keep blood thinners until colonoscopy day? Seems safe",
-      "plain_summary": "Stopping blood thinners only if a growth is actually removed during colonoscopy caused no more serious bleeding than stopping beforehand.",
-      "emoji": "🩸",
-      "specialty": "Gastroenterology",
-      "tags": [
-        "colonoscopy",
-        "polyp removal",
-        "blood thinners",
-        "anticoagulants",
-        "randomised trial",
-        "bleeding"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Serious bleeding after polyp removal was similar whether patients kept taking their blood thinner until colonoscopy day (3.2%) or stopped it beforehand (4.4%). Minor bleeding during the procedure, easily stopped, was more common when continuing."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A randomised trial at 33 Japanese hospitals: 314 people on modern blood-thinning pills who had polyps (small gut growths) removed were split by chance into 'stop before' or 'stop only if a polyp is removed'."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Many colonoscopies remove no polyps, so stopping blood thinners in advance can be unnecessary. This simpler approach meant fewer missed doses for those patients, which could help protect them from clots like strokes."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Everyone knew which group they were in, which can bias judgements. The study was fairly small and in Japan only, so rare problems like clots may have been missed and results may differ elsewhere."
-        }
-      ],
-      "caption": "Guidelines usually tell patients on direct oral anticoagulants to pause them before colonoscopy, even though many end up having no polyp removed. This Japanese trial randomly assigned patients to either a scheduled pause before the procedure or an on-demand pause only after polyp removal. Among 314 patients who had polyps removed, clinically significant bleeding was 4.4% with scheduled stopping and 3.2% with on-demand stopping, meeting the test for being 'not worse'. Controllable bleeding during the procedure was more frequent with on-demand stopping (7.0% vs 3.4%). Patients without polyp removal missed fewer doses with the on-demand approach, and no clotting events occurred. The trial was open-label and modest in size, so findings should be confirmed.",
-      "key_terms": [
-        {
-          "term": "Direct oral anticoagulant (DOAC)",
-          "definition": "A modern blood-thinning pill (e.g. apixaban) that blocks clotting factors to prevent strokes and blood clots."
-        },
-        {
-          "term": "Polypectomy",
-          "definition": "Removing a polyp, a small growth on the inner lining of the bowel, usually during colonoscopy to prevent cancer."
-        },
-        {
-          "term": "Noninferiority trial",
-          "definition": "A study designed to show a new approach is not meaningfully worse than the standard one, within a pre-set margin."
-        }
-      ],
-      "aiSummary": true,
-      "addedAt": "2026-11-29T21:27:55.720Z"
-    },
-    {
-      "id": "pubmed-43085470",
-      "source": "PubMed",
-      "journal": "Gastroenterology",
-      "peerReviewed": true,
-      "date": "2026-11-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085470/",
-      "doiUrl": "https://doi.org/10.1053/j.gastro.2026.10.390",
-      "title": "Acute Pancreatitis Reporting Across CFTR Modulators: A Regimen-Specific Pharmacovigilance Analysis.",
-      "hook": "Which cystic fibrosis pill gets more pancreas reports?",
-      "plain_summary": "Safety reports show pancreas inflammation is reported more often with one cystic fibrosis drug than with combination drugs.",
-      "emoji": "🫁",
-      "specialty": "Gastroenterology",
-      "tags": [
-        "cystic fibrosis",
-        "acute pancreatitis",
-        "CFTR modulators",
-        "ivacaftor",
-        "drug safety",
-        "pharmacovigilance"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Reports of acute pancreatitis (sudden pancreas inflammation) were more common with ivacaftor used alone than with combination drugs containing a 'corrector' — roughly 4.5 times higher odds of being reported."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "They searched over 13 million US drug side-effect reports (2016–2026), comparing how often pancreatitis appeared with each cystic fibrosis drug. A separate Canadian database showed the same pattern."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "These drugs transform cystic fibrosis care, but some patients may get pancreatitis after starting them. Knowing which regimen has more reports can help doctors watch for belly pain and pancreas problems."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Side-effect reports are voluntary and incomplete. They show which drugs get reported more often, not true risk or proof the drug caused it. Patients on ivacaftor alone may also have more working pancreas to begin with."
-        }
-      ],
-      "caption": "Researchers checked US and Canadian drug safety databases for reports of acute pancreatitis in people taking CFTR modulators, the drugs that fix the faulty protein in cystic fibrosis. Overall, pancreatitis was reported more often with these drugs than with other medicines. Within the class, ivacaftor alone had clearly higher reporting than corrector-containing combinations, and this held up across several checks and in Canada's database. Because reporting systems lack full patient details and true usage numbers, this is a safety signal, not a measured risk. It suggests doctors should stay alert to pancreatitis, especially with ivacaftor monotherapy.",
-      "key_terms": [
-        {
-          "term": "CFTR modulator",
-          "definition": "A drug that helps the faulty CFTR chloride channel in cystic fibrosis work better or reach the cell surface."
-        },
-        {
-          "term": "Pharmacovigilance",
-          "definition": "Monitoring medicines after approval by collecting and analysing reports of possible side effects."
-        },
-        {
-          "term": "Reporting odds ratio",
-          "definition": "A measure of how much more often a side effect is reported with one drug compared with others in a reporting database."
-        }
-      ],
-      "aiSummary": true,
-      "addedAt": "2026-11-29T21:27:56.021Z"
     }
   ]
 }
