@@ -1,6 +1,1015 @@
 {
-  "updated": "2026-12-16T16:26:33.874Z",
+  "updated": "2026-12-17T12:00:47.395Z",
   "items": [
+    {
+      "id": "pubmed-43198578",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198578/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104116",
+      "title": "Association of neighbourhood greenspace and greyspace with adiposity in south Asian adults: a cross-sectional geospatial analysis.",
+      "hook": "Greener neighbourhoods may mean slimmer waistlines",
+      "plain_summary": "Living near more plants and trees was linked to lower body fat in adults across four South Asian countries.",
+      "emoji": "🌳",
+      "specialty": "Public Health",
+      "tags": [
+        "greenspace",
+        "obesity",
+        "urban health",
+        "South Asia",
+        "environment",
+        "cross-sectional study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Adults living in greener neighbourhoods were less likely to be overweight or have extra belly fat. Areas with more concrete and buildings were linked to higher rates. The link is an association, not proof that greenery causes weight changes."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed about 93,000 adults from Bangladesh, India, Pakistan and Sri Lanka. They measured height, weight and waist size, and used satellite data to map plant cover and built-up land around each home. This was a cross-sectional study: a snapshot taken at one point in time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Rapid city growth in South Asia is reducing trees and green space. This study adds evidence that planting and protecting green areas could support healthier weight. Future doctors may need to think about the environment when advising patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Because this is a snapshot, it cannot show that greenery caused the difference. Wealth, diet, activity and other factors were adjusted for, but some may still have influenced the results. Ethnicity was not recorded."
+        }
+      ],
+      "caption": "This large study looked at nearly 93,000 adults in four South Asian countries to see how their neighbourhoods related to body fat. Using satellite images to measure plant cover and built-up land, the researchers found that more greenery was linked to lower odds of overweight, obesity and central obesity. More built-up land was linked to higher odds. The design only shows an association at one point in time, so it cannot prove cause and effect. Still, the findings support efforts to add green spaces as cities grow.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures people and their exposures at a single point in time, so it shows links but not what came first."
+        },
+        {
+          "term": "Adiposity",
+          "definition": "The amount of body fat a person carries, often estimated using BMI or waist size."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A measure comparing how likely an outcome is in one group versus another; a value below 1 means lower odds, above 1 means higher odds."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:04.178Z"
+    },
+    {
+      "id": "pubmed-43198043",
+      "source": "PubMed",
+      "journal": "NEJM",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198043/",
+      "doiUrl": "https://doi.org/10.1056/NEJMcp2609888",
+      "title": "Polyendocrine Metabolic Ovarian Syndrome.",
+      "hook": "Common hormone condition gets a new name",
+      "plain_summary": "A common hormone condition in women now has a new name, and doctors still lack dedicated treatments.",
+      "emoji": "🩺",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "PMOS",
+        "PCOS",
+        "hormones",
+        "women's health",
+        "metabolism",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This review renames polycystic ovary syndrome as polyendocrine metabolic ovarian syndrome (PMOS). It affects an estimated 10 to 15% of women worldwide and is driven by hormones and metabolism."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review rather than a new trial. It summarises existing international diagnostic guidelines and evidence on screening and treatment, drawing on research already published."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Once diagnosed, doctors are advised to screen for metabolic risk, sleep apnea, depression, anxiety and eating disorders. No treatment has yet been developed and approved specifically for this condition."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Many general treatments have sparse evidence in people with this condition, so care often relies on adapting them. This summary is based only on the abstract, so details are limited."
+        }
+      ],
+      "caption": "This review introduces the new name polyendocrine metabolic ovarian syndrome (PMOS) for the condition previously called polycystic ovary syndrome (PCOS). The condition affects an estimated 10 to 15% of women worldwide and involves reproductive, metabolic, psychological and skin features. Diagnosis relies on hormone measures and signs such as excess androgens and irregular ovulation. The authors recommend screening for related conditions such as sleep apnea, depression and anxiety after diagnosis. They note that no PMOS-specific treatments have been approved yet and that evidence for many general therapies in this group is limited.",
+      "key_terms": [
+        {
+          "term": "Hyperandrogenism",
+          "definition": "Higher than normal levels of male-type hormones (androgens) in the body, which can cause acne, excess hair growth or irregular periods."
+        },
+        {
+          "term": "Ovulatory dysfunction",
+          "definition": "Irregular or absent release of an egg from the ovary during the menstrual cycle."
+        },
+        {
+          "term": "Anti-Müllerian hormone",
+          "definition": "A hormone made by small follicles in the ovary; its blood level is used as a rough marker of ovarian reserve."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:07.897Z"
+    },
+    {
+      "id": "pubmed-43200712",
+      "source": "PubMed",
+      "journal": "Annals of Medicine",
+      "country": "🇫🇮",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200712/",
+      "doiUrl": "https://doi.org/10.1080/07853890.2026.2778169",
+      "title": "Early risk stratification for death and major morbidity in very preterm and/or very low birth weight infants: development and external validation of a prediction model.",
+      "hook": "A new tool to spot fragile premature babies early",
+      "plain_summary": "Researchers built a score to flag which premature babies are most likely to face serious problems, using early blood tests and birth details.",
+      "emoji": "👶",
+      "specialty": "Pediatrics",
+      "tags": [
+        "premature babies",
+        "neonatal intensive care",
+        "risk prediction",
+        "newborn health",
+        "NICU"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A prediction tool using birth weight and early blood tests sorted babies by risk of death or serious complications. It worked moderately well in a separate hospital, but its risk estimates ran too extreme."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective study of 776 very premature or very small babies in three neonatal units. Records from two hospitals built the tool, and a third hospital tested it on 194 babies."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Early warning of which newborns are most at risk could help teams prioritise care. The tool is not ready for routine bedside use yet, so doctors should not rely on it alone."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a preliminary, retrospective study, so it shows association rather than proof that the factors cause harm. The tool needs more testing in other populations before use."
+        }
+      ],
+      "caption": "Researchers developed a prediction model for very premature and/or very low birth weight infants, using birth weight, blood lactate, base excess, C-reactive protein, patent ductus arteriosus, multiple gestation and assisted reproductive technology. Among 776 infants from three neonatal intensive care units, 18.56% experienced death or major complications such as severe brain bleeding, lung disease or bowel injury. In the external validation cohort of 194 infants, the model showed moderate discrimination (AUC 0.745), but a calibration slope of 0.660 indicated overly extreme predictions. The authors conclude that further independent validation and prospective impact studies are needed before routine clinical use.",
+      "key_terms": [
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing medical records rather than following patients forward in time."
+        },
+        {
+          "term": "Calibration slope",
+          "definition": "A measure of whether predicted risks match real risks; a value below 1 means predictions are too extreme."
+        },
+        {
+          "term": "Bronchopulmonary dysplasia",
+          "definition": "Chronic lung damage in premature babies that develops while they need oxygen or breathing support."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:03.314Z"
+    },
+    {
+      "id": "pubmed-43200094",
+      "source": "PubMed",
+      "journal": "Journal of Hematology & Oncology",
+      "country": "🇨🇳",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200094/",
+      "doiUrl": "https://doi.org/10.1186/s13045-026-01882-8",
+      "title": "PD-(L)1/VEGF bispecific antibodies: reshaping the treatment landscape of lung cancer.",
+      "hook": "A new two-in-one lung cancer treatment is being tested",
+      "plain_summary": "This review looks at a new type of immune-and-blood-vessel drug for lung cancer, and how far the early results can be trusted.",
+      "emoji": "🫁",
+      "specialty": "Oncology",
+      "tags": [
+        "lung cancer",
+        "immunotherapy",
+        "bispecific antibodies",
+        "VEGF",
+        "clinical trials",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Early trials of a new drug that blocks two cancer signals at once (ivonescimab) delayed lung tumour growth in some patients. One trial nearly doubled time before the cancer worsened, but the overall survival gain was not seen in every trial."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a single trial. The authors summarised published and presented phase III trials, which compare a new treatment with standard care in large groups of patients chosen at random."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Standard immunotherapy helps only a minority of lung cancer patients for long. Future doctors may see drugs that target both immune checkpoints and blood vessel growth becoming a new treatment option."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "A global trial did not show a statistically significant survival gain, and it is unclear whether one combined drug works better than two separate ones. Many results are also limited to specific patient groups."
+        }
+      ],
+      "caption": "This review examines a newer class of cancer drugs called bispecific antibodies, which block both the PD-(L)1 immune checkpoint and VEGF-A, a signal that helps tumours grow blood vessels and suppress immune attack. The most mature evidence comes from phase III trials of ivonescimab in advanced non-small cell lung cancer. Some trials showed longer time before progression and, in certain populations, longer overall survival, while a global trial did not reach statistical significance for survival. The authors stress that it remains unresolved whether a single combined antibody beats separate drugs, and that small cell lung cancer evidence is still early. Biomarkers such as PD-L1 levels and vascular patterns are being studied to guide who benefits.",
+      "key_terms": [
+        {
+          "term": "Progression-free survival",
+          "definition": "The time a patient lives without the cancer growing, spreading, or causing death. It is measured from the start of treatment."
+        },
+        {
+          "term": "Bispecific antibody",
+          "definition": "A single antibody engineered to bind two different targets at once, here an immune checkpoint and a blood vessel growth signal."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how often an event happens in one group versus another over time. Below 1 usually favours the treatment group."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:07.086Z"
+    },
+    {
+      "id": "pubmed-43168030",
+      "source": "PubMed",
+      "journal": "Journal of the Pakistan Medical Association",
+      "country": "🇵🇰",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168030/",
+      "doiUrl": "https://doi.org/10.47391/JPMA.30413",
+      "title": "Splenectomy as a cure to pancytopenia in congenital erythropoietic porphyria.",
+      "hook": "Spleen removal helped one man's blood recover",
+      "plain_summary": "A 34-year-old man with a rare inherited condition had his spleen removed, and his blood counts recovered.",
+      "emoji": "🩸",
+      "specialty": "Hematology",
+      "tags": [
+        "spleen removal",
+        "rare genetic disorder",
+        "pancytopenia",
+        "porphyria",
+        "case report",
+        "blood transfusion"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "After his spleen was removed, a 34-year-old man's blood counts returned to normal. Before surgery, all three main blood cell types were low (pancytopenia)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case report: a detailed write-up of one patient, not a group study. The patient, a Pakistani man, had years of skin problems, red urine and repeated blood transfusions before his operation."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Rare conditions are easy to miss, so early diagnosis matters. The case also shows that spleen removal can be considered when a patient keeps needing blood transfusions."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is one patient, so it cannot show that surgery works for others. Any treatment decision needs specialist care and long-term follow-up."
+        }
+      ],
+      "caption": "This case report describes a 34-year-old Pakistani man with congenital erythropoietic porphyria, a rare inherited disorder that causes toxic build-up of porphyrins in the skin and blood. Over 13 months he developed low levels of all blood cell types and needed repeated transfusions. Because his spleen was enlarged and destroying blood cells, doctors removed it, and his blood counts then normalised. The authors stress early diagnosis, careful transfusion management, sun protection, vaccination and long-term follow-up. Because this is a single patient, the result shows what happened in one case and cannot prove that splenectomy will help others with this condition.",
+      "key_terms": [
+        {
+          "term": "Pancytopenia",
+          "definition": "A drop in all three main blood cell types: red cells, white cells and platelets."
+        },
+        {
+          "term": "Splenectomy",
+          "definition": "Surgical removal of the spleen, an organ that filters blood and stores some blood cells."
+        },
+        {
+          "term": "Hypersplenism",
+          "definition": "An overactive spleen that traps and destroys too many blood cells, leading to low counts."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:16.828Z"
+    },
+    {
+      "id": "pubmed-43196764",
+      "source": "PubMed",
+      "journal": "Israel Medical Association Journal",
+      "country": "🇮🇱",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196764/",
+      "doiUrl": null,
+      "title": "In-hospital Infectious Disease Challenges during Ballistic Missile Attacks.",
+      "hook": "Missile attacks may spread hospital superbugs",
+      "plain_summary": "Hospitals that moved patients during missile attacks saw more dangerous drug-resistant infections spread between people.",
+      "emoji": "🏥",
+      "specialty": "Public Health",
+      "tags": [
+        "hospital infections",
+        "superbugs",
+        "wartime healthcare",
+        "infection control",
+        "Israel"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "At one campus, moving patients during the June 2025 reorganization coincided with more hospital-caught superbug and diarrhea-infection cases. At the other campus, drug-resistant Acinetobacter infections rose during both reorganizations."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective cohort study: researchers looked back at infection records from January 2024 to May 2026 at two campuses of Hadassah Medical Center, comparing infection rates across the reorganization periods."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Moving patients quickly, such as during emergencies, can spread resistant germs. Future doctors may need to plan infection control so it still works under extreme pressure."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was an observational study from one medical center during a war. It shows an association, not proof that the moves caused the infections, and other factors may have played a role."
+        }
+      ],
+      "caption": "This retrospective observational study examined hospital infections at two campuses of Hadassah Medical Center in Israel from January 2024 to May 2026. Researchers compared monthly rates of drug-resistant bacteria and C. difficile infection during two wartime patient reorganizations, when patients were moved to protected areas during ballistic missile attacks. At Ein Kerem, rates of some infections rose during the June 2025 reorganization but not in March 2026. At Mount Scopus, Acinetobacter infections increased during both events. The authors conclude that wartime reorganizations can change how resistant germs spread, and that adaptable infection control systems may reduce this risk, though the observational design cannot prove cause.",
+      "key_terms": [
+        {
+          "term": "Multidrug-resistant organisms (MDROs)",
+          "definition": "Bacteria that resist several classes of antibiotics, making common infections harder to treat."
+        },
+        {
+          "term": "Infection prevention and control (IPC)",
+          "definition": "Practices such as hand hygiene, isolation and cleaning that stop infections spreading in healthcare settings."
+        },
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing records of a group of people over time to compare outcomes."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:12.279Z"
+    },
+    {
+      "id": "pubmed-43197875",
+      "source": "PubMed",
+      "journal": "Science Translational Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197875/",
+      "doiUrl": "https://doi.org/10.1126/scitranslmed.aej2385",
+      "title": "Immune activation occurs during broadly neutralizing antibody-mediated HIV suppression before postintervention control.",
+      "hook": "Antibodies may stir immune defenses against lingering infection",
+      "plain_summary": "In a small trial, antibody treatment seemed to rev up immune cells before the virus came back.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "HIV",
+        "antibodies",
+        "immune system",
+        "clinical trial",
+        "immunotherapy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Immune cells and inflammation markers rose early, at least a month before the virus reappeared in the blood. Patients who later kept the virus partly controlled showed distinct immune activity patterns."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Ten people with HIV on antiretroviral medication received a mix of immunotherapies, including two antibodies, then paused their medication. Researchers measured blood samples and immune activity during the early pause, before the virus returned."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Antibodies may help the immune system fight back on its own, not just block the virus directly. This points to immune pathways worth testing in future trials aimed at lasting control."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Only 10 people took part, and the study shows links between events, not proof the antibodies caused the immune boost. No increase in virus-specific immune responses was seen in this window."
+        }
+      ],
+      "caption": "This study looked at people with HIV who received two broadly neutralizing antibodies along with other immunotherapies, then briefly stopped their antiretroviral medication. In the early stage of the pause, before the virus reappeared in the blood, researchers saw rises in inflammatory proteins and in activated immune cells, including innate and adaptive cells. Seven of the ten participants later showed some degree of control over the virus after the antibodies wore off, and their immune activity patterns differed from the others. Importantly, the team did not detect any boost in HIV-specific T cell or antibody responses during this window. The findings identify immune cell types and inflammatory pathways that may help support longer-lasting control, but the sample was small and the work does not prove cause and effect.",
+      "key_terms": [
+        {
+          "term": "Broadly neutralizing antibodies",
+          "definition": "Antibodies that can block many different strains of a virus, here HIV, rather than just one version."
+        },
+        {
+          "term": "Analytic treatment interruption",
+          "definition": "A supervised, planned pause in antiretroviral medication to see how the virus behaves without treatment."
+        },
+        {
+          "term": "CD8+ T cells",
+          "definition": "Immune cells that recognize and destroy infected cells; activation means they are switched on and multiplying."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:18.471Z"
+    },
+    {
+      "id": "pubmed-43200559",
+      "source": "PubMed",
+      "journal": "European Heart Journal",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200559/",
+      "doiUrl": "https://doi.org/10.1093/eurheartj/ehag874",
+      "title": "Calcific aortic valve stenosis and transthyretin amyloid cardiomyopathy: novel shared biological features involving oxidized phospholipids.",
+      "hook": "Two heart conditions may share a hidden cause",
+      "plain_summary": "Scientists found clues that a narrowed heart valve and a protein-clumping heart disease may share biology.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart valve",
+        "amyloid",
+        "cardiac biology",
+        "aortic stenosis",
+        "heart disease"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Heart valve tissue with more severe narrowing had much more of several proteins linked to amyloid, including TTR. Blood levels of related markers were also higher in both valve narrowing and amyloid heart disease than in healthy controls."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers examined valve tissue from 75 patients having valve surgery, then measured blood markers in about 158 valve patients, 106 amyloid heart disease patients and 6,788 community controls. This was an observational study, so it compared groups rather than testing a treatment."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Aortic valve narrowing and amyloid heart disease often occur together in older adults. A shared pathway could help future doctors think about why they coexist and where new treatments might target."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof of cause. The tissue was from surgery patients only, and the study does not show these markers would help diagnose or treat anyone."
+        }
+      ],
+      "caption": "This laboratory and blood-based study looked at why calcific aortic valve stenosis, a stiffening and calcifying of the aortic valve, often appears alongside transthyretin amyloid cardiomyopathy, a disease where abnormal protein deposits build up in the heart muscle. In valve tissue from 75 patients, several molecules including oxidized phospholipids, plasminogen, lipoprotein(a) and transthyretin were found in greater amounts in more severely damaged areas. Blood levels of oxidized phospholipid-related markers were higher in both valve disease and amyloid disease than in community controls. The authors suggest a possible role in how transthyretin protein is broken down and forms amyloid, but this remains a hypothesis that needs further testing.",
+      "key_terms": [
+        {
+          "term": "Amyloid",
+          "definition": "Abnormal protein clumps that build up in tissues and can stop organs working properly."
+        },
+        {
+          "term": "Transthyretin (TTR)",
+          "definition": "A protein made in the liver that carries hormones and vitamin A in the blood; in some people it misfolds and forms amyloid."
+        },
+        {
+          "term": "Lipoprotein(a)",
+          "definition": "A type of cholesterol-carrying particle in the blood; high levels are linked to a higher risk of heart and valve disease."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:13.425Z"
+    },
+    {
+      "id": "pubmed-43199565",
+      "source": "PubMed",
+      "journal": "Hypertension Research",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199565/",
+      "doiUrl": "https://doi.org/10.1038/s41440-026-02905-0",
+      "title": "Meat consumption, meat-related serum metabolites and blood pressure: INTERLIPID Metabolome-Wide Association Study.",
+      "hook": "Eating more meat may nudge blood pressure up",
+      "plain_summary": "A large Japanese study linked more meat eating with slightly higher blood pressure in middle-aged adults.",
+      "emoji": "🥩",
+      "specialty": "Cardiology",
+      "tags": [
+        "blood pressure",
+        "meat intake",
+        "nutrition",
+        "metabolites",
+        "Japan",
+        "cardiovascular health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Higher total meat intake was linked to slightly higher blood pressure, including the top number (systolic) and the bottom number (diastolic)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional study, a one-time snapshot. Researchers looked at 1,007 Japanese adults aged 40 to 59, compared their meat eating with their blood pressure, and measured chemical markers (metabolites) in their blood."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blood pressure is a major risk factor for heart attacks and strokes, so even small shifts across many people matter for prevention. The study also flagged one blood marker, oleoylcarnitine, that tracked alongside the meat-blood pressure link."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that meat raises blood pressure. It was a single snapshot in one population, and the marker analysis was exploratory."
+        }
+      ],
+      "caption": "This cross-sectional study of 1,007 Japanese adults aged 40 to 59 found that higher total meat intake was associated with higher systolic, diastolic, and mean arterial blood pressure. Researchers used blood metabolite profiling to identify chemical markers linked to meat eating. Nine metabolites stayed associated with meat intake after statistical correction, and oleoylcarnitine was consistently linked to both blood pressure measures. Mediation analyses hinted that oleoylcarnitine may partly carry the meat-blood pressure link, but these were exploratory. Because the study captured one point in time, it cannot show that meat causes higher blood pressure.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures exposures and outcomes at one point in time, so it can show links but not cause and effect."
+        },
+        {
+          "term": "Systolic blood pressure",
+          "definition": "The top number in a blood pressure reading, the pressure in arteries when the heart beats."
+        },
+        {
+          "term": "Metabolite",
+          "definition": "A small molecule produced when the body breaks down food or processes substances, which can be measured in blood."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:25.964Z"
+    },
+    {
+      "id": "pubmed-43168028",
+      "source": "PubMed",
+      "journal": "Journal of the Pakistan Medical Association",
+      "country": "🇵🇰",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168028/",
+      "doiUrl": "https://doi.org/10.47391/JPMA.32756",
+      "title": "Efficacy of magnesium sulphate as an adjuvant for spinal anaesthesia in caesarean sections: A systematic review & meta-analysis.",
+      "hook": "Adding magnesium may extend numbness for caesarean births",
+      "plain_summary": "Pooling four small trials, adding magnesium to spinal anaesthesia lasted a bit longer, with no clear extra side effects.",
+      "emoji": "🤰",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "caesarean section",
+        "spinal anaesthesia",
+        "magnesium sulphate",
+        "meta-analysis",
+        "pain relief in pregnancy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Adding magnesium to the spinal numbing injection kept numbness about 2.75 minutes longer for feeling and about 1.14 minutes longer for movement, on average. Nausea and vomiting did not clearly differ between groups."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers searched medical databases and pooled 4 randomised trials, out of 12 shortlisted studies. In randomised trials, patients are split into groups by chance. Each trial compared spinal anaesthesia with or without magnesium during caesarean delivery."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Caesarean sections often use spinal anaesthesia, and longer numbness could mean less need for extra pain relief afterwards. Magnesium is a cheap add-on, so future doctors may encounter it in practice."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Results varied a lot between trials (high heterogeneity), and only four studies were pooled. Higher doses were linked to side effects in mothers, so dose matters and more evidence is needed."
+        }
+      ],
+      "caption": "This systematic review and meta-analysis looked at whether adding magnesium sulphate to spinal anaesthesia improves caesarean section care. The authors searched PubMed, Cochrane Library and Google Scholar, and pooled four randomised trials from 12 shortlisted studies. Magnesium prolonged both sensory and motor numbness on average, and delayed the need for extra pain relief. No significant difference in nausea or vomiting was found, and no serious adverse clinical effects were reported. The authors suggest doses up to 75 mg appeared safe, while higher doses may cause maternal side effects, but the large variation between studies limits how firmly these findings can be applied.",
+      "key_terms": [
+        {
+          "term": "Meta-analysis",
+          "definition": "A study that combines the numerical results of several separate studies to get one overall estimate."
+        },
+        {
+          "term": "Heterogeneity",
+          "definition": "Large differences in results between studies, which makes pooled findings less reliable."
+        },
+        {
+          "term": "Adjuvant",
+          "definition": "A substance added to a main drug to improve or change its effect."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:29.801Z"
+    },
+    {
+      "id": "pubmed-43195460",
+      "source": "PubMed",
+      "journal": "Oman Medical Journal",
+      "country": "🇴🇲",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195460/",
+      "doiUrl": "https://doi.org/10.5001/omj.2026.05",
+      "title": "Pantoprazole-induced Anaphylaxis in a Child: A Case Report.",
+      "hook": "A child had a severe allergic reaction to stomach medicine",
+      "plain_summary": "A young girl had a dangerous, sudden allergic reaction after getting a common stomach-acid medicine through a drip.",
+      "emoji": "💊",
+      "specialty": "Pharmacology",
+      "tags": [
+        "drug allergy",
+        "anaphylaxis",
+        "pediatrics",
+        "case report",
+        "adverse drug reaction"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "An 11-year-old girl had anaphylaxis, a sudden, whole-body allergic reaction, right after an IV dose of pantoprazole, a stomach-acid drug. Her symptoms included a skin rash and trouble breathing."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case report, which describes one patient in detail rather than testing a group. The girl had no known allergies beforehand. The authors say it is the first reported pediatric case of this reaction."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Pantoprazole is widely prescribed, and this reaction is rare. Future doctors should watch children closely after giving it, since fast treatment can be needed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "One case cannot show how common this reaction is or that the drug caused it for certain. It is a warning signal that needs larger studies to confirm."
+        }
+      ],
+      "caption": "This case report describes an 11-year-old girl with no known allergies who developed anaphylaxis after receiving intravenous pantoprazole, a proton pump inhibitor used for acid-related conditions. She had classic signs of anaphylaxis, including a skin rash and respiratory distress, and needed prompt treatment. Adult cases of this reaction have been reported only rarely, and the authors state this is the first pediatric case they know of. Because it describes a single patient, the report can raise awareness but cannot establish how often the reaction happens or prove the drug was the sole cause.",
+      "key_terms": [
+        {
+          "term": "Anaphylaxis",
+          "definition": "A sudden, severe allergic reaction affecting several body systems at once, such as skin, breathing and blood pressure."
+        },
+        {
+          "term": "Proton pump inhibitor",
+          "definition": "A class of medicine that reduces stomach acid by blocking the cells that produce it."
+        },
+        {
+          "term": "Case report",
+          "definition": "A detailed description of one patient's illness, used to flag unusual events rather than measure how common they are."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:24.135Z"
+    },
+    {
+      "id": "pubmed-43197470",
+      "source": "PubMed",
+      "journal": "Diabetes Care",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197470/",
+      "doiUrl": "https://doi.org/10.2337/dci26-0001",
+      "title": "Diabetes Device: Need for Waste Reduction.",
+      "hook": "Diabetes devices create a lot of waste",
+      "plain_summary": "Insulin pens and glucose sensors help patients, but they also create plenty of plastic and electronic waste.",
+      "emoji": "♻️",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "diabetes",
+        "sustainability",
+        "waste reduction",
+        "insulin pens",
+        "glucose monitoring",
+        "medical devices"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Diabetes devices such as insulin pens, glucose sensors and automated insulin pumps add significant household waste and greenhouse gas emissions. Most parts are single-use, and recycling options are limited."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is an expert review article, not a new trial. The authors looked at existing evidence on where diabetes device waste comes from and how large its environmental impact is."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will prescribe these devices often. The authors suggest ways to cut waste, such as reusable parts, longer device use and digital instructions, without reducing access to good care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The article does not give precise totals for waste or emissions. It also notes that diabetes devices are a small share of overall resource use, and clinical benefits must come first."
+        }
+      ],
+      "caption": "This review article examines how diabetes technologies such as insulin pens, continuous glucose monitors and automated insulin delivery systems generate waste and greenhouse gas emissions. The authors describe sources including disposable components, packaging and electronic waste, and note that recycling options are limited. They discuss possible solutions across the device life cycle, such as eco-design, smaller devices, extended use, reusable parts and digital instructions. Barriers include regulations, patient needs and recycling infrastructure, and the authors assign roles to manufacturers, clinicians, patients and policymakers. The article stresses that sustainability measures should not reduce access to effective diabetes care.",
+      "key_terms": [
+        {
+          "term": "Automated insulin delivery (AID)",
+          "definition": "A system that measures glucose and adjusts insulin doses automatically, usually with a sensor and a pump."
+        },
+        {
+          "term": "Continuous glucose monitoring (CGM)",
+          "definition": "A small sensor worn on the skin that tracks blood sugar levels throughout the day and night."
+        },
+        {
+          "term": "Life cycle",
+          "definition": "All stages of a product's existence, from raw materials and manufacture through use to disposal or recycling."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:23.795Z"
+    },
+    {
+      "id": "pubmed-43199738",
+      "source": "PubMed",
+      "journal": "Journal of Internal Medicine",
+      "country": "🇸🇪",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199738/",
+      "doiUrl": "https://doi.org/10.1111/joim.70197",
+      "title": "Incidental computed tomography-detected hepatic steatosis and risk of major adverse liver outcomes: The Swedish CArdioPulmonary BioImage Study cohort study.",
+      "hook": "Fatty liver on a scan may signal future risk",
+      "plain_summary": "A large Swedish study found that fatty livers seen on routine scans were linked to later serious liver problems.",
+      "emoji": "🫀",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "fatty liver",
+        "liver disease",
+        "CT scan",
+        "incidental finding",
+        "fibrosis",
+        "Swedish cohort"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People with fat in their liver, spotted on a routine CT scan, were more likely to later develop serious liver problems. The risk was about five times higher (hazard ratio 4.82). Serious liver problems were still uncommon overall."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cohort study: researchers followed 28,478 Swedish adults for about 8 years. Liver fat was read from existing CT scans, and serious liver outcomes were tracked through national health registries."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Fatty liver is often found by accident on scans ordered for other reasons. Combined with a blood-based fibrosis (liver scarring) score, it helped identify people who may need targeted follow-up."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that fatty liver causes these outcomes. Also, absolute risks were low, and the study cannot tell us whether treatment would change them."
+        }
+      ],
+      "caption": "This large Swedish cohort study looked at liver fat seen on non-contrast CT scans in nearly 28,500 adults followed for about eight years. Moderate-to-severe liver fat was independently associated with a higher risk of major adverse liver outcomes, such as serious liver disease or liver-related hospital care. The highest risk was seen in people with both significant liver fat and an elevated dAAR, a blood-based marker of liver fibrosis risk, where the 10-year cumulative incidence reached 2.88%. Because serious outcomes were rare overall, the authors suggest that incidental steatosis on imaging should not be ignored and should prompt fibrosis assessment. The study is observational, so it shows association rather than cause.",
+      "key_terms": [
+        {
+          "term": "Hepatic steatosis",
+          "definition": "Excess fat stored inside liver cells, also called fatty liver, often found without symptoms."
+        },
+        {
+          "term": "Fibrosis",
+          "definition": "Scarring of liver tissue that builds up over time after repeated injury and can impair liver function."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how quickly an event happens in one group versus another over time; 4.82 means about 4.8 times the rate."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:34.815Z"
+    },
+    {
+      "id": "pubmed-43199448",
+      "source": "PubMed",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "country": "🇨🇳",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199448/",
+      "doiUrl": "https://doi.org/10.1038/s41392-026-03116-2",
+      "title": "Unlocking retinal degeneration protein 3 prognostic significance and translational impact across solid malignancies.",
+      "hook": "A protein's loss may flag aggressive cancers",
+      "plain_summary": "Lower levels of one protein in tumors tracked with patients doing worse across nine cancer types.",
+      "emoji": "🔬",
+      "specialty": "Oncology",
+      "tags": [
+        "cancer biomarkers",
+        "prognosis",
+        "pan-cancer analysis",
+        "tumor immunology",
+        "risk stratification"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Tumors with less of this protein tended to have shorter survival, more spread, and poorer response to treatment. The link appeared across nine different cancer types, including neuroblastoma and colorectal cancer."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers pooled tumor samples from 1,655 patients with nine solid cancers. They stained tissue slides with antibodies that show the protein, then scored the slides using computer-assisted digital pathology."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "If confirmed, this protein could help doctors estimate how risky a cancer is and guide treatment choices. The authors also suggest it could help track disease over time."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that losing the protein causes worse cancer. The authors say the findings still need prospective validation, meaning testing in new patients followed forward in time."
+        }
+      ],
+      "caption": "This large analysis looked at tumor samples from 1,655 patients across nine solid cancers, including brain, thyroid, pancreatic, and ovarian tumors. In nearly every cancer type studied, lower levels of the protein were linked to shorter overall survival, shorter time before the disease progressed, and more advanced disease. The association remained after accounting for other known risk factors, and was strongest in several high-risk groups. The authors also report that cancer treatments may reduce the protein's levels, and they propose it as a possible tool for risk assessment and treatment planning. However, these are associations from a retrospective-style analysis, so the protein's exact role and its usefulness in clinical care still need prospective testing.",
+      "key_terms": [
+        {
+          "term": "Immunohistochemistry",
+          "definition": "A lab technique that uses antibodies to stain a specific protein in a thin slice of tissue, so it can be seen under a microscope."
+        },
+        {
+          "term": "Progression-free survival",
+          "definition": "The length of time a patient lives with a cancer that is not getting worse, measured from the start of treatment."
+        },
+        {
+          "term": "Cox proportional hazards model",
+          "definition": "A statistical method that estimates how much a factor changes the risk of an event, like death, while adjusting for other factors."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:39.794Z"
+    },
+    {
+      "id": "pubmed-43168027",
+      "source": "PubMed",
+      "journal": "Journal of the Pakistan Medical Association",
+      "country": "🇵🇰",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168027/",
+      "doiUrl": "https://doi.org/10.47391/JPMA.23287",
+      "title": "Triglyceride glucose index can predict the risk of contrast-induced nephropathy undergoing percutaneous coronary intervention: A systematic review and meta-analysis.",
+      "hook": "A simple blood marker may flag kidney risk",
+      "plain_summary": "Combining two common blood tests may hint at kidney injury risk during heart artery procedures.",
+      "emoji": "🩸",
+      "specialty": "Cardiology",
+      "tags": [
+        "kidney injury",
+        "heart procedures",
+        "meta-analysis",
+        "blood markers",
+        "contrast dye"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients with a higher triglyceride glucose index, a score built from two blood tests, had more kidney injury after heart artery procedures. The pooled analysis found a statistically significant link."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers combined six earlier studies covering 4,521 people, about two-thirds of them men. They searched three medical databases and pooled the results statistically. This is a meta-analysis: a combined review of existing studies."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Kidney injury from X-ray contrast dye is a known risk during heart procedures. A cheap, blood-based score that flags higher risk could help doctors decide who needs extra care beforehand."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Results varied a lot between studies (79.9% inconsistency). This shows an association, not proof that the score causes kidney harm. Whether preventive treatment actually works was not tested here."
+        }
+      ],
+      "caption": "This meta-analysis pooled six studies of 4,521 people who had heart artery procedures involving contrast dye, a substance that can strain the kidneys. Researchers found that a higher triglyceride glucose index, a score calculated from blood triglycerides and blood sugar, was linked to a higher risk of contrast-induced kidney injury. The studies differed considerably from one another, which weakens how confidently the results can be applied. The findings show an association rather than proof that the score causes kidney damage. The authors suggest that pretreating high-risk patients could reduce the risk, but the abstract does not test this directly. Larger, well-designed studies would be needed to confirm both the link and any benefit of prevention.",
+      "key_terms": [
+        {
+          "term": "Triglyceride glucose (TyG) index",
+          "definition": "A score calculated from fasting blood triglycerides (a type of fat) and blood sugar, used as a marker of insulin resistance."
+        },
+        {
+          "term": "Contrast-induced nephropathy",
+          "definition": "Kidney injury that can occur after X-ray dye is injected into the blood to make vessels visible on imaging."
+        },
+        {
+          "term": "Heterogeneity",
+          "definition": "Variation between studies in a meta-analysis, measured here as I2 = 79.9%, which suggests the studies differed substantially."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:39.587Z"
+    },
+    {
+      "id": "pubmed-43196763",
+      "source": "PubMed",
+      "journal": "Israel Medical Association Journal",
+      "country": "🇮🇱",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196763/",
+      "doiUrl": null,
+      "title": "Resilience of Perioperative Services Under Fire: Maintaining Operative Continuity.",
+      "hook": "Hospitals kept surgeries going during war",
+      "plain_summary": "Israeli hospital data shows many operations were delayed in wartime, then mostly caught up quickly afterward.",
+      "emoji": "🏥",
+      "specialty": "Public Health",
+      "tags": [
+        "wartime surgery",
+        "hospital operations",
+        "surgical backlog",
+        "Israel",
+        "health systems"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Surgery rates at Hadassah Medical Center fell from 88% to 59% during the war, while cancellations stayed steady. Most delayed cases were later done, with about 61% performed within weeks of the war ending."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers looked back at records of 21,095 surgical referrals at Hadassah Medical Center, comparing a pre-war period with the war period. This was a retrospective observational study, meaning they reviewed existing data rather than assigning treatments."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It shows how a hospital can keep running under sustained conflict. Adding a third night shift helped clear backlogs, offering a possible model for managing surgery during emergencies."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is one hospital in one war, using data from a single system. It describes what happened, but cannot prove which steps caused the recovery."
+        }
+      ],
+      "caption": "This retrospective observational study reviewed 21,095 surgical referrals at Hadassah Medical Center in Israel, comparing a pre-war baseline with the period of Operation Roaring Lion. The share of referrals that were performed fell from 88% to 59% during the war, and unresolved referrals rose from 11% to 40%. Obstetrics and gynecology was the least affected specialty, while plastic surgery and burns, ophthalmology, and otolaryngology declined most. After a third operating shift was added, night-shift cases rose from 4-6% to 12-14% weekly, and 61.3% of 4071 postponed cases were performed by 27 May 2026, at a median of 15 days. The authors conclude that the war mainly delayed rather than permanently removed surgical care, though findings come from a single institution.",
+      "key_terms": [
+        {
+          "term": "Retrospective observational cohort study",
+          "definition": "A study that looks back at existing records of patients over time, without randomly assigning treatments."
+        },
+        {
+          "term": "Backlog",
+          "definition": "A queue of patients waiting for a procedure that has been delayed beyond its planned date."
+        },
+        {
+          "term": "Median",
+          "definition": "The middle value in a ranked list of numbers, less affected by extreme values than an average."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:34.676Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.12.26370296",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-14",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.12.26370296v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.12.26370296",
+      "title": "Surgical site infection (SSI) after laparotomy: Lessons from a pre and post intervention audit, Experience from a single surgical unit.",
+      "hook": "Simple steps may cut surgery wound infections",
+      "plain_summary": "A hospital checklist of infection-fighting steps seemed to cut wound infections after belly surgery.",
+      "emoji": "🩹",
+      "specialty": "Surgery",
+      "tags": [
+        "surgery",
+        "wound infection",
+        "laparotomy",
+        "infection prevention",
+        "audit",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Wound infections after belly surgery fell from 27.5% to 12.5% after a prevention checklist was introduced. The drop was biggest after emergency operations, from 46.7% to 12.5%."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A single surgical unit reviewed 40 patients in each of two four-month periods: before and after the checklist. This was a before-and-after audit, not a randomised trial, so patients were not split into groups by chance."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Wound infections lengthen hospital stays and add cost. Future doctors should know that basic steps like timely antibiotics, skin cleaning and keeping patients warm may reduce them."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a small, single-hospital preprint that has not been peer reviewed. The authors say statistical testing is still needed, so the drop may partly reflect chance or other changes."
+        }
+      ],
+      "caption": "This preprint audit looked at 80 adults who had open abdominal surgery at one surgical unit, split evenly between a period before and a period after a structured infection prevention bundle was introduced. The bundle included timely antibiotics, skin antisepsis, keeping body temperature normal, blood sugar control and standardised wound care. Surgical site infection rates fell overall, from 27.5% to 12.5%, and fell more in emergency cases than in planned ones. However, the study is small, has not been peer reviewed, and the authors state that further statistical analysis is needed before the reductions can be considered reliable. The findings suggest a possible benefit that would need confirmation in larger, controlled studies.",
+      "key_terms": [
+        {
+          "term": "Laparotomy",
+          "definition": "A surgical operation that opens the belly through a large incision to reach the abdominal organs."
+        },
+        {
+          "term": "Surgical site infection",
+          "definition": "An infection in or around the wound where an operation was performed, usually appearing within about 30 days."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-17T12:00:47.394Z"
+    },
     {
       "id": "pubmed-43192592",
       "source": "PubMed",
@@ -16701,1013 +17710,6 @@
       "aiSummary": true,
       "model": "claude-haiku-5-5",
       "addedAt": "2026-12-02T00:36:23.606Z"
-    },
-    {
-      "id": "pubmed-43117534",
-      "source": "PubMed",
-      "journal": "Wiener klinische Wochenschrift",
-      "country": "🇦🇹",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43117534/",
-      "doiUrl": "https://doi.org/10.1007/s00508-026-02858-x",
-      "title": "Budget impact of auricular vagus nerve stimulation for chronic low back pain in Austria : A conservative health economic analysis.",
-      "hook": "A cheap ear device might save Austria money",
-      "plain_summary": "A computer model suggests adding an ear-stimulation device to back pain care could cut costs in Austria.",
-      "emoji": "💰",
-      "specialty": "Public Health",
-      "tags": [
-        "back pain",
-        "budget",
-        "Austria",
-        "ear stimulation",
-        "health economics"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Adding gentle ear nerve stimulation to usual back pain care was estimated to save about 310 euros per patient per year overall. Direct medical costs alone would actually rise, by about 649 euros per patient per year."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a computer model, not a trial with patients. Researchers used Austrian data on 1,357 eligible patients in year one, assumed a 60% drop in care use, and tested how sensitive the results were."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Chronic back pain is a major cause of disability. If future studies confirm these savings, health systems may need to weigh device costs against lower pain medicine and time-off costs."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a model built on assumptions, not a measured result. The savings depend heavily on how much the treatment really reduces care use, so clinical and cost-effectiveness studies are still needed."
-        }
-      ],
-      "caption": "This health economic analysis modelled the budget effects of adding auricular vagus nerve stimulation, a minimally invasive ear-based treatment, to usual care for chronic low back pain in Austria over 2025 to 2027. Using Austrian cost and patient data, the model estimated an overall net saving of about 310 euros per patient per year, mainly from reduced indirect costs such as sick leave, while direct costs would rise. The results depend strongly on the assumed treatment effect: overall savings required at least a 52% reduction in utilization, falling to 15% under inflation-adjusted cost data. The authors describe the findings as a basis for future prospective and cost-effectiveness studies rather than definitive evidence.",
-      "key_terms": [
-        {
-          "term": "Budget impact model",
-          "definition": "A calculation that estimates how much a new treatment would add to or save from a health system's spending over a set period."
-        },
-        {
-          "term": "Auricular vagus nerve stimulation",
-          "definition": "A treatment that applies mild electrical pulses to a part of the outer ear to activate the vagus nerve, which runs from the brainstem to many organs."
-        },
-        {
-          "term": "Sensitivity analysis",
-          "definition": "A test that changes key assumptions one at a time or together to see how much the final result depends on them."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:24.515Z"
-    },
-    {
-      "id": "pubmed-43114817",
-      "source": "PubMed",
-      "journal": "Cancer Science",
-      "country": "🇯🇵",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43114817/",
-      "doiUrl": "https://doi.org/10.1111/cas.70610",
-      "title": "LIF Secreted by Inflammatory CAFs Promotes CD8+ T Exhaustion Through LIFR-c-MYB to Facilitate Gastric Cancer Progression.",
-      "hook": "A protein may help stomach cancer dodge immune attacks",
-      "plain_summary": "Scientists found a signal from tumour helper cells that wears out the immune system's cancer-fighting T cells in mice.",
-      "emoji": "🧫",
-      "specialty": "Oncology",
-      "tags": [
-        "gastric cancer",
-        "immunotherapy",
-        "T cells",
-        "tumour microenvironment",
-        "LIF",
-        "mouse study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In stomach cancer, fibroblasts (support cells in tumours) release a protein called LIF. This protein pushes killer T cells into an exhausted, weakened state that cannot fight the tumour well."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used lab cell cultures, tissue samples and mice with stomach tumours. They boosted or blocked LIF and its signalling pathway to see how T cell function changed."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Immunotherapy often works poorly in stomach cancer. This points to LIF signalling as a possible target that could make future immunotherapies more effective."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was done in cells and mice, not patients. Human trials are needed to show whether blocking LIF helps people with stomach cancer."
-        }
-      ],
-      "caption": "This laboratory and mouse study looked at why stomach cancer often resists immunotherapy. The researchers found that inflammatory cancer-associated fibroblasts release a protein called LIF, which binds to receptors on CD8+ T cells and drives them into an exhausted state. In mice, blocking the downstream STAT3 pathway in these fibroblasts reduced tumour growth and restored antitumour immunity. The results suggest that targeting the LIF signalling axis could help sensitise gastric cancer to immunotherapy. Because the work was done in cells and mice, clinical testing in patients is still required.",
-      "key_terms": [
-        {
-          "term": "CD8+ T cell",
-          "definition": "A type of white blood cell that directly kills infected or cancerous cells; exhaustion means it loses this killing ability."
-        },
-        {
-          "term": "Cancer-associated fibroblast (CAF)",
-          "definition": "A support cell in the tumour environment that can help cancer grow and suppress immune responses."
-        },
-        {
-          "term": "Orthotopic mouse model",
-          "definition": "A mouse study in which tumour cells are implanted into the same organ they originally came from, such as the stomach."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:28.821Z"
-    },
-    {
-      "id": "pubmed-43116326",
-      "source": "PubMed",
-      "journal": "Asian Biomedicine",
-      "country": "🇹🇭",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43116326/",
-      "doiUrl": "https://doi.org/10.2478/abm-2026-0034",
-      "title": "Dynamic interactions of CGAS, TREX1, and PD-L1 in breast cancer: comparing tissue and circulating tumor cells before and after radiotherapy.",
-      "hook": "Blood tests may track breast cancer during treatment",
-      "plain_summary": "Researchers checked tumour cells in the blood and tissue of people with advanced breast cancer during radiation treatment.",
-      "emoji": "🩸",
-      "specialty": "Oncology",
-      "tags": [
-        "breast cancer",
-        "radiotherapy",
-        "circulating tumor cells",
-        "immunotherapy",
-        "biomarkers",
-        "liquid biopsy"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In 28 patients with advanced breast cancer, tumour cells in the blood showed a strong opposite link between two immune-related markers, cGAS and TREX1. These blood measurements did not change significantly after radiotherapy."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a prospective observational study of 28 patients with inoperable breast cancer. Tumour biopsies and blood samples were taken before and during radiotherapy and then compared. The researchers measured how active each marker was using a lab test."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Blood tests are less invasive than biopsies, so they could one day help doctors check whether a treatment is working. This is early research, and it is not yet used in clinics."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The study was small, had no control group, and found links, not proof that one marker causes another. The authors also found no significant blood changes, so the idea that blood is a better monitor is still unproven."
-        }
-      ],
-      "caption": "This small study followed 28 women and men with advanced breast cancer that could not be removed by surgery. The researchers compared tumour tissue and circulating tumour cells, which are cancer cells found in the blood, before and during radiotherapy. In the blood cells, two markers, cGAS and TREX1, were strongly and oppositely linked both before and after treatment. In tumour tissue, cGAS and PD-L1 rose together after radiotherapy. The blood markers did not change significantly, so the authors suggest blood monitoring may be useful but need larger studies to confirm it.",
-      "key_terms": [
-        {
-          "term": "Circulating tumor cells",
-          "definition": "Cancer cells that break away from a tumour and travel through the bloodstream."
-        },
-        {
-          "term": "PD-L1",
-          "definition": "A protein on cells that can switch off immune attacks, which cancers sometimes use to hide."
-        },
-        {
-          "term": "Spearman's rho",
-          "definition": "A number from -1 to +1 showing how closely two measurements move together, without implying cause."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:34.312Z"
-    },
-    {
-      "id": "pubmed-43117788",
-      "source": "PubMed",
-      "journal": "Medical Principles and Practice",
-      "country": "🇰🇼",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43117788/",
-      "doiUrl": "https://doi.org/10.1159/mpp/adpag036",
-      "title": "Clinical Efficacy of Silver Fluoride Pretreatment on Hypersensitivity Relief and Success of Glass Hybrid Restorations in Molar Incisor Hypomineralization-Affected Molars: A Randomized Controlled Split-Mouth Clinical Trial.",
-      "hook": "Adding silver paste before filling teeth didn't help",
-      "plain_summary": "Kids with sensitive, weak-enamel back teeth got fillings, and a silver pre-treatment added no extra benefit after a year.",
-      "emoji": "🦷",
-      "specialty": "Pediatrics",
-      "tags": [
-        "dental",
-        "children",
-        "tooth sensitivity",
-        "fillings",
-        "randomised trial"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Both treatments cut tooth sensitivity sharply, and it stayed low for a year. Adding silver fluoride and potassium iodide first gave no extra benefit."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A randomised trial: 34 children aged 8 to 13 had 82 molars with MIH (molar incisor hypomineralisation, a developmental enamel defect). In each child, one tooth got silver pretreatment plus filling and the other got filling alone, chosen by chance."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Sensitive molars are a common problem in children. Future dentists and doctors can know that the extra silver step didn't outperform a standard filling over 12 months."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Follow-up was only 12 months, and most fillings were still acceptable in both groups. Longer studies are needed to see how these fillings last."
-        }
-      ],
-      "caption": "This small trial in children with MIH, a condition that weakens tooth enamel in first permanent molars, compared two approaches to tooth sensitivity and filling. Each child had one tooth treated with silver fluoride plus potassium iodide before a glass hybrid filling and one treated with the filling alone. Sensitivity dropped markedly in both groups and stayed minimal through 12 months, with no significant difference between them. At one year, about 90 to 94 percent of fillings were still judged acceptable in each group. The authors concluded the silver pretreatment did not add benefit within this time frame.",
-      "key_terms": [
-        {
-          "term": "Molar incisor hypomineralisation (MIH)",
-          "definition": "A developmental defect where enamel on the first permanent molars and front teeth is soft, porous or discoloured."
-        },
-        {
-          "term": "Split-mouth design",
-          "definition": "A study where each participant receives two different treatments, one on each side of the mouth, allowing direct comparison."
-        },
-        {
-          "term": "Glass hybrid restoration",
-          "definition": "A tooth filling made from a mix of glass particles and resin, often used in children's teeth."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:29.490Z"
-    },
-    {
-      "id": "pubmed-43080663",
-      "source": "PubMed",
-      "journal": "Pan African Medical Journal",
-      "country": "🌍",
-      "region": "Africa",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080663/",
-      "doiUrl": "https://doi.org/10.11604/pamj.2026.54.41.51617",
-      "title": "Acquired von Willebrand Syndrome in Waldenström's macroglobulinemia revealed by an angiodysplasia: a case report.",
-      "hook": "A rare bleeding disorder hidden behind gut bleeding",
-      "plain_summary": "One woman's gut bleeding led doctors to a rare clotting problem linked to a blood cancer.",
-      "emoji": "🩸",
-      "specialty": "Hematology",
-      "tags": [
-        "bleeding disorder",
-        "blood cancer",
-        "case report",
-        "gut bleeding",
-        "clotting",
-        "chemotherapy"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "A 61-year-old woman had a rare bleeding disorder linked to her blood cancer, found after gut bleeding. Treating the cancer with chemotherapy brought her blood-clotting tests back to normal after two rounds."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a single case report: one patient, a 61-year-old woman, described in detail. Doctors used a camera scope through the stomach and bowel to find the bleeding sites, and blood clotting tests to confirm the disorder."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Doctors should consider this clotting disorder when someone bleeds for no clear reason, especially with blood cancers. Finding it can change treatment, since treating the cancer appeared to fix the bleeding tendency."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is one patient, so it cannot show how common this is or prove the treatment would work for everyone. It describes a possible link, not a proven rule."
-        }
-      ],
-      "caption": "This case report describes a 61-year-old woman diagnosed with Waldenström's macroglobulinemia, a slow-growing blood cancer, after she developed lymphocytosis and low blood counts. She then had gastrointestinal bleeding, and endoscopy found abnormal small blood vessels (angiodysplasias) in her stomach, duodenum and colon. Because she had no earlier bleeding history, doctors investigated acquired von Willebrand syndrome, which coagulation tests confirmed. Chemotherapy for the underlying cancer normalised her clotting parameters after two cycles. The authors suggest this condition should be considered in unexplained bleeding with angiodysplasia, but one patient cannot establish how often it occurs.",
-      "key_terms": [
-        {
-          "term": "Von Willebrand syndrome",
-          "definition": "A bleeding disorder where the blood lacks enough, or has faulty, von Willebrand factor, a protein that helps platelets stick together to plug bleeds."
-        },
-        {
-          "term": "Waldenström's macroglobulinemia",
-          "definition": "A slow-growing cancer of white blood cells that makes too much of one type of antibody protein, called IgM."
-        },
-        {
-          "term": "Angiodysplasia",
-          "definition": "Abnormal, fragile small blood vessels, most often in the gut, that can leak or bleed."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:34.735Z"
-    },
-    {
-      "id": "pubmed-43085375",
-      "source": "PubMed",
-      "journal": "The Lancet Global Health",
-      "country": "🌐",
-      "region": "Global health",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085375/",
-      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104109",
-      "title": "Loperamide and survival in Ebola virus disease: an instrumental variable analysis of pooled individual patient data from the 2013-16 west African epidemic.",
-      "hook": "A common diarrhoea pill may help Ebola patients survive",
-      "plain_summary": "Researchers checked whether an anti-diarrhoea medicine was linked to survival in Ebola patients during the West African outbreak.",
-      "emoji": "🦠",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "Ebola",
-        "Infectious disease",
-        "Loperamide",
-        "Supportive care",
-        "West Africa",
-        "Observational study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Ebola patients with diarrhoea who received loperamide were less likely to die early. The effect was strongest in the first day, with about two-thirds lower risk of death (HR 0.34)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was an observational study pooling records from over 5,500 confirmed Ebola patients in Guinea, Liberia and Sierra Leone. Doctors' prescribing habits at each treatment centre were used to compare patients who did and did not receive the drug."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Ebola patients lose large amounts of fluid through diarrhoea, and IV fluids are not always available. This suggests loperamide could be a cheap supportive option that WHO guidance may need to reconsider."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows an association, not proof that loperamide saves lives. Patients were not randomly assigned, so other differences between groups could explain the result."
-        }
-      ],
-      "caption": "This study pooled data from 5,509 patients with confirmed Ebola virus disease and diarrhoea treated in West Africa between 2014 and 2016. Using differences in how often each treatment centre prescribed loperamide, the researchers estimated its link to 30-day survival. Patients who received loperamide had markedly lower early mortality, and the result held across several robustness checks. Because the data were observational rather than from a randomised trial, the findings cannot establish cause and effect. The authors argue that loperamide should be reassessed for WHO supportive-care guidance, particularly where intravenous fluids are unavailable.",
-      "key_terms": [
-        {
-          "term": "Instrumental variable analysis",
-          "definition": "A method that uses a factor linked to who gets a treatment, but not to outcomes directly, to reduce bias from confounding in observational data."
-        },
-        {
-          "term": "Hazard ratio (HR)",
-          "definition": "A measure comparing how quickly events, such as deaths, happen over time in two groups; an HR of 0.34 means about 66% lower risk at that point."
-        },
-        {
-          "term": "Confounding",
-          "definition": "When another factor related to both treatment and outcome distorts the apparent effect of the treatment being studied."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:39.656Z"
-    },
-    {
-      "id": "pubmed-43118244",
-      "source": "PubMed",
-      "journal": "Diabetes Care",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118244/",
-      "doiUrl": "https://doi.org/10.2337/dc26-1444",
-      "title": "Comparative Incidence of Major Adverse Liver Outcomes and Other Major Complications in Type 2 Diabetes: A Nationwide Cohort Study of 539,914 Swedish Individuals.",
-      "hook": "Liver problems are a surprisingly common diabetes complication",
-      "plain_summary": "A large Swedish study found serious liver problems were among the most frequent complications in people with type 2 diabetes.",
-      "emoji": "🫀",
-      "specialty": "Endocrinology & Diabetes",
-      "tags": [
-        "type 2 diabetes",
-        "liver health",
-        "complications",
-        "Sweden",
-        "cohort study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Within five years, about 11 in 100 people had a major heart or blood vessel event (11.2%). Serious liver problems came second among the outcomes studied, at 0.90%, just under 1 in 100."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A cohort study: researchers followed 539,914 Swedish adults with type 2 diabetes using national health registers. They tracked which complications occurred over five years, and noted deaths from other causes."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Liver disease is common in type 2 diabetes but is often under-screened. Knowing it ranks high among complications suggests doctors should check liver health in these patients."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows how common complications are, not that diabetes causes them. Registry records may also miss some liver cases, so the true numbers could differ."
-        }
-      ],
-      "caption": "This nationwide Swedish cohort study followed 539,914 adults with type 2 diabetes for up to five years. Major heart and blood vessel events were the most common complication, affecting 11.2% of patients. Serious liver outcomes ranked second, at 0.90%, ahead of nerve and blood vessel damage in the legs, eye damage, and kidney failure. The authors note that liver fibrosis screening remains low despite guideline recommendations. Because the study is observational, it describes frequency and does not prove cause.",
-      "key_terms": [
-        {
-          "term": "Cohort study",
-          "definition": "A study that follows a group of people over time to see which outcomes develop in them."
-        },
-        {
-          "term": "Cumulative incidence",
-          "definition": "The share of people in a group who develop a condition within a set time period."
-        },
-        {
-          "term": "Cirrhosis",
-          "definition": "Advanced scarring of the liver that can impair its function over time."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:42.991Z"
-    },
-    {
-      "id": "pubmed-43085219",
-      "source": "PubMed",
-      "journal": "Clinics",
-      "country": "🇧🇷",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085219/",
-      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101237",
-      "title": "Sonication improves microbiological yield in prosthetic joint infections: contributions of rapid sample processing and culture methods.",
-      "hook": "Better test finds joint replacement infections more often",
-      "plain_summary": "Using sound waves on removed implants found more infection germs than standard lab methods.",
-      "emoji": "🔬",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "prosthetic joint infection",
-        "sonication",
-        "microbiology",
-        "biofilm",
-        "hip and knee replacement",
-        "infection diagnosis"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Sonication, which uses sound waves to shake germs off implants, grew bacteria in 96% of samples. Standard methods grew them in only about 40 to 50% of samples."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a prospective observational study: 25 patients who had a two-stage joint replacement revision at one Turkish hospital (2018 to 2020). Samples were tested with both methods, and processed quickly."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Joint infections are serious and costly. Finding the right germ is key to choosing the right antibiotic, so a more sensitive test could help future doctors treat patients more accurately."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a small, single-hospital study with 25 patients. Samples were also processed quickly, so the speed may have helped too. The study could not separate the effect of speed from sonication."
-        }
-      ],
-      "caption": "Joint replacement infections can be hard to diagnose because standard lab cultures often miss the bacteria, especially when they form biofilms. In this small prospective study of 25 patients undergoing two-stage revision surgery, sonication broth cultures grew bacteria in 96% of samples, compared with about 40% to 50% for conventional tissue and synovial fluid cultures. The most common germs were Staphylococcus epidermidis and Staphylococcus aureus. The authors noted that rapid sample transport and processing may also have contributed to the higher yield, but this effect could not be isolated. Larger studies are needed before changing routine practice.",
-      "key_terms": [
-        {
-          "term": "Biofilm",
-          "definition": "A protective layer of bacteria stuck to a surface, such as an implant, that makes them harder to detect and kill."
-        },
-        {
-          "term": "Sonication",
-          "definition": "Using ultrasound (high-frequency sound waves) to loosen bacteria from a surface so they can be grown in a lab."
-        },
-        {
-          "term": "Prospective observational study",
-          "definition": "A study that follows patients forward in time and records what happens, without assigning them to a treatment."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:41.927Z"
-    },
-    {
-      "id": "pubmed-43116935",
-      "source": "PubMed",
-      "journal": "Annals of Medicine",
-      "country": "🇫🇮",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43116935/",
-      "doiUrl": "https://doi.org/10.1080/07853890.2026.2768674",
-      "title": "Saccadic eye velocity and endogenous neurosteroids in healthy women during pregnancy and postpartum - a prospective cohort study.",
-      "hook": "Pregnancy hormone swings may not change brain calm signals",
-      "plain_summary": "Healthy pregnant women's hormone surges did not change a brain-calming eye measure, according to a small study.",
-      "emoji": "🤰",
-      "specialty": "Obstetrics & Gynecology",
-      "tags": [
-        "pregnancy",
-        "postpartum",
-        "hormones",
-        "neurosteroids",
-        "mood",
-        "eye movement",
-        "cohort study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Eye movement speed stayed steady through pregnancy and after birth, even though hormone levels rose and then fell. No link was found between the hormones and eye speed. Anxiety symptoms dropped in late pregnancy."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A prospective cohort study: 27 healthy first-time mothers were followed from early pregnancy, through late pregnancy, and into the early postpartum period. Blood hormone levels and mood were measured repeatedly."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors should know that normal pregnancy hormone changes did not appear to affect this brain-calming measure or mood in healthy women. This supports the idea that the body adapts to these shifts."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a small study of healthy women with normal pregnancies, so results may not apply to others. It shows no link between hormones and eye speed, not that the hormones are harmless."
-        }
-      ],
-      "caption": "This small study followed 27 healthy first-time mothers from early pregnancy through early postpartum. Researchers measured how fast the eyes move during quick glances, a marker of brain GABA-A receptor activity, along with hormone levels and mood. Eye movement speed stayed stable, and no correlation with neurosteroid hormones was found. Anxiety symptoms decreased in late pregnancy, while other mood measures remained steady. The authors concluded the body appears to adapt to large hormonal swings, though the small sample limits how widely these findings apply.",
-      "key_terms": [
-        {
-          "term": "Neurosteroids",
-          "definition": "Steroid hormones made in or acting on the brain that can affect nerve signaling and mood."
-        },
-        {
-          "term": "GABA-A receptor",
-          "definition": "A brain receptor that, when activated, calms nerve activity; many sedatives act on it."
-        },
-        {
-          "term": "Prospective cohort study",
-          "definition": "A study that follows a group of people forward over time to see what happens to them."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:39.657Z"
-    },
-    {
-      "id": "pubmed-43114412",
-      "source": "PubMed",
-      "journal": "Journal of Hematology & Oncology",
-      "country": "🇨🇳",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43114412/",
-      "doiUrl": "https://doi.org/10.1186/s13045-026-01876-6",
-      "title": "Antibody-drug conjugates in head and neck squamous cell carcinoma: from targeted cytotoxicity to radiotherapy-immunity integration.",
-      "hook": "A new cancer drug type for mouth and throat cancer",
-      "plain_summary": "A review explaining whether a new kind of targeted cancer drug could help treat head and neck cancers, and what still needs proof.",
-      "emoji": "🧬",
-      "specialty": "Oncology",
-      "tags": [
-        "head and neck cancer",
-        "antibody-drug conjugates",
-        "radiotherapy",
-        "immunotherapy",
-        "review"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Antibody-drug conjugates, drugs that carry chemotherapy directly to cancer cells, have shrunk tumours in some patients with advanced head and neck cancer. Their role alongside radiotherapy is still unclear."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a review article, not a new trial. It gathered existing evidence, mostly from small non-randomised studies, plus lab studies, and separated human findings from animal and lab findings."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors may soon see these drugs tested with radiotherapy. Knowing which claims are proven and which are only hopeful helps you judge new treatment news."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Most supporting studies had no comparison group, so they show the drugs can work, not that they are better or that they boost the immune system. Radiotherapy combinations are mostly tested in lab work."
-        }
-      ],
-      "caption": "This review looks at antibody-drug conjugates, which are antibodies linked to chemotherapy that aim to deliver the drug to cancer cells. In head and neck squamous cell carcinoma, several of these drugs have shown activity in small, non-randomised studies in patients whose cancer had returned or spread. Evidence for combining them with radiotherapy and immunotherapy is mainly preclinical, so the authors propose a combined approach as an exploratory framework rather than an established treatment. They stress that randomised trials of checkpoint immunotherapy added to chemoradiotherapy have been negative, and that side effects such as mucositis and swallowing problems must be managed. The authors call for staged studies to establish dose, sequencing and safety before curative use is considered.",
-      "key_terms": [
-        {
-          "term": "Antibody-drug conjugate",
-          "definition": "A drug made of an antibody that homes in on cancer cells, linked to a chemotherapy payload that is released inside the cell."
-        },
-        {
-          "term": "Non-randomised cohort",
-          "definition": "A study where patients receive treatment without being randomly assigned to a comparison group, so results cannot prove one treatment is better."
-        },
-        {
-          "term": "Radiosensitisation",
-          "definition": "Making cancer cells more vulnerable to radiation so that lower doses or better results are possible."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:48.287Z"
-    },
-    {
-      "id": "pubmed-43101431",
-      "source": "PubMed",
-      "journal": "Acta Medica Philippina",
-      "country": "🇵🇭",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43101431/",
-      "doiUrl": "https://doi.org/10.47895/amp.v60i20.13766",
-      "title": "Translation and Cultural Adaptation of the Cerebral Palsy Quality of Life-Child Primary Caregiver (CP QOL-CPC) to Filipino.",
-      "hook": "A quality-of-life questionnaire for children with cerebral palsy",
-      "plain_summary": "Researchers translated a cerebral palsy quality-of-life survey into Filipino so Filipino families can use it.",
-      "emoji": "🗣️",
-      "specialty": "Neurology",
-      "tags": [
-        "cerebral palsy",
-        "translation",
-        "Filipino",
-        "quality of life",
-        "children",
-        "caregivers"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "The survey was translated into Filipino and seemed clear and culturally fitting to a panel of experts and 10 parents or caregivers. The final version is ready for further testing."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers translated the English survey into Filipino in five steps, including translating it back to English. An expert panel reviewed it, then 10 target participants tested it through interviews about whether questions made sense."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Children with cerebral palsy often face a heavier disease burden in low- and middle-income countries like the Philippines. A tool in the local language helps doctors and researchers measure quality of life more accurately."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a translation and pre-testing study with only 10 participants, so the tool's reliability and validity still need to be tested in a larger group."
-        }
-      ],
-      "caption": "Cerebral palsy is a common cause of childhood disability, and its impact is greater in lower- and middle-income countries such as the Philippines. The CP QOL-CPC is a questionnaire that asks caregivers about the quality of life of children with cerebral palsy, but its accuracy may change when used in another language. Researchers translated it into Filipino through forward and backward translation, expert panel review, and interviews with 10 participants. The expert panel found full agreement on 62 items, moderate agreement on 13, and low agreement on 36, and revisions addressed grammar, colloquial wording, and culture. The authors concluded that the Filipino version appears understandable and culturally appropriate, and that it can now be used to establish its psychometric properties.",
-      "key_terms": [
-        {
-          "term": "Cerebral palsy",
-          "definition": "A group of lasting movement and posture disorders caused by brain damage that occurs early in life."
-        },
-        {
-          "term": "Forward and backward translation",
-          "definition": "A method where a text is translated into another language and then translated back to check that the meaning was preserved."
-        },
-        {
-          "term": "Psychometric properties",
-          "definition": "Measurable qualities of a questionnaire, such as how reliable and valid it is at measuring what it intends to measure."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:47.004Z"
-    },
-    {
-      "id": "pubmed-43101882",
-      "source": "PubMed",
-      "journal": "Eastern Mediterranean Health Journal",
-      "country": "🌍",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43101882/",
-      "doiUrl": "https://doi.org/10.26719/2026.32.10.718",
-      "title": "Prevalence of cardiometabolic multimorbidity and associated factors among adults in Türkiye.",
-      "hook": "Nearly a quarter of Turkish adults over 40 have multiple heart-metabolic conditions",
-      "plain_summary": "A national survey in Türkiye found that about 1 in 4 adults over 40 has several linked heart and metabolic conditions at once.",
-      "emoji": "🫀",
-      "specialty": "General Medicine",
-      "tags": [
-        "cardiometabolic",
-        "multimorbidity",
-        "Türkiye",
-        "public health",
-        "adults over 40",
-        "survey"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 23 in every 100 adults aged 40 and over had cardiometabolic multimorbidity, meaning two or more heart or metabolic diseases together. Older age, being female, higher body weight and drinking alcohol were linked to higher odds of having it. Being more physically active and having more schooling were linked to lower odds."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers analysed data from 9,525 people aged 40 or older in the 2019 Türkiye Health Survey. This was a large national survey of households, so it captured a broad cross-section of adults. They used statistical models to see which factors went along with the condition."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Heart and metabolic diseases are a major health problem in Türkiye. The authors argue that prevention and better long-term management should be targeted at the groups most affected, such as older adults."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a survey snapshot, so it shows associations, not cause and effect. Factors like weight or alcohol are linked to the condition but this study cannot prove they caused it."
-        }
-      ],
-      "caption": "This study used data from the 2019 Türkiye Health Survey to look at adults aged 40 and older. About 23.4% had cardiometabolic multimorbidity, which means having several heart and metabolic diseases together. Women, people aged 70 or older, those with higher body mass index, and people who drank alcohol had higher odds of having it. Higher physical activity and higher education were linked to lower odds. Because the data came from a single cross-sectional survey, the findings show links rather than proof of cause.",
-      "key_terms": [
-        {
-          "term": "Multimorbidity",
-          "definition": "Having two or more long-term health conditions at the same time."
-        },
-        {
-          "term": "Odds ratio (aOR)",
-          "definition": "A number comparing how likely an outcome is between groups; above 1 means higher odds, below 1 means lower odds, after adjusting for other factors."
-        },
-        {
-          "term": "Logistic regression",
-          "definition": "A statistical method that estimates how several factors together relate to the chance of having a condition."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:47.435Z"
-    },
-    {
-      "id": "pubmed-43080662",
-      "source": "PubMed",
-      "journal": "Pan African Medical Journal",
-      "country": "🌍",
-      "region": "Africa",
-      "peerReviewed": true,
-      "date": "2026-12-02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080662/",
-      "doiUrl": "https://doi.org/10.11604/pamj.2026.54.42.49866",
-      "title": "Factors associated with tuberculosis lost to follow-up among individuals in Buffalo City Metro, Eastern Cape Province, South Africa, 2019 - 2022 (a retrospective cohort study).",
-      "hook": "Many tuberculosis patients stop coming to clinic visits",
-      "plain_summary": "A South African city's records show who dropped out of tuberculosis care.",
-      "emoji": "🩺",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "tuberculosis",
-        "South Africa",
-        "HIV",
-        "patient retention",
-        "public health",
-        "cohort study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 1 in 7 patients (14.8%) stopped coming back for tuberculosis care. Those on HIV medicine dropped out less, while newly diagnosed patients were roughly three times as likely to."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used existing clinic records from 14,182 tuberculosis cases in Buffalo City, South Africa, from 2019 to 2022. This was a retrospective cohort study: they looked back at patients' records over time and compared groups."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Patients who leave care early can keep spreading the infection and become harder to treat. Finding out who drops out helps clinics decide where extra support, like early HIV and tuberculosis treatment, may be needed."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows links, not proof that being newly diagnosed or not being on HIV medicine causes dropout. The study relied on existing records, so missing or incomplete details could affect the results."
-        }
-      ],
-      "caption": "This South African study reviewed records of 14,182 tuberculosis cases in Buffalo City between 2019 and 2022, and 14.8% were lost to follow-up, meaning they stopped returning for scheduled care. Patients receiving antiretroviral therapy for HIV had about 20% lower odds of dropping out, and patients aged 30 to 44 had a small reduction in risk, though that result was borderline. Newly diagnosed patients had a higher risk, with an adjusted rate ratio of 2.96. The abstract's conclusion says newly diagnosed patients had lower risk, which contradicts its own results, so the reported numbers are the more reliable guide. As a retrospective review of routine records, the study can show associations but cannot prove cause.",
-      "key_terms": [
-        {
-          "term": "Lost to follow-up",
-          "definition": "A patient who stops returning for scheduled care and cannot be confirmed as still being treated, transferred, or deceased."
-        },
-        {
-          "term": "Retrospective cohort study",
-          "definition": "A study that looks back at existing records of a group of people over time to see who experienced an outcome."
-        },
-        {
-          "term": "Incidence rate ratio",
-          "definition": "A comparison of how often an outcome happens in two groups; a value of 1 means no difference, above 1 means higher, below 1 means lower."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:55.090Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.25.26369014",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-11-29",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26369014v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.25.26369014",
-      "title": "Pre-dialysis Systolic Blood Pressure Time in Target Range and Risk of Stroke and Cardiovascular Events in Hemodialysis",
-      "hook": "Steadier blood pressure may lower stroke risk in dialysis",
-      "plain_summary": "Dialysis patients whose blood pressure stayed in a healthy range more often had fewer strokes in this study.",
-      "emoji": "🩺",
-      "specialty": "Kidney & Urology",
-      "tags": [
-        "dialysis",
-        "stroke",
-        "blood pressure",
-        "preprint",
-        "cohort study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Dialysis patients whose blood pressure stayed between 130 and 150 for more of the time had fewer strokes. For every 10-percentage-point rise in that time, stroke risk was about 11% lower (hazard ratio 0.89)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a cohort study: researchers followed 1,136 adults on dialysis three times a week. Their blood pressure was measured up to 36 times over 12 weeks, then patients were tracked for later health events."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Blood pressure readings taken before dialysis may reveal stroke risk that average readings miss. Future doctors may need to look at how steady blood pressure is, not just its average."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, not yet peer reviewed. It shows an association, not proof that keeping blood pressure in range prevents strokes."
-        }
-      ],
-      "caption": "This preprint followed 1,136 adults receiving hemodialysis, a treatment that cleans the blood for people with kidney failure. Researchers measured blood pressure before dialysis sessions over 12 weeks and tracked stroke, heart attack, and cardiovascular death. Patients who spent more time with systolic blood pressure between 130 and 150 mmHg had lower rates of stroke and of a combined measure of heart events. The link was seen for strokes but not for heart attacks or cardiovascular death when studied separately. Because the study is observational and not yet peer reviewed, it suggests a link rather than proof of cause.",
-      "key_terms": [
-        {
-          "term": "Hemodialysis",
-          "definition": "A treatment that filters waste and extra fluid from the blood using a machine, usually several times a week, for people whose kidneys have failed."
-        },
-        {
-          "term": "Hazard ratio",
-          "definition": "A number comparing how often an event happens in one group versus another over time; below 1 means fewer events in the group with the higher exposure."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A study shared publicly before it has been checked by independent experts through peer review."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:59.993Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.26.26369031",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-11-29",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369031v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.26.26369031",
-      "title": "Development and evaluation of machine learning models for classifying heart failure using clinical and demographic data in Sidama, Ethiopia",
-      "hook": "A computer tool may help spot heart failure",
-      "plain_summary": "Researchers built a computer model that uses routine patient details to flag who likely has heart failure, tested in Ethiopia.",
-      "emoji": "🫀",
-      "specialty": "Digital Health & AI",
-      "tags": [
-        "heart failure",
-        "machine learning",
-        "Ethiopia",
-        "preprint",
-        "diagnosis"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "A computer model sorted patients with known heart failure from others with about 90% accuracy on new test patients. The model relied most on whether a patient had previously had a heart attack or stroke."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers in four public hospitals in Sidama, Ethiopia, studied 716 patients from January to March 2025. About 386 had heart failure and 330 did not. They trained and tested several computer models on routine clinical and demographic details."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "In places with few specialist tests, simple everyday information might help doctors decide who needs a closer heart check. Future doctors may meet tools like this in practice."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, so it has not been peer reviewed. It was tested only in selected hospitals and has not been checked in other settings, so it is not ready for clinical use."
-        }
-      ],
-      "caption": "This preprint study tested machine learning models, which are computer programs that learn patterns from data, to identify heart failure in Sidama, Ethiopia. The researchers used 716 patients from four public hospitals, comparing those with a documented heart failure diagnosis to outpatients without one. The best model, called Extra Trees, distinguished the two groups well on internal testing, with a test accuracy of about 90%. The strongest predictor was a history of heart attack or stroke. The authors stress that the results need external validation, reliable outcome data, and recalibration before any clinical use, and the study has not yet been peer reviewed.",
-      "key_terms": [
-        {
-          "term": "Heart failure",
-          "definition": "A condition where the heart cannot pump blood effectively enough to meet the body's needs."
-        },
-        {
-          "term": "Cross-validation",
-          "definition": "A testing method that splits data into parts and rotates which part is used for testing, to check a model's reliability."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper shared publicly before it has been reviewed by independent experts."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:59.855Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.26.26368944",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-11-29",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26368944v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.26.26368944",
-      "title": "Recording of patient-reported outcome measures for anxiety disorders and depression in English primary care: An analysis of public data using OpenCodeCounts",
-      "hook": "Doctors record mood questionnaires unevenly across England",
-      "plain_summary": "A large look at English GP records shows how often anxiety and depression questionnaires get filled in.",
-      "emoji": "📋",
-      "specialty": "General Medicine",
-      "tags": [
-        "primary care",
-        "depression",
-        "anxiety",
-        "PROMs",
-        "England",
-        "medRxiv preprint",
-        "health records"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Depression questionnaires were recorded roughly four times as often as anxiety ones. The PHQ-9 depression score was used most, and it dropped by half after payments for it ended in 2013."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers analysed publicly available national counts of medical codes from most GP practices in England. This was a descriptive study that tracked yearly trends. It did not test whether patients got better."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Patient questionnaires help doctors judge symptom severity and plan treatment. Knowing how consistently they are recorded helps future doctors and researchers see where care and data may be patchy."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, not yet peer reviewed. It counts how often codes were recorded, not how well patients were actually cared for. Recording patterns may reflect admin habits as well as clinical need."
-        }
-      ],
-      "caption": "This preprint analysed publicly available counts of medical codes from most general practices in England to see how anxiety and depression questionnaires are recorded. The GAD-7 questionnaire was the most common for anxiety and the PHQ-9 for depression over the past five years. Shorter screening versions such as PHQ-2 and GAD-2 also rose after 2019. Depression codes were recorded about four times as often as anxiety codes overall, though the gap narrowed by the end of the period. The authors note that the data describe recording patterns, not patient outcomes, and the study has not yet been peer reviewed.",
-      "key_terms": [
-        {
-          "term": "PROM (patient-reported outcome measure)",
-          "definition": "A standard questionnaire where the patient rates their own symptoms or health, such as mood or anxiety levels."
-        },
-        {
-          "term": "SNOMED CT codes",
-          "definition": "A standardised clinical vocabulary of codes that doctors and computer systems use to record diagnoses, procedures and findings in health records."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:37:01.731Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.26.26369076",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-11-29",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369076v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.26.26369076",
-      "title": "Improving Health Service Utilization Through Proactive Community Case Management in Cote d Ivoire: A Controlled Interrupted Time Series Analysis",
-      "hook": "A village health program may get more kids treated",
-      "plain_summary": "In rural Ivory Coast, a program with paid village health workers and free care boosted visits to clinics.",
-      "emoji": "🏥",
-      "specialty": "Public Health",
-      "tags": [
-        "Global Health",
-        "Health Services",
-        "Ivory Coast",
-        "Children",
-        "Preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In one rural district, children's clinic visits roughly doubled compared with similar districts. Treatment for diarrhoea, pneumonia and malaria rose a lot. Births in facilities and postnatal care did not clearly change."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used health records from 2019 to 2024 for Madinani, the district that received the program, and 20 similar comparison districts. They compared trends over time, before and after the program started. This is a controlled study, not a randomised trial, so groups were matched by pattern rather than chosen by chance."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "It suggests that combining free care, trained community workers and stronger local clinics may help people get care. Future doctors may see similar models in low-resource settings."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, not yet peer reviewed. The comparison relied on matching past trends, and the main clinic result was borderline (p=0.049), so this shows an association, not proof the program caused the change."
-        }
-      ],
-      "caption": "Researchers studied whether a combined program in rural Ivory Coast, with professional community health workers, stronger primary care and free user fees, increased use of care. They compared one intervention district with 20 similar districts using routine health data from 2019 to 2024. Children under five had more clinic visits, and treatment for diarrhoea, pneumonia and malaria increased, as did the all-age curative consultations. Births in facilities and postnatal care showed no clear effect. The work is a preprint that has not been peer reviewed, and the design shows association rather than proof of cause.",
-      "key_terms": [
-        {
-          "term": "Interrupted time series",
-          "definition": "A study design that tracks outcomes repeatedly over time, looking for a change in trend when an intervention starts."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
-        },
-        {
-          "term": "Curative consultation",
-          "definition": "A visit to a health worker to diagnose and treat an existing illness, rather than for prevention such as vaccines."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-02T00:36:59.638Z"
     }
   ]
 }
