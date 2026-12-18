@@ -386,3 +386,44 @@ html, body { overscroll-behavior-y: contain; } /* stop the browser's own pull-to
 .region-title { font-weight: 700; font-size: 15px; }
 .region-flags { grid-column: 1 / -1; font-size: 18px; letter-spacing: 2px; line-height: 1.4; }
 .region-box .journal-grid { padding: 0 12px 12px; }
+
+/* ---------- animated story posts ---------- */
+.bars {
+  position: absolute; z-index: 3; top: 8px; left: 8px; right: 8px;
+  display: flex; gap: 4px; pointer-events: none;
+}
+.bars span { flex: 1; height: 3px; border-radius: 2px; background: rgba(255,255,255,.35); overflow: hidden; }
+.bars i { display: block; height: 100%; background: #fff; transform: scaleX(0); transform-origin: left; }
+.carousel { touch-action: pan-x pan-y; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.slide .big-emoji { margin-top: 10px; }
+.post.held .bars { opacity: .4; transition: opacity .2s; }
+
+/* words drift up one by one when a slide starts */
+.slide.play .w {
+  display: inline-block;
+  animation: word-in .5s cubic-bezier(.2,.7,.2,1) both;
+  animation-delay: var(--d, 0ms);
+}
+@keyframes word-in {
+  from { opacity: 0; transform: translateY(14px); filter: blur(5px); }
+  to   { opacity: 1; transform: none; filter: none; }
+}
+/* the big emoji pops in, then floats gently */
+.slide.cover.play .big-emoji {
+  display: inline-block; width: fit-content;
+  animation: pop .7s cubic-bezier(.3,1.6,.5,1) both, float 3.2s ease-in-out .7s infinite;
+}
+@keyframes pop { from { opacity: 0; transform: scale(.3) rotate(-15deg); } to { opacity: 1; transform: none; } }
+@keyframes float { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-8px) rotate(4deg); } }
+/* section label slides in from the left */
+.slide.play .step { animation: label-in .45s ease-out both; }
+@keyframes label-in { from { opacity: 0; transform: translateX(-16px); } to { opacity: .8; transform: none; } }
+/* hint fades in last */
+.slide.cover.play .swipe-hint { animation: label-in .5s ease-out 1.4s both; }
+/* the soft light drifts across the slide like a slow camera move */
+.slide.play::after { animation: drift 9s ease-in-out infinite alternate; }
+@keyframes drift { from { transform: translate(0, 0) scale(1); } to { transform: translate(-45%, 55%) scale(1.35); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .slide.play .w, .slide.play .step, .slide.play::after, .slide.cover.play .big-emoji, .slide.cover.play .swipe-hint { animation: none; }
+}

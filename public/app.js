@@ -64,6 +64,122 @@ function el(tag, props = {}, ...children) {
 }
 
 // ---- build one post ----
+// ---- animated "story" posts: slides play by themselves like Reels/Stories ----
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Builds a text element whose words fade in one after another (start after `delay` ms).
+function words(tag, text, delay = 0, className = "") {
+  const node = el(tag, { className });
+  node.setAttribute("aria-label", text);
+  (text ?? "").split(/\s+/).filter(Boolean).forEach((w, i) => {
+    const span = el("span", { className: "w", textContent: w });
+    span.setAttribute("aria-hidden", "true");
+    span.style.setProperty("--d", `${delay + i * 55}ms`);
+    node.append(span, " ");
+  });
+  return node;
+}
+
+// How long a slide stays up: enough time to read it, within limits.
+function slideDuration(slide, isCover) {
+  const n = (slide.textContent.match(/\S+/g) ?? []).length;
+  return Math.min(11000, Math.max(4000, (isCover ? 2500 : 2000) + n * 260));
+}
+
+let activeStory = null;
+function makeStory(post, carousel, slides, bars) {
+  const fills = [...bars.querySelectorAll("i")];
+  const st = { idx: 0, elapsed: 0, held: false, done: false, playing: false, last: 0, autoScrollUntil: 0 };
+
+  function paintBars() {
+    fills.forEach((f, j) => {
+      const v = j < st.idx ? 1 : j > st.idx ? 0 : Math.min(1, st.elapsed / slideDuration(slides[st.idx], st.idx === 0));
+      f.style.transform = `scaleX(${v})`;
+    });
+  }
+  function animate(i) {
+    if (reduceMotion) return;
+    const sl = slides[i];
+    sl.classList.remove("play");
+    void sl.offsetWidth; // restart CSS animations
+    sl.classList.add("play");
+  }
+  function goTo(i) {
+    st.idx = i; st.elapsed = 0;
+    st.autoScrollUntil = performance.now() + 700;
+    carousel.scrollTo({ left: i * carousel.clientWidth, behavior: "smooth" });
+    animate(i); paintBars();
+  }
+  function tick(now) {
+    if (!st.playing) return;
+    const dt = Math.min(1000, now - st.last); st.last = now;
+    const blocked = st.held || document.hidden || document.querySelector("dialog[open]");
+    if (!blocked && !st.done) {
+      st.elapsed += dt;
+      if (st.elapsed >= slideDuration(slides[st.idx], st.idx === 0)) {
+        if (st.idx < slides.length - 1) goTo(st.idx + 1);
+        else { st.done = true; st.elapsed = slideDuration(slides[st.idx], st.idx === 0); }
+      }
+      paintBars();
+    }
+    requestAnimationFrame(tick);
+  }
+  const api = {
+    play() {
+      if (st.playing) return;
+      if (activeStory && activeStory !== api) activeStory.stop();
+      activeStory = api; st.playing = true; st.last = performance.now();
+      if (st.elapsed === 0 && !st.done) animate(st.idx);
+      requestAnimationFrame(tick);
+    },
+    stop() { st.playing = false; },
+    // user swiped to another slide by hand
+    syncTo(i) {
+      if (performance.now() < st.autoScrollUntil || i === st.idx) return;
+      st.idx = i; st.elapsed = 0; st.done = false;
+      animate(i); paintBars();
+    },
+  };
+
+  // tap right = next, tap left = back, hold = pause (like Instagram stories)
+  let down = null, holdTimer;
+  carousel.addEventListener("pointerdown", (e) => {
+    down = { x: e.clientX, y: e.clientY, t: performance.now() };
+    holdTimer = setTimeout(() => { st.held = true; post.classList.add("held"); }, 220);
+  });
+  const release = (e) => {
+    clearTimeout(holdTimer);
+    const wasHeld = st.held;
+    st.held = false; post.classList.remove("held");
+    if (!down || !e) return (down = null);
+    const moved = Math.hypot(e.clientX - down.x, e.clientY - down.y) > 10;
+    const quick = performance.now() - down.t < 220;
+    down = null;
+    if (moved || wasHeld || !quick || e.target.closest(".nav")) return;
+    const r = carousel.getBoundingClientRect();
+    if (e.clientX - r.left < r.width / 3) { if (st.idx > 0) { st.done = false; goTo(st.idx - 1); } }
+    else if (st.idx < slides.length - 1) { st.done = false; goTo(st.idx + 1); }
+  };
+  carousel.addEventListener("pointerup", release);
+  carousel.addEventListener("pointercancel", () => release(null));
+  carousel.addEventListener("contextmenu", (e) => e.preventDefault()); // long-press shouldn't open a menu
+
+  storyObserver.observe(post);
+  post.story = api;
+  paintBars();
+  return api;
+}
+
+// The post most in view plays; others pause.
+const storyObserver = new IntersectionObserver((entries) => {
+  for (const e of entries) {
+    const st = e.target.story;
+    if (!st) continue;
+    if (e.isIntersecting && e.intersectionRatio >= 0.65) st.play();
+    else st.stop();
+  }
+}, { threshold: [0, 0.65] });
+
 function renderPost(item) {
   const post = template.content.firstElementChild.cloneNode(true);
   post.dataset.id = item.id;
@@ -92,30 +208,35 @@ function renderPost(item) {
     el("div", { className: "slide cover" },
       el("div", { className: "big-emoji", textContent: item.emoji ?? account.emoji }),
       el("div", { className: "step", textContent: item.specialty ?? "Medicine" }),
-      el("h2", { textContent: item.hook }),
-      item.plain_summary && el("p", { className: "plain", textContent: item.plain_summary }),
-      el("div", { className: "swipe-hint", textContent: "Swipe to learn more →" })),
+      words("h2", item.hook, 300),
+      item.plain_summary && words("p", item.plain_summary, 700, "plain"),
+      el("div", { className: "swipe-hint", textContent: "Tap to skip · hold to pause" })),
     ...(item.slides ?? []).map((s, i) =>
       el("div", { className: "slide" },
         el("div", { className: "step", textContent: `${i + 1} · ${s.heading}` }),
-        el("p", { textContent: s.text }))),
+        words("p", s.text, 250))),
   ];
   slides.forEach((s) => { s.style.setProperty("--c1", c1); s.style.setProperty("--c2", c2); });
   carousel.append(...slides);
 
-  // counter, dots, arrows
-  const counter = post.querySelector(".counter");
+  // story progress bars (replace the old "1/5" counter)
+  post.querySelector(".counter").remove();
+  const bars = el("div", { className: "bars" }, ...slides.map(() => el("span", {}, el("i"))));
+  post.querySelector(".carousel-wrap").append(bars);
+
+  // dots + arrows
   const dots = post.querySelector(".dots");
   const prev = post.querySelector(".prev");
   const next = post.querySelector(".next");
   slides.forEach(() => dots.append(el("span")));
   const update = () => {
     const i = Math.round(carousel.scrollLeft / carousel.clientWidth);
-    counter.textContent = `${i + 1}/${slides.length}`;
+    story.syncTo(i);
     [...dots.children].forEach((d, j) => d.classList.toggle("on", j === i));
     prev.disabled = i === 0;
     next.disabled = i === slides.length - 1;
   };
+  const story = makeStory(post, carousel, slides, bars);
   carousel.addEventListener("scroll", () => requestAnimationFrame(update), { passive: true });
   const go = (dir) => carousel.scrollBy({ left: dir * carousel.clientWidth, behavior: "smooth" });
   prev.onclick = () => go(-1);
