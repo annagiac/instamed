@@ -1,6 +1,1182 @@
 {
-  "updated": "2026-12-18T11:43:37.845Z",
+  "updated": "2026-12-19T11:10:50.262Z",
   "items": [
+    {
+      "id": "pubmed-43212039",
+      "source": "PubMed",
+      "journal": "BMJ Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212039/",
+      "doiUrl": "https://doi.org/10.1136/bmjgh-2026-024746",
+      "title": "Association of provider treatment recommendations with caregiver use of oral rehydration salts to treat childhood diarrhoea in India and Nigeria.",
+      "hook": "Doctors' advice strongly affects whether families use ORS",
+      "plain_summary": "When a health worker recommends oral rehydration salts for child diarrhoea, families are much more likely to use them.",
+      "emoji": "💧",
+      "specialty": "Pediatrics",
+      "tags": [
+        "diarrhoea",
+        "oral rehydration salts",
+        "child health",
+        "India",
+        "Nigeria",
+        "global health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "When a healthcare provider recommended oral rehydration salts (ORS), caregivers used them far more often. In India, 46.7% used them after a recommendation versus 4.2% without one. In Nigeria, 98.8% versus 12.7%."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cross-sectional study: researchers surveyed caregivers of children with diarrhoea within 4 weeks of a provider visit. There were 7,774 caregivers across Bihar and Karnataka in India and Bauchi state in Nigeria."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Diarrhoea still causes many child deaths, and ORS is a cheap fix. Future doctors should recognise that recommending ORS may be one of the most effective steps they take."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that the recommendation caused the use. Caregivers were surveyed after the visit, so their reports may not be fully accurate."
+        }
+      ],
+      "caption": "This cross-sectional study looked at caregivers of children with diarrhoea in India and Nigeria who had recently visited a health provider. Providers recommended ORS to fewer than half of cases, around 42 to 44 percent. Caregivers were much more likely to use ORS when it was recommended, with large differences in both countries. The findings suggest that provider-focused efforts to increase ORS recommendations could raise community use. However, the study shows an association rather than proof of cause, and it relied on caregiver self-reports.",
+      "key_terms": [
+        {
+          "term": "Oral rehydration salts (ORS)",
+          "definition": "A mix of salts and sugar dissolved in clean water that replaces fluid and electrolytes lost through diarrhoea."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that looks at people at a single point in time, showing links between factors but not cause and effect."
+        },
+        {
+          "term": "Risk difference",
+          "definition": "The gap in the chance of an outcome between two groups, here the chance of using ORS with versus without a recommendation."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:17.550Z"
+    },
+    {
+      "id": "pubmed-43210853",
+      "source": "PubMed",
+      "journal": "PLOS Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210853/",
+      "doiUrl": "https://doi.org/10.1371/journal.pmed.1005314",
+      "title": "The effects of physical activity calorie equivalent labelling on hot beverage vending machine transactions in consumers: A stepped-wedge cluster randomised trial.",
+      "hook": "A calorie label trick didn't change coffee choices",
+      "plain_summary": "Showing how much exercise a drink's calories equal did not cut calories bought.",
+      "emoji": "☕",
+      "specialty": "Public Health",
+      "tags": [
+        "nutrition labelling",
+        "calories",
+        "vending machines",
+        "obesity prevention",
+        "randomised trial",
+        "university campus"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Labels showing how much exercise would burn each drink's calories did not meaningfully change calories bought. The average drink was about 1 calorie lower, but this could be due to chance."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: buildings were assigned by chance to start showing labels at different times over 34 weeks. They analysed 377,589 purchases from 39 machines in 25 campus buildings."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Calorie labels are widely used, but this suggests a clearer format alone may not shift buying habits. Public health teams need evidence like this before investing in new labelling."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a single university campus, so results may not apply elsewhere. The effects also seemed to differ between building types, so findings need further checking."
+        }
+      ],
+      "caption": "This trial tested whether showing the exercise needed to burn off each hot drink's calories would lead people to choose lower-calorie options from vending machines. Researchers rolled out the labels to different campus buildings at staggered times over 34 weeks, and compared purchases with and without them. Across 377,589 transactions, the labels did not significantly reduce the average calories per drink, the total number of drinks bought, or the number of high-calorie drinks. Effects did seem to vary by building type, but the study was done on one university campus, so results may not generalise. The authors concluded there was no evidence that this labelling reduced calories purchased in the main analysis.",
+      "key_terms": [
+        {
+          "term": "Stepped-wedge cluster randomised trial",
+          "definition": "A study design where groups of locations (clusters) switch to the intervention at different times, with the switch-over order assigned by chance."
+        },
+        {
+          "term": "Confidence interval",
+          "definition": "A range of values that likely contains the true effect; a wide range that crosses zero means the result is uncertain."
+        },
+        {
+          "term": "Interaction (subgroup analysis)",
+          "definition": "A test of whether an effect differs between subgroups, such as building types, rather than being the same for everyone."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:23.692Z"
+    },
+    {
+      "id": "pubmed-43211676",
+      "source": "PubMed",
+      "journal": "Acta Clinica Belgica",
+      "country": "🇧🇪",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211676/",
+      "doiUrl": "https://doi.org/10.1080/17843286.2026.2777706",
+      "title": "Impact of control group selection on observed disease associations in database research: colonic polyps and herpes zoster.",
+      "hook": "How picking comparison groups can fake a link",
+      "plain_summary": "Researchers found bowel growths seemed linked to shingles, but the link depended on who they compared against.",
+      "emoji": "🔬",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "Research methods",
+        "Electronic health records",
+        "Shingles",
+        "Colon polyps",
+        "Study design",
+        "Observational study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Compared with people who also had a colon scope but no polyps, polyps showed no clear link to shingles. Against the general population, the same link looked about nine times stronger (hazard ratio 9.78)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers looked back at electronic health records from a large research network. People with colon polyps were compared with matched people, using two different control groups, and followed for up to one year."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many studies now use medical records. The group you compare against can create a false link, even when the groups look similar on paper. Choosing comparisons with similar chances of being checked matters."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Medical records show who was tested and when, not everything about a person. People who see doctors more often may get more tests, so this shows a link, not proof that one causes the other."
+        }
+      ],
+      "caption": "This study looked at whether colon polyps raise the risk of shingles, using electronic health records from a large research network. When people with polyps were compared with others who also had a colon scope, no meaningful increase in shingles was seen. When they were compared with the general population, the risk appeared much higher. The authors conclude that the difference likely reflects how often people are seen and tested, not the polyps themselves. The takeaway for future students is that the choice of comparison group can change results dramatically, even when the groups are matched on measured factors.",
+      "key_terms": [
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how quickly an event happens in one group versus another over time. A value of 1 means no difference; higher means more events in the first group."
+        },
+        {
+          "term": "Propensity score matching",
+          "definition": "A statistical method that pairs people with similar measured characteristics, such as age or health conditions, to make groups more comparable."
+        },
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing records to follow groups of people over time and compare what happened to each group."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:23.770Z"
+    },
+    {
+      "id": "pubmed-43212056",
+      "source": "PubMed",
+      "journal": "The Medical Journal of Australia",
+      "country": "🇦🇺",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212056/",
+      "doiUrl": "https://doi.org/10.5694/mja2.70360",
+      "title": "Trends in Diagnoses of Diabetes in Pregnancy and Birthweight-For-Gestational-Age Categories in Queensland, 2008-2021: A Descriptive Study.",
+      "hook": "More mums-to-be now diagnosed with pregnancy diabetes",
+      "plain_summary": "Queensland births from 2008 to 2021 show pregnancy diabetes rising sharply, while babies' birthweights stayed largely steady.",
+      "emoji": "🤰",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "pregnancy",
+        "gestational diabetes",
+        "birthweight",
+        "Queensland",
+        "population study",
+        "maternal health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Gestational diabetes (diabetes first picked up during pregnancy) rose from about 5 in every 100 births to about 15 in every 100. Babies born much larger than expected stayed at about 17 in every 100."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a descriptive study: researchers looked back at records of over 116,000 single-baby births each in Queensland, Australia, in 2008-2009 and 2020-2021, and compared them."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Pregnancy diabetes is now common, so future doctors will often screen for it and care for babies who may be born larger or smaller than expected."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows trends over time, not why they happened. Changes in testing or diagnosis may explain part of the rise, so it cannot prove cause."
+        }
+      ],
+      "caption": "This descriptive study looked at all single-baby births in Queensland, Australia, between 2008 and 2021. Recorded cases of gestational diabetes, a form of diabetes first diagnosed during pregnancy, rose from 5.3% to 14.9% of births. The share of babies born large for their gestational age stayed around 17%, while the share born small fell slightly from 6.8% to 5.9%. Among pregnancies with gestational diabetes, large babies became less common, dropping from 23.9% to 20.5%. Because the study only describes patterns in records, it cannot explain why these changes happened.",
+      "key_terms": [
+        {
+          "term": "Gestational diabetes",
+          "definition": "Diabetes that is first diagnosed during pregnancy and usually goes away after the birth."
+        },
+        {
+          "term": "Large-for-gestational-age",
+          "definition": "A baby whose birthweight is higher than most babies at the same stage of pregnancy."
+        },
+        {
+          "term": "Descriptive study",
+          "definition": "A study that records and describes what is happening in a group, without testing a treatment or proving a cause."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:19.664Z"
+    },
+    {
+      "id": "pubmed-43196761",
+      "source": "PubMed",
+      "journal": "Israel Medical Association Journal",
+      "country": "🇮🇱",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196761/",
+      "doiUrl": null,
+      "title": "Hospital Preparedness for Ballistic Missile Attacks: A Disaster Medicine Perspective on an Unprotected Level 1 Trauma Center.",
+      "hook": "Hospital patients most at risk during missile attacks",
+      "plain_summary": "A one-day snapshot of a Jerusalem hospital reveals which patients would be most vulnerable in a missile attack.",
+      "emoji": "🏥",
+      "specialty": "Emergency & Critical Care",
+      "tags": [
+        "disaster medicine",
+        "hospital preparedness",
+        "missile attacks",
+        "patient safety",
+        "Jerusalem",
+        "trauma care"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most of the hospital's 1,066 beds held 729 patients that day. Only 127 patients could be sheltered in new fortified areas, mostly underground."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used one day's anonymised bed report from the hospital's computer system. It is a snapshot of who was inside at one moment, not a study that follows patients over time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may work in hospitals facing missile threats. Obstetric, pediatric and frail patients were identified as the most vulnerable groups, so they need protection plans."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This describes one hospital on one day. It shows the setup and who needed protection, but not how well the plans would work in a real attack."
+        }
+      ],
+      "caption": "This study looked at one hospital in Jerusalem, a major trauma center, on a single typical day. Of 1,066 beds, 729 were occupied, and only 127 patients were in new fortified areas, most of them underground. The obstetrics/gynecology and pediatrics departments together held 313 patients, and 71 were classified as frail or nursing dependent. The hospital's main building was built before ballistic missile threats were systematic, so it lacks shelter space for all patients at once. The authors use this snapshot to identify which groups would be most vulnerable and what protective steps were in place, but it does not measure outcomes in an actual attack.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that records information about a group at one single point in time, rather than following people over months or years."
+        },
+        {
+          "term": "Level 1 trauma center",
+          "definition": "The highest-level hospital unit for treating severe injuries, with full surgical, intensive care and specialist teams available around the clock."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:33.548Z"
+    },
+    {
+      "id": "pubmed-43211665",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211665/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104100",
+      "title": "Achieving equitable newborn care in Pakistan, including mortality trends, health-system readiness, and implementation priorities: a mixed-methods national case study.",
+      "hook": "Pakistan's newborns still face very high risk",
+      "plain_summary": "Pakistan's babies are still dying at high rates, and the problem seems to be getting care to them, not lack of plans.",
+      "emoji": "👶",
+      "specialty": "Pediatrics",
+      "tags": [
+        "neonatal care",
+        "Pakistan",
+        "global health",
+        "health systems",
+        "newborn mortality"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Newborn deaths in Pakistan fell only slightly from 2014 to 2021, from about 46 to 39 per 1,000 live births. Poorer, rural families faced higher risk."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers combined national health surveys, a review of government policies, a facility check of about 275 hospitals and clinics, a workshop with 12 experts, and 10 officials' interviews."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many newborn deaths could be avoided with known treatments. The study suggests that better staffing, supplies, and hospital care for sick newborns matter most."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a modelling study, so its estimate of about 209,000 deaths averted by 2035 is a projection, not a measured result. Facility data are also a snapshot."
+        }
+      ],
+      "caption": "Pakistan has one of the highest newborn mortality rates in the world, and it has declined only modestly since 2014. The study found that many policies and effective treatments already exist, but facilities often lack guidelines, medicines, equipment, and trained staff, especially in Balochistan and Gilgit Baltistan. Poorer, rural families and babies born to adolescent mothers or with short gaps between pregnancies faced higher risks. The authors estimate that scaling up a tailored package of newborn care, especially secondary-level hospital care, could avert about 209,000 deaths by 2035. These are modelled projections, not observed outcomes.",
+      "key_terms": [
+        {
+          "term": "Neonatal mortality",
+          "definition": "The number of babies who die within the first 28 days of life, usually reported per 1,000 live births."
+        },
+        {
+          "term": "Bottleneck analysis",
+          "definition": "A method for finding the specific steps in a health system that slow down or block delivery of care."
+        },
+        {
+          "term": "Mixed-methods study",
+          "definition": "Research that combines numerical data (such as surveys) with non-numerical data (such as interviews or document reviews)."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:28.500Z"
+    },
+    {
+      "id": "pubmed-43210545",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210545/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.49784",
+      "title": "Quality Improvement Collaborative for Pediatric Hypertension Care: A Stepped-Wedge, Cluster-Randomized Clinical Trial.",
+      "hook": "A big team effort didn't fix child blood pressure care",
+      "plain_summary": "A large US study tested whether group training helped doctors follow pediatric blood pressure guidelines, and it mostly didn't.",
+      "emoji": "🩺",
+      "specialty": "Pediatrics",
+      "tags": [
+        "pediatrics",
+        "high blood pressure",
+        "primary care",
+        "quality improvement",
+        "clinical trial",
+        "JAMA Network Open"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Only 1 of 10 targeted care goals improved. Doctors and nurses did not substantially follow pediatric blood pressure guidelines more often after joining the program. Missed recognition of high readings was the biggest problem."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A stepped-wedge cluster-randomized trial: US pediatric practice groups were randomly assigned to start the program right away or later. About 9,090 children with at least one high blood pressure reading were included."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Children with high blood pressure are often missed in primary care. This suggests that spotting elevated readings, and repeating them, is the step future programs should target first."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The study was cut from 24 months to 12 because of COVID-19, and patients were sampled consecutively rather than randomly. Some results were post hoc, so they are hypotheses, not proof."
+        }
+      ],
+      "caption": "This randomized trial tested a national quality improvement collaborative, a program where clinic teams share best practices, get feedback and analyze errors, for pediatric hypertension care in US primary care practices. Practices were randomly assigned to start immediately or later, and an extra phase added pediatric hypertension specialists for one cohort. Across 10 prespecified guideline measures, only one improved. Adherence to the blood pressure measurement algorithm rose from 3.0% to 11.6% and then 19.0%, but the overall program did not substantially improve guideline adherence. Analyses found that failing to recognize elevated blood pressure was the most common error, and that when it was recognized, counseling, follow-up and diagnosis were more likely. The study was terminated early due to COVID-19, so its conclusions should be read with that limitation in mind.",
+      "key_terms": [
+        {
+          "term": "Hypertension",
+          "definition": "High blood pressure; a persistently elevated force of blood against artery walls that raises the risk of heart and vascular disease."
+        },
+        {
+          "term": "Cluster-randomized trial",
+          "definition": "A study where groups (such as whole clinics) rather than individual patients are randomly assigned to different interventions."
+        },
+        {
+          "term": "Guideline adherence",
+          "definition": "How closely clinicians follow recommended, evidence-based steps for diagnosing and treating a condition."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:28.316Z"
+    },
+    {
+      "id": "pubmed-43211662",
+      "source": "PubMed",
+      "journal": "The Lancet Public Health",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211662/",
+      "doiUrl": "https://doi.org/10.1016/S2468-2667(26)00252-5",
+      "title": "National-level regulation of e-cigarettes, heated tobacco products, nicotine pouches, and combustible tobacco in high-income countries: a comparative policy review.",
+      "hook": "Are new nicotine products regulated fairly across rich countries?",
+      "plain_summary": "A review checked laws in 51 wealthy countries on vapes, heated tobacco, and nicotine pouches.",
+      "emoji": "🚭",
+      "specialty": "Public Health",
+      "tags": [
+        "tobacco",
+        "e-cigarettes",
+        "nicotine pouches",
+        "health policy",
+        "regulation"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Rules for new nicotine products vary widely. Heated tobacco and e-cigarettes were banned or not allowed in five countries each, while nicotine pouches were banned or not allowed in 14."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers mapped national laws in 51 high-income countries as of February 2026. They compared rules for newer products with regular cigarettes across eight areas, such as warnings and minimum age."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors often advise patients on these products, so it helps to know how strictly each country controls them. Patchy rules can confuse both patients and clinicians."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a review of laws on paper, not a study of health outcomes. It shows what rules exist, not whether they reduce harm or use."
+        }
+      ],
+      "caption": "Researchers reviewed legally binding national rules in 51 high-income countries as of February 2026. They looked at heated tobacco products, e-cigarettes, nicotine pouches, and regular cigarettes across eight regulatory areas. Rules differed a lot: many countries banned or did not authorise heated tobacco products and e-cigarettes, and far more banned nicotine pouches. Flavour restrictions were strongest for heated tobacco in the European Union, while e-cigarette flavours were often unrestricted. The authors conclude that clearer, more consistent, product-specific policies are needed. The study describes laws rather than health effects.",
+      "key_terms": [
+        {
+          "term": "Heated tobacco product",
+          "definition": "A device that heats tobacco to produce nicotine vapour without burning it, unlike a regular cigarette."
+        },
+        {
+          "term": "Nicotine pouch",
+          "definition": "A small pouch placed between the lip and gum that releases nicotine, without tobacco leaves or smoke."
+        },
+        {
+          "term": "Combustible tobacco",
+          "definition": "Tobacco that is burned, such as regular cigarettes, releasing smoke."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:27.948Z"
+    },
+    {
+      "id": "pubmed-43206257",
+      "source": "PubMed",
+      "journal": "Journal of the Formosan Medical Association",
+      "country": "🇹🇼",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206257/",
+      "doiUrl": "https://doi.org/10.1016/j.jfma.2026.12.019",
+      "title": "The Taiwan Research Initiative on Chronic Total Occlusion (TRIO-CTO) - The first multi-center CTO registry in Taiwan.",
+      "hook": "Blocked heart arteries reopened in Taiwan with high success",
+      "plain_summary": "A large Taiwanese registry tracked how often doctors could reopen fully blocked heart arteries, and what made it harder.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart disease",
+        "coronary artery",
+        "Taiwan",
+        "registry",
+        "angioplasty",
+        "kidney disease"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Doctors reopened fully blocked heart arteries in about 83 out of 100 attempts (82.7%), with complications in under 2%. Success was similar to international registries."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A registry: researchers collected records of 2,167 procedures from three high-volume Taiwanese centres between 2016 and 2025. Patients had a mean age of 63.7 and 86% were male."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blocked arteries are common and harder to open in patients with kidney problems. Future doctors should know that the shape and features of the blockage, not kidney function alone, shaped success."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a registry, which records real-world care without randomly assigning treatments. It shows associations, not proof of what caused success or failure."
+        }
+      ],
+      "caption": "This study describes TRIO-CTO, the first multicentre registry of chronic total occlusion procedures in Taiwan. A chronic total occlusion is a long-standing complete blockage of a heart artery. Researchers reviewed 2,167 procedures from three high-volume centres between 2016 and 2025. About 83% of attempts succeeded, with a complication rate of 1.8%, comparable to international registries. Failure was linked to lesion features such as calcification, longer blockages and fewer collateral channels, while kidney insufficiency was present in 29% of patients but was not itself the main driver. The authors note that this is an observational registry, so findings describe patterns rather than prove cause.",
+      "key_terms": [
+        {
+          "term": "Chronic total occlusion (CTO)",
+          "definition": "A complete blockage of a coronary artery that has been present for at least about three months."
+        },
+        {
+          "term": "Collateral channels",
+          "definition": "Small natural side vessels that can carry blood around a blocked artery."
+        },
+        {
+          "term": "Registry",
+          "definition": "A database that systematically records patients and treatments in routine care to track outcomes."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:37.850Z"
+    },
+    {
+      "id": "pubmed-43196760",
+      "source": "PubMed",
+      "journal": "Israel Medical Association Journal",
+      "country": "🇮🇱",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196760/",
+      "doiUrl": null,
+      "title": "Maintaining Hospital Operations Under Missile Attack: Lessons Learned.",
+      "hook": "How a hospital kept running during missile attacks",
+      "plain_summary": "An Israeli hospital moved patients underground during missile attacks and kept most routine care going.",
+      "emoji": "🏥",
+      "specialty": "Public Health",
+      "tags": [
+        "Disaster Medicine",
+        "Hospital Preparedness",
+        "Israel",
+        "War Medicine",
+        "Health Systems"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "During three military operations, patients were moved to protected underground areas within about 10 to 15 hours. Most outpatient clinics kept running, at roughly 70 to 80 percent of normal."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a review of operational records from one hospital's command center and nearby hospitals. It describes what happened, rather than comparing patients in a controlled experiment."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may work in hospitals under threat. Planning ahead, like having shelters and backup telemedicine, can help keep patients safe and treatments on schedule."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is one hospital in a specific wartime setting, and it is a report of experience. It does not prove that the same approach would work everywhere."
+        }
+      ],
+      "caption": "Rambam Health Care Campus, the main hospital in northern Israel, uses a large fortified underground facility. During three periods of war, it moved hospitalized patients into protected areas within roughly 10 to 15 hours. Protected spaces allowed 70 to 80 percent of outpatient services to continue, along with essential surgery, and telemedicine and home hospital care expanded. The authors say hospital preparedness is essential for safe care, and they call for systematic measurement of patient safety and staff burnout in underground facilities. The study is a descriptive report from operational records, not a controlled comparison.",
+      "key_terms": [
+        {
+          "term": "Telemedicine",
+          "definition": "Providing medical care remotely, usually through video calls or phone consultations, instead of in person."
+        },
+        {
+          "term": "Burnout",
+          "definition": "A state of physical and emotional exhaustion caused by long-term stress, often at work."
+        },
+        {
+          "term": "Tertiary center",
+          "definition": "A large specialist hospital that provides complex care and serves as a referral point for a region."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:37.255Z"
+    },
+    {
+      "id": "pubmed-43212038",
+      "source": "PubMed",
+      "journal": "BMJ Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212038/",
+      "doiUrl": "https://doi.org/10.1136/bmjgh-2026-024434",
+      "title": "Mpox vaccination in Africa: lessons from the first year of a continental emergency response.",
+      "hook": "Africa's fight against mpox: what a year taught us",
+      "plain_summary": "A review of how African countries rolled out mpox vaccines, and why getting doses there was not enough.",
+      "emoji": "💉",
+      "specialty": "Public Health",
+      "tags": [
+        "mpox",
+        "vaccination",
+        "Africa",
+        "global health",
+        "emergency response",
+        "health equity"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Over five million mpox vaccine doses reached 16 African countries, and more than two million were given. Vaccines arrived late, and use varied widely between countries."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a review of the first year of Africa's continental mpox vaccine response, from August 2024 to December 2025. It looked at delivery, approvals, and how countries used the doses, rather than testing a treatment on patients."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will see that having vaccines is not the same as getting them into arms fast. Approvals, funding, surveillance and local staffing all shape whether people are protected in time."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a report on one region's response, not a controlled test of whether the vaccine works in Africa. The authors note that African data on effectiveness and safety were still limited."
+        }
+      ],
+      "caption": "This BMJ Global Health paper reviews the first year of Africa's mpox vaccine response, after a resurgence driven by clade Ib strain spreading between people. African countries only gained access to vaccines after a second emergency declaration in 2024, despite earlier use elsewhere. Between August 2024 and December 2025, over five million doses reached 16 countries, with more than two million administered. The authors conclude that equitable access alone is insufficient; rapid deployment also needs advance funding, faster regulatory pathways, stronger surveillance and implementation research.",
+      "key_terms": [
+        {
+          "term": "Pharmacovigilance",
+          "definition": "The ongoing monitoring of medicines and vaccines after release to detect rare or unexpected side effects."
+        },
+        {
+          "term": "Clade Ib",
+          "definition": "A genetic lineage of the mpox virus, associated in this study with sustained spread between humans."
+        },
+        {
+          "term": "Surveillance",
+          "definition": "Systematic collection and tracking of disease cases to spot outbreaks and guide public health action."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:37.631Z"
+    },
+    {
+      "id": "pubmed-43204792",
+      "source": "PubMed",
+      "journal": "Journal of Clinical Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204792/",
+      "doiUrl": "https://doi.org/10.1200/JCO-26-00019",
+      "title": "Telisotuzumab Adizutecan (Temab-A, ABBV-400), a Novel c-Met Protein-Targeting Antibody-Drug Conjugate, in Advanced Non-Small Cell Lung Cancer: Results From a Phase I Trial.",
+      "hook": "A new targeted lung cancer drug shows promise",
+      "plain_summary": "A new targeted drug shrank lung tumors in many patients, though it also caused some serious side effects.",
+      "emoji": "🫁",
+      "specialty": "Oncology",
+      "tags": [
+        "lung cancer",
+        "targeted therapy",
+        "antibody-drug conjugate",
+        "phase I trial",
+        "NSCLC"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About half of patients with EGFR-wildtype lung cancer had their tumors shrink (50%), and about 63% of EGFR-mutant patients did. Squamous lung cancer responded far less (16%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A phase I trial: 114 patients with advanced non-small cell lung cancer got the drug through an IV every three weeks. Its main goal was checking safety and dosing, not proving it works better."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "This drug targets a protein called c-Met on cancer cells, a newer approach. It hints at a treatment option for patients who run out of standard choices."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was an early-stage study with no comparison group, so it cannot show the drug beats current treatments. Side effects were common, and 3% of patients died from lung inflammation linked to the drug."
+        }
+      ],
+      "caption": "This early-stage phase I trial tested telisotuzumab adizutecan, an antibody-drug conjugate that delivers a cancer-killing agent to cells carrying the c-Met protein, in 114 patients with advanced non-small cell lung cancer. Tumors shrank in about half of patients with EGFR-wildtype disease and about 63% with EGFR-mutant disease, with responses lasting roughly 5 to 10 months. Side effects were frequent, including anemia, nausea and lung inflammation (pneumonitis), and three patients died from pneumonitis. Because the study had no control group and was designed mainly to assess safety, larger randomised trials are needed before drawing firm conclusions about benefit.",
+      "key_terms": [
+        {
+          "term": "Phase I trial",
+          "definition": "The earliest stage of testing a drug in people, mainly to check safety and the right dose, usually in a small group."
+        },
+        {
+          "term": "Antibody-drug conjugate",
+          "definition": "A drug made of an antibody that seeks out cancer cells, linked to a toxic payload that is delivered directly to those cells."
+        },
+        {
+          "term": "Pneumonitis",
+          "definition": "Inflammation of lung tissue, which can be a side effect of some cancer treatments and can be serious."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:38.065Z"
+    },
+    {
+      "id": "pubmed-43211659",
+      "source": "PubMed",
+      "journal": "The Lancet Diabetes & Endocrinology",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211659/",
+      "doiUrl": "https://doi.org/10.1016/S2213-8587(26)00283-4",
+      "title": "Efficacy and safety of oral ribupatide (HRS9531) in Chinese adults with obesity: a multicentre, randomised, double-blind, placebo-controlled, phase 2 trial.",
+      "hook": "A new weight-loss pill shows promise",
+      "plain_summary": "A daily pill helped adults with obesity in China lose more weight than a dummy pill over six months.",
+      "emoji": "💊",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "obesity",
+        "weight loss",
+        "oral medicine",
+        "randomised trial",
+        "GLP-1",
+        "China"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People taking the higher doses of the daily pill lost about 9 to 12 percent of their body weight over 26 weeks. Those on dummy pills lost about 2 percent. (Placebo-adjusted difference: about 9.2 to 9.7 percent at the 25 and 50 mg doses.)"
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: 166 adults with obesity in China were split by chance into four groups, three getting different doses of the pill and one getting a placebo, for 26 weeks. Neither the participants nor the researchers knew who got what."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "This is an early-stage study of a pill version of a drug class already used as an injection. If later trials confirm it, a daily pill could offer an easier option for people with obesity."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a small, short study run only in China, with no follow-up beyond 26 weeks. It shows weight loss in trial conditions, not yet whether the pill is safe or effective over years."
+        }
+      ],
+      "caption": "Researchers tested a daily oral form of ribupatide, a drug that acts on two gut hormone receptors (GLP-1 and GIP), in 166 Chinese adults with obesity who did not have diabetes. Over 26 weeks, the 25 mg and 50 mg doses led to roughly 11 to 12 percent average weight loss, compared with about 2 percent in the placebo group. Gastrointestinal side effects were mostly mild to moderate, and no one stopped treatment because of them. Only one serious event was judged possibly related to the drug, and there were no deaths. The authors conclude the results support moving to larger phase 3 trials, which are needed before any approval.",
+      "key_terms": [
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to treatment or control groups by chance, which helps make fair comparisons."
+        },
+        {
+          "term": "Placebo",
+          "definition": "An inactive dummy treatment given to a control group so results can be compared against doing nothing active."
+        },
+        {
+          "term": "Phase 2 trial",
+          "definition": "An early-stage drug study that tests whether a treatment works and how safe it is in a modest number of people."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:42.831Z"
+    },
+    {
+      "id": "pubmed-43205460",
+      "source": "PubMed",
+      "journal": "Chinese Medical Journal",
+      "country": "🇨🇳",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205460/",
+      "doiUrl": "https://doi.org/10.1097/CM9.0000000000004354",
+      "title": "Manipulation of evolving early-life gut phageome against pediatric diseases.",
+      "hook": "Tiny gut viruses may shape children's health",
+      "plain_summary": "A review of how viruses living in newborns' guts develop and may influence childhood illness.",
+      "emoji": "🦠",
+      "specialty": "Pediatrics",
+      "tags": [
+        "gut virome",
+        "phageome",
+        "early-life health",
+        "pediatrics",
+        "microbiome",
+        "bacteriophage",
+        "precision medicine"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Viruses in a baby's gut start out unstable, then settle into a stable, individual community. The authors argue that imbalances in these viruses may help drive digestive, immune, respiratory, neurological and metabolic diseases."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review, not a new experiment. The authors summarised existing research on gut viruses in infants and children, including factors such as birth method, maternal transmission, diet and environmental exposures."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Gut viruses could become useful signals for diagnosing illness. Possible future treatments include restoring the gut ecosystem and phage therapy, which uses viruses that target harmful bacteria."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "As a review of existing studies, this cannot prove these viruses cause disease. Much of the evidence is early, and the proposed therapies are not yet established treatments."
+        }
+      ],
+      "caption": "This review looks at the viruses that live in the gut during early childhood, a area of research the authors describe as largely unexplored. It describes how this viral community moves from an unstable state to a stable, individual one as children grow. The authors discuss factors that shape it, including birth method, maternal transmission, diet and environment. They report that disturbances in these viruses may be linked to problems across the digestive, immune, respiratory, neurological and metabolic systems. They suggest viral patterns could guide precision medicine and that restoring the gut ecosystem or using phage therapy might become future options, though these ideas still need testing.",
+      "key_terms": [
+        {
+          "term": "Phage (bacteriophage)",
+          "definition": "A virus that infects and replicates inside bacteria, rather than human cells."
+        },
+        {
+          "term": "Dysbiosis",
+          "definition": "An imbalance in the normal community of microbes living in the body."
+        },
+        {
+          "term": "Phageome",
+          "definition": "The full collection of phages (bacteria-infecting viruses) living in a particular environment, such as the gut."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:46.022Z"
+    },
+    {
+      "id": "pubmed-43196759",
+      "source": "PubMed",
+      "journal": "Israel Medical Association Journal",
+      "country": "🇮🇱",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196759/",
+      "doiUrl": null,
+      "title": "A Four-Phase Emergency Operations Model for Sustained Underground Hospital Management During Prolonged Missile Attacks.",
+      "hook": "How one hospital kept running underground during missile attacks",
+      "plain_summary": "A hospital in Israel moved patients and staff underground for weeks and kept most care going.",
+      "emoji": "🏥",
+      "specialty": "Emergency & Critical Care",
+      "tags": [
+        "hospital preparedness",
+        "emergency planning",
+        "missile attacks",
+        "disaster medicine",
+        "hospital operations"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "During two conflicts, 49 of 53 inpatient departments moved to protected underground areas. The move got faster, from 7 hours down to 5. Hospital care continued for over 40 days."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective descriptive report: researchers looked back at what one large hospital, Tel Aviv Sourasky Medical Center, did during two operations and reviewed its key indicators."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Most hospital plans cover short emergencies. This shows that long crises need a structured plan with central command, flexible beds, home care and digital tools."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is one hospital's experience, described without comparison groups. It shows what was done and how it went, but not which steps caused the results."
+        }
+      ],
+      "caption": "This report describes how Tel Aviv Sourasky Medical Center ran its emergency operations during two prolonged missile-attack periods. Nearly all inpatient departments moved to protected underground facilities, and the transfer time dropped from 7 to 5 hours. During one operation, underground care continued for over 40 consecutive days, including surgery, intensive care, maternity and emergency services. The authors propose a four-phase model combining central command, flexible capacity, alternative care such as hospital-at-home, and digital decision support. Because it is a descriptive review of a single hospital, it offers a framework to consider rather than proof of what works best.",
+      "key_terms": [
+        {
+          "term": "Retrospective descriptive report",
+          "definition": "A study that looks back at past events and describes what happened, without testing a treatment or comparing groups."
+        },
+        {
+          "term": "Decongestion",
+          "definition": "Reducing crowding in a hospital area by discharging or transferring patients to free up space and staff."
+        },
+        {
+          "term": "Hospital-at-home",
+          "definition": "A care pathway where patients receive hospital-level treatment in their own homes instead of staying in a hospital bed."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:42.465Z"
+    },
+    {
+      "id": "pubmed-43203490",
+      "source": "PubMed",
+      "journal": "JAMA",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203490/",
+      "doiUrl": "https://doi.org/10.1001/jama.2026.24620",
+      "title": "What Internet Surveys Can Tell Us About Health, Trust, and the Verification Gap: A Conversation With Katherine Ognyanova.",
+      "hook": "How people really trust AI for health answers",
+      "plain_summary": "A JAMA podcast explores how people use and trust AI chatbots, drawing on national surveys and chatbot conversations.",
+      "emoji": "🤖",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "AI",
+        "health information",
+        "trust",
+        "surveys",
+        "chatbots",
+        "JAMA podcast"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This JAMA podcast discusses how people use and trust AI, based on national surveys and chatbot conversations. The abstract does not report specific numerical results."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a podcast conversation between JAMA's AI editor Roy Perlis and researcher Katherine Ognyanova, not a formal study. It draws on national surveys and chatbot conversations."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors will increasingly meet patients who got health advice from chatbots. Knowing how people trust AI helps you understand what patients may already believe."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The source is a short discussion summary, so it gives no data, sample sizes, or findings to check. Treat it as an overview, not evidence."
+        }
+      ],
+      "caption": "This JAMA+ AI Conversations podcast features JAMA's AI editor Roy Perlis and Rutgers communication researcher Katherine Ognyanova. They discuss how people use and trust AI, drawing on national surveys and chatbot conversations. The episode is a conversation rather than a formal research study. The source text does not report specific results, sample sizes, or methods. It is most useful as background on public attitudes toward AI in health contexts.",
+      "key_terms": [
+        {
+          "term": "Survey",
+          "definition": "A research method that asks many people the same questions to learn about their opinions, habits, or experiences."
+        },
+        {
+          "term": "Chatbot",
+          "definition": "A computer program that holds a text conversation with a user, often using artificial intelligence."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:41.503Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.14.26370459",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-16",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370459v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.14.26370459",
+      "title": "NONLINEAR DYNAMICS OF HEART RATE VARIABILITY IN PATIENTS WITH PHARMACOLOGICALLY CONTROLLED HYPERTENSION",
+      "hook": "Blood pressure pills may not fully fix heart rhythm",
+      "plain_summary": "Even people on blood pressure medicine may have heart rhythm patterns that look different from healthy people's.",
+      "emoji": "💓",
+      "specialty": "Cardiology",
+      "tags": [
+        "hypertension",
+        "heart rate variability",
+        "autonomic nervous system",
+        "preprint",
+        "cross-sectional study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People with hypertension on one blood pressure medicine showed heart-rhythm patterns that differed from healthy adults. Their heart rhythm looked less complex, suggesting leftover nerve control changes."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional study: researchers measured people at one point in time. They compared 37 healthy adults with 31 treated hypertensive patients aged 30 to 60, recording heartbeats lying down and standing."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blood pressure can look controlled while the heart's automatic nerve control still differs. Future doctors may need better tools to spot this hidden imbalance in treated patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a small preprint that has not been peer reviewed. It shows an association, not proof that treatment fails or that these patterns cause harm."
+        }
+      ],
+      "caption": "This preprint studied heart rate variability, meaning the small natural changes in time between heartbeats, in 68 adults aged 30 to 60. Thirty-one people with hypertension taking one blood pressure medicine were compared with 37 healthy controls, both lying down and standing. The hypertensive group showed patterns suggesting more sympathetic (stress-type) activity and less parasympathetic (rest-type) activity, along with lower complexity scores. The authors argue that these nonlinear measures reveal differences that standard measures missed. Because the study is small, cross-sectional and not yet peer reviewed, the findings need confirmation in larger studies.",
+      "key_terms": [
+        {
+          "term": "Heart rate variability",
+          "definition": "The natural variation in the time between heartbeats, which reflects how the nervous system adjusts the heart moment to moment."
+        },
+        {
+          "term": "Parasympathetic",
+          "definition": "The part of the nervous system that slows the heart and supports rest and recovery."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures people at a single point in time, so it can show links but not cause and effect."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:50.262Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.14.26370475",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-16",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370475v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.14.26370475",
+      "title": "How long is enough? Optimal duration and acceptability of sleep and symptom monitoring in people with MS: a mixed-methods study",
+      "hook": "Wearing a sleep tracker for two weeks works well",
+      "plain_summary": "Researchers tested how long people with MS can wear sleep trackers and log symptoms, and whether they found it doable.",
+      "emoji": "⌚",
+      "specialty": "Neurology",
+      "tags": [
+        "multiple sclerosis",
+        "sleep",
+        "wearable devices",
+        "preprint",
+        "monitoring"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most people with MS were happy to wear sleep trackers and log symptoms. Ten to 14 days of data gave very good reliability for most measures."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Forty-three people with MS wore activity monitors on their wrist and filled in a sleep diary and symptom tracker for 21 days. Forty completed the study. Researchers also collected feedback from participants, which they analysed in words and themes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future studies and clinical trials need reliable data, so knowing how many days to monitor helps plan them. This also suggests patients can realistically track their own symptoms."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not been peer reviewed yet. Adherence dropped in the third week, and the sample was small, so results may not apply everywhere."
+        }
+      ],
+      "caption": "This mixed-methods preprint studied 43 people with multiple sclerosis who wore actigraphs and recorded sleep and symptoms for 21 days, with 40 completing the study. Most participants rated the tools as good to excellent and said they would use them again. Adherence was high in the first two weeks but declined in the third. The authors found that 10 to 14 days of data gave very good reliability for most sleep and symptom measures, which may suit clinical trials. Because the study has not been peer reviewed and is small, the findings should be treated as preliminary.",
+      "key_terms": [
+        {
+          "term": "Actigraph",
+          "definition": "A small wrist-worn device that measures movement over time, used to estimate when a person is sleeping and awake."
+        },
+        {
+          "term": "Intraclass correlation coefficient (ICC)",
+          "definition": "A number from 0 to 1 showing how consistent repeated measurements are; values of 0.8 or higher indicate very good reliability."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:50.211Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.14.26370481",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-16",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370481v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.14.26370481",
+      "title": "TACO: Leveraging Trans-Ancestry Gene Co-Regulation for Transcriptome-Wide Association Studies",
+      "hook": "A new tool finds disease genes across more populations",
+      "plain_summary": "Scientists built a computer method that spots genes linked to disease in people from different backgrounds.",
+      "emoji": "🧬",
+      "specialty": "Genetics",
+      "tags": [
+        "genetics",
+        "TWAS",
+        "gene expression",
+        "diversity",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The new method, called TACO, found more genes linked to disease that held up when tested again, compared with methods analysing one ancestry group at a time. It worked in East Asian and African populations."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used existing summary statistics (combined results from genetic studies) rather than new patients. They tested the method in computer simulations and then applied it to real East Asian and African datasets."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Most genetic studies have focused on people of European ancestry. Methods that work across ancestries could help future doctors find drug targets that apply to more of the world's population."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not been peer reviewed. Findings are computational, and linked genes still need lab and clinical testing before they could be treated as true drug targets."
+        }
+      ],
+      "caption": "This preprint describes TACO, a statistical framework for transcriptome-wide association studies (TWAS), which look for genes whose activity is linked to disease. TACO borrows information across ancestry groups and separates gene effects from pleiotropy, where one genetic variant affects several traits. In simulations it controlled false positives and improved power. Applied to East Asian and African datasets, it identified more replicable gene-trait associations than single-ancestry analyses. The authors also linked findings to single-cell data and druggable pathways. Because the work has not been peer reviewed and relies on computational predictions, its results should be treated as hypotheses for further testing.",
+      "key_terms": [
+        {
+          "term": "Transcriptome-wide association study (TWAS)",
+          "definition": "A method that tests whether genes with higher or lower activity (expression) are statistically linked to a disease, using genetic data."
+        },
+        {
+          "term": "Pleiotropy",
+          "definition": "When a single gene or genetic variant influences more than one trait or disease."
+        },
+        {
+          "term": "Summary statistics",
+          "definition": "Condensed results from a genetic study, such as effect sizes and p-values, that can be reused without access to individual patient data."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:50.241Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.14.26370480",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-16",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370480v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.14.26370480",
+      "title": "Risk of Critical Illness in Older and Younger Adults at the Same Emergency Severity Index Level: A 5-Hospital Cohort Study",
+      "hook": "Older patients may be sicker than triage suggests",
+      "plain_summary": "A large study found older ER patients were more often critically ill than younger ones given the same triage level.",
+      "emoji": "🏥",
+      "specialty": "Emergency & Critical Care",
+      "tags": [
+        "emergency medicine",
+        "triage",
+        "older adults",
+        "preprint",
+        "critical illness"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "At the same triage level, older adults were about 2.5 times as likely to become critically ill as younger adults. This held even when their vital signs looked normal."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cohort study: about 444,000 first ER visits at 5 hospitals from 2022 to 2024 were looked at backward in records. Older adults (65+) were compared with younger adults (18 to 64) at each triage level."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Triage scores guide who gets seen first. If they underestimate older patients, reassessing them sooner could catch deterioration earlier."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. It shows an association, not proof that triage is wrong or that earlier checks would change outcomes."
+        }
+      ],
+      "caption": "Researchers at five hospitals reviewed about 444,000 first emergency visits from 2022 to 2024. At triage level 3, older adults were critically ill at about 2.5 times the rate of younger adults, and this held even with normal vital signs. Critical illness was defined as intensive care within 24 hours or early death. The authors conclude the Emergency Severity Index may understate risk in older adults and suggest earlier reassessment be considered. This is a retrospective preprint that has not been peer reviewed, so the findings are preliminary.",
+      "key_terms": [
+        {
+          "term": "Emergency Severity Index (ESI)",
+          "definition": "A 1 to 5 triage scale used in emergency departments to rank how urgently a patient needs care."
+        },
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows or reviews groups of people defined by an exposure, such as age, to compare outcomes."
+        },
+        {
+          "term": "Risk ratio",
+          "definition": "How many times more likely an outcome is in one group compared with another; 2 means twice as likely."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-19T11:10:49.700Z"
+    },
     {
       "id": "pubmed-43205724",
       "source": "PubMed",
@@ -16531,1187 +17707,6 @@
       "aiSummary": true,
       "model": "claude-haiku-5-5",
       "addedAt": "2026-12-04T06:29:58.124Z"
-    },
-    {
-      "id": "pubmed-43118769",
-      "source": "PubMed",
-      "journal": "Clinics",
-      "country": "🇧🇷",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118769/",
-      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101234",
-      "title": "Human milk-derived immunoglobulin A in newborns undergoing gastroschisis surgery: a therapeutic approach to postoperative care.",
-      "hook": "A milk-based boost for babies after belly surgery",
-      "plain_summary": "Researchers tested whether extra immune proteins from breast milk help newborns recover after gastroschisis surgery, a belly wall defect repair.",
-      "emoji": "🍼",
-      "specialty": "Pediatrics",
-      "tags": [
-        "gastroschisis",
-        "newborn care",
-        "breast milk",
-        "gut microbiome",
-        "immune nutrition"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Babies who were exclusively breastfed after feeding began tended to leave hospital sooner and needed less IV feeding. Sepsis was linked to longer stays, especially in mixed-diet babies."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A small pilot trial of 40 newborns having simple gastroschisis repair. Babies were split by chance into groups; one got breast milk immune proteins, the other got distilled water, and neither staff nor parents knew which."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Feeding choices after surgery may influence infection risk and gut bacteria in these babies. Future doctors may need to coordinate feeding plans carefully with surgical and nursing teams."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a small pilot with only 40 babies, and feeding groups were not randomly assigned. The results show links, not proof that breastfeeding caused the better outcomes."
-        }
-      ],
-      "caption": "This small double-blind, placebo-controlled pilot study looked at newborns recovering from simple gastroschisis repair, a surgery to close a belly wall opening. It compared a supplement of immune proteins from human milk with distilled water, and also tracked how babies were fed. Exclusive breastfeeding was associated with shorter hospital stays, less time on IV nutrition, higher fecal immune protein levels, and a gut bacteria profile with more diversity. Sepsis was linked to longer hospital stays, but the study was small and observational in its feeding comparisons, so these findings are hypothesis-generating rather than definitive.",
-      "key_terms": [
-        {
-          "term": "Gastroschisis",
-          "definition": "A birth defect where the baby's intestines protrude through an opening beside the belly button, usually repaired by surgery after birth."
-        },
-        {
-          "term": "Sepsis",
-          "definition": "A dangerous, whole-body reaction to infection that can damage organs."
-        },
-        {
-          "term": "Parenteral nutrition",
-          "definition": "Feeding given directly into a vein through an IV, bypassing the gut."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:29:52.456Z"
-    },
-    {
-      "id": "pubmed-43132220",
-      "source": "PubMed",
-      "journal": "Hellenic Journal of Cardiology",
-      "country": "🇬🇷",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132220/",
-      "doiUrl": "https://doi.org/10.1016/j.hjc.2026.11.005",
-      "title": "Development and Internal Validation of a Machine-Learning Model for Technical Success in Chronic Total Occlusion Percutaneous Coronary Intervention.",
-      "hook": "A new tool to predict heart blockage fixes",
-      "plain_summary": "Researchers built a computer model that guesses whether doctors can open a fully blocked heart artery, slightly better than current scoring tools.",
-      "emoji": "🫀",
-      "specialty": "Cardiology",
-      "tags": [
-        "heart disease",
-        "coronary angioplasty",
-        "machine learning",
-        "chronic total occlusion",
-        "predictive model"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "A computer model predicted whether doctors could open a fully blocked heart artery a bit better than existing scores. It was only modestly more accurate, not dramatically so."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers reviewed about 20,700 procedures from a large international registry. They used 80% of the cases to train the model and 20% to test it, checking accuracy on cases it had not seen."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Doctors must judge early whether a blocked artery is worth trying to open. Better predictions could help them choose the safest plan for each patient before starting the procedure."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The model has not yet been tested in other hospitals or groups of patients. Outside testing is needed before it is used in real care."
-        }
-      ],
-      "caption": "Chronic total occlusion is a heart artery that is fully blocked for a long time. Opening it with a thin wire and balloon or stent is called percutaneous coronary intervention (PCI), and it does not always succeed. Researchers analysed 20,728 procedures from the PROGRESS-CTO registry and built a machine-learning model using five angiographic features seen on X-ray images of the arteries. The model predicted success modestly better than three established scores, with an area under the curve of 0.693 on held-out data. Logistic regression using the same five variables performed similarly, suggesting the useful information lies in those variables. The model still requires external validation before clinical use.",
-      "key_terms": [
-        {
-          "term": "Chronic total occlusion",
-          "definition": "A heart artery that has been completely blocked for at least three months, so no blood flows through it."
-        },
-        {
-          "term": "Area under the curve (AUC)",
-          "definition": "A score from 0.5 (guessing) to 1.0 (perfect) showing how well a test separates successful cases from unsuccessful ones."
-        },
-        {
-          "term": "Machine learning",
-          "definition": "A way for computers to find patterns in large datasets and use them to make predictions, rather than following fixed rules."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:30:02.342Z"
-    },
-    {
-      "id": "pubmed-43127206",
-      "source": "PubMed",
-      "journal": "Internal Medicine (Japan)",
-      "country": "🇯🇵",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43127206/",
-      "doiUrl": "https://doi.org/10.2169/internalmedicine.8536-26",
-      "title": "Treatment with Amivantamab in Advanced Non-Small Cell Lung Cancer Harboring a Novel EGFR Exon 20 Insertion Mutation (p.H773delinsQC) Identified by GenMineTOP.",
-      "hook": "Gene testing found a rare lung cancer change",
-      "plain_summary": "In one patient, deeper tumor testing found a rare mutation, and a targeted drug held the cancer steady.",
-      "emoji": "🧬",
-      "specialty": "Oncology",
-      "tags": [
-        "lung cancer",
-        "genetic testing",
-        "targeted therapy",
-        "case report",
-        "EGFR mutation"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In one patient, the lung cancer stopped growing on scans after two treatment cycles. Side effects were mild, mainly a skin rash."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a case report, a detailed write-up of one patient: a 40-year-old woman who never smoked, with lung cancer that returned after surgery and chemotherapy. Doctors sequenced her tumor's genes."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Standard tests can miss some gene changes, so deeper testing may be worth considering when results come back negative. It also hints that a targeted drug may help this rare type of change."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a single patient, so it cannot prove the treatment works or predict results for others. Larger studies are needed."
-        }
-      ],
-      "caption": "A 40-year-old woman who had never smoked developed lung cancer that spread after surgery and chemotherapy. Her original tumor tests found no treatable changes, so doctors ran a broader genetic analysis on her stored surgical sample. That analysis identified a rare, previously unreported insertion in the EGFR gene. Treatment with chemotherapy plus a targeted antibody drug led to stable disease after two cycles, with only mild, manageable rash as a side effect. The authors argue that broader genetic testing can help when standard tests come back negative. Because this is a single case report, it cannot show how well the treatment works in other patients.",
-      "key_terms": [
-        {
-          "term": "EGFR exon 20 insertion",
-          "definition": "An extra piece of DNA added within part of the EGFR gene, which can drive cancer growth and sometimes responds to targeted drugs."
-        },
-        {
-          "term": "Stable disease",
-          "definition": "A cancer response category meaning the tumor neither shrank enough nor grew enough to count as progression on scans."
-        },
-        {
-          "term": "Comprehensive genomic profiling",
-          "definition": "A broad lab test that reads many cancer-related genes at once to find mutations that may be treatable."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:30:06.452Z"
-    },
-    {
-      "id": "pubmed-43101417",
-      "source": "PubMed",
-      "journal": "Acta Medica Philippina",
-      "country": "🇵🇭",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43101417/",
-      "doiUrl": "https://doi.org/10.47895/amp.v60i20.13767",
-      "title": "Agreement and Test Duration of a Revised Modified Hughson-Westlake Down-Up Procedure for Pure-Tone Audiometry: A Method-Comparison Study.",
-      "hook": "A quicker way to run hearing tests",
-      "plain_summary": "Researchers tested a shorter hearing test method and found it gives similar results in less time.",
-      "emoji": "👂",
-      "specialty": "Eyes, Ears & Nose",
-      "tags": [
-        "hearing test",
-        "audiometry",
-        "ENT",
-        "method comparison",
-        "clinical research"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "A slightly shorter version of a standard hearing test gave results very close to the original. Testing took about 1.5 minutes less, roughly 22% quicker."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "30 adults aged 18 to 60 took both test versions, in random order. This was a method-comparison study: the same people were tested both ways so the results could be lined up directly."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Hearing tests are among the most common ear checks you will see. A reliable, faster method could free up clinic time without changing the results much."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Only 30 healthy volunteers were tested, so results may not apply to children or people with ear problems. Individual readings still varied by up to about 12 dB either way."
-        }
-      ],
-      "caption": "Researchers compared the standard manual hearing test with a revised version that cuts one repeated step. They tested 30 adults with healthy ears, with each person taking both versions in random order. Across 600 paired measurements, the two versions gave very similar results, with an average difference of only 0.55 decibels. The revised test was about 1.5 minutes faster, roughly a 22% reduction in time. The study was small and limited to healthy adults, so larger studies are needed before wider use.",
-      "key_terms": [
-        {
-          "term": "Audiometry",
-          "definition": "Testing that measures the quietest sounds a person can hear at different pitches."
-        },
-        {
-          "term": "Hearing threshold",
-          "definition": "The quietest sound a person can just detect, measured in decibels (dB)."
-        },
-        {
-          "term": "Bland-Altman analysis",
-          "definition": "A statistical method that checks how closely two measurements agree with each other."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:30:05.857Z"
-    },
-    {
-      "id": "pubmed-43101879",
-      "source": "PubMed",
-      "journal": "Eastern Mediterranean Health Journal",
-      "country": "🌍",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43101879/",
-      "doiUrl": "https://doi.org/10.26719/2026.32.10.692",
-      "title": "Tobacco use and media exposure among teenagers in Saudi Arabia.",
-      "hook": "Teen tobacco use and social media in Saudi Arabia",
-      "plain_summary": "Researchers asked Saudi teens about smoking and what media they watch, and found a clear link to pro-tobacco content.",
-      "emoji": "📱",
-      "specialty": "Public Health",
-      "tags": [
-        "tobacco",
-        "teenagers",
-        "social media",
-        "Saudi Arabia",
-        "public health",
-        "e-cigarettes"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 7 in 100 students aged 13 to 15 used some tobacco product. E-cigarettes were the most common, at about 6%. Teens exposed to pro-tobacco media had higher odds of smoking."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers analysed a national survey of 5,610 students aged 13 to 15, from all 13 regions of Saudi Arabia. It came from the 2022 Global Youth Tobacco Survey, and they used statistical tests to compare groups."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Social media and entertainment may push young people toward tobacco. The authors argue this supports stricter limits on tobacco advertising and prevention programmes aimed at teens."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows an association, not proof that media causes smoking. Other factors could explain part of the link, and the findings come from one country's survey."
-        }
-      ],
-      "caption": "This national survey of 5,610 Saudi students aged 13 to 15 looked at how often they used tobacco and what media they were exposed to. About 6.9% reported using some form of tobacco, and 3.1% were current smokers. E-cigarettes were the most common product, used by 5.7%. Exposure to pro-tobacco media was linked to higher odds of smoking, even after accounting for other factors such as gender and grade. The authors conclude that stronger advertising restrictions and youth-focused prevention are needed, though the study shows association rather than proof of cause.",
-      "key_terms": [
-        {
-          "term": "Prevalence",
-          "definition": "The share of a group that has a condition or behaviour at a given time, such as 6.9% of students using tobacco."
-        },
-        {
-          "term": "Odds ratio",
-          "definition": "A number comparing how likely an outcome is in one group versus another; a value above 1 means higher odds."
-        },
-        {
-          "term": "Multivariate analysis",
-          "definition": "A statistical method that examines several factors at once to see which ones are linked to an outcome."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:30:04.956Z"
-    },
-    {
-      "id": "pubmed-43131051",
-      "source": "PubMed",
-      "journal": "JAMA Oncology",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131051/",
-      "doiUrl": "https://doi.org/10.1001/jamaoncol.2026.5003",
-      "title": "Cryotherapy Using Frozen Gloves and Socks for Docetaxel-Induced Nail Toxic Effects in Early Breast Cancer: The BANQUISE Randomized Clinical Trial.",
-      "hook": "A cold glove trick may protect fingernails",
-      "plain_summary": "Wearing frozen gloves and socks during chemo may stop fingernails from falling off, though it can hurt.",
-      "emoji": "🧊",
-      "specialty": "Oncology",
-      "tags": [
-        "breast cancer",
-        "chemotherapy",
-        "cryotherapy",
-        "nail damage",
-        "randomised trial",
-        "supportive care"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Women who wore frozen gloves and socks during docetaxel infusions had fewer serious nail problems at week 8 than those who did not (18% vs 37%). Nail damage scores were also lower at weeks 8 and 24."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A randomised trial: 280 women with early breast cancer were split by chance into two groups. One group wore frozen gloves and socks around each docetaxel infusion; the other had standard care. Doctors were not blinded to group."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Nail damage can be painful and may lead to delayed chemo. This is a low-cost option that doctors can offer, so future doctors should know it exists and how it works."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Many patients found the cold painful or uncomfortable, and quality of life scores did not clearly differ between groups. Results apply to one chemo schedule and one country, so more evidence is needed."
-        }
-      ],
-      "caption": "This open-label randomised trial in France tested whether frozen gloves and socks, worn 15 minutes before and after docetaxel infusion, could prevent nail damage in women with early breast cancer. Among 280 women, those using cryotherapy had significantly fewer grade 2 or higher nail toxic effects at week 8 (18% vs 37%), and dermatologist scores were lower at weeks 8 and 24. Cold-related discomfort and pain were common, and overall quality of life did not differ significantly between groups. The study was conducted with a specific low-dose chemotherapy sequence, so broader application requires further study.",
-      "key_terms": [
-        {
-          "term": "Randomised trial",
-          "definition": "A study where participants are assigned to groups by chance, so the groups are as similar as possible apart from the treatment being tested."
-        },
-        {
-          "term": "Docetaxel",
-          "definition": "A chemotherapy drug used to treat several cancers, including breast cancer, that can damage fast-growing cells such as those in the nail bed."
-        },
-        {
-          "term": "Onycholysis",
-          "definition": "The lifting or separation of the nail from the nail bed, a common side effect of some chemotherapy drugs."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:30:10.781Z"
-    },
-    {
-      "id": "pubmed-43118768",
-      "source": "PubMed",
-      "journal": "Clinics",
-      "country": "🇧🇷",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118768/",
-      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101233",
-      "title": "Analysis of factors associated with lower limb muscle strains in college students engaged in sports training: a cross-sectional study based on logistic regression.",
-      "hook": "What raises the risk of leg muscle strains in student athletes",
-      "plain_summary": "A study of college athletes found several habits and conditions linked to leg muscle strains during training.",
-      "emoji": "🏃",
-      "specialty": "General Medicine",
-      "tags": [
-        "sports injuries",
-        "muscle strain",
-        "college students",
-        "warm-up",
-        "cross-sectional study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Students who were in poor physical condition before exercise, warmed up inadequately, were inattentive, or made technical errors were more likely to have leg muscle strains."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers surveyed 156 college students in regular sports training, chosen by random sampling. They compared 45 students with strains to 111 without, using questionnaires and observation."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "These factors may be useful targets for prevention. Future doctors will often see young athletes with leg injuries, so knowing likely risk factors helps guide advice."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a snapshot study showing associations, not proof of cause. Some answers were recalled from memory, so results may be affected by recall bias."
-        }
-      ],
-      "caption": "This cross-sectional study looked at 156 college students who did structured sports training. Among them, 45 had lower limb muscle strains and 111 did not. Using logistic regression, a statistical method for finding linked factors, the researchers found that poor pre-exercise physical condition, inadequate warm-up, inattention, and technical errors were associated with strains. The most common strain sites were the gluteal muscles, adductors, hamstrings, quadriceps and gastrocnemius. The authors note that some factors were recalled retrospectively, and that prospective or intervention studies are needed to test whether these measures actually reduce injury risk.",
-      "key_terms": [
-        {
-          "term": "Cross-sectional study",
-          "definition": "A study that measures exposures and outcomes at one point in time, so it can show links but not prove cause and effect."
-        },
-        {
-          "term": "Logistic regression",
-          "definition": "A statistical method that estimates how several factors together relate to the chance of a yes-or-no outcome, such as having an injury."
-        },
-        {
-          "term": "Recall bias",
-          "definition": "Error that happens when people remember past events inaccurately, which can distort study results."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:30:11.701Z"
-    },
-    {
-      "id": "pubmed-43132089",
-      "source": "PubMed",
-      "journal": "The Lancet Infectious Diseases",
-      "country": "🇬🇧",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132089/",
-      "doiUrl": "https://doi.org/10.1016/S1473-3099(26)00532-3",
-      "title": "Cefmetazole versus meropenem for treatment of bloodstream infections caused by extended-spectrum β-lactamase-producing Escherichia coli (CEFMEC): a multicentre, open-label, randomised, non-inferiority trial.",
-      "hook": "Older antibiotic may treat dangerous blood infections",
-      "plain_summary": "In a Japanese trial, an older antibiotic worked about as well as a stronger one for blood infections.",
-      "emoji": "🦠",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "antibiotics",
-        "bloodstream infection",
-        "E coli",
-        "randomised trial",
-        "Japan"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Patients given cefmetazole were about as likely to survive 30 days as those given meropenem. Deaths within 30 days were 2 of 102 (2%) versus 5 of 97 (5%)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A randomised trial: patients were split by chance into two groups. 199 adults in 27 Japanese hospitals, with bloodstream E. coli resistant to many antibiotics, were analysed. Median age was 82."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Meropenem is a carbapenem, a strong antibiotic usually kept for serious infections. If cefmetazole works, doctors may be able to save carbapenems for cases that truly need them."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The trial was open-label, so patients and doctors knew which drug was given. Only seven deaths occurred overall, so the result is uncertain. Evidence in severely ill patients is scarce."
-        }
-      ],
-      "caption": "This multicentre trial in Japan randomly assigned adults with E. coli bloodstream infections to cefmetazole or meropenem. Both drugs were given for 5 to 14 days, and 30-day deaths were low in both groups. Cefmetazole was non-inferior to meropenem, meaning it was not meaningfully worse for this outcome. The authors suggest it could be a carbapenem-sparing option for selected patients with susceptible bacteria. Because only seven deaths occurred and few severely ill patients were included, the confidence range is wide and the evidence is limited. Doctors should not assume the result applies to everyone.",
-      "key_terms": [
-        {
-          "term": "Carbapenem",
-          "definition": "A powerful class of antibiotics, such as meropenem, often reserved for serious or resistant infections."
-        },
-        {
-          "term": "ESBL (extended-spectrum β-lactamase)",
-          "definition": "An enzyme that lets some bacteria break down many common antibiotics, making infections harder to treat."
-        },
-        {
-          "term": "Non-inferior",
-          "definition": "A result showing a new treatment is not meaningfully worse than the standard treatment, within a set margin."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:30:16.713Z"
-    },
-    {
-      "id": "pubmed-43127018",
-      "source": "PubMed",
-      "journal": "Hypertension Research",
-      "country": "🇯🇵",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43127018/",
-      "doiUrl": "https://doi.org/10.1038/s41440-026-02924-x",
-      "title": "Selective adrenal artery and venous embolization for unilateral left-sided primary aldosteronism: a proof‑of‑principle study of efficacy and safety.",
-      "hook": "Gentler treatment for a hormone-driven blood pressure problem",
-      "plain_summary": "Doctors tested a less invasive procedure on 27 people whose blood pressure was driven by one adrenal gland.",
-      "emoji": "🩺",
-      "specialty": "Endocrinology & Diabetes",
-      "tags": [
-        "blood pressure",
-        "hormones",
-        "adrenal gland",
-        "minimally invasive",
-        "primary aldosteronism",
-        "proof of principle"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "After 3 months, blood pressure fell by about 21 points on the top number on average. Hormone levels improved in most patients, and about 4 in 10 fully met the study's success criteria."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A small study of 27 patients who made too much aldosterone (a hormone that raises blood pressure) from one left adrenal gland. Each had a procedure that blocks certain blood vessels, then was followed for 3 months."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Removing the gland with surgery is the usual fix, but some patients cannot have it or do not want it. This suggests a possible alternative, though the evidence is still early."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The study was small, had no comparison group, and followed patients for only 3 months. No major side effects were reported, but larger and longer studies are needed."
-        }
-      ],
-      "caption": "Researchers tested a new hybrid procedure that blocks blood flow in the artery and vein of one adrenal gland in patients with primary aldosteronism, a condition where that gland makes too much aldosterone and raises blood pressure. In 27 patients with overproduction from the left gland, blood pressure dropped noticeably over 3 months, and hormone imbalances, including low potassium, improved in most. About 40 percent met the full clinical success criteria, and no major complications were reported. The authors describe this as preliminary evidence for patients who cannot or prefer not to have surgery to remove the gland. Because the study had no comparison group and a short follow-up, it cannot yet show how well the treatment works long term.",
-      "key_terms": [
-        {
-          "term": "Primary aldosteronism",
-          "definition": "A condition where an adrenal gland makes too much aldosterone, a hormone that makes the body hold on to salt and water and raises blood pressure."
-        },
-        {
-          "term": "Embolization",
-          "definition": "A procedure where a doctor deliberately blocks a blood vessel, usually with tiny particles or coils, to reduce blood flow to an area."
-        },
-        {
-          "term": "Aldosterone/renin ratio (ARR)",
-          "definition": "A blood test comparing aldosterone to renin, another hormone; a high ratio suggests primary aldosteronism."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:30:17.901Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.27.26369149",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-01",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369149v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.27.26369149",
-      "title": "Factors influencing outbreak and routine vaccination in Nigeria: a qualitative comparative study of adult COVID-19 and childhood measles and malaria programs",
-      "hook": "Why some Nigerians accept some vaccines and not others",
-      "plain_summary": "Researchers asked Nigerian families and health workers what helps or blocks vaccines, for COVID, measles and malaria.",
-      "emoji": "💉",
-      "specialty": "Public Health",
-      "tags": [
-        "Nigeria",
-        "vaccination",
-        "COVID-19",
-        "measles",
-        "malaria",
-        "qualitative study",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Acceptance of vaccines in Nigeria depended on the program. Health system readiness and tailored communication mattered, and some parents accepted measles shots but declined COVID-19 vaccines."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A qualitative study: researchers ran eight group discussions and 53 interviews with 132 people across three Nigerian states, then grouped the themes they heard. This was a preprint, not yet peer reviewed."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors will see that one vaccine strategy rarely works for every vaccine. Delivery plans may need changes for each program and community."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study captures people's views and experiences, not measured vaccine uptake. It is also a preprint, so the findings may change after expert review."
-        }
-      ],
-      "caption": "Researchers in Nigeria explored what affects vaccine rollout and uptake for adult COVID-19 vaccination and childhood measles and malaria vaccination. They held eight focus groups and 53 interviews with 132 participants across three states. Health system readiness, political commitment and adaptable service delivery shaped how programs worked. Some parents who vaccinated their children against measles still declined COVID-19 vaccination, showing hesitancy can be vaccine-specific. The authors conclude that strategies should be tailored to each program rather than assumed transferable, and this is a non-peer-reviewed preprint.",
-      "key_terms": [
-        {
-          "term": "Qualitative study",
-          "definition": "Research that explores people's experiences and opinions through interviews and discussions, rather than counting outcomes with numbers."
-        },
-        {
-          "term": "Vaccine hesitancy",
-          "definition": "Delay in accepting or refusing a vaccine, even when it is available."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:30:22.045Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.26.26369107",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-01",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369107v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.26.26369107",
-      "title": "Developing and validating predictive models for emergency department mortality in critically ill patients",
-      "hook": "Computer model may flag critically ill patients at risk",
-      "plain_summary": "Researchers in Nepal tested a computer model using hospital records to estimate which critically ill patients might not survive.",
-      "emoji": "🚑",
-      "specialty": "Emergency & Critical Care",
-      "tags": [
-        "emergency medicine",
-        "critical care",
-        "machine learning",
-        "mortality prediction",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "A computer model using five routine blood and treatment measures flagged about 8 in 10 patients who later died. However, it also wrongly flagged many survivors, and its overall accuracy was only modest."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "They reviewed records of 597 critically ill adults at a hospital in Nepal, from 2005 to 2024. It was a retrospective cohort study, meaning it looked back at existing data. Some patients were held back to test the model."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Emergency teams must decide quickly who needs the most intensive care. Tests already collected in routine care might help rank risk, though this model is not ready for use at the bedside."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This comes from one hospital and was tested only on its own data. It is a preprint, not yet peer reviewed. Testing in prospective studies and other hospitals is needed before any clinical use."
-        }
-      ],
-      "caption": "Researchers built machine learning models to predict death in critically ill adults arriving at an emergency department in Nepal. The best model used five measures: arterial lactate, creatinine, urea, platelet count and whether resuscitation was given. On a held-out test group it caught about 80 percent of patients who died, but only 38 percent of survivors were correctly identified as lower risk. Its overall discrimination was modest, and it outperformed a modified early warning score only slightly. The study used data from a single centre with internal validation only, and it has not been peer reviewed. The authors state that prospective and external validation are needed before any clinical use.",
-      "key_terms": [
-        {
-          "term": "Specificity",
-          "definition": "The share of people who do not have the condition (here, survivors) that a test correctly labels as negative."
-        },
-        {
-          "term": "Retrospective cohort study",
-          "definition": "A study that looks back at existing records of a group of patients to see what happened to them."
-        },
-        {
-          "term": "Random forest",
-          "definition": "A machine learning method that combines many decision trees to make a prediction."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:30:28.156Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.29.26369236",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-01",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.29.26369236v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.29.26369236",
-      "title": "Dynamic frictional resistance reveals mechanisms of impaired evacuation in dyssynergic defecation based on the Rome V criteria",
-      "hook": "Why some people struggle to pass stool",
-      "plain_summary": "Researchers used a stool-shaped sensor to see why some people cannot empty their bowels properly.",
-      "emoji": "🧪",
-      "specialty": "Gastroenterology",
-      "tags": [
-        "bowel health",
-        "constipation",
-        "preprint",
-        "dyssynergic defecation",
-        "friction"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "People with a bowel emptying problem did not push harder at the peak. Instead, friction acted against stool for much longer, so passing it took more total effort over time."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A preprint study (not yet peer reviewed) compared 42 women with this problem to 20 healthy women. A sensor device was used during real seated evacuation to measure pressure and friction."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Standard bowel tests may miss why emptying fails. Measuring friction during actual evacuation could help doctors find the cause and guide treatment."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a small, early study of women only, and it has not been independently checked. It shows associations, so it cannot prove what causes the problem."
-        }
-      ],
-      "caption": "This preprint study looked at why some women have trouble emptying their bowels, a condition called dyssynergic defecation. Researchers used a sensor-equipped device to measure pressure and friction during seated evacuation in 42 women with the condition and 20 healthy women. Peak friction was similar between groups, but the total friction over time was much higher in women with the condition, and they took longer to pass stool. Ten participants could not pass the device at all. The findings suggest that prolonged friction and poor conversion of pressure into passage may matter more than peak force. Because the study is a small preprint without peer review, the results need confirmation in larger studies.",
-      "key_terms": [
-        {
-          "term": "Anorectal manometry",
-          "definition": "A test that measures pressure and muscle coordination in the rectum and anal canal using a thin catheter."
-        },
-        {
-          "term": "Friction impulse",
-          "definition": "The total amount of friction force added up over the whole time of evacuation, reflecting overall effort rather than the single highest force."
-        },
-        {
-          "term": "Dyssynergic defecation",
-          "definition": "Difficulty passing stool caused by the pelvic floor muscles tightening or failing to relax when they should."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:30:22.328Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.27.26369145",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-01",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369145v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.27.26369145",
-      "title": "Acceptability and Feasibility of a Co-Produced Peer Support Group for Parents of Adult Children at Risk of Toxic Drug Poisoning: A Mixed-Methods Pilot Study",
-      "hook": "A support group that helps parents worried about overdose",
-      "plain_summary": "A new peer support group for parents of at-risk adult children seemed workable and well liked in a small pilot study.",
-      "emoji": "🤝",
-      "specialty": "Public Health",
-      "tags": [
-        "peer support",
-        "overdose prevention",
-        "families",
-        "pilot study",
-        "British Columbia",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Parents who joined a 12-week peer support group found it comfortable, useful and easy to keep attending. They reported less isolation and more hope. Satisfaction averaged 9.1 out of 10."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A pilot study at two community non-profit sites in British Columbia, Canada. Sixteen parents took part, along with four facilitators and two clinical supervisors. Researchers counted attendance and surveys and held interviews. This was a feasibility test, not a comparison of outcomes."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Families of people at risk of overdose often get little support of their own. This study suggests a group run by a peer parent with professional help could be practical to offer. It supports testing it in larger studies."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a small pilot with no comparison group, so it cannot show the group reduces overdoses or improves mental health. It is also a preprint, not yet peer reviewed."
-        }
-      ],
-      "caption": "Parents of adult children at risk of toxic drug poisoning often face serious stress, yet their needs are rarely met. Researchers developed a 12-week peer support group for these parents, run by a peer parent and a staff member. In a small pilot at two community sites in British Columbia, 16 parents took part, and most attended regularly and rated the group highly. Parents described feeling less alone and more hopeful, and staff found the program feasible to run. The study was not designed to measure health outcomes, so it cannot show whether the group prevents overdoses. Larger studies are the suggested next step. This is a preprint that has not yet been peer reviewed.",
-      "key_terms": [
-        {
-          "term": "Peer support",
-          "definition": "Help given by people who share a similar lived experience, such as other parents facing the same problem."
-        },
-        {
-          "term": "Feasibility study",
-          "definition": "A small early study checking whether an intervention can be carried out and accepted, before testing whether it works."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:30:22.210Z"
-    },
-    {
-      "id": "pubmed-43126166",
-      "source": "PubMed",
-      "journal": "The Lancet Global Health",
-      "country": "🌐",
-      "region": "Global health",
-      "peerReviewed": true,
-      "date": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126166/",
-      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104102",
-      "title": "Effect of metronidazole plus intermittent preventive treatment of malaria using sulfadoxine-pyrimethamine or dihydroartemisinin-piperaquine on adverse pregnancy outcomes and curable sexually transmitted infections in Zambia (ASPIRE): a three-arm, double-blind, randomised, controlled, phase 3 trial.",
-      "hook": "Extra pills didn't prevent pregnancy problems in Zambia",
-      "plain_summary": "Researchers in Zambia added an antibiotic to malaria pills in pregnancy, and it didn't change overall outcomes.",
-      "emoji": "🤰",
-      "specialty": "Obstetrics & Gynecology",
-      "tags": [
-        "malaria",
-        "pregnancy",
-        "clinical trial",
-        "Zambia",
-        "sexually transmitted infections",
-        "antenatal care"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "The antibiotic made no difference to overall pregnancy or birth problems, about 16 in 100 women in each group. One malaria pill combination cleared malaria far more often."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A randomised, double-blind trial: 5,436 pregnant women in Zambia were split by chance into three groups. Neither the women nor the researchers knew who got which treatment."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Malaria is a major threat in pregnancy, so doctors must choose preventive treatments carefully. This trial shows that clearing malaria better does not automatically mean the safest choice for babies."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The results come from four clinics in one area of Zambia and include only HIV-negative women. Other places may see different results."
-        }
-      ],
-      "caption": "This large randomised trial in Zambia tested whether adding an antibiotic, metronidazole, to malaria prevention in pregnancy reduced pregnancy and birth problems. It found no overall difference between the three groups, with about 16 in 100 women having an adverse outcome regardless of treatment. One combination, a malaria pill plus the antibiotic, cleared malaria far more often than the standard pill. However, babies in that group were more often small for gestational age, so the researchers concluded it was not a suitable replacement for the standard treatment. The antibiotic did help clear some infections such as bacterial vaginosis and trichomoniasis, but the study covered only one region and HIV-negative women.",
-      "key_terms": [
-        {
-          "term": "Intermittent preventive treatment (IPTp)",
-          "definition": "Giving a full course of malaria medicine at scheduled antenatal visits during pregnancy, even when the woman has no symptoms, to prevent infection."
-        },
-        {
-          "term": "Small for gestational age",
-          "definition": "A baby whose birth weight is lower than expected for how many weeks pregnant the mother was at delivery."
-        },
-        {
-          "term": "Randomised trial",
-          "definition": "A study in which participants are assigned to treatment groups by chance, so that the groups are comparable and any difference is more likely caused by the treatment."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-03T05:48:05.760Z"
-    },
-    {
-      "id": "pubmed-43125612",
-      "source": "PubMed",
-      "journal": "NEJM",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43125612/",
-      "doiUrl": "https://doi.org/10.1056/NEJMra2514107",
-      "title": "Comprehensive Cancer Pain Management.",
-      "hook": "A new guide to easing cancer pain",
-      "plain_summary": "Experts reviewed how doctors can better assess and treat pain caused by cancer, using medicines, therapies and procedures.",
-      "emoji": "🩺",
-      "specialty": "Oncology",
-      "tags": [
-        "cancer pain",
-        "palliative care",
-        "opioids",
-        "pain management",
-        "review article"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Cancer pain is still very common and hard to control, even with modern cancer treatments. This review offers a framework for treating it at every stage of illness."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a review article, not a new trial. The authors summarised existing evidence on assessing cancer pain and treating it with medicines, therapies and procedures."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Pain can come from the tumour itself, from treatments, or from tests. Future doctors need to assess the cause first, then tailor treatment to each patient's goals and risks."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is an overview of expert guidance, not proof that any single approach works best. The abstract does not report new patient results or specific numbers."
-        }
-      ],
-      "caption": "Cancer pain remains one of the most common and disabling complications of cancer, even as cancer therapies and palliative care have improved. The review explains that pain can arise from the tumour, from cancer treatments, or from diagnostic procedures, and that these can form distinct pain syndromes. The authors recommend a thorough assessment of the cause, how pain affects daily function, emotional factors, and barriers to care before choosing treatment. Treatment may combine medicines such as opioids and adjuvant analgesics, integrative therapies, and procedures for hard-to-control pain, tailored to the patient's situation. The abstract describes a framework rather than a new study, so its recommendations are best read as expert guidance.",
-      "key_terms": [
-        {
-          "term": "Opioids",
-          "definition": "Strong pain-relieving medicines that act on receptors in the brain and spinal cord, such as morphine."
-        },
-        {
-          "term": "Adjuvant analgesics",
-          "definition": "Medicines not primarily designed for pain, such as some antidepressants or anticonvulsants, that are added to boost pain relief."
-        },
-        {
-          "term": "Interventional pain techniques",
-          "definition": "Procedures, such as nerve blocks, that deliver pain relief directly to a targeted area of the body."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-03T05:48:00.920Z"
-    },
-    {
-      "id": "pubmed-43118772",
-      "source": "PubMed",
-      "journal": "Clinics",
-      "country": "🇧🇷",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118772/",
-      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101232",
-      "title": "Evaluation of the associations between pharmacological treatment and different classes of comorbidities in chronic obstructive pulmonary disease patients.",
-      "hook": "Inhaler choice may depend on other health conditions",
-      "plain_summary": "A study of lung disease patients found that other conditions were linked to which inhaler treatments they took.",
-      "emoji": "🫁",
-      "specialty": "Respiratory Medicine",
-      "tags": [
-        "COPD",
-        "inhalers",
-        "comorbidities",
-        "observational study",
-        "lung disease"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Patients with metabolic conditions, like diabetes, more often used a single inhaler medicine and less often used triple inhaler therapy. The study also found links between heart conditions and predicted risk of death."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers evaluated 313 people with COPD, a long-term lung disease. They recorded health history, medicines, lung function and other tests at one initial visit, then compared patients by their other conditions."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Other health problems can shape which treatments patients receive. Future doctors may need to check a patient's whole health picture, not just their lungs, when choosing inhalers."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a snapshot at one visit, so it shows associations, not cause. It cannot prove that a treatment choice was driven by these conditions or changed outcomes."
-        }
-      ],
-      "caption": "This study looked at 313 adults with COPD, a long-term lung disease, to see how their other health conditions related to their inhaler treatments. Patients with metabolic conditions were more likely to use a single inhaler medicine and less likely to use triple therapy, which combines three medicines. The researchers also used a risk score, the COTE index, which suggested higher predicted risk of death in patients with heart conditions and lower predicted risk in those with psychiatric conditions. Because the study captured one point in time, it identifies links rather than cause and effect. The findings suggest other conditions should be considered alongside lung function when planning COPD care.",
-      "key_terms": [
-        {
-          "term": "COPD",
-          "definition": "Chronic obstructive pulmonary disease: a long-term lung condition that makes breathing airflow restricted and difficult."
-        },
-        {
-          "term": "Comorbidities",
-          "definition": "Other health conditions a patient has at the same time as the main disease being studied."
-        },
-        {
-          "term": "Triple therapy",
-          "definition": "An inhaler treatment combining three medicines to open airways and reduce inflammation in COPD."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-03T05:47:58.826Z"
-    },
-    {
-      "id": "pubmed-43126568",
-      "source": "PubMed",
-      "journal": "The BMJ",
-      "country": "🇬🇧",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126568/",
-      "doiUrl": "https://doi.org/10.1136/bmj-2026-101251",
-      "title": "Emergency department visits due to cannabis and risk of subsequent visits for falls: population based cohort study.",
-      "hook": "Cannabis ER trips linked to later falls",
-      "plain_summary": "Older adults who visited an ER for cannabis were more likely to later visit an ER after a fall.",
-      "emoji": "🩹",
-      "specialty": "Emergency & Critical Care",
-      "tags": [
-        "cannabis",
-        "falls",
-        "older adults",
-        "emergency department",
-        "population health",
-        "Ontario"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Older adults who went to the emergency department because of cannabis were more likely to later go back after a fall. Within three years, 13% had such a fall, versus 7.6% of others."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a population cohort study: records of over 3 million Ontario adults aged 50 and up, from 2008 to 2022, were analysed. Those with a cannabis-related ER visit were compared with those whose ER visits were for other reasons, adjusting for health conditions and medicines."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Falls can cause serious injury in older people, so doctors should consider cannabis as a possible risk factor. It may also be worth discussing during fall prevention and counselling after an ER visit."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows an association, not proof that cannabis causes falls. People who needed ER care for cannabis may differ in other ways that were not fully measured."
-        }
-      ],
-      "caption": "This large Canadian study followed over three million adults aged 50 and older. Those who visited an emergency department due to cannabis had a higher risk of a later emergency visit for a fall within three years, with a hazard ratio of about 1.37 after adjustment. The link held in people aged 65 and over even after accounting for medicines that increase fall risk. The authors suggest cannabis may be an under-recognised, changeable risk factor for falls. Because the study is observational, it cannot prove cause and effect.",
-      "key_terms": [
-        {
-          "term": "Cohort study",
-          "definition": "A study that follows groups of people over time to see who develops an outcome, such as a fall."
-        },
-        {
-          "term": "Hazard ratio",
-          "definition": "A measure comparing how quickly an event happens in one group versus another; 1.37 means about 37% higher rate."
-        },
-        {
-          "term": "Propensity score weighting",
-          "definition": "A statistical method that balances groups on measured characteristics so they can be compared fairly."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-03T05:47:59.291Z"
-    },
-    {
-      "id": "pubmed-43126492",
-      "source": "PubMed",
-      "journal": "The Medical Journal of Australia",
-      "country": "🇦🇺",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126492/",
-      "doiUrl": "https://doi.org/10.5694/mja2.70349",
-      "title": "Genomics and Justice: Ethical Risks, Data Sovereignty and Consent for First Nations Australians in Genomic Health Research.",
-      "hook": "Genetic research must protect First Nations communities",
-      "plain_summary": "A paper argues that gene research with Indigenous Australians needs strong ethical safeguards to avoid repeating past harm.",
-      "emoji": "🧬",
-      "specialty": "Public Health",
-      "tags": [
-        "Genomics",
-        "First Nations Australians",
-        "Research ethics",
-        "Indigenous data sovereignty",
-        "Informed consent"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "This is a discussion paper, not a test of a treatment. It argues that genetic research with First Nations Australians could cause harm unless ethics review and community control are strong."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "The authors did not collect new patient data. They reviewed ethical issues under Australia's national research ethics guidelines, covering risks, the nature of genetic data, Indigenous data sovereignty and consent."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Genetic medicine could improve health, but past research abuses mean trust must be earned. Doctors and researchers need clear ethics rules so the benefits reach these communities fairly."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The abstract reports no numbers or patient outcomes. It presents ethical arguments, so it does not show how well genetic research works in practice."
-        }
-      ],
-      "caption": "This Medical Journal of Australia article discusses the ethics of genomics research, which studies a person's full set of genes, with First Nations Australians. The authors note a history of exploitation in research and ongoing unequal power, so poorly governed projects could cause harm. They identify four considerations: ethical risks, the nature of genomic data, Indigenous data sovereignty, and the complexity of consent. The paper argues that Indigenous-led, health-focused research, overseen by ethics committees and Aboriginal community-controlled governance, is an important step towards reducing health inequity. The abstract reports no new study results.",
-      "key_terms": [
-        {
-          "term": "Genomics",
-          "definition": "The study of all of a person's genes and how they work together."
-        },
-        {
-          "term": "Indigenous data sovereignty",
-          "definition": "A community's right to control how data about its people is collected, stored and used."
-        },
-        {
-          "term": "Human research ethics committee",
-          "definition": "A group that reviews research plans to protect participants before a study begins."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-03T05:48:14.650Z"
-    },
-    {
-      "id": "pubmed-43116322",
-      "source": "PubMed",
-      "journal": "Asian Biomedicine",
-      "country": "🇹🇭",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43116322/",
-      "doiUrl": "https://doi.org/10.2478/abm-2026-0036",
-      "title": "National trends in palliative care use and associated outcomes in the elderly with hepatocellular carcinoma.",
-      "hook": "Fewer aggressive treatments for older liver cancer patients",
-      "plain_summary": "Thai hospital records suggest older liver cancer patients getting palliative care had fewer aggressive procedures, but the study can't prove cause.",
-      "emoji": "🩺",
-      "specialty": "Oncology",
-      "tags": [
-        "palliative care",
-        "liver cancer",
-        "older adults",
-        "Thailand",
-        "hospital records"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Only 18% of hospitalised older patients with liver cancer received palliative care, which focuses on comfort and quality of life. Those who did had fewer aggressive procedures, such as liver surgery and CPR, and lower costs."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a retrospective study: researchers looked back at hospital billing records from 2017 to 2024 for patients over a certain age with liver cancer in Thailand. They compared those who got palliative care with those who did not, adjusting for other factors."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors will often care for older patients with advanced liver cancer. Knowing how palliative care is used, and how rarely it is offered, can help you think about comfort-focused options early."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows an association, not proof that palliative care caused fewer procedures or changed survival. Patients who received it were likely sicker, and palliative care patients had higher mortality, so the reasons are unclear."
-        }
-      ],
-      "caption": "This retrospective study used Thai hospital billing records from 2017 to 2024, covering 71,373 hospital visits by older patients with liver cancer. About 18% of these visits included palliative care, which aims to relieve symptoms and support quality of life. Patients receiving palliative care had fewer blood transfusions, intubations, liver surgeries, and CPR, and shorter costs, but also longer stays and higher mortality. Because the data are observational and the groups differed, these links cannot establish that palliative care caused the differences. The findings mainly highlight how low palliative care use has been and where more research is needed.",
-      "key_terms": [
-        {
-          "term": "Retrospective study",
-          "definition": "A study that looks back at existing records rather than following patients forward in time."
-        },
-        {
-          "term": "Palliative care",
-          "definition": "Care focused on comfort, symptom relief, and quality of life, alongside or instead of treatments aimed at cure."
-        },
-        {
-          "term": "Adjusted odds ratio",
-          "definition": "A number comparing how likely an outcome is between groups after accounting for other factors; values above 1 mean higher odds, below 1 lower odds."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-03T05:48:11.799Z"
-    },
-    {
-      "id": "pubmed-43111851",
-      "source": "PubMed",
-      "journal": "Medical Principles and Practice",
-      "country": "🇰🇼",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43111851/",
-      "doiUrl": "https://doi.org/10.1159/mpp/adpag048",
-      "title": "Multifocal Neurological Manifestations of Scrub Typhus in Eastern India: A Hospital-Based Cross-Sectional Study.",
-      "hook": "Tropical infection can strike the brain and nerves",
-      "plain_summary": "A fever called scrub typhus often caused shaking hands, facial weakness and other nerve problems in eastern India.",
-      "emoji": "🧠",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "scrub typhus",
-        "neurology",
-        "tremor",
-        "brain imaging",
-        "eastern India",
-        "infectious disease"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Almost every patient had hand tremor, and most had facial weakness. Seven in ten had abnormal brain scans, and those patients more often had weakness on one side of the body."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a cross-sectional study: researchers examined 50 patients at one hospital in eastern India at a single point in time. All had fever, nerve symptoms, blood tests confirming scrub typhus, and brain scans."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Nerve problems can occur with this fever, even when the brain scan looks normal. Doctors should not dismiss tremor or facial weakness just because imaging appears clear."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows links, not proof that the infection caused each symptom. It came from one hospital, so the results may not apply everywhere."
-        }
-      ],
-      "caption": "Researchers studied 50 patients with scrub typhus at one hospital in eastern India between 2021 and 2022. Hand tremor, facial nerve weakness and weakness on one side of the body were common, and most patients had multiple nerve problems at once. Seven in ten patients had abnormal brain scans, and one-sided weakness and involuntary eye movements were more common in those patients. Some patients with normal scans still had tremor or facial weakness, so a normal scan does not rule out nerve involvement. Because the study looked at patients at one point in time and came from a single hospital, it shows associations rather than proof of cause.",
-      "key_terms": [
-        {
-          "term": "Scrub typhus",
-          "definition": "A bacterial infection that causes fever and can affect many organs, including the nervous system."
-        },
-        {
-          "term": "Cross-sectional study",
-          "definition": "A study that looks at many people at one point in time, showing links but not cause and effect."
-        },
-        {
-          "term": "Hemiparesis",
-          "definition": "Weakness affecting one side of the body, such as one arm and leg."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-03T05:48:14.309Z"
     }
   ]
 }
