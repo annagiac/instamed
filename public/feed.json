@@ -1,6 +1,1191 @@
 {
-  "updated": "2026-12-19T11:10:50.262Z",
+  "updated": "2026-12-20T11:19:09.430Z",
   "items": [
+    {
+      "id": "pubmed-43210544",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210544/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.49792",
+      "title": "Household Financial Health After New-Onset Major Health Conditions.",
+      "hook": "A serious illness can drain a family's savings",
+      "plain_summary": "Getting a major illness is linked to lower family income, more medical debt, and less household wealth over time.",
+      "emoji": "💸",
+      "specialty": "Public Health",
+      "tags": [
+        "Financial health",
+        "Medical debt",
+        "Chronic disease",
+        "Household wealth",
+        "Longitudinal study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "After a new major illness, families tended to earn less and owe more medical debt. Repeated illnesses were linked to bigger losses. Households also held less wealth, with the drop about $78,000 to $94,000 (depending on whether home equity was counted)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a longitudinal cohort study: the same people were followed over time. About 21,650 US adults were tracked from 2007 to 2023 using a national household survey, and each person's finances were compared before and after new illnesses."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Illness can cause money problems that last well beyond treatment. Doctors should be aware of financial strain, and workplace and financial support may help protect patients' households."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that illness caused the money losses. Other life events could contribute, and the findings come from US families only."
+        }
+      ],
+      "caption": "This large US study followed adults over about 16 years to see how new major health conditions affected family finances. People who developed conditions such as stroke, heart disease, diabetes, arthritis, or cancer tended to see lower family income and higher medical debt. Households also had less wealth after these illnesses, and the effects were bigger for people who had repeated new conditions. The authors suggest workplace and financial support may help reduce these harms. Because the study looked at associations over time, it cannot prove that illness alone caused the financial changes.",
+      "key_terms": [
+        {
+          "term": "Longitudinal cohort study",
+          "definition": "A study that follows the same group of people over time to see how things change for each person."
+        },
+        {
+          "term": "Medical debt",
+          "definition": "Money owed for healthcare bills that a person cannot pay off right away."
+        },
+        {
+          "term": "Household wealth",
+          "definition": "The total value of a household's assets, such as savings and property, minus its debts."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:41.452Z"
+    },
+    {
+      "id": "pubmed-43217419",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217419/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101732",
+      "title": "The Cuban health system amidst historic emigration, rapid demographic change, and increased international threats: current challenges and global implications.",
+      "hook": "Cuba's famous health system is under serious strain",
+      "plain_summary": "A commentary warns that Cuba's health system is struggling with emigration, an aging population and shortages.",
+      "emoji": "🇨🇺",
+      "specialty": "General Medicine",
+      "tags": [
+        "Cuba",
+        "health systems",
+        "primary care",
+        "global health",
+        "aging population",
+        "medicine shortages"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Cuba's well-known health system is under growing pressure. The authors describe worsening health outcomes, a fast-aging population and a shortage of medicines. They say it has lost about a quarter of its health workforce to emigration (24.8%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a commentary, not a study with patients or numbers gathered by experiment. The authors reviewed the situation and discussed three challenges: health trends, population aging and elderly care."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Primary care, the first-line everyday care that keeps people healthy, depends on strong local systems. The authors argue that harm to Cuba's system also weakens global health."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is one set of authors' viewpoint, not a neutral measurement. It does not prove the causes of Cuba's problems, and it calls for action rather than presenting a full analysis."
+        }
+      ],
+      "caption": "This commentary in The Lancet Regional Health – Americas describes serious challenges facing Cuba's well-regarded health system. The authors point to emigration that has cost about 24.8% of the health workforce, worsening health outcomes, rapid population aging and very low birth rates. They also cite a growing crisis in caring for older adults, along with oil-sector sanctions and medicine shortages that limit the country's response. The authors argue that Cuba's community-based preventive care and remaining staff and facilities still help prevent collapse, and they call on the global medical community to speak out and provide urgent resources.",
+      "key_terms": [
+        {
+          "term": "Primary health care",
+          "definition": "The first point of contact with the health system, such as a family doctor or local clinic, for everyday and preventive care."
+        },
+        {
+          "term": "Fertility rate",
+          "definition": "The average number of children a person is expected to have over their lifetime, used to track population growth or decline."
+        },
+        {
+          "term": "Workforce",
+          "definition": "The total number of people working in a sector, such as doctors, nurses and other health staff."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:41.999Z"
+    },
+    {
+      "id": "pubmed-43216688",
+      "source": "PubMed",
+      "journal": "Infectious Diseases Now",
+      "country": "🇫🇷",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216688/",
+      "doiUrl": "https://doi.org/10.1016/j.idnow.2026.105406",
+      "title": "How rapidly should antiretroviral therapy start? A rapid scoping review of HIV clinical guidelines designed to explain variations in timing recommendations.",
+      "hook": "How fast should HIV treatment start? Guidelines disagree",
+      "plain_summary": "Experts across many countries give different advice on how quickly people with new HIV should start medicine.",
+      "emoji": "⏱️",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "HIV",
+        "antiretroviral therapy",
+        "clinical guidelines",
+        "treatment timing",
+        "scoping review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Guidelines agree that early HIV treatment is important, but they describe timing in different ways. Many do not define their timing terms clearly. Some recommend same-day start, others wait up to eight weeks."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed 13 recent HIV treatment guidelines from wealthy countries and international bodies. They searched databases and guideline collections, then compared the wording, target groups, reasons and evidence used."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will face conflicting guidance on when to start treatment. Knowing why guidelines differ helps you read them carefully and compare them fairly."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a rapid review of written guidelines, not a study of patients. It shows how advice differs, but it cannot tell us which timing gives the best outcomes."
+        }
+      ],
+      "caption": "This rapid scoping review compared 13 recent HIV treatment guidelines from high-income countries and international organizations. The guidelines all cite similar reasons for starting treatment early, such as fewer illnesses, deaths and onward transmission. However, they differ in their timing wording, whether they define that wording, and how they grade their recommendations. Differences were partly explained by target groups, since some special situations, like opportunistic infections or pregnancy, often get more specific timing windows. The authors argue that clearer reporting would make guidelines easier to compare.",
+      "key_terms": [
+        {
+          "term": "Antiretroviral therapy (ART)",
+          "definition": "Medicines that control HIV by stopping the virus from copying itself, so the immune system can stay stronger."
+        },
+        {
+          "term": "Scoping review",
+          "definition": "A fast overview of existing research or documents on a topic, used to map what is known rather than to test a hypothesis."
+        },
+        {
+          "term": "Opportunistic infections",
+          "definition": "Infections that take advantage of a weakened immune system and usually cause little harm in healthy people."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:41.801Z"
+    },
+    {
+      "id": "pubmed-43202931",
+      "source": "PubMed",
+      "journal": "The Medical Journal of Australia",
+      "country": "🇦🇺",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202931/",
+      "doiUrl": "https://doi.org/10.5694/mja2.70364",
+      "title": "Participation in Organised Mammography Screening for Women With Intellectual Disability in New South Wales, Australia: A Population-Based Cohort Study (2001-2018).",
+      "hook": "Women with intellectual disability are less likely to get breast screening",
+      "plain_summary": "A large New South Wales study found women with intellectual disability were much less likely to attend free breast screening.",
+      "emoji": "🩺",
+      "specialty": "Public Health",
+      "tags": [
+        "breast screening",
+        "intellectual disability",
+        "health equity",
+        "mammography",
+        "Australia"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Women with intellectual disability were less likely to attend the state's free breast screening program than women without it. The gap widened from about 5 percentage points at age 51 to about 14 points at age 62."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers linked many health and disability records in New South Wales. They followed about 3,500 women with intellectual disability and about 18,000 similar women without it, all turning 50 between 2002 and 2017."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Breast screening can catch cancer early. Future doctors should know this group is missing out, and that a visit to a GP may make women more likely to attend."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an observational study, so it shows an association, not proof of cause. It also relied on existing records, which may miss some details about each woman."
+        }
+      ],
+      "caption": "This population-based cohort study used linked health and disability records from New South Wales, Australia, covering 2001 to 2018. It compared about 3,500 women with intellectual disability to about 18,000 matched women without it, all of whom turned 50 between 2002 and 2017. Women with intellectual disability were substantially less likely to take part in the BreastScreen NSW program, even after accounting for other factors. Having a prior mammogram, a prior cervical screening test, or a general practitioner visit in the previous year was linked to higher participation. The authors suggest primary care referrals may help close this equity gap.",
+      "key_terms": [
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a defined group of people over time to see who develops an outcome, comparing those exposed and not exposed to a factor."
+        },
+        {
+          "term": "Subhazard ratio",
+          "definition": "A statistic comparing how quickly one group reaches an event over time, where a value below 1 means the event happens less often in that group."
+        },
+        {
+          "term": "Intellectual disability",
+          "definition": "A lifelong condition affecting learning and everyday skills, usually diagnosed in childhood."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:41.482Z"
+    },
+    {
+      "id": "pubmed-43217004",
+      "source": "PubMed",
+      "journal": "Singapore Medical Journal",
+      "country": "🇸🇬",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217004/",
+      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2025-236",
+      "title": "Child outcomes of the novel Early Childhood Holistic Outcomes (ECHO) framework in Singapore's early intervention programme.",
+      "hook": "A new way to track kids' early therapy progress",
+      "plain_summary": "Singapore tested a new tool that measures how young children with developmental needs are improving over time.",
+      "emoji": "📈",
+      "specialty": "Public Health",
+      "tags": [
+        "early intervention",
+        "child development",
+        "Singapore",
+        "outcome measurement",
+        "disability support"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Children in Singapore's early intervention programme showed clear improvement in three areas of daily functioning between starting and their review. About 80% of children improved substantially or caught up in at least one area."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers followed 149 children at Thye Hua Kwan early intervention centres from 2014 to 2017. Each child was rated when they joined and at a progress review about 10 months later, using a new scoring system called COMS."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors often work with families whose children need early support. Tools like this help teams decide who needs which service, track whether help is working, and compare programmes fairly."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study had no comparison group and only measured change over time. It shows the tool is useful and children improved, but it cannot prove the programme alone caused those gains."
+        }
+      ],
+      "caption": "This study looked at whether a new measurement tool called COMS could reliably track how children in Singapore's early intervention programme were doing. Researchers reviewed 149 children at Thye Hua Kwan centres, rating three areas of daily functioning when each child joined and at a follow-up review averaging about 10.5 months later. Ratings improved significantly across all three areas, and 79.87% of children showed normalisation or substantial improvement in at least one area. Because the study had no control group, the gains cannot be attributed to the programme alone. The authors concluded COMS is useful for placement, monitoring and programme benchmarking, and it has been adopted nationally since 2019.",
+      "key_terms": [
+        {
+          "term": "Early intervention",
+          "definition": "Services given to young children with developmental delays or disabilities, aimed at improving their skills as early as possible."
+        },
+        {
+          "term": "Cohort review",
+          "definition": "A study that follows a group of people over time to see how they change, without randomly assigning treatments."
+        },
+        {
+          "term": "Normalisation",
+          "definition": "When a child's development returns to the range expected for their age."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:45.991Z"
+    },
+    {
+      "id": "pubmed-43204620",
+      "source": "PubMed",
+      "journal": "PLOS Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204620/",
+      "doiUrl": "https://doi.org/10.1371/journal.pmed.1005098",
+      "title": "Community burden of diphtheria during the 2023-24 epidemic in Kano State, Nigeria: A population-based household survey.",
+      "hook": "A diphtheria outbreak hit far more people than hospitals recorded",
+      "plain_summary": "A household survey in Nigeria suggests diphtheria struck many more people than clinic records showed, often with deaths at home.",
+      "emoji": "🏘️",
+      "specialty": "Public Health",
+      "tags": [
+        "diphtheria",
+        "Nigeria",
+        "outbreak",
+        "household survey",
+        "vaccination",
+        "community health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Diphtheria affected far more people in the community than clinic records showed, about three times as many. Most deaths from any cause happened at home, not in hospital."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers visited about 1,068 households in four areas of Kano State and interviewed residents, covering nearly 8,000 people. Households were chosen by chance across the area, and people reported their own illness, deaths and vaccination."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Official case counts can badly undercount an outbreak, so doctors and health teams may underestimate the need. Getting care sooner and reaching unvaccinated children matter for survival."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Diphtheria, causes of death and vaccination were reported by family members, not confirmed by lab tests or records. Delayed care was linked to deaths, but this does not prove delay caused them."
+        }
+      ],
+      "caption": "Nigeria's Kano State faced one of the largest recorded diphtheria outbreaks from 2022 to 2024, with over 18,000 cases reported by clinics. A household survey of about 8,000 people in four local areas suggests the true community burden was higher, with an estimated attack rate about three times that seen in clinic reports. Most deaths from any cause occurred at home, and deaths from diphtheria were linked to care-seeking delays of four days or more. Many children had never been vaccinated against diphtheria, and about a third had received a dose in reactive campaigns. Because the information came from respondents rather than lab or medical records, the findings should be read as estimates.",
+      "key_terms": [
+        {
+          "term": "Attack rate",
+          "definition": "The share of people in a group who get a disease during a set period, here about 1.1% of the community."
+        },
+        {
+          "term": "Case fatality ratio",
+          "definition": "The share of people with a disease who die from it, here about 8.7% in this survey."
+        },
+        {
+          "term": "Cluster sampling",
+          "definition": "Choosing groups of nearby households at random, then surveying people within them, instead of picking individuals one by one."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:46.415Z"
+    },
+    {
+      "id": "pubmed-43216333",
+      "source": "PubMed",
+      "journal": "Clinics",
+      "country": "🇧🇷",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216333/",
+      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101254",
+      "title": "Evaluation of clinically significant portal hypertension by non-invasive tests in obese and non-obese patients with cirrhosis due to MASH.",
+      "hook": "A simple blood and scan test may spot dangerous liver veins",
+      "plain_summary": "Doctors may be able to use blood tests and a liver scan, instead of an invasive camera test, to find risky swollen veins.",
+      "emoji": "🫀",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "liver cirrhosis",
+        "fatty liver disease",
+        "portal hypertension",
+        "obesity",
+        "non-invasive tests",
+        "varices"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In this small study, a blood-based score called AGILE 4 detected dangerous swollen veins in the gullet best among single tests (AUC 0.90). Combining a liver scan, platelet count and AGILE 4 reached AUC 0.96."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cross-sectional study: 43 people with fatty liver disease causing cirrhosis had a liver scan, blood tests and a camera look at the gullet. Researchers checked how well each test matched the findings from the camera."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Swollen veins in the gullet can bleed badly. If simple tests can rule them in or out, fewer patients may need invasive endoscopy, and high-risk people can be found sooner."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a small, single-centre study of 43 patients, so the results need confirming in larger groups. It shows the tests match the findings, not that they should replace endoscopy yet."
+        }
+      ],
+      "caption": "This cross-sectional study of 43 people with cirrhosis caused by fatty liver disease (MASH) tested whether non-invasive tools can detect clinically significant portal hypertension, meaning raised pressure in the liver's blood vessels that can cause dangerous swollen veins in the gullet. About 44% of patients had these swollen veins. The blood-based AGILE 4 score performed best alone, and a combined model using liver stiffness, platelet count and AGILE 4 performed even better. Obesity was linked with higher liver stiffness and more frequent portal hypertension. The sample is small and from one study, so the authors recommend further evaluation before clinical use.",
+      "key_terms": [
+        {
+          "term": "Cirrhosis",
+          "definition": "Long-term scarring of the liver that disrupts its normal structure and function."
+        },
+        {
+          "term": "Portal hypertension",
+          "definition": "High blood pressure in the veins that carry blood from the gut and spleen to the liver."
+        },
+        {
+          "term": "AUC (area under the ROC curve)",
+          "definition": "A 0 to 1 score of how well a test separates patients with a condition from those without; 1 is perfect and 0.5 is no better than chance."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:46.811Z"
+    },
+    {
+      "id": "pubmed-43216595",
+      "source": "PubMed",
+      "journal": "The Lancet Infectious Diseases",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216595/",
+      "doiUrl": "https://doi.org/10.1016/S1473-3099(26)00583-9",
+      "title": "Global mortality associated with 101 pathogens, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+      "hook": "Infections still kill millions, but fewer each year",
+      "plain_summary": "A huge study tracked how many people die from 101 germs, and the numbers have been falling.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "infection",
+        "global health",
+        "mortality",
+        "vaccines",
+        "antibiotic resistance"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In 2023, about 18.3 million deaths were linked to 101 germs, down from about 20.5 million in 1990. Death rates fell even more, from about 385 to 226 per 100,000 people."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers combined two large projects covering 204 countries and territories from 1990 to 2023. They estimated deaths for each germ, using statistical models built on existing death records and studies of infection causes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Vaccines have sharply cut deaths from diseases like measles and whooping cough. Some germs, such as drug-resistant Staphylococcus aureus, are causing more deaths, so future doctors will need to plan for them."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These are estimates built on models, not counts of every death, so the numbers come with wide uncertainty ranges. The study shows patterns over time, not proof of what caused each change."
+        }
+      ],
+      "caption": "This large analysis estimated deaths linked to 101 infectious germs from 1990 to 2023 across 204 countries and territories. Total deaths linked to these germs fell from about 20.5 million to 18.3 million, and death rates fell even more. Deaths from vaccine-preventable germs dropped substantially, while deaths linked to antibiotic-resistant bacteria, HIV, and some other germs rose or stayed high. The authors call for more investment in vaccines, antibiotics, surveillance, clean water, and vector control. Because the results rely on statistical modelling, the exact figures should be read as estimates with uncertainty ranges.",
+      "key_terms": [
+        {
+          "term": "Pathogen",
+          "definition": "A microorganism, such as a bacterium, virus, or fungus, that can cause disease."
+        },
+        {
+          "term": "Years of life lost (YLLs)",
+          "definition": "A measure of early death that counts how many years a person would have lived beyond the age they died."
+        },
+        {
+          "term": "Antimicrobial resistance",
+          "definition": "When germs evolve so that medicines like antibiotics no longer work against them."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:46.492Z"
+    },
+    {
+      "id": "pubmed-43199563",
+      "source": "PubMed",
+      "journal": "Hypertension Research",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199563/",
+      "doiUrl": "https://doi.org/10.1038/s41440-026-02892-2",
+      "title": "Comparison of cardiovascular event risk between thiazide-like and thiazide-type diuretics: a nationwide cohort study in South Korea.",
+      "hook": "Common blood pressure pills: do they differ for the heart?",
+      "plain_summary": "A large Korean study compared two similar blood pressure pill types and found their heart outcomes looked about the same.",
+      "emoji": "💊",
+      "specialty": "Cardiology",
+      "tags": [
+        "hypertension",
+        "diuretics",
+        "blood pressure",
+        "heart health",
+        "South Korea",
+        "cohort study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Two common types of blood pressure water pills led to similar rates of heart problems, strokes, and death. Heart problems occurred in about 5% of people in both groups, with no clear difference."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used a national health database in South Korea. They compared about 67,000 people taking each pill type, matched to look alike, and followed them for around 3.7 years. This was an observational study, not a randomised trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors choose between these drugs often, so knowing their heart outcomes look similar helps guide treatment. Future doctors should understand that both types appear to be reasonable options for lowering blood pressure."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a retrospective study, which looks back at existing records. Patients were not randomly assigned, so hidden differences may remain, and the results do not prove one drug is equal to the other."
+        }
+      ],
+      "caption": "This nationwide Korean study compared two groups of blood pressure water pills: thiazide-type drugs and thiazide-like drugs. Researchers matched about 67,000 people in each group and followed them for an average of 3.7 years. Serious heart events, including heart attacks, stroke, heart failure hospital stays, and death, occurred at similar rates in both groups. The difference between the groups was not statistically significant. Because the study looked back at existing health records, it shows an association rather than proof of cause.",
+      "key_terms": [
+        {
+          "term": "Diuretic",
+          "definition": "A medicine that helps the kidneys remove extra salt and water from the body, which lowers blood pressure."
+        },
+        {
+          "term": "Propensity score matching",
+          "definition": "A statistical method that pairs people with similar characteristics across groups so that comparisons are fairer."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how often an event happens over time in one group versus another; 1.0 means no difference."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:50.702Z"
+    },
+    {
+      "id": "pubmed-43217003",
+      "source": "PubMed",
+      "journal": "Singapore Medical Journal",
+      "country": "🇸🇬",
+      "region": "South & Southeast Asia",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217003/",
+      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2025-298",
+      "title": "Associations of vitamin B6 turnover with prediabetes and diabetes mellitus: an analysis of the National Health and Nutrition Examination Survey dataset.",
+      "hook": "Vitamin B6 balance may signal blood sugar problems",
+      "plain_summary": "A large US health survey found that how the body processes vitamin B6 is linked to prediabetes and diabetes.",
+      "emoji": "🧪",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "diabetes",
+        "prediabetes",
+        "vitamin B6",
+        "blood sugar",
+        "NHANES",
+        "cross-sectional study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People with higher levels of active vitamin B6 had lower odds of prediabetes and diabetes. Higher breakdown-to-active ratios went with higher odds."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed data from about 15,000 US adults aged 20 and over. This was a cross-sectional study: it took a single snapshot of blood samples and health status at one time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blood vitamin markers might one day help flag people at risk of blood sugar problems earlier. Future doctors may see these tests discussed in diabetes care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not cause. It cannot tell whether vitamin changes come before or after diabetes, and the ability to tell cases apart was only modest."
+        }
+      ],
+      "caption": "This study used national US survey data from nearly 15,000 adults aged 20 and over to look at vitamin B6 turnover and blood sugar status. Vitamin B6 turnover was measured using blood levels of PLP, the active form of the vitamin, and 4-PA, its breakdown product, along with their ratio. Higher PLP was linked to lower odds of prediabetes and diabetes, while a higher 4-PA/PLP ratio was linked to higher odds, with similar patterns in people with multiple health conditions. The 4-PA/PLP ratio performed somewhat better than PLP at distinguishing dysglycaemia, though overall accuracy was modest. Because the design was cross-sectional, the authors note that prospective studies are needed to clarify timing and whether these markers have clinical use.",
+      "key_terms": [
+        {
+          "term": "Prediabetes",
+          "definition": "A state where blood sugar is higher than normal but not yet high enough to be diagnosed as diabetes."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures exposures and outcomes at a single point in time, so it cannot establish which came first."
+        },
+        {
+          "term": "Odds",
+          "definition": "The chance of an outcome happening compared with it not happening, used in logistic regression results."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:50.931Z"
+    },
+    {
+      "id": "pubmed-43203486",
+      "source": "PubMed",
+      "journal": "JAMA Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203486/",
+      "doiUrl": "https://doi.org/10.1001/jamaoncol.2026.5377",
+      "title": "Predictors of Adherence to a Structured Exercise Program and Physical Activity Targets: A Secondary Analysis of the CHALLENGE Randomized Clinical Trial.",
+      "hook": "Exercise plans help colon cancer survivors stick with it",
+      "plain_summary": "A follow-up study looked at who kept up a structured exercise program after colon cancer treatment, and what helped them stay active.",
+      "emoji": "🏃",
+      "specialty": "Oncology",
+      "tags": [
+        "colon cancer",
+        "exercise",
+        "physical activity",
+        "adherence",
+        "clinical trial",
+        "survivorship"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most patients stuck with the exercise program early on, but fewer kept going over time. About three in four followed it in year one, and about half in year three. Patients who walked farther at the start were more likely to keep up."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a secondary analysis of a randomised trial: patients were split by chance into groups. It included 889 people with stage 3 or high-risk stage 2 colon cancer, across 55 sites in 6 countries."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Early support may decide whether patients stay active after chemotherapy. Age, sex and other health conditions did not predict who kept up, so doctors should not assume who will struggle."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an analysis of predictors, so it shows links, not proof of cause. Results come from one trial and may not apply to every patient."
+        }
+      ],
+      "caption": "This secondary analysis of the CHALLENGE randomised trial examined 889 patients with stage 3 or high-risk stage 2 colon cancer who were offered a three-year structured exercise program after chemotherapy. Adherence to the program fell over time, from 77% in phase 1 to 53% in phase 3, with the same pattern for meeting a physical activity target. Walking distance at the 6-minute walk test and early adherence were associated with staying on track, while lower baseline activity predicted meeting the target. Age, sex and comorbidity did not predict adherence or success. The authors highlight early support as a practical focus, though these are associations within a trial rather than proof of cause.",
+      "key_terms": [
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to groups by chance, so groups can be fairly compared."
+        },
+        {
+          "term": "Adjuvant chemotherapy",
+          "definition": "Chemotherapy given after surgery to lower the chance that cancer comes back."
+        },
+        {
+          "term": "Odds ratio (OR)",
+          "definition": "A measure of how much more (or less) likely an outcome is when a factor is present; 1 means no difference."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:51.181Z"
+    },
+    {
+      "id": "pubmed-43214758",
+      "source": "PubMed",
+      "journal": "Pan American Journal of Public Health",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214758/",
+      "doiUrl": "https://doi.org/10.26633/RPSP.2026.102",
+      "title": "[Capacities and gaps in the Colombian health system in priority areas for addressing sexual violenceCapacidades e lacunas do sistema de saúde da Colômbia em regiões priorizadas para a atenção a casos de violência sexual].",
+      "hook": "Colombia checks how well clinics help sexual violence survivors",
+      "plain_summary": "A regional health group tested a quick checklist in Colombian clinics to see how well they support survivors of sexual violence.",
+      "emoji": "🏥",
+      "specialty": "Public Health",
+      "tags": [
+        "sexual violence",
+        "health systems",
+        "Colombia",
+        "survivor care",
+        "PAHO"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Clinics made progress, with more protocols, services and staff training. But care was inconsistent: protocols were often not followed well, staff knew little about care pathways, and some stigmatizing attitudes toward survivors remained."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used a rapid assessment tool from the Pan American Health Organization in 2023 and 2024. About 467 health workers filled in online surveys, and 27 key staff were interviewed across primary, secondary and tertiary care sites in several priority regions."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Survivors need timely, consistent care across emergency, clinic and hospital settings. This study highlights where systems fall short, such as training, coordination between sectors and supplies, which future doctors may help address."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a descriptive assessment of one country's pilot, based on self-reported surveys and interviews. It shows gaps and their possible causes, but cannot measure how much care actually improved or prove what caused the gaps."
+        }
+      ],
+      "caption": "This study reports on a pilot of a rapid assessment tool developed by the Pan American Health Organization to review care for women who survived sexual violence in priority areas of Colombia. Between 2023 and 2024, 467 health professionals completed online surveys and 27 key staff were interviewed at primary, secondary and tertiary facilities. The authors found progress in protocols, essential services and worker training, but gaps in protocol implementation, knowledge of care pathways, intersectoral coordination, access to key supplies, record standardization and stigmatizing attitudes. They conclude that existing capacities are real but applied inconsistently, and that continuing education, better coordination and reliable supplies are needed. The findings are presented as lessons for Colombia and other countries in the Americas.",
+      "key_terms": [
+        {
+          "term": "Intersectoral coordination",
+          "definition": "Working together across different sectors, such as health, police and social services, to deliver joined-up care."
+        },
+        {
+          "term": "Stigmatizing perceptions",
+          "definition": "Negative beliefs or judgments about a group of people, which can make them less willing to seek or receive care."
+        },
+        {
+          "term": "Rapid assessment tool",
+          "definition": "A quick, structured checklist used to review how well a service or system is working at a given time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:51.376Z"
+    },
+    {
+      "id": "pubmed-43214918",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Europe",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214918/",
+      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101961",
+      "title": "Associations between adherence to the 2025 EAT-Lancet Planetary Health Diet and coronary heart disease, stroke, greenhouse gas emissions, and land use: a prospective cohort study.",
+      "hook": "Eating more plants may lower stroke risk",
+      "plain_summary": "A large European study linked a plant-heavy diet to fewer strokes and a smaller environmental footprint.",
+      "emoji": "🥗",
+      "specialty": "Cardiology",
+      "tags": [
+        "diet",
+        "stroke",
+        "heart disease",
+        "planetary health",
+        "nutrition epidemiology",
+        "sustainability"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People who followed the planet-friendly diet most closely had about 40% lower stroke risk than those who followed it least (hazard ratio 0.60). Eating less meat and dairy was also linked to a much smaller environmental footprint."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a prospective cohort study: about 365,000 adults from the EPIC study across Europe filled in food questionnaires, then were followed for around 13 years to see who developed heart disease or stroke."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Diet affects both heart health and the planet. Doctors may increasingly be asked how eating patterns can protect patients while also reducing food-related emissions and land use."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that diet caused the change. Diets were self-reported, and the environmental figures were estimated from food intake, not directly measured."
+        }
+      ],
+      "caption": "This large European cohort study followed about 365,000 adults for a median of 12.8 years and compared people who most closely followed the 2025 EAT-Lancet Planetary Health Diet with those who followed it least. Higher adherence was associated with about 40% lower stroke risk, with a smaller and less certain link to coronary heart disease that appeared mainly in people under 60. Diets that further reduced all animal-based foods were associated with about 17% lower estimated greenhouse gas emissions and about 23% less land use, without changing heart and stroke risks. Because this is observational research, it can show links but cannot prove that diet itself caused the differences. The reported confidence interval for the heart disease result does not fully match its estimate, so that finding should be read cautiously.",
+      "key_terms": [
+        {
+          "term": "Prospective cohort study",
+          "definition": "A study that follows a group of people over time to see who develops a disease, comparing those with different exposures such as diet."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how quickly an event happens in one group versus another; below 1 means fewer events in the group studied."
+        },
+        {
+          "term": "Food frequency questionnaire",
+          "definition": "A survey asking how often people eat certain foods over a period, used to estimate their usual diet."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:59.430Z"
+    },
+    {
+      "id": "pubmed-43199344",
+      "source": "PubMed",
+      "journal": "Journal of the Formosan Medical Association",
+      "country": "🇹🇼",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199344/",
+      "doiUrl": "https://doi.org/10.1016/j.jfma.2026.12.016",
+      "title": "Endoscopy-guided botulinum toxin injection for cricopharyngeal dysphagia in patients with head and neck cancer.",
+      "hook": "A shot that may help swallowing after head cancer",
+      "plain_summary": "Doctors tried a muscle-relaxing injection in 20 head and neck cancer patients who struggled to swallow.",
+      "emoji": "🩺",
+      "specialty": "Oncology",
+      "tags": [
+        "head and neck cancer",
+        "swallowing problems",
+        "dysphagia",
+        "botulinum toxin",
+        "cancer care"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients reported eating and drinking more easily, and less food was left in their throat after swallowing. Other swallowing measures did not clearly change."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a small cohort study: 20 patients with head and neck cancer were followed before and after an injection into a throat muscle. Results were compared using statistical tests on scores."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Swallowing trouble is common after head and neck cancer and affects nutrition and quality of life. This suggests a possible treatment option worth testing in larger studies."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The study was small with no control group, so it cannot prove the injection caused the improvement. Three of four feeding-tube patients still could not stop using tubes."
+        }
+      ],
+      "caption": "Researchers in Taiwan studied 20 patients with head and neck cancer who had trouble swallowing because a throat muscle at the top of the food pipe did not open properly. Each received an endoscopy-guided injection of botulinum toxin, a drug that relaxes muscle. Patients reported better swallowing function and less food residue in the throat for both thin and thicker liquids, though some objective measures did not change. The authors describe the results as preliminary, since the study was small and had no comparison group. Three of four patients who depended on feeding tubes still could not stop using them, so larger studies are needed before this becomes standard care.",
+      "key_terms": [
+        {
+          "term": "Dysphagia",
+          "definition": "Difficulty swallowing food or liquid safely and comfortably."
+        },
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a group of people over time to see what happens to them, often comparing those with and without a treatment or exposure."
+        },
+        {
+          "term": "Botulinum toxin",
+          "definition": "A drug that temporarily weakens muscles, used here to relax the tight throat muscle."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:55.300Z"
+    },
+    {
+      "id": "pubmed-43203162",
+      "source": "PubMed",
+      "journal": "JACC",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203162/",
+      "doiUrl": "https://doi.org/10.1016/j.jacc.2026.11.127",
+      "title": "Pharmacologic Management of Myocardial Infarction: 2026 ACC Scientific Statement: A Report of the American College of Cardiology.",
+      "hook": "New guidelines on heart attack medicines",
+      "plain_summary": "Experts reviewed the best medicines to give during and after a heart attack, and how to tailor them.",
+      "emoji": "💊",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart attack",
+        "myocardial infarction",
+        "cardiology",
+        "medication",
+        "guidelines",
+        "secondary prevention"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This is a consensus statement, not a new trial. It summarizes which medicines work best during a heart attack and afterwards, and which to avoid."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Experts from the American College of Cardiology reviewed existing evidence and wrote practical recommendations. The abstract does not report a new group of patients or a count of participants."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will prescribe these drugs early after a heart attack. The statement stresses starting proven treatments quickly and tailoring them to each patient instead of using one fixed routine."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Expert recommendations depend on the evidence available. The authors admit gaps, including the best blood-thinner choice and duration, and treatment for groups rarely included in trials."
+        }
+      ],
+      "caption": "This American College of Cardiology scientific statement reviews current evidence on drug treatment for acute heart attack. It covers antiplatelet drugs, blood thinners used during stent procedures, clot-busting drugs, cholesterol-lowering, beta-blockers, and renin-angiotensin-aldosterone system inhibitors. It also discusses newer add-on options such as SGLT2 inhibitors, GLP-1 receptor agonists, colchicine, transfusion strategy, influenza vaccination, and smoking cessation. The authors emphasize early treatment, avoiding ineffective therapies, and individualized care. Several questions remain open, including optimal antithrombotic choice and duration.",
+      "key_terms": [
+        {
+          "term": "Antiplatelet therapy",
+          "definition": "Medicines such as aspirin that stop blood cell fragments (platelets) from clumping and forming clots."
+        },
+        {
+          "term": "Ejection fraction",
+          "definition": "The percentage of blood the heart's main pumping chamber pushes out with each beat; a key measure of heart function."
+        },
+        {
+          "term": "Consensus statement",
+          "definition": "A set of recommendations written by a panel of experts after reviewing the available evidence."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:55.755Z"
+    },
+    {
+      "id": "pubmed-43217395",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217395/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101733",
+      "title": "Conceptualizing the commercial determinants of school health: examining harms from school-based corporate curriculum, food, and digital technologies.",
+      "hook": "Companies may be shaping what kids learn and eat",
+      "plain_summary": "A review argues that business interests can quietly harm student health through school lessons, food, and screens.",
+      "emoji": "🏫",
+      "specialty": "Public Health",
+      "tags": [
+        "school health",
+        "commercial determinants of health",
+        "public health",
+        "children",
+        "adolescents"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Commercial interests, meaning companies' business goals, can influence schools in ways that harm students. The authors found the most direct evidence in three areas: lessons, school food, and school digital tools."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a review paper, not a single experiment. The authors drew on evidence from the United States and similar cases across the Americas and worldwide, and they proposed a definition of these influences."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Students spend 4 to 10 hours a day at school, so schools shape health as well as learning. Future doctors may see the effects of school food, screen time, and marketing in their young patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a conceptual review, not a trial measuring how much harm occurs. It shows a pattern and a framework, so it does not prove how strong each effect is."
+        }
+      ],
+      "caption": "This paper introduces the idea of the commercial determinants of school health, meaning the ways business interests affect student health at school. Students spend four to ten hours a day in school, yet these pathways have rarely been studied systematically. The authors draw on evidence from the United States and similar cases across the Americas and globally. They focus on three areas with the most evidence of direct harm: the curriculum, the school food environment, and the school digital environment. As a conceptual review, it frames the problem rather than measuring its size.",
+      "key_terms": [
+        {
+          "term": "Commercial determinants of health",
+          "definition": "Ways that business practices and profit motives shape health, such as through marketing, products, or policies."
+        },
+        {
+          "term": "Curriculum",
+          "definition": "The planned set of subjects and lessons that a school teaches."
+        },
+        {
+          "term": "Systematic review",
+          "definition": "A structured summary of research that collects and assesses many studies on one question."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:18:55.126Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.15.26370566",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-17",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370566v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.15.26370566",
+      "title": "Integrating Large Language Models and Machine Learning for Venous Thromboembolism Phenotyping Using Notes and Claims",
+      "hook": "AI helps spot dangerous blood clots in records",
+      "plain_summary": "Researchers tested AI tools for finding blood clots in patient records and insurance claims, not yet proven ready.",
+      "emoji": "🩸",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "AI",
+        "blood clots",
+        "medical records",
+        "insurance claims",
+        "preprint",
+        "drug safety"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Models trained on AI-written labels from imaging reports were more precise: about 78 of 100 flagged cases were real clots. Direct AI classification fell below 45 of 100 and needed far more computing."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used insurance claims and electronic health records. They checked 150 candidate clot cases by hand and compared them with 344 matched people without clots. This was an internal test only."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blood clots in veins are serious and can be hard to find in records. Cheaper ways to label data could help monitor medicine safety, but the tradeoffs need more testing."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an unreviewed preprint tested on one dataset. Stricter settings flagged fewer real clots, so some cases were missed, and results may not hold elsewhere."
+        }
+      ],
+      "caption": "This preprint tested whether large language models, a type of AI that reads text, could help identify blood clots in patient records and insurance claims. The researchers used AI to create training labels from imaging reports, then trained standard prediction models on that data. The best model was correct about 78% of the time when it flagged a clot, based on a small internal test. Using AI to classify records directly was less accurate, with under 45% correct flags, and required much more computing power. Because the study has not been peer reviewed and was tested on a single dataset, the results need confirmation in other settings before any real-world use.",
+      "key_terms": [
+        {
+          "term": "Positive predictive value (PPV)",
+          "definition": "The share of cases a test flags as positive that really have the condition. A PPV of 78% means about 78 of 100 flagged cases were true."
+        },
+        {
+          "term": "Computable phenotype",
+          "definition": "A set of rules or a model that uses routine data, such as records or claims, to find patients with a specific condition."
+        },
+        {
+          "term": "Silver label",
+          "definition": "An imperfect but useful label for training data, created by rules or AI rather than checked fully by a human expert."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:19:09.429Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.15.26370564",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-17",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370564v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.15.26370564",
+      "title": "Integrated Multi-omics reveal a Pericyte-centered Molecular Signature in Diabetic Microangiopathy",
+      "hook": "A gene in blood vessel cells may signal diabetes damage",
+      "plain_summary": "Researchers found a cell-level warning sign linked to diabetes damage to tiny blood vessels, though this is an early, unreviewed study.",
+      "emoji": "🩸",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "diabetes",
+        "microvascular disease",
+        "pericytes",
+        "multi-omics",
+        "preprint",
+        "not peer reviewed"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Pericytes, support cells that wrap around tiny blood vessels, showed a distinct molecular pattern in lab-grown blood vessel models exposed to diabetic conditions. A gene called FAM162B was linked to vessel dysfunction in large patient databases."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers grew human blood vessel organoids (small 3D lab-grown vessel clusters) and exposed them to diabetic conditions. They combined several detailed cell-level measurements and then checked the patterns against tissue data and large cohorts of people, including UK Biobank and All of Us."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Tiny blood vessel damage drives eye and kidney complications in diabetes. Identifying specific cell types and genes involved could point future doctors and researchers toward new targets for protection."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not been peer reviewed. The patient data show associations, not proof that these genes cause diabetic damage, and lab-grown models may not fully match the human body."
+        }
+      ],
+      "caption": "This preprint study used lab-grown human blood vessel organoids to study how diabetes affects the smallest blood vessels. The researchers combined single-cell, spatial and protein data to identify a distinct profile of pericytes, the cells that support these vessels. They also found that the gene FAM162B was associated with microvascular dysfunction and lower kidney filtration in large patient cohorts. Diabetic retinopathy and nephropathy were linked to this molecular signature. Because the work has not yet been peer reviewed and mostly shows associations, the findings should be seen as early leads rather than established causes.",
+      "key_terms": [
+        {
+          "term": "Pericytes",
+          "definition": "Support cells that wrap around the walls of tiny blood vessels and help regulate blood flow."
+        },
+        {
+          "term": "Microvascular",
+          "definition": "Relating to the smallest blood vessels, such as those in the eyes and kidneys."
+        },
+        {
+          "term": "eGFR",
+          "definition": "Estimated glomerular filtration rate, a blood-test estimate of how well the kidneys filter waste."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:19:04.023Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.15.26370567",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-17",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370567v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.15.26370567",
+      "title": "Decidual limnal cells are a ubiquitous un(der)recognized, endometrial epithelial-derived cell with a role in placental separation at delivery",
+      "hook": "Newly found cells may help placenta detach safely",
+      "plain_summary": "Researchers found a cell type that may guide how the placenta separates after birth; this is an early preprint.",
+      "emoji": "🧬",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "placenta",
+        "pregnancy",
+        "childbirth",
+        "postpartum hemorrhage",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Researchers identified a cell type they call limnal cells in the lining of the placenta. Placentas with fewer of these cells were more often linked to sticking to the uterus, heavier blood loss, and placental abruption."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was an observational study, so no treatment was given. Researchers mapped tissue and gene activity in a few placentas, stained tissue samples, then used a computer program to count these cells across 2,344 placentas."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Separation that happens too early or too late can threaten both the baby and the mother, causing bleeding or infection. Understanding where and how separation happens could guide future research and care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been checked by other experts. The link between fewer limnal cells and bleeding shows an association, not proof that the cells cause these problems."
+        }
+      ],
+      "caption": "Researchers describe a previously overlooked cell type, called limnal cells, found in the decidua, the lining of the uterus that the placenta attaches to during pregnancy. They propose these cells may form planned break points that help the placenta separate after birth, similar to tearable perforations in a notebook. Using tissue mapping, gene activity analysis, and a computer program applied to 2,344 placentas, they found that lower proportions of these cells were associated with abnormally adherent placenta, greater blood loss, larger hemoglobin drops, and abruption. Because this is a preprint that has not been peer reviewed, and the findings show association rather than cause, the results should be treated as early and hypothesis-generating.",
+      "key_terms": [
+        {
+          "term": "Decidua",
+          "definition": "The specialized inner lining of the uterus that forms during pregnancy and supports the placenta."
+        },
+        {
+          "term": "Placental abruption",
+          "definition": "When the placenta separates from the uterine wall before the baby is born, which can threaten both mother and baby."
+        },
+        {
+          "term": "Spatial transcriptomics",
+          "definition": "A method that measures which genes are active in different locations within a tissue slice, keeping the position of each cell."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:19:08.024Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.17.26370548",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-17",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370548v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.17.26370548",
+      "title": "It is a domino effect: Stakeholder Perspectives on the Impact of Increased Heat on Sleep and Mental Health in Scottish Care Homes",
+      "hook": "Hot care home rooms may disrupt residents' sleep and minds",
+      "plain_summary": "Staff, families and health workers in Scottish care homes describe how heat can disturb residents' sleep and mental wellbeing.",
+      "emoji": "🌡️",
+      "specialty": "Public Health",
+      "tags": [
+        "climate change",
+        "care homes",
+        "older adults",
+        "sleep",
+        "mental health",
+        "heat",
+        "qualitative study",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Heat in care homes can set off a chain of problems, from poor sleep to worse mood and wellbeing. Stakeholders mapped 33 linked factors involved in this chain."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers ran group workshops with 13 people: family members, care home staff and managers, and health and council professionals. Together they drew maps of how heat, sleep and mental health connect."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Older adults are especially vulnerable to rising temperatures. Future doctors may face these problems in care settings, and the study points to factors that could be changed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. It reports views from 13 people in one country, so it shows possible links, not proof that heat causes the problems."
+        }
+      ],
+      "caption": "This preprint explores how hot indoor temperatures may affect sleep and mental health in older adults living in Scottish care homes. Researchers held co-production workshops with 13 family members, staff, managers and health and local authority professionals. Using a mapping method called participatory systems mapping, the group identified 33 factors linked to sleep, mental health and heat. Staff described balancing competing care priorities, having limited control over heat-related factors, and having reduced capacity to act on those they could influence. The authors suggest these modifiable factors could be targets for future intervention and inform a planned observational study, but the work is not yet peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Participatory systems mapping",
+          "definition": "A method where people affected by a problem work together to draw diagrams showing how its different factors connect."
+        },
+        {
+          "term": "Co-production",
+          "definition": "Working together with the people who use or are affected by a service, so they help shape the research from the start."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-20T11:19:03.949Z"
+    },
     {
       "id": "pubmed-43212039",
       "source": "PubMed",
@@ -16527,1186 +17712,6 @@
       "aiSummary": true,
       "model": "claude-haiku-5-5",
       "addedAt": "2026-12-05T14:49:05.420Z"
-    },
-    {
-      "id": "pubmed-43135357",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Americas",
-      "country": "🌎",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43135357/",
-      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101705",
-      "title": "The genomic landscape of hereditary cancer in 1,500 Mexican individuals using pan-cancer sequencing panels: a single-center cross-sectional study.",
-      "hook": "Genetic cancer risk tested in 1,500 Mexican patients",
-      "plain_summary": "Doctors checked gene changes in over a thousand Mexican patients to see who carried hereditary cancer risk.",
-      "emoji": "🧬",
-      "specialty": "Genetics",
-      "tags": [
-        "hereditary cancer",
-        "genetic testing",
-        "Mexico",
-        "precision oncology",
-        "BRCA1"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 1 in 4 patients (23.2%) carried a gene change linked to cancer risk. Most of these changes sat in about 20 key genes, including BRCA1 and BRCA2."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A cross-sectional study: researchers looked at 1,500 people referred to one cancer genetics clinic in Mexico City from 2016 to 2018. Each person's DNA was tested with gene panels."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Most genetic cancer research has used people of European ancestry. Local data helps doctors judge whether a gene result is truly risky for patients in Latin America."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was one clinic, and patients were chosen because their family history suggested inherited cancer. The results may not apply to the general population."
-        }
-      ],
-      "caption": "Researchers analysed DNA from 1,500 people in Mexico who were referred to a hereditary cancer clinic because of their personal or family history. Using gene panels, they found a potentially harmful gene change in 23.2% of participants. Most of these changes were concentrated in about 20 genes, with BRCA1, BRCA2, CHEK2, MLH1 and CDKN2A the most common. The study also found a recurrent BRCA1 variant in about 14.6% of those screened for it. Because it came from a single centre and a referred population, the findings are a valuable starting point rather than a full national picture.",
-      "key_terms": [
-        {
-          "term": "Germline variant",
-          "definition": "A change in a gene present in the DNA of every cell, inherited from a parent, which can raise the risk of disease."
-        },
-        {
-          "term": "Pathogenic variant",
-          "definition": "A gene change that experts have judged to clearly cause or strongly raise the risk of a disease."
-        },
-        {
-          "term": "Cross-sectional study",
-          "definition": "A study that takes a snapshot of a group at one point in time, showing associations but not cause and effect."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:05.568Z"
-    },
-    {
-      "id": "pubmed-43139539",
-      "source": "PubMed",
-      "journal": "Acta Clinica Belgica",
-      "country": "🇧🇪",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139539/",
-      "doiUrl": "https://doi.org/10.1080/17843286.2026.2772433",
-      "title": "Seasonality of 25 hydroxy vitamin D concentration depends on sex and age.",
-      "hook": "Vitamin D levels change with the seasons",
-      "plain_summary": "Belgian researchers found vitamin D levels rise and fall through the year differently depending on age and sex.",
-      "emoji": "☀️",
-      "specialty": "General Medicine",
-      "tags": [
-        "vitamin D",
-        "seasonal variation",
-        "age",
-        "sex differences",
-        "Belgium",
-        "observational study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Vitamin D levels peaked around August in everyone studied. Seasonal swings shrank with age and were bigger in men than in women. Temperature was the strongest weather factor linked to these changes."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was an observational study of about 120,000 people in Belgium, followed over four years. Researchers tracked blood vitamin D levels across seasons and compared them with local weather records, grouped by sex and age."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Vitamin D blood tests can look different depending on the time of year, age and sex. Future doctors may need to consider these factors before deciding whether a patient is low in vitamin D."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows patterns and links, not proof of cause. It was done in one country, and the authors' suggested explanations, such as body composition, were not directly tested here."
-        }
-      ],
-      "caption": "This study looked at how blood vitamin D levels change across the year in about 120,000 people in Belgium over four years. Levels peaked around August for all groups. The seasonal rise and fall was less pronounced with age and was larger in men than in women. Temperature was the strongest weather factor linked to these patterns. The authors suggest vitamin D testing and replacement should account for season, age and sex, especially after age 70. Because the study is observational and limited to one population, it shows associations rather than proven causes.",
-      "key_terms": [
-        {
-          "term": "25-hydroxyvitamin D [25(OH)D]",
-          "definition": "The main circulating form of vitamin D in the blood, used by doctors to measure a person's vitamin D status."
-        },
-        {
-          "term": "Cosinor model",
-          "definition": "A statistical method that fits a wave-like curve to data to measure yearly rhythms, such as seasonal highs and lows."
-        },
-        {
-          "term": "Acrophase",
-          "definition": "The point in a cycle where a measured value reaches its peak, here the time of year when vitamin D is highest."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:09.390Z"
-    },
-    {
-      "id": "pubmed-43139727",
-      "source": "PubMed",
-      "journal": "Journal of the Formosan Medical Association",
-      "country": "🇹🇼",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139727/",
-      "doiUrl": "https://doi.org/10.1016/j.jfma.2026.11.045",
-      "title": "Tissue-resident memory signatures define a pro-inflammatory T-cell phenotype associated with disease activity and renal involvement in systemic lupus erythematosus.",
-      "hook": "Blood T-cell pattern may signal lupus kidney trouble",
-      "plain_summary": "Researchers found a blood immune-cell pattern linked to how active lupus is and to kidney involvement.",
-      "emoji": "🧬",
-      "specialty": "Immunology & Rheumatology",
-      "tags": [
-        "lupus",
-        "T cells",
-        "biomarker",
-        "kidney involvement",
-        "single-cell sequencing"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In people with lupus, a specific group of white blood cells, called T cells, showed a pro-inflammatory pattern. Some of these cells were more common in patients whose lupus was more active and whose kidneys were affected."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "The team reanalysed existing gene data from blood samples of lupus patients and healthy people. They then confirmed key cell types in a separate group of lupus patients, comparing them with disease activity scores and urine protein levels."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "A simple blood test might one day help doctors spot lupus that is affecting the kidneys, without needing a kidney biopsy. This is still early research, so it is not ready for clinical use."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows a link between the cell pattern and lupus activity, not proof that the cells cause the disease. The study was small and exploratory, and the findings still need testing in larger groups."
-        }
-      ],
-      "caption": "Lupus is an autoimmune disease in which the immune system attacks the body's own tissues, and kidney involvement is a serious complication. This study reanalysed public single-cell gene data from patients with lupus and healthy controls, focusing on T cells. The researchers identified a pro-inflammatory T-cell pattern and then measured some of these cell types in a separate patient group using flow cytometry. Certain CD8 T-cell types correlated with disease activity scores and urine protein levels. The authors suggest these circulating cells could become an accessible biomarker, but the associations do not prove cause and effect and require validation.",
-      "key_terms": [
-        {
-          "term": "T cell",
-          "definition": "A type of white blood cell that coordinates or directly attacks targets in the immune system."
-        },
-        {
-          "term": "Single-cell RNA sequencing",
-          "definition": "A method that measures which genes are active in each individual cell, rather than averaging across a whole sample."
-        },
-        {
-          "term": "Biomarker",
-          "definition": "A measurable sign in the body, such as a blood test result, that indicates a disease state or its severity."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:10.092Z"
-    },
-    {
-      "id": "pubmed-43115976",
-      "source": "PubMed",
-      "journal": "Asian Biomedicine",
-      "country": "🇹🇭",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43115976/",
-      "doiUrl": "https://doi.org/10.2478/abm-2026-0035",
-      "title": "Chronic kidney disease attributable to hypertension: global burden and trends.",
-      "hook": "High blood pressure is quietly damaging kidneys worldwide",
-      "plain_summary": "A large global study found kidney damage from high blood pressure is rising, hitting poorer countries and older men hardest.",
-      "emoji": "🫘",
-      "specialty": "Kidney & Urology",
-      "tags": [
-        "kidney disease",
-        "high blood pressure",
-        "global health",
-        "Global Burden of Disease",
-        "public health trends"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Cases of kidney disease caused by high blood pressure are rising worldwide, with more deaths and years of healthy life lost from 1990 to 2021. Overall rates of people living with it dipped slightly."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers analysed Global Burden of Disease 2021 data, a large database of health statistics, covering 204 countries and territories. This was a population data analysis, not a trial, and future trends were estimated with a statistical forecasting model."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Blood pressure control and early kidney checks may prevent much of this harm. Future doctors will need to tailor care to local needs, since burden is heaviest in lower-income regions and among older men."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study uses estimated data, which varies in quality between countries. Its forecasts are predictions, not certainties, and the findings show patterns, not proof that any single intervention would work."
-        }
-      ],
-      "caption": "This study used Global Burden of Disease 2021 estimates to examine chronic kidney disease caused by high blood pressure across 204 countries and territories from 1990 to 2021. Although the number of people living with this condition per population dipped slightly, rates of new cases, deaths, and disability-adjusted life years, a measure of healthy years lost, kept climbing. The heaviest burden fell on low and middle income regions, such as Central Asia and sub-Saharan Africa, and on elderly men, especially in high income settings. The authors call for better blood pressure control and earlier kidney detection, tailored to each region. Limitations include uneven data quality across countries and reliance on predictive modelling.",
-      "key_terms": [
-        {
-          "term": "Chronic kidney disease",
-          "definition": "A long-term, gradual loss of kidney function that can eventually lead to kidney failure."
-        },
-        {
-          "term": "Disability-adjusted life years (DALYs)",
-          "definition": "A measure combining years of life lost to early death and years lived with disability, counting total healthy years lost."
-        },
-        {
-          "term": "ARIMA modelling",
-          "definition": "A statistical method that predicts future values based on patterns in past data over time."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:09.954Z"
-    },
-    {
-      "id": "pubmed-43137950",
-      "source": "PubMed",
-      "journal": "JAMA Network Open",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43137950/",
-      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.45306",
-      "title": "Life-Course Cumulative Blood Pressure Load and Cardiovascular-Kidney-Metabolic Syndrome in Midlife.",
-      "hook": "Early high blood pressure may harm the heart later",
-      "plain_summary": "Years of high blood pressure, starting in childhood, were linked to more serious heart, kidney and metabolic problems by middle age.",
-      "emoji": "🫀",
-      "specialty": "Cardiology",
-      "tags": [
-        "blood pressure",
-        "childhood health",
-        "heart disease",
-        "kidney health",
-        "metabolic health",
-        "cohort study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "The more time a person spent with high blood pressure, from childhood into adulthood, the more likely they had advanced heart-kidney-metabolic disease in midlife. People with the highest exposure had about 3.75 times the odds of advanced stages compared with those with none (for systolic pressure)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A cohort study: researchers followed 1,803 people from northwestern China for 36 years, starting when they were 6 to 18. They measured blood pressure repeatedly and tracked how much of the time it ran high, then checked heart, kidney and metabolic health at midlife."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Blood pressure measured in childhood may help flag people at higher risk of heart, kidney and blood sugar problems decades later. Doctors may need to watch young patients' blood pressure more closely, not only after adulthood."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows an association, not proof that high blood pressure caused these problems. The study was done in rural China, so results may not apply directly to other populations."
-        }
-      ],
-      "caption": "This prospective cohort study followed 1,803 participants from the Hanzhong Adolescent Hypertension Study in China for 36 years, from childhood into midlife. Researchers measured cumulative blood pressure load, meaning how much time and how far above normal levels pressure stayed across life. Higher cumulative load was associated with advanced cardiovascular-kidney-metabolic syndrome stages, with adjusted odds ratios rising from 1.60 to 3.75 for systolic load and from 2.83 to 6.79 for diastolic load. Higher load was also linked to heart changes, kidney damage, obesity, diabetes and high triglycerides. Because this is an observational study, it shows association rather than proof of cause.",
-      "key_terms": [
-        {
-          "term": "Cardiovascular-kidney-metabolic (CKM) syndrome",
-          "definition": "A combined condition in which heart, kidney and metabolic (blood sugar, fat, weight) problems occur together and affect each other."
-        },
-        {
-          "term": "Cohort study",
-          "definition": "A study that follows a group of people over time to see who develops a condition and what factors came before it."
-        },
-        {
-          "term": "Odds ratio",
-          "definition": "A measure comparing how likely an outcome is in one group versus another; a value of 2 means about twice the odds."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:10.145Z"
-    },
-    {
-      "id": "pubmed-43139056",
-      "source": "PubMed",
-      "journal": "The Lancet Infectious Diseases",
-      "country": "🇬🇧",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139056/",
-      "doiUrl": "https://doi.org/10.1016/S1473-3099(26)00534-7",
-      "title": "Clinical implications of antimicrobial resistance in armed conflicts.",
-      "hook": "Wars make drug-resistant infections harder to treat",
-      "plain_summary": "A review explains how conflict zones let hard-to-treat germs spread and how doctors can respond.",
-      "emoji": "🦠",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "antibiotic resistance",
-        "armed conflict",
-        "infection control",
-        "humanitarian health",
-        "review"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Conflict, forced displacement and damaged hospitals can help drug-resistant bacteria spread. Where resistant germs are already common, conflict can make the problem worse and infections harder to treat."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a review paper, not a single experiment. The authors built on earlier published research and looked at current evidence on resistant infections in conflict settings, plus practical ways to manage them."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Doctors working in war zones, refugee camps or overstretched hospitals may meet infections that standard antibiotics do not treat well. Understanding these risks helps guide safer choices about which antibiotics to start."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This paper summarises existing evidence and does not report new numbers or prove cause and effect. The situation varies a lot between conflicts, so local conditions matter."
-        }
-      ],
-      "caption": "This Series paper looks at how armed conflict affects antimicrobial resistance, meaning the ability of germs to survive antibiotics. Conflict can destroy water systems, disrupt hospital care, reduce staff and limit lab testing, which together make resistant infections more likely to spread. Doctors may then have to use broad-spectrum antibiotics before they know exactly which germ is causing the infection. The authors discuss practical ways to control infections and treat patients in settings with high rates of resistant organisms, including the role of better diagnostic tools. As a review, the paper synthesises existing research rather than reporting a new study with fresh results.",
-      "key_terms": [
-        {
-          "term": "Antimicrobial resistance",
-          "definition": "When germs such as bacteria change so that antibiotics or other antimicrobial drugs no longer work well against them."
-        },
-        {
-          "term": "Multidrug-resistant organisms",
-          "definition": "Germs that resist several different classes of antibiotics at once, making infections harder to treat."
-        },
-        {
-          "term": "Antimicrobial stewardship",
-          "definition": "Programmes that aim to use antibiotics only when needed, choosing the right drug, dose and duration to limit resistance."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:17.724Z"
-    },
-    {
-      "id": "pubmed-43132858",
-      "source": "PubMed",
-      "journal": "Hypertension Research",
-      "country": "🇯🇵",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132858/",
-      "doiUrl": "https://doi.org/10.1038/s41440-026-02883-3",
-      "title": "Brain and hypertension: from autonomic regulation to blood pressure dynamics and brain health.",
-      "hook": "Blood pressure may affect your brain in more ways",
-      "plain_summary": "This review says high blood pressure is more than a number; it can strain the brain, blood vessels and thinking.",
-      "emoji": "🧠",
-      "specialty": "Neurology",
-      "tags": [
-        "hypertension",
-        "brain health",
-        "blood pressure variability",
-        "cognitive decline",
-        "review"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Blood pressure and the brain affect each other in both directions. Swings in blood pressure and damage to small brain vessels may be linked to thinking problems."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a review article, not a new experiment. The authors summarised recent mechanistic and clinical studies, mostly from 2025 to 2026, on hypertension and brain health."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Doctors may need to look beyond average blood pressure. Tracking how much it varies and checking for organ damage could help judge future brain and heart risk."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a summary of emerging ideas, not proof of treatment benefit. The authors say longer and intervention studies are still needed before changing care."
-        }
-      ],
-      "caption": "This review argues that hypertension should be seen as a whole-body condition rather than just a high average blood pressure reading. It describes how the brain helps control blood pressure, and how sustained or fluctuating pressure can injure brain blood vessels and nerve tissue. The authors highlight links with small-vessel disease, arterial stiffness, heart changes and cognitive decline. They suggest that measuring blood pressure variability and organ damage alongside stable control may improve risk assessment. However, the evidence is still emerging, and longitudinal and interventional studies are needed to confirm clinical importance.",
-      "key_terms": [
-        {
-          "term": "Blood pressure variability",
-          "definition": "How much a person's blood pressure rises and falls over time, rather than just its average level."
-        },
-        {
-          "term": "Cerebral small-vessel disease",
-          "definition": "Damage to the tiny blood vessels deep in the brain, which can affect thinking and mood over time."
-        },
-        {
-          "term": "Sympathoexcitation",
-          "definition": "Overactivity of the sympathetic nervous system, the body's fight-or-flight network, which can raise heart rate and blood pressure."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:13.699Z"
-    },
-    {
-      "id": "pubmed-43115964",
-      "source": "PubMed",
-      "journal": "Asian Biomedicine",
-      "country": "🇹🇭",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43115964/",
-      "doiUrl": "https://doi.org/10.2478/abm-2026-0037",
-      "title": "Incidence and characteristics of migraine attacks in the perimenstrual period compared to other times of the menstrual cycle in Thailand.",
-      "hook": "Migraines can spike around a woman's period",
-      "plain_summary": "A Thai study found migraines hit harder and more often in the days around a woman's period.",
-      "emoji": "🩸",
-      "specialty": "Neurology",
-      "tags": [
-        "migraine",
-        "menstrual cycle",
-        "women's health",
-        "Thailand",
-        "headache"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Migraine attacks were more common from the day before a period through about four days into it. Those attacks were also more painful than migraines at other times of the cycle. About one in five women with migraine had only period-linked migraines (20.8%)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers looked back at headache diaries from 24 women with migraine at a Bangkok headache clinic, covering 345 menstrual cycles. This was a retrospective cohort study: they reviewed records of past events rather than assigning treatments."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Most menstrual migraine data come from Western countries. This study adds evidence from Asian women, so doctors can better ask about periods when assessing headaches."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The group was small, only 24 women from one clinic, and some were excluded. This shows a link between periods and migraine, not proof that periods cause the attacks."
-        }
-      ],
-      "caption": "This retrospective cohort study from Thailand reviewed headache diaries from 24 women with migraine, covering 345 menstrual cycles. Migraine attacks were significantly more frequent from one day before to four days into menstruation, and attacks in this window were more severe. About 20.8% of the women had pure menstrual migraine, meaning their attacks occurred only around their period. The study was small and came from a single headache center, so the results need confirmation in larger groups. The findings suggest that menstrual timing is worth considering when treating migraine in women.",
-      "key_terms": [
-        {
-          "term": "Retrospective cohort study",
-          "definition": "A study that looks back at existing records over time to compare people who had an exposure with those who did not."
-        },
-        {
-          "term": "Relative risk (RR)",
-          "definition": "A ratio comparing how likely an event is in one group versus another; a value above 1 means the event is more likely."
-        },
-        {
-          "term": "Perimenstrual period",
-          "definition": "The window of time shortly before and during a menstrual period."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:14.189Z"
-    },
-    {
-      "id": "pubmed-43137591",
-      "source": "PubMed",
-      "journal": "Diabetes Care",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43137591/",
-      "doiUrl": "https://doi.org/10.2337/dc26-2117",
-      "title": "Central Adiposity-Related Lipidomic Signatures and Changed Diabetes Risks in a Cohort and Heterogeneous Glycemic Responses in a Dietary Intervention Trial.",
-      "hook": "Blood fat patterns may flag future diabetes risk",
-      "plain_summary": "Certain blood fats appear linked to who develops diabetes later, and they may affect how people respond to diet changes.",
-      "emoji": "🩸",
-      "specialty": "Endocrinology & Diabetes",
-      "tags": [
-        "diabetes",
-        "blood lipids",
-        "lipidomics",
-        "diet",
-        "insulin resistance",
-        "body fat"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "People with the highest levels of a specific blood fat pattern had about 2.3 times the risk of developing diabetes over 6 years, compared with those with the lowest levels. This pattern was linked to diabetes risk even after accounting for body fat."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers first followed a cohort of 844 people for 6 years, 771 of whom were free of diabetes at the start, and measured their blood fats and body fat. Then in a 6-month diet trial of 169 people, participants were assigned by chance to Mediterranean, Jiangnan, or control diets."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "A simple blood test of fat patterns might one day help identify people at higher diabetes risk. It may also help doctors choose which diet suits a patient, since blood fat levels affected how much insulin resistance improved on the control and Jiangnan diets."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The cohort part only shows an association, not that these blood fats cause diabetes. The score also needs testing in other groups before it could be used in clinics."
-        }
-      ],
-      "caption": "This study looked at whether a pattern of blood fats, called a lipidomic score, is linked to body fat and diabetes risk. In a 6-year cohort of 771 people without diabetes at the start, a higher score was associated with about 2.3 times the diabetes risk when comparing the highest and lowest quartiles. The link held after accounting for body fat, BMI, and triglycerides. In a 6-month diet trial of 169 people, people with higher scores improved insulin resistance less on the control and Jiangnan diets, but not on the Mediterranean diet. The findings suggest possible uses for risk screening and diet planning, but the cohort results are observational and do not prove cause.",
-      "key_terms": [
-        {
-          "term": "Lipidomics",
-          "definition": "The large-scale measurement of many different fat molecules in the blood at once."
-        },
-        {
-          "term": "Insulin resistance",
-          "definition": "When the body's cells respond poorly to insulin, so blood sugar stays higher than it should."
-        },
-        {
-          "term": "Risk ratio",
-          "definition": "A comparison of how likely an event is in one group versus another; 2.3 means about 2.3 times as likely."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:17.052Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.02.26369066",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-02",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369066v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.02.26369066",
-      "title": "Lower-Limb Electromyography as a Robust Hands-Free Wheelchair Interface Across Indoor and Outdoor Environments",
-      "hook": "A leg band could steer a wheelchair",
-      "plain_summary": "Researchers tested a wheelchair controlled by muscle signals from the lower leg, instead of a hand joystick.",
-      "emoji": "♿",
-      "specialty": "Neurology",
-      "tags": [
-        "wheelchair",
-        "EMG",
-        "spinal cord injury",
-        "assistive technology",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Healthy volunteers and one person with spinal cord injury could steer a powered wheelchair outdoors using ankle muscle signals. Outdoor trips took longer than with a joystick, about 84% of joystick speed in healthy volunteers."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A sleeve-like band of 32 sensors was worn around the lower leg to read muscle electrical activity. Fourteen healthy people and one person with spinal cord injury tested indoor and outdoor driving. This was a feasibility study, with no comparison group of patients."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "People who cannot use their hands may still need a way to drive a wheelchair. This study shows leg muscle signals could be one possible option, which is useful to know when planning future assistive devices."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, so it has not been checked by other experts yet. Only 15 people were tested, with one person with spinal cord injury, so results may not apply to everyone."
-        }
-      ],
-      "caption": "Researchers developed a hands-free wheelchair control system that reads ankle movement signals from a 32-sensor band worn around the lower leg. The system was tested with 14 healthy volunteers and one person with complete spinal cord injury, in both indoor and outdoor settings. Healthy volunteers controlled a cursor with about 91% to 95% accuracy, and no collisions occurred during supervised trials. Outdoor routes took longer with the leg system than with a joystick, at about 84% of joystick speed in healthy volunteers and 79% for the participant with spinal cord injury. As a preprint that has not been peer reviewed, and with very few participants, the findings suggest feasibility rather than proof that the approach works for everyone.",
-      "key_terms": [
-        {
-          "term": "Electromyography (EMG)",
-          "definition": "A test that records the electrical signals produced when muscles contract."
-        },
-        {
-          "term": "Spinal cord injury",
-          "definition": "Damage to the spinal cord that can cause loss of movement or feeling below the injury."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:22.019Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.02.26369134",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-02",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369134v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.02.26369134",
-      "title": "A Pilot Randomized Controlled Trial of Immersive versus Non-immersive Group-Based Activity: Effects on Engagement and Attention Control",
-      "hook": "Would VR headsets help students stay engaged?",
-      "plain_summary": "A small study tested whether group activities in virtual reality keep university students more engaged than on a normal web page.",
-      "emoji": "🥽",
-      "specialty": "Digital Health & AI",
-      "tags": [
-        "virtual reality",
-        "student wellbeing",
-        "engagement",
-        "pilot trial",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Students using immersive virtual reality seemed more engaged than those on a web page. The result was uncertain, though, because the range of possible effects included no difference. Attention control showed no clear difference between the two formats."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a pilot randomised trial: 66 university students were split by chance into a virtual reality group or a web group. Only 23 attended their sessions and finished, so the sample was very small."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors will likely meet digital tools for student mental health. This study shows that such programmes can be tested, but that getting people to take part is hard."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint that has not been peer reviewed. With only 23 finishers, the engagement result could easily change in a larger study."
-        }
-      ],
-      "caption": "This preprint reports a pilot randomised controlled trial at Western University in Canada. Of 66 undergraduate students randomised, 23 attended and completed the study, split between immersive virtual reality and non-immersive web-based group activities. Participation after randomisation was low, but students who attended finished the activity in both formats. Engagement appeared higher with virtual reality, but the estimate was inconclusive and sensitive to assumptions. Attention control showed no clear difference between the formats. The authorsframe the work as feasibility groundwork for a larger definitive trial.",
-      "key_terms": [
-        {
-          "term": "Randomised controlled trial",
-          "definition": "A study where participants are assigned to groups by chance, so the groups can be fairly compared."
-        },
-        {
-          "term": "Pilot study",
-          "definition": "A small early study that checks whether a larger study is practical and gives rough effect estimates."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:21.687Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.11.30.26368754",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-02",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26368754v1",
-      "doiUrl": "https://doi.org/10.64898/2026.11.30.26368754",
-      "title": "AI-derived quantitative histologic measures of CKD are associated with kidney failure across native and allograft kidney biopsy cohorts",
-      "hook": "AI now reads kidney biopsies for clues",
-      "plain_summary": "An AI tool measured kidney tissue details that may help predict who will later develop kidney failure.",
-      "emoji": "🧫",
-      "specialty": "Kidney & Urology",
-      "tags": [
-        "kidney biopsy",
-        "artificial intelligence",
-        "chronic kidney disease",
-        "kidney failure",
-        "pathology",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Adding AI-measured features of kidney tissue to standard tests slightly improved predictions of kidney failure within 5 years. In one native kidney group, accuracy rose from 0.807 to 0.844 (a score where 1.0 is perfect)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers trained an AI model to outline 25 structures in 434 kidney tissue slides from Mayo Clinic. They then linked the measurements to later kidney failure in three patient groups, using a cohort study design."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Biopsies are often judged by eye, which varies between doctors. Measuring tissue objectively could make reports more consistent and add information beyond blood and urine tests."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, so it has not been peer reviewed. The study shows an association, not proof that these features cause kidney failure, and the accuracy gains were small and not all statistically clear."
-        }
-      ],
-      "caption": "Researchers used an AI model to measure 25 structures in kidney biopsy slides from Mayo Clinic, then turned them into quantitative features. Eight features were linked with kidney failure over five years, spanning damage to filters, scarring, blood vessel changes, and inflammation. In clinically indicated native and transplant biopsies, adding these features to age, sex, kidney function and urine protein modestly improved prediction. The gain was not consistent across all groups, and one comparison did not reach statistical significance. The authors say the measures may complement conventional biopsy reading. This is a non-peer-reviewed preprint, so findings should be treated as preliminary.",
-      "key_terms": [
-        {
-          "term": "eGFR",
-          "definition": "Estimated glomerular filtration rate, a blood-test estimate of how well the kidneys filter waste."
-        },
-        {
-          "term": "Proteinuria",
-          "definition": "Excess protein in the urine, often a sign that the kidney filters are damaged."
-        },
-        {
-          "term": "C statistic",
-          "definition": "A score from 0.5 (no better than chance) to 1.0 (perfect) showing how well a model separates people who will or will not have an outcome."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:22.117Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.02.26368190",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-02",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26368190v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.02.26368190",
-      "title": "RAB29 p.Arg175Lys in Parkinson's disease",
-      "hook": "A rare gene change may raise Parkinson's risk",
-      "plain_summary": "Scientists found a rare gene variant that may be linked to higher Parkinson's risk, though more research is needed.",
-      "emoji": "🧬",
-      "specialty": "Neurology",
-      "tags": [
-        "Parkinson's disease",
-        "genetics",
-        "RAB29",
-        "LRRK2",
-        "rare variants",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Carriers of a rare RAB29 gene change had about 3.5 times the odds of Parkinson's in pooled data. The estimate is uncertain, ranging from about 1.5 to 8.4 times."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers pooled genetic data from nine groups worldwide, including people with Parkinson's, healthy controls and family members. This was a genetic association study, comparing how often the gene change appeared in each group. Lab tests on cells grown from patients were added."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "The results point to the LRRK2 pathway, a cell system that handles waste recycling, as a possible target for future Parkinson's research. Nothing changes in clinical care yet."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, so it has not yet been peer reviewed. Only 81 carriers were found, the range is wide, and the lab effects were modest. It shows an association, not proof that the gene causes Parkinson's."
-        }
-      ],
-      "caption": "This preprint examined rare changes in three RAB genes to see whether they are linked to Parkinson's disease. The team found that a change called RAB29 p.Arg175Lys appeared more often in people with Parkinson's, with a pooled odds ratio of 3.53 and a wide 95% confidence interval of 1.48 to 8.44. Across 950,041 people, only 81 carried this change, so the estimate is imprecise. Lab experiments in cells from patients showed a modest increase in LRRK2 activity and enlarged lysosomes, which was partly reversed by an LRRK2 inhibitor. The authors describe the variant as a candidate risk factor rather than a proven cause, and the study has not yet been peer reviewed.",
-      "key_terms": [
-        {
-          "term": "Odds ratio",
-          "definition": "A measure of how much more likely an outcome is in one group than another; 1 means no difference."
-        },
-        {
-          "term": "Meta-analysis",
-          "definition": "A statistical method that combines results from several separate studies to get one overall estimate."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:27.078Z"
-    },
-    {
-      "id": "pubmed-43131467",
-      "source": "PubMed",
-      "journal": "Journal of Clinical Oncology",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131467/",
-      "doiUrl": "https://doi.org/10.1200/JCO-26-00698",
-      "title": "[18F]16α-Fluoro-17β-Estradiol-Positron Emission Tomography as a Predictive Measure for First-Line Endocrine Therapy in Patients With Newly Diagnosed Metastatic Breast Cancer (ECOG-ACRIN EAI142).",
-      "hook": "A scan that may help choose breast cancer treatment",
-      "plain_summary": "Researchers tested a special scan to see if it can predict which breast cancer patients will respond to hormone-based treatment.",
-      "emoji": "🔬",
-      "specialty": "Oncology",
-      "tags": [
-        "breast cancer",
-        "PET scan",
-        "hormone therapy",
-        "metastatic cancer",
-        "precision medicine"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "The scan showed the cancer's hormone receptors across many spots, but almost no patient had a low enough reading to rule out a poor response. The scan worked well at showing where the cancer had hormone receptors, and repeat scans gave consistent results."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a multicentre study of 98 patients with newly diagnosed, spread breast cancer from 14 centres. Each had a special PET scan before starting hormone treatment, and tumour response was checked after 6 months and during follow-up."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Doctors need better tools to pick the right treatment for each patient. This study shows the scan can map cancer spread, and it is a step toward testing whether it can predict who benefits most."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The scan could not yet prove it predicts treatment success, because almost no scans were negative. The study was small and did not compare outcomes against a control group."
-        }
-      ],
-      "caption": "This study from the ECOG-ACRIN EAI142 trial tested a PET scan called FES-PET/CT in 98 women and men with newly diagnosed, spread estrogen receptor-positive breast cancer. The scan uses a tracer that binds to estrogen receptors, showing where hormone-sensitive cancer sits in the body. Most tumours were in the bones, and nearly all scans showed some receptor activity, so the scan could not clearly separate patients who would or would not respond to treatment. Repeat scans were consistent, suggesting the test is reliable. Researchers say larger studies are needed before the scan can guide treatment choices.",
-      "key_terms": [
-        {
-          "term": "Estrogen receptor-positive",
-          "definition": "Cancer cells that have proteins on their surface which bind the hormone estrogen, so hormone-blocking drugs can work against them."
-        },
-        {
-          "term": "Metastatic",
-          "definition": "Cancer that has spread from where it started to other parts of the body, such as bones or organs."
-        },
-        {
-          "term": "Negative predictive value",
-          "definition": "The share of patients with a negative test result who truly do not have the condition or will not respond, used to judge how reliable a negative result is."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:29:47.857Z"
-    },
-    {
-      "id": "pubmed-43129663",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Americas",
-      "country": "🌎",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43129663/",
-      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101706",
-      "title": "Long COVID burden attributable to preexisting comorbidity: a retrospective cohort study.",
-      "hook": "Could lowering chronic conditions prevent long COVID cases?",
-      "plain_summary": "A large US study estimates how many long COVID cases might be avoided by managing existing health conditions.",
-      "emoji": "🫁",
-      "specialty": "Public Health",
-      "tags": [
-        "Long COVID",
-        "Preexisting conditions",
-        "Population health",
-        "Health disparities",
-        "Retrospective cohort"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Roughly 1 in 5 long COVID cases could potentially be prevented by treating common existing conditions such as diabetes, lung disease and depression. The estimated share rose from about 19% in 2021 to about 29% in 2024."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a retrospective cohort study: researchers looked back at existing electronic health records of about 3.8 million US adults who had COVID-19 between 2021 and 2024. They estimated how much long COVID was linked to seven pre-existing conditions."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Long COVID can be disabling, so knowing which conditions contribute most can guide prevention and where health services should focus. The study points to diabetes, lung disease and depression as priorities, especially in younger and middle-aged adults."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows an association, not proof that controlling these conditions would prevent long COVID. The estimates depend on health records and the statistical method used, and records may miss some diagnoses."
-        }
-      ],
-      "caption": "This retrospective cohort study used electronic health records from the National Clinical Cohort Collaborative to examine long COVID in US adults with COVID-19 from 2021 to 2024. The authors estimated the share of long COVID cases attributable to seven pre-existing conditions, including hypertension, diabetes, chronic lung disease and depression. The overall estimate rose from 18.67% in 2021 to 29.34% in 2024, with diabetes, chronic lung disease and depression contributing the most. Younger and middle-aged adults, females and people with obesity had higher estimates. Because the design is observational, the results describe associations and cannot confirm that treating these conditions would prevent long COVID.",
-      "key_terms": [
-        {
-          "term": "Retrospective cohort study",
-          "definition": "A study that looks back at existing records to follow groups of people over time and compare outcomes."
-        },
-        {
-          "term": "Comorbidity",
-          "definition": "A health condition a person has alongside the main condition being studied, such as diabetes alongside COVID-19."
-        },
-        {
-          "term": "Population attributable fraction",
-          "definition": "The estimated share of cases in a population that would not occur if a risk factor were removed."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:29:47.310Z"
-    },
-    {
-      "id": "pubmed-43132730",
-      "source": "PubMed",
-      "journal": "Acta Clinica Belgica",
-      "country": "🇧🇪",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132730/",
-      "doiUrl": "https://doi.org/10.1080/17843286.2026.2772436",
-      "title": "Nonlinear association of serum total CO2 with long-term mortality in US adults with laboratory evidence of kidney disease.",
-      "hook": "Low blood CO2 level and kidney disease risk",
-      "plain_summary": "A common blood test value may signal higher death risk in people with kidney problems, though not for heart-related deaths.",
-      "emoji": "🫁",
-      "specialty": "Kidney & Urology",
-      "tags": [
-        "kidney disease",
-        "blood tests",
-        "mortality",
-        "CO2",
-        "NHANES"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In adults with kidney disease, a moderately low blood CO2 level was linked to higher all-cause death risk (HR 1.23). The link was strongest for non-heart-related deaths, not heart-related deaths."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used US national health survey data (NHANES, 1999-2016) covering 7,879 adults with signs of kidney disease. CO2 was measured once, then people were followed over time to track deaths. This was an observational study, not a trial."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors may see this test often in kidney patients. The results suggest a single moderately low value may carry some prognostic information, though it did not add much to existing risk prediction."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows an association, not proof that low CO2 causes death. One measurement was used, and the study cannot say whether treating the level would change outcomes."
-        }
-      ],
-      "caption": "This study analyzed US national health survey data from 7,879 adults with laboratory signs of kidney disease. Serum total CO2, a blood measure of bicarbonate and dissolved carbon dioxide, was measured once and linked to deaths during follow-up. Moderately low values (18 to 21.9 mmol/L) were associated with higher all-cause mortality compared with values of 22 or above, and the relationship was nonlinear, with risk also rising at high values. The association held for non-cardiovascular deaths but not cardiovascular deaths. The authors concluded that adding a binary CO2 cutoff gave negligible extra prognostic value and should not be used as a standalone threshold for prognosis or treatment.",
-      "key_terms": [
-        {
-          "term": "Nonlinear association",
-          "definition": "A relationship where changing a value does not produce a steady, straight-line change in risk; risk can dip in the middle and rise at both ends."
-        },
-        {
-          "term": "Hazard ratio (HR)",
-          "definition": "A comparison of how often an event happens over time in one group versus another; 1.23 means about 23% higher rate in the group studied."
-        },
-        {
-          "term": "Cox model",
-          "definition": "A statistical method that estimates how factors affect the timing of an event, such as death, while following people over time."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:29:47.696Z"
-    },
-    {
-      "id": "pubmed-43127679",
-      "source": "PubMed",
-      "journal": "Cancer Science",
-      "country": "🇯🇵",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43127679/",
-      "doiUrl": "https://doi.org/10.1111/cas.70613",
-      "title": "HLA-Stratified Analysis and Per-Donor Binding Affinity Ranking Prioritize Shared Neoepitope Candidates in Melanoma.",
-      "hook": "A new way to find melanoma cancer targets",
-      "plain_summary": "Researchers built a smarter method to pick cancer targets that many skin cancer patients could share.",
-      "emoji": "🧬",
-      "specialty": "Oncology",
-      "tags": [
-        "melanoma",
-        "immunotherapy",
-        "neoantigens",
-        "HLA",
-        "cancer vaccines"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Researchers found 27 possible shared targets for one tissue-type group and 10 for another. About 39% and 32% of matched patients had at least one target."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "They analysed genetic data from 457 melanoma patients in a public cancer database. They compared a standard method with one that sorted patients by immune tissue type, then tested top-ranked targets on patient immune cells in the lab."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Shared targets could allow ready-made cancer immunotherapy rather than custom treatment for each patient. Ranking by how well a target fits each donor's immune type may help choose better candidates."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "These results come from lab tests and computer analysis, not patient treatment. Strong immune reactions in a dish do not prove the approach will shrink tumours in people."
-        }
-      ],
-      "caption": "This study looked at melanoma, a serious skin cancer, and searched for mutation-based targets that many patients might share. Using genetic data from 457 patients, the team sorted people by two common immune tissue types, HLA-A*02:01 and HLA-A*24:02, before looking for targets. They introduced a ranking method based on how well each target binds immune molecules in each donor. For one tissue type, the top-ranked targets triggered stronger immune responses in patient immune cells grown in the lab. The findings suggest these methods may help select better candidates, but clinical benefit still needs testing.",
-      "key_terms": [
-        {
-          "term": "Neoantigen",
-          "definition": "A protein fragment made from a mutation found only in the tumour, which the immune system can potentially recognise."
-        },
-        {
-          "term": "HLA (human leukocyte antigen)",
-          "definition": "Immune molecules on cell surfaces that display protein fragments to T cells; they vary between people."
-        },
-        {
-          "term": "PBMCs (peripheral blood mononuclear cells)",
-          "definition": "A mix of immune cells collected from blood, often used in lab tests of immune responses."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:29:47.581Z"
-    },
-    {
-      "id": "pubmed-43116314",
-      "source": "PubMed",
-      "journal": "Asian Biomedicine",
-      "country": "🇹🇭",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43116314/",
-      "doiUrl": "https://doi.org/10.2478/abm-2026-0032",
-      "title": "Ultra-processed foods: a hidden threat to kidney health.",
-      "hook": "Packaged junk food may quietly harm your kidneys",
-      "plain_summary": "A review of studies suggests that eating lots of heavily processed food may be linked to kidney disease.",
-      "emoji": "🫘",
-      "specialty": "Kidney & Urology",
-      "tags": [
-        "ultra-processed food",
-        "kidney disease",
-        "CKD",
-        "diet",
-        "narrative review",
-        "nutrition"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Eating lots of ultra-processed foods is linked to worse kidney outcomes, including developing and progressing chronic kidney disease. The link is seen in observational studies, not proven as cause."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a narrative review: the authors gathered and summarised existing research on processed food and kidney health. It was not a new experiment with its own group of patients."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors may need to ask about diet quality and food labels, not just traditional diet rules, when helping patients with kidney disease or those at risk."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a review, not a new trial, and most evidence comes from observational studies. These can show an association but cannot prove that processed food directly causes kidney damage."
-        }
-      ],
-      "caption": "This narrative review summarises current research linking ultra-processed foods, which are high in sugar, salt, unhealthy fats and additives but low in fibre and micronutrients, with kidney health. The authors describe possible mechanisms such as chronic inflammation, oxidative stress and gut microbiome changes. Evidence from observational cohort studies, meta-analyses and metabolomic studies supports an association with chronic kidney disease development and progression. The authors argue this link may be underappreciated and suggest clinicians guide patients toward overall diet quality and better food-label literacy. Because the review does not report new patient numbers or proof of cause, the findings should be treated as an association that needs further confirmation.",
-      "key_terms": [
-        {
-          "term": "Ultra-processed foods",
-          "definition": "Industrially manufactured foods with added sugar, salt, fats and additives, typically low in fibre and micronutrients."
-        },
-        {
-          "term": "Chronic kidney disease (CKD)",
-          "definition": "A long-term, gradual loss of kidney function that can progress over months to years."
-        },
-        {
-          "term": "Observational study",
-          "definition": "A study that watches what people do or eat and records outcomes without assigning treatments, so it can show links but not prove cause."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:29:52.065Z"
-    },
-    {
-      "id": "pubmed-43101880",
-      "source": "PubMed",
-      "journal": "Eastern Mediterranean Health Journal",
-      "country": "🌍",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43101880/",
-      "doiUrl": "https://doi.org/10.26719/2026.32.10.699",
-      "title": "Prevalence of hepatitis B surface antigen and hepatitis B core antibodies among pregnant women in Yemen.",
-      "hook": "Hepatitis B in pregnant women in Yemen",
-      "plain_summary": "About 1 in 20 pregnant women tested in Yemen carried hepatitis B, a virus that can pass to babies.",
-      "emoji": "🤰",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "hepatitis B",
-        "pregnancy",
-        "Yemen",
-        "mother-to-child transmission",
-        "public health",
-        "vaccination"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 5 in every 100 pregnant women tested had active hepatitis B (45 of 921). In Marib, about 1 in 10 did (10.4%)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers interviewed and blood-tested 921 pregnant women at primary health clinics in Aden, Mukalla and Marib. This was a survey, a snapshot taken over December 2023 to February 2024."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Hepatitis B can pass from mother to baby and may cause lifelong liver disease in children. The authors recommend routine screening of pregnant women and a birth dose of the vaccine."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This survey covered three regions, so it may not reflect all of Yemen. It shows how common infection is, but not what caused it or how it changes over time."
-        }
-      ],
-      "caption": "Researchers tested 921 pregnant women attending primary health centres in Aden, Mukalla and Marib, Yemen, between December 2023 and February 2024. About 5% had hepatitis B surface antigen, meaning the virus was active in their blood, and about 7% had antibodies to the hepatitis B core, which indicate past or current exposure. Infection was highest in Marib, and the type of governorate and women's social status were linked to infection. The authors describe the prevalence as moderate, and say it raises the risk of transmission to babies and chronic liver disease in infected children. They call for routine screening of pregnant women and introduction of a birth dose hepatitis B vaccine.",
-      "key_terms": [
-        {
-          "term": "HBsAg (hepatitis B surface antigen)",
-          "definition": "A protein on the surface of the hepatitis B virus. Finding it in the blood means the person currently has an active infection."
-        },
-        {
-          "term": "Anti-HBc (hepatitis B core antibodies)",
-          "definition": "Antibodies the immune system makes against the hepatitis B core protein. They show that a person has been exposed to the virus, now or in the past."
-        },
-        {
-          "term": "Prevalence",
-          "definition": "The proportion of a population that has a condition at one specific time. It is a snapshot, not a measure of new cases."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:29:56.166Z"
-    },
-    {
-      "id": "pubmed-43131318",
-      "source": "PubMed",
-      "journal": "PLOS Medicine",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131318/",
-      "doiUrl": "https://doi.org/10.1371/journal.pmed.1005137",
-      "title": "Intravitreal VEGF-inhibitor use and cardiorenal adverse events: An active-comparator, new-user cohort study.",
-      "hook": "Eye injections may affect kidneys and blood pressure",
-      "plain_summary": "A large English study looked at whether common eye injections might harm kidneys or raise blood pressure.",
-      "emoji": "👁️",
-      "specialty": "Eyes, Ears & Nose",
-      "tags": [
-        "eye injections",
-        "kidney health",
-        "blood pressure",
-        "diabetes",
-        "observational study",
-        "patient records"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Overall, there was no clear link to serious kidney decline. People without diabetes had a higher risk of new high blood pressure, about a third higher (hazard ratio 1.32)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was an observational study of English GP records from 2013 to 2020, not a random trial. About 8,000 adults with diabetes and 185,000 without were included. Eye-injection patients were compared with similar patients who had laser treatment or cataract surgery."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Anti-VEGF eye injections are widely used, so doctors may want to monitor kidney function and blood pressure in higher-risk patients. The findings are not conclusive, but they point to where future research should focus."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows a link, not proof that the injections cause harm. Other factors, such as eye or diabetes severity, may explain some results, and some findings could be due to chance."
-        }
-      ],
-      "caption": "This large English study followed adults receiving intravitreal anti-VEGF injections, a common treatment for eye diseases, and compared them with similar patients treated in other ways. Overall, the injections were not clearly linked to a major drop in kidney function in either diabetic or non-diabetic patients. However, among people without diabetes, the injections were associated with a higher risk of developing high blood pressure, strongest in the first six months. Kidney warning signs appeared early after treatment and in people who already had protein in their urine. Because this was an observational study, it cannot prove cause and effect, and unmeasured factors may have influenced the results. The authors suggest that kidney and heart monitoring should be considered for higher-risk patients.",
-      "key_terms": [
-        {
-          "term": "Anti-VEGF",
-          "definition": "Drugs that block VEGF, a protein that signals the growth of abnormal blood vessels, used to treat eye conditions like macular degeneration."
-        },
-        {
-          "term": "eGFR",
-          "definition": "Estimated glomerular filtration rate, a blood-test-based estimate of how well the kidneys filter waste from the blood."
-        },
-        {
-          "term": "Albuminuria",
-          "definition": "The presence of albumin, a blood protein, in the urine, which can be an early sign of kidney damage."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-04T06:29:58.124Z"
     }
   ]
 }
