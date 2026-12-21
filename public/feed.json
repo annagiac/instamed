@@ -1,6 +1,1188 @@
 {
-  "updated": "2026-12-20T11:19:09.430Z",
+  "updated": "2026-12-21T13:42:41.213Z",
   "items": [
+    {
+      "id": "pubmed-43210543",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210543/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.49800",
+      "title": "Hepatitis B Virus Reactivation After Switch to Tenofovir-Free Antiretroviral Therapy for HIV.",
+      "hook": "Hepatitis B rarely flares after medicine switch",
+      "plain_summary": "Among people living with HIV, a Swiss study found hepatitis B rarely returned after changing medicines.",
+      "emoji": "🧪",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "HIV",
+        "Hepatitis B",
+        "Antiretroviral therapy",
+        "Tenofovir",
+        "Switzerland",
+        "Cohort study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 3 in 100 people showed hepatitis B traces after stopping tenofovir. Rates were higher, about 5 in 100, when switched to medicines with no hepatitis B effect, versus under 1 in 100 otherwise."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A look-back study of 314 people with HIV in Switzerland, all with past hepatitis B exposure but no active infection. Each was matched with a similar person and checked for virus in stored blood over about 1.3 years."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many people with HIV carry hepatitis B silently, and treatments without tenofovir are becoming common. Doctors need to know who might flare up so they can monitor them."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was an observational study, so it shows a link, not proof that switching caused the traces. Follow-up was about 1.3 years, and the authors still judge reactivation unlikely to be a large clinical concern."
+        }
+      ],
+      "caption": "This Swiss cohort study followed 314 people with HIV who had past hepatitis B exposure but no active infection after they stopped tenofovir, a drug that also controls hepatitis B. Traces of hepatitis B DNA appeared in 2.9% overall, with 5.2% in those switched to medicines lacking hepatitis B activity and 0.6% in those switched to lamivudine or emtricitabine. All detected levels were very low, below 10 IU/mL, and the authors concluded that reactivation is not a large clinical concern in this setting. Because the study looked back at stored records and followed patients for a median of 1.3 years, it can show an association but cannot prove cause. Clinicians should still monitor these patients, especially given the difference between the two groups.",
+      "key_terms": [
+        {
+          "term": "Reactivation",
+          "definition": "When a hepatitis B virus that has been quietly present in the body becomes detectable again."
+        },
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing records and stored samples from a group of people over time."
+        },
+        {
+          "term": "Anti-hepatitis B core antibody (HBcAb)",
+          "definition": "A marker in the blood showing a person was exposed to hepatitis B in the past, even without active infection."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:02.986Z"
+    },
+    {
+      "id": "pubmed-43217372",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217372/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101725",
+      "title": "Bridging the implementation gap in global brain health: lessons from Canadian initiatives.",
+      "hook": "A new way to protect brain health",
+      "plain_summary": "Canada is testing a low-cost community program with phone reminders and coaching to lower brain health risks before problems start.",
+      "emoji": "🧠",
+      "specialty": "Public Health",
+      "tags": [
+        "brain health",
+        "prevention",
+        "primary care",
+        "Canada",
+        "dementia",
+        "stroke"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This paper describes a new community program in Canada, called CanDo, that aims to protect brain health. It is a design proposal, so it does not report results on how well it works."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review and description, not a trial. The authors looked at Canadian dementia, stroke and brain health projects alongside international examples, then described the CanDo model."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many people in Canada have no regular doctor. Future doctors may see community models like this one, which use automated reminders and trained coaches, as a way to reach people earlier."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The paper does not show that CanDo improves brain health. Its benefits are still untested, so it should be seen as an idea to evaluate, not a proven solution."
+        }
+      ],
+      "caption": "This paper reviews Canadian brain health work on dementia, stroke and related areas, and finds it has focused more on research and treating established disease than on preventing it. The authors describe CanDo, a three-tier community program that combines automated digital prompts with trained coaching to address vascular, behavioural and social risk factors. People are referred to primary care only when their risk passes set thresholds. The authors suggest national strategies could include such community models alongside specialist care, and that other health systems, especially in low- and middle-income countries, could adapt the approach. The abstract does not report outcome data, so the model's effectiveness remains unproven.",
+      "key_terms": [
+        {
+          "term": "Primary prevention",
+          "definition": "Steps taken to stop a disease from starting in people who do not have it yet, such as lowering blood pressure."
+        },
+        {
+          "term": "Task-shifting",
+          "definition": "Giving some care tasks to trained non-doctor staff, such as coaches, to free up doctors' time."
+        },
+        {
+          "term": "Observational research",
+          "definition": "Studies that watch and record what happens to people without assigning them a treatment."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:41:54.044Z"
+    },
+    {
+      "id": "pubmed-43219528",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Europe",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219528/",
+      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101967",
+      "title": "Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study.",
+      "hook": "Most people will have heart disease in their lives",
+      "plain_summary": "A huge Swedish records study estimates how often heart problems strike people over a lifetime, and how many years they cost.",
+      "emoji": "❤️",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart disease",
+        "lifetime risk",
+        "Sweden",
+        "registry study",
+        "cardiovascular"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 70 in 100 people in Sweden had a major heart or blood vessel condition during their lifetime. Heart failure and irregular heartbeat (atrial fibrillation) were the most common, more than strokes or heart attacks."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A registry study: researchers used national health records covering 11.5 million people followed from 1987 to 2023. They estimated lifetime risk and years of life lost for 11 heart conditions, accounting for people who died of other causes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Heart disease is not just about heart attacks. Future doctors should expect heart failure and irregular heartbeat to be major burdens, and prevention should target these too, not only artery blockages."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an observational registry study, so it shows how common these conditions are and their links to lost years, not proof of what causes them. Results come from Sweden and may differ elsewhere."
+        }
+      ],
+      "caption": "This nationwide Swedish study followed 11.5 million people from 1987 to 2023 to estimate how likely they were to develop cardiovascular disease during life. About 70% had a major cardiovascular condition, with heart failure (33%) and atrial fibrillation (30%) the most frequent. Life-years lost after several conditions were similar to or greater than those lost to cancer, with cardiac arrest and acute aortic disease the most costly. The authors argue prevention should look beyond clogged arteries to these other conditions. As an observational registry analysis, it describes patterns rather than proving causes.",
+      "key_terms": [
+        {
+          "term": "Cumulative incidence",
+          "definition": "The proportion of a group that develops a condition over a given time period, counting new cases as time passes."
+        },
+        {
+          "term": "Competing risk",
+          "definition": "When another event, such as death from a different cause, prevents the condition of interest from happening, which must be accounted for in the calculation."
+        },
+        {
+          "term": "Atrial fibrillation",
+          "definition": "An irregular, often fast heartbeat caused by disorganised electrical signals in the upper chambers of the heart."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:41:53.863Z"
+    },
+    {
+      "id": "pubmed-43219765",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Western Pacific",
+      "country": "🌏",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219765/",
+      "doiUrl": "https://doi.org/10.1016/j.lanwpc.2026.102051",
+      "title": "Sexual and reproductive health trends among college students in China, 2015-2025: a repeated cross-sectional national study.",
+      "hook": "Fewer Chinese college students are having sex",
+      "plain_summary": "A large Chinese survey found students reported much less sex in 2025 than in 2015 or 2019.",
+      "emoji": "🎓",
+      "specialty": "Public Health",
+      "tags": [
+        "sexual health",
+        "college students",
+        "China",
+        "survey study",
+        "trends"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Lifetime sex among college men fell from about 43% in 2019 to about 17% in 2025. Among women it fell from about 33% to about 9%."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A national survey repeated in 2015, 2019 and 2025, with about 141,000 students in total. Students were recruited by convenience, meaning whoever could be reached, so it is not a random sample."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors counselling young adults need current data on sexual health. The study also found fewer unintended pregnancies, abortions and STI symptoms between 2019 and 2025."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a survey of self-reported answers from students who chose to take part. It shows trends and links, not the causes behind them."
+        }
+      ],
+      "caption": "This study looked at sexual and reproductive health among Chinese college students using three national surveys from 2015, 2019 and 2025, covering about 141,000 students in total. The share of students who reported ever having sexual intercourse dropped sharply by 2025, for both men and women. Between 2019 and 2025, reports of unintended pregnancy, induced abortion and STI symptoms also declined, along with some risky behaviours and changes in contraception use. The researchers linked these shifts to factors such as relationships, family economic conditions, health-risk behaviours and childhood sexual abuse. Because the students were recruited by convenience and answers were self-reported, the results describe trends rather than proving why they happened.",
+      "key_terms": [
+        {
+          "term": "Repeated cross-sectional study",
+          "definition": "A study that surveys different groups of people at several time points, so it tracks a population over time without following the same individuals."
+        },
+        {
+          "term": "Convenience sampling",
+          "definition": "Recruiting whoever is easily available rather than selecting people randomly, which can limit how well results apply to everyone."
+        },
+        {
+          "term": "Logistic regression",
+          "definition": "A statistical method that estimates how likely an outcome is, such as sex in a given year, while accounting for other factors."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:41:53.633Z"
+    },
+    {
+      "id": "pubmed-43204603",
+      "source": "PubMed",
+      "journal": "PLOS Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204603/",
+      "doiUrl": "https://doi.org/10.1371/journal.pmed.1005322",
+      "title": "Waist circumference and waist-height ratio versus body mass index and the risks of 78 diseases and multimorbidity: A cohort study with replication.",
+      "hook": "Is waist size better than BMI for health?",
+      "plain_summary": "A big study asked whether measuring your waist beats the usual BMI for spotting health risks.",
+      "emoji": "📏",
+      "specialty": "General Medicine",
+      "tags": [
+        "obesity",
+        "waist circumference",
+        "BMI",
+        "cohort study",
+        "chronic conditions"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Waist measures did not clearly beat BMI at predicting long-term illness overall. Waist size only added useful information for people who were overweight but not obese."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cohort study: about 496,000 UK adults were followed for around 14 years and their health was tracked. Results were checked in a second group of about 8,000 people from the Whitehall study."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors often use BMI to judge weight-related risk. This suggests BMI remains a reasonable tool, though waist measures may help refine risk for some people."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows associations, not proof that waist size or BMI causes illness. Most participants were white, so results may not apply to every population."
+        }
+      ],
+      "caption": "Researchers used UK Biobank data from nearly 496,000 adults, followed for an average of 13.7 years, to compare BMI with waist circumference and waist-to-height ratio. All three measures were linked to higher risk of most of 78 conditions and to death. Waist-based measures were slightly stronger in some analyses, but the gain in population-level risk identified was tiny, with only 0.18 and 0.19 percentage points extra for mortality. Benefit was only seen in people with a BMI between 25 and 29.9. The authors conclude that swapping BMI for waist measures did not improve identifying obesity-related risk overall, while waist measures may add information for people who are overweight. Because the study was observational, it cannot prove cause and effect.",
+      "key_terms": [
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a group of people over time to see who develops a condition, comparing those with and without a risk factor."
+        },
+        {
+          "term": "Population attributable fraction (PAF)",
+          "definition": "The share of cases in a population that could be prevented if a risk factor were removed."
+        },
+        {
+          "term": "Multimorbidity",
+          "definition": "Having two or more long-term health conditions at the same time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:07.160Z"
+    },
+    {
+      "id": "pubmed-43214444",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Americas",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214444/",
+      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101723",
+      "title": "Mapping the hidden burden: a geospatial analysis of environmental and social determinants and their association with pancreatic cancer incidence and mortality in the United States.",
+      "hook": "Where you live may shape pancreatic cancer risk",
+      "plain_summary": "US pancreatic cancer rates differ a lot between counties, and some local factors line up with higher rates.",
+      "emoji": "🗺️",
+      "specialty": "Oncology",
+      "tags": [
+        "pancreatic cancer",
+        "geography",
+        "public health",
+        "air pollution",
+        "obesity",
+        "social vulnerability",
+        "United States"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Pancreatic cancer cases and deaths clustered in certain regions, especially the Deep South, Appalachia and the Midwest. Higher rates were linked with air pollution, obesity, social disadvantage and urban living."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used county-level data from across the US, analysing about 1,700 counties with complete information. They mapped where cases clustered and ran statistical comparisons. This is an ecological study: it compares whole areas, not individual people."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Maps like these can point doctors and public health teams to areas that may need more screening, prevention and support. They also show that a person's environment and community can matter alongside their own health choices."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows links between places, not proof that pollution or obesity causes pancreatic cancer in individuals. Many counties were left out due to missing data, and the factors explained only about 16-18% of the variation."
+        }
+      ],
+      "caption": "This study mapped pancreatic cancer incidence and mortality across US counties from 2017 to 2022. Rates were not spread evenly, with clusters in the Deep South, Appalachia, the Midwest and the Southeast. Higher rates were associated with fine particle air pollution, obesity, social vulnerability and urban living, and binge drinking was also linked with mortality. Because this is a county-level analysis, the results cannot show that any single factor causes cancer in an individual. Many counties were excluded because their data were incomplete, so the findings should be read as hypothesis-generating.",
+      "key_terms": [
+        {
+          "term": "Ecological study",
+          "definition": "A study that compares groups or areas, such as counties, rather than tracking individual people."
+        },
+        {
+          "term": "Incidence",
+          "definition": "The number of new cases of a disease in a population over a set time period."
+        },
+        {
+          "term": "Spatial clustering",
+          "definition": "When cases of a condition are grouped together in certain geographic areas more than chance would predict."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:10.035Z"
+    },
+    {
+      "id": "pubmed-43219270",
+      "source": "PubMed",
+      "journal": "Journal of Internal Medicine",
+      "country": "🇸🇪",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219270/",
+      "doiUrl": "https://doi.org/10.1111/joim.70199",
+      "title": "Nutrition and immunity: Individual variation in response.",
+      "hook": "Why people's immune systems respond differently to food",
+      "plain_summary": "A review explains why nutrition helps some people's immunity more than others, and when fixing it is worthwhile.",
+      "emoji": "🥗",
+      "specialty": "General Medicine",
+      "tags": [
+        "nutrition",
+        "immunity",
+        "individual variation",
+        "infection",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Immune responses to diet and supplements vary widely between people. Correcting real deficiencies, like too little protein or key vitamins, clearly helps. Extra supplements beyond adequate intake have not consistently boosted immunity or prevented infection."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a single experiment. The authors pulled together existing evidence on why immune responses differ and when a diet-immunity link is strong enough to act on."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will meet patients whose immune health depends on diet, age, gut bacteria and other conditions. Checking for and correcting deficiencies comes first, before adding supplements."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The authors say many diet-immunity effects are not yet proven in clinical trials. Several links are still unclear, so most ideas here need larger studies before becoming routine care."
+        }
+      ],
+      "caption": "This review in the Journal of Internal Medicine looks at why people respond differently to nutrition when it comes to immune defense. Its main message is that correcting established deficiencies, such as protein-energy malnutrition and micronutrient shortages, has solid support. Taking supplements beyond adequate levels has not consistently improved immunity or prevented infection. Genetics plays a smaller role in immune variation than factors like aging, chronic infection, the gut microbiome and metabolic disease. The authors call for small mechanistic studies followed by larger trials with clinical endpoints before recommending targeted nutrition approaches.",
+      "key_terms": [
+        {
+          "term": "Micronutrient deficiency",
+          "definition": "A shortage of vitamins or minerals the body needs in small amounts, such as iron or vitamin A."
+        },
+        {
+          "term": "Confounding",
+          "definition": "When an outside factor, such as medication or age, distorts the apparent link between two things being studied."
+        },
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to treatment or control groups by chance, reducing bias."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:07.494Z"
+    },
+    {
+      "id": "pubmed-43218576",
+      "source": "PubMed",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "country": "🇨🇳",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218576/",
+      "doiUrl": "https://doi.org/10.1038/s41392-026-03130-4",
+      "title": "Metabolic dysfunction-associated steatotic liver disease: epidemiology, risk factors, pathophysiology, clinical features, diagnosis and management.",
+      "hook": "Fatty liver disease now tied to metabolic health",
+      "plain_summary": "A review explains how fatty liver disease links to weight, blood sugar, heart and kidney problems.",
+      "emoji": "🫀",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "MASLD",
+        "fatty liver",
+        "liver fibrosis",
+        "metabolic health",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Fatty liver disease, now called MASLD, has become the leading liver problem linked to the global rise in metabolic conditions. It is tied to obesity, diabetes, high cholesterol and heart disease."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a new experiment. The authors summarised recent research on MASLD's causes, progression, diagnosis and treatment, and on how it affects the heart and kidneys."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Fatty liver can progress silently to scarring (fibrosis), cirrhosis and liver cancer. Future doctors will need to screen for it in patients with metabolic risk factors."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a summary of existing work, not a set of new trial results. The authors say some ideas, such as new tissue-based staging, still need prospective testing."
+        }
+      ],
+      "caption": "This review looks at MASLD, a liver condition where fat builds up in liver cells without heavy alcohol use, and which is closely tied to obesity, diabetes, high cholesterol and kidney disease. It describes how the condition can move from simple fat accumulation to inflammation, scarring, cirrhosis and liver cancer. The authors cover risk factors including genetics, current non-invasive ways to measure liver scarring, and newer treatments such as resmetirom and semaglutide. They also propose that detailed cell-level and spatial analysis may eventually add to standard liver scarring staging, though this idea still needs testing in patients.",
+      "key_terms": [
+        {
+          "term": "Fibrosis",
+          "definition": "Scarring of tissue that builds up as the body repairs ongoing injury, which can stiffen the liver over time."
+        },
+        {
+          "term": "Steatosis",
+          "definition": "Abnormal fat stored inside liver cells, the basic feature of fatty liver disease."
+        },
+        {
+          "term": "Cirrhosis",
+          "definition": "Advanced scarring of the liver that impairs its function and raises the risk of liver failure and cancer."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:08.458Z"
+    },
+    {
+      "id": "pubmed-43203449",
+      "source": "PubMed",
+      "journal": "JAMA Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203449/",
+      "doiUrl": "https://doi.org/10.1001/jamaoncol.2026.5393",
+      "title": "Driver-Informed Circulating Tumor DNA and Molecular Residual Disease in Resectable Stage III NSCLC.",
+      "hook": "Blood test may spot lung cancer coming back",
+      "plain_summary": "After surgery, a blood test tracking tumor DNA may show which patients are likely to relapse.",
+      "emoji": "🩸",
+      "specialty": "Oncology",
+      "tags": [
+        "lung cancer",
+        "blood test",
+        "ctDNA",
+        "surgery",
+        "recurrence",
+        "cohort study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients whose blood kept showing tumor DNA after surgery were far more likely to relapse. Among those whose tests stayed negative, about 95 in 100 had no recurrence during follow-up."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cohort study followed 199 patients with stage III lung cancer and a treatable gene change, all fully removed by surgery, at 14 hospitals in China. Their blood was tested repeatedly for leftover tumor DNA."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blood tests like this could help doctors decide who needs closer checks or extra treatment after surgery. In this study, positive results flagged relapse a median of 8.4 months before it was otherwise detected."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that acting on the results helps patients. The test caught 26 of 33 recurrences, so it can miss some, and follow-up was relatively short."
+        }
+      ],
+      "caption": "This prospective cohort study in China followed 199 patients with stage III lung cancer that had a treatable gene change and was fully removed by surgery. Researchers tracked circulating tumor DNA in the blood after surgery, looking for signs of small amounts of cancer left behind. Patients with a positive test had a much higher risk of recurrence than those who stayed negative, and negative results were highly reassuring. The blood test flagged relapse about 8 months earlier than it was otherwise detected, on median. The authors note that because the study was observational and had few recurrence events, testing whether this approach changes treatment decisions will require prospective trials.",
+      "key_terms": [
+        {
+          "term": "Circulating tumor DNA (ctDNA)",
+          "definition": "Tiny fragments of DNA shed by tumor cells that circulate in the blood and can be measured with a blood test."
+        },
+        {
+          "term": "Molecular residual disease (MRD)",
+          "definition": "Very small amounts of cancer left in the body after treatment, too few to see on scans but detectable with sensitive molecular tests."
+        },
+        {
+          "term": "Hazard ratio (HR)",
+          "definition": "A comparison of how often an event, such as recurrence, happens over time in one group versus another; an HR of 10 means roughly ten times the rate."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:22.206Z"
+    },
+    {
+      "id": "pubmed-43219165",
+      "source": "PubMed",
+      "journal": "European Heart Journal",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219165/",
+      "doiUrl": "https://doi.org/10.1093/eurheartj/ehag1029",
+      "title": "Long-term leisure-time physical activity and incident cardiovascular disease: importance of guideline adherence.",
+      "hook": "Regular exercise linked to fewer heart problems",
+      "plain_summary": "A large US study found that steady weekly exercise was tied to fewer heart attacks, strokes and related procedures over decades.",
+      "emoji": "🏃",
+      "specialty": "Cardiology",
+      "tags": [
+        "exercise",
+        "heart disease",
+        "prevention",
+        "cohort study",
+        "physical activity"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People who kept up a moderate weekly exercise level had about a quarter lower chance of heart attack, stroke or artery procedure (hazard ratio 0.77). Benefit rose with more activity, up to a point."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers followed 225,245 US adults without heart disease or cancer at the start, across three long-term studies. Exercise was reported by questionnaire repeatedly over three decades. This was an observational cohort study, so people were not assigned to exercise."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will often advise patients on activity levels. This study supports steady, sustained exercise as part of heart disease prevention, and shows that how consistently people exercise may matter as much as how much."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Exercise was self-reported, which can be inaccurate. This shows an association, not proof that exercise caused the lower risk, since healthier people may also exercise more."
+        }
+      ],
+      "caption": "This large study followed over 225,000 US adults for about 25 years to see how leisure-time physical activity related to heart attacks, strokes and artery procedures. Adults who consistently reached the recommended weekly activity level had a 23% lower hazard of these events than those who never did. Benefits were seen with more activity up to a point, and higher levels did not clearly add further benefit among those who stayed consistently active. Because activity was self-reported and the study was observational, the findings show an association rather than proven cause. The authors also used a new measure of guideline adherence that has not been independently validated.",
+      "key_terms": [
+        {
+          "term": "Hazard ratio",
+          "definition": "A comparison of how often an event happens over time between two groups; 0.77 means about 23% lower rate in the group studied."
+        },
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a group of people over time to see who develops a condition, comparing those with different exposures."
+        },
+        {
+          "term": "MET-h/week",
+          "definition": "Metabolic equivalent hours per week, a unit of physical activity volume that weights activities by their energy cost."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:14.558Z"
+    },
+    {
+      "id": "pubmed-43218093",
+      "source": "PubMed",
+      "journal": "Journal of Epidemiology",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218093/",
+      "doiUrl": "https://doi.org/10.2188/jea.JE20260453",
+      "title": "National Database of Health Insurance Claims: A Japanese administrative database covering more than 120 million people.",
+      "hook": "Japan's giant health records database",
+      "plain_summary": "Japan has a huge government database of medical insurance claims that researchers can use to study public health.",
+      "emoji": "🗂️",
+      "specialty": "Public Health",
+      "tags": [
+        "Japan",
+        "health data",
+        "insurance claims",
+        "public health research",
+        "epidemiology"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Japan runs a government database covering more than 120 million people. It holds about 31 billion health service claims dating back to 2009."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a descriptive overview, not a trial. It explains what the database contains, who can use it, and how the government is making it easier to access."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Large national records like this let researchers study disease patterns and treatment across a whole population, helping inform health policy and future medical decisions."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This paper describes the database itself, not any health result. It does not show whether any treatment works or how well care is delivered."
+        }
+      ],
+      "caption": "This article describes the National Database of Health Insurance Claims (NDB), a government-owned Japanese healthcare database covering more than 120 million people. It contains anonymized insurance claims, annual checkup data, and death certificates, with about 31 billion claims recorded since fiscal year 2009. Since 2011, researchers have been able to use custom and ready-made datasets for epidemiological studies and policymaking, and simple open-data summaries are freely available. The Ministry of Health, Labour and Welfare is developing a cloud platform and expanding data sources and linkage analyses to improve usability. The paper presents the NDB as a valuable public health resource rather than reporting a specific research finding.",
+      "key_terms": [
+        {
+          "term": "Epidemiology",
+          "definition": "The study of how often diseases occur in populations and what factors influence them."
+        },
+        {
+          "term": "Anonymized data",
+          "definition": "Records with names and identifying details removed so individual people cannot be recognized."
+        },
+        {
+          "term": "Administrative database",
+          "definition": "A collection of records created for running services, such as billing for health care, rather than for research."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:13.447Z"
+    },
+    {
+      "id": "pubmed-43198042",
+      "source": "PubMed",
+      "journal": "NEJM",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198042/",
+      "doiUrl": "https://doi.org/10.1056/NEJMoa2612603",
+      "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer.",
+      "hook": "A new pill for a type of lung cancer",
+      "plain_summary": "A new daily pill shrank lung tumors in many patients with a specific genetic change in their cancer.",
+      "emoji": "🫁",
+      "specialty": "Oncology",
+      "tags": [
+        "lung cancer",
+        "HER2 mutation",
+        "targeted therapy",
+        "clinical trial",
+        "drug resistance"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About three in four patients (75%) had their tumors shrink noticeably on this pill. Responses lasted a median of about 15 months before the cancer started growing again."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a phase 1-2 trial, an early-stage study testing a drug in patients. It enrolled 73 patients with untreated advanced lung cancer carrying a HER2 gene change. It had no comparison group, so everyone got the pill."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "HER2-mutant lung cancer has limited treatment options. This study adds a targeted option and shows how cancers can become resistant, which guides future drug choices."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a single-arm study with no control group, and the sample was small. It shows promising activity, not proof the pill extends life better than existing treatments."
+        }
+      ],
+      "caption": "This phase 1-2 study tested sevabertinib, an oral targeted drug, in patients with advanced non-small-cell lung cancer that carries HER2 mutations. In 73 previously untreated patients, 75% had a response, with a median progression-free survival of 13.5 months. Diarrhea was the most common side effect, and in a smaller group of patients with brain spread, about a quarter had responses in the brain. Analysis of blood tumor DNA found that resistance most often involved a HER2 T862A change. Because the study had no control group, these results show activity but not yet a direct comparison with other treatments.",
+      "key_terms": [
+        {
+          "term": "Objective response",
+          "definition": "A measurable shrinkage of a tumor, judged by specialists who do not know which treatment each patient received."
+        },
+        {
+          "term": "Progression-free survival",
+          "definition": "The time a patient lives without the cancer growing or spreading further."
+        },
+        {
+          "term": "Acquired resistance",
+          "definition": "When a cancer that responded to a drug at first later changes so the drug stops working."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:14.035Z"
+    },
+    {
+      "id": "pubmed-43219164",
+      "source": "PubMed",
+      "journal": "Annals of Medicine",
+      "country": "🇫🇮",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219164/",
+      "doiUrl": "https://doi.org/10.1080/07853890.2026.2779932",
+      "title": "Perioperative complete blood count derived inflammatory indices and chronic postsurgical pain in patients undergoing orthopedic surgery: a prospective cohort study.",
+      "hook": "Blood test markers may predict long-lasting surgery pain",
+      "plain_summary": "A routine blood test may hint who keeps hurting after bone or joint surgery.",
+      "emoji": "🦴",
+      "specialty": "Surgery",
+      "tags": [
+        "Chronic pain",
+        "Orthopedic surgery",
+        "Blood markers",
+        "Inflammation",
+        "Postoperative care",
+        "Cohort study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 4 in 10 patients still had pain three months after surgery. Higher inflammation markers in routine blood counts before surgery were linked to higher odds of this lasting pain, roughly three to five times in the highest versus lowest groups."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "255 patients having elective bone or joint surgery in China were followed forward in time. Blood counts were measured before and after surgery, and pain was checked at 3 months. This was an observational cohort study, not a trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Pain lasting months after surgery can affect recovery and quality of life. If cheap, routine blood tests could flag higher-risk patients, doctors might plan earlier pain care. The research is still at an early stage."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that blood inflammation causes lasting pain. It came from one hospital, and the link through early pain was only partial and exploratory."
+        }
+      ],
+      "caption": "This prospective cohort study followed 255 patients having elective orthopedic surgery at one hospital in China. Around 40% of them developed chronic postsurgical pain, meaning pain still present at three months. Several blood-count-based inflammation scores, measured before and after surgery, were associated with higher odds of that lasting pain, even after accounting for other factors. Early postoperative pain appeared to partly explain some of these links, though this was an exploratory analysis. The authors suggest these routinely available markers merit further study as possible tools for risk assessment, but they do not show that inflammation causes chronic pain.",
+      "key_terms": [
+        {
+          "term": "Chronic postsurgical pain",
+          "definition": "Pain that continues or appears after surgery and lasts beyond the expected healing period, here measured at 3 months."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A measure of how much more likely an outcome is in one group compared with another; a value above 1 means higher odds."
+        },
+        {
+          "term": "Prospective cohort study",
+          "definition": "A study that follows a group of people forward in time and compares outcomes between those with different exposures, without assigning treatments."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:31.080Z"
+    },
+    {
+      "id": "pubmed-43199562",
+      "source": "PubMed",
+      "journal": "Hypertension Research",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199562/",
+      "doiUrl": "https://doi.org/10.1038/s41440-026-02917-w",
+      "title": "Identification of candidate biomarkers for preeclampsia using widely-targeted quantitative lipidomics.",
+      "hook": "A blood fat marker might help spot preeclampsia",
+      "plain_summary": "Researchers checked fats in pregnant women's blood to see if any could flag preeclampsia, a dangerous rise in blood pressure.",
+      "emoji": "🩸",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "preeclampsia",
+        "pregnancy",
+        "lipidomics",
+        "biomarkers",
+        "blood test",
+        "maternal health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A specific fat molecule, PC(O-42:6), was lower in women who developed preeclampsia, in both early and late pregnancy. Adding it to standard risk factors improved prediction, though the overall accuracy gain was not statistically clear."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case-control study at two centers. Researchers measured over 600 fat-related molecules in maternal blood from 82 cases in early pregnancy and 114 in late pregnancy, then compared them against standard risk factors."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Preeclampsia is hard to predict early. A simple blood marker could one day help doctors identify high-risk pregnancies sooner, so women can be monitored more closely."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that low levels cause preeclampsia. The AUC gains were not statistically significant, and the findings need confirmation in larger, independent studies."
+        }
+      ],
+      "caption": "Preeclampsia is a serious pregnancy complication with an unclear cause, and lipids (fats) may play a role. This study used a widely-targeted lipidomic analysis, which measures hundreds of fat molecules, on maternal serum from two centers. The team found that PC(O-42:6) was significantly lower in women who developed preeclampsia in both early and late pregnancy. When added to conventional risk factors, it improved risk classification by NRI and IDI measures, though the improvements in AUC were not statistically significant. The authors conclude it may add predictive value, but this requires validation in further research before any clinical use.",
+      "key_terms": [
+        {
+          "term": "Preeclampsia",
+          "definition": "A pregnancy complication, usually after 20 weeks, marked by high blood pressure and signs of stress on organs such as the kidneys or liver."
+        },
+        {
+          "term": "Case-control study",
+          "definition": "A study that compares people who have a condition (cases) with similar people who do not (controls) to look for differences in past exposures or measurements."
+        },
+        {
+          "term": "AUC (area under the curve)",
+          "definition": "A score from 0 to 1 showing how well a test separates people with and without a condition; 0.5 is no better than chance and 1 is perfect."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:29.736Z"
+    },
+    {
+      "id": "pubmed-43197874",
+      "source": "PubMed",
+      "journal": "Science Translational Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197874/",
+      "doiUrl": "https://doi.org/10.1126/scitranslmed.adz4963",
+      "title": "Tissue-adhesive hydrogels sustain chemoimmunotherapy release to treat brain tumors in mice by stimulating innate and adaptive immunity.",
+      "hook": "A gel that could help treat brain tumors",
+      "plain_summary": "Scientists tested a gel that slowly releases three cancer drugs inside brain tumors in mice, with promising results.",
+      "emoji": "🧠",
+      "specialty": "Oncology",
+      "tags": [
+        "glioblastoma",
+        "brain tumor",
+        "immunotherapy",
+        "hydrogel",
+        "mice study",
+        "drug delivery"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In mice with brain tumors, a gel releasing three treatments slowly shrank tumors and helped at least 80% of mice survive long-term. The mice also resisted new tumors placed on the opposite side of the brain."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used laboratory mice with two types of brain tumor. The gel was injected into the brain once, forming a solid depot that released chemotherapy and immune-boosting drugs over time, compared against other treatments."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Glioblastoma is aggressive, with median survival around 15 months. Delivering drugs locally with a slow-release gel could be a way to combine treatments while limiting side effects elsewhere in the body."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was done in mice, not people. Mouse results often do not carry over to humans, and safety and effectiveness in patients still need to be tested in clinical trials."
+        }
+      ],
+      "caption": "Glioblastoma is a fast-growing brain tumor with poor survival despite current treatments. In this mouse study, researchers injected a gel into the brain that formed a depot and slowly released chemotherapy, an immune-stimulating compound, and an antibody that releases the immune system's brakes. Across two mouse tumor models, the combination controlled tumors locally and gave at least 80% long-term survival after a single dose. Mice also showed lasting immune protection against new tumors on the other side of the brain. The work is preclinical, so its relevance to human patients remains to be shown.",
+      "key_terms": [
+        {
+          "term": "Hydrogel",
+          "definition": "A water-rich, gel-like material that can hold drugs and release them slowly over time."
+        },
+        {
+          "term": "Immunotherapy",
+          "definition": "Treatment that boosts or redirects the body's immune system to fight disease, such as cancer."
+        },
+        {
+          "term": "Syngeneic mouse model",
+          "definition": "A mouse with a tumor grown from cells of the same genetic strain, allowing study of the immune system's response."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:26.893Z"
+    },
+    {
+      "id": "pubmed-43217810",
+      "source": "PubMed",
+      "journal": "Acta Clinica Belgica",
+      "country": "🇧🇪",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217810/",
+      "doiUrl": "https://doi.org/10.1080/17843286.2026.2779846",
+      "title": "Spondylodiscitis and paravertebral abscess formation caused by Peribacillus species: a case report.",
+      "hook": "A rare germ caused a serious spine infection",
+      "plain_summary": "Doctors describe one patient whose back bone infection was caused by an unusual bacterium, and how they treated it.",
+      "emoji": "🦴",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "spine infection",
+        "rare bacteria",
+        "antibiotics",
+        "case report",
+        "Peribacillus"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A patient developed a serious infection of the spine bones and disc, with a pocket of pus beside the spine. The germ was Peribacillus, a bacterium rarely linked to this infection. Early treatment was delayed because the germ was first thought to be a harmless contaminant."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case report: the authors looked back at one patient's illness, scans, lab results and treatment. They used MRI scans and samples taken with thin needles, which grew Peribacillus twice. They also compared the case with previously published reports."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Peribacillus is rarely considered in spine infections, so doctors may miss it. Recognising it early can prevent treatment delays. The case shows that common first-choice antibiotics may fail and stronger treatment may be needed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is one patient, so it cannot show how well the treatment works for others. The outcome was good, but the case cannot prove which treatment caused the recovery. More reports are needed before drawing general conclusions."
+        }
+      ],
+      "caption": "This case report describes a patient with a spine bone and disc infection that formed a pus pocket beside the spine. The infection was caused by Peribacillus, a bacterium rarely reported in this setting, and it was first mistaken for a contaminant, causing a 14-day delay in targeted treatment. Initial oral antibiotics, clindamycin and levofloxacin, did not work. The patient then received six weeks of intravenous meropenem, partly at home, followed by four weeks of oral clindamycin, and improved. The authors conclude that doctors should consider Peribacillus as a possible cause of spine infection, though one case cannot establish how common it is or which treatment is best.",
+      "key_terms": [
+        {
+          "term": "Spondylodiscitis",
+          "definition": "An infection affecting the bones of the spine and the disc between them."
+        },
+        {
+          "term": "Paravertebral abscess",
+          "definition": "A pocket of pus that forms in the soft tissue alongside the spine."
+        },
+        {
+          "term": "Outpatient parenteral antimicrobial therapy (OPAT)",
+          "definition": "Giving antibiotics through a vein at home or in an outpatient clinic rather than in hospital."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:29.206Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.15.26370563",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-18",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370563v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.15.26370563",
+      "title": "Consistent associations between rare exonic variant burden and child development and cognition in African and European populations",
+      "hook": "Rare gene variants linked to child development",
+      "plain_summary": "In South African children, rare gene changes were linked to how well they learned and thought at age six.",
+      "emoji": "🧬",
+      "specialty": "Genetics",
+      "tags": [
+        "child development",
+        "rare variants",
+        "cognition",
+        "South Africa",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Children carrying more rare, potentially harmful gene changes tended to score lower on development and thinking tests at age six. These links were small, explaining about 1% of the differences between children."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed genes from 843 mother-child pairs in the Drakenstein Child Health Study, a birth cohort in South Africa. They compared gene changes with test scores, a type of observational study that shows association, not cause."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Most gene-and-intelligence research has used European-ancestry groups. This study suggests similar patterns appear in African children, which supports wider relevance of genetic findings across populations."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been checked by peer reviewers. Genes explained only about 1% of score differences, and the findings show a link, not proof that the gene changes cause lower scores."
+        }
+      ],
+      "caption": "Researchers studied 843 mother-child pairs from the Drakenstein Child Health Study in South Africa. They looked at rare, potentially damaging changes in protein-coding parts of genes, called exonic variants, and compared them with children's scores at age six. Children with more of these changes tended to score lower on two tests: a locally developed early learning measure and an international intelligence test, WPPSI-IV. The links stayed similar after accounting for maternal gene changes and factors like household income, education and prenatal smoking and drinking. A British study showed a similar pattern, which the authors say supports wider applicability. However, this is a non-peer-reviewed preprint, and the gene changes explained only about 1% of score differences, so it shows association rather than cause.",
+      "key_terms": [
+        {
+          "term": "Rare exonic variant",
+          "definition": "A rare change in the part of a gene that is translated into protein; some such changes can disrupt how the protein works."
+        },
+        {
+          "term": "Birth cohort study",
+          "definition": "A study that follows a group of people born around the same time over many years to see how their health and development unfold."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has been reviewed and accepted by independent experts in the field."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:35.275Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.16.26369860",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-18",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26369860v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.16.26369860",
+      "title": "CueCut: Non-Generative Event-Based Retrieval for Efficient Clinical Information Extraction from Longitudinal Health Records",
+      "hook": "Faster way to pull facts from health records",
+      "plain_summary": "Researchers tested a simple tool against chatbot-style AI for reading heart surgery patients' records.",
+      "emoji": "🗂️",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "electronic health records",
+        "AI",
+        "medical registries",
+        "heart bypass surgery",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The new tool answered about 92 out of every 100 questions correctly. Four AI language models scored 75 to 81 out of 100 under standard settings. The tool never failed to give an answer."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a comparison study, not a randomised trial. The tool and four AI language models (systems that read text and write answers) were asked 694 set questions about records from 100 heart bypass patients. Physicians checked answers for 30 patients."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may use tools like this to check records quickly and consistently. The tool needed about 3.4 seconds per correct answer, far less time and computing power than some AI models."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been independently peer reviewed. It was tested on one patient registry, and it has not been proven at other hospitals."
+        }
+      ],
+      "caption": "Researchers developed CueCut, a tool that turns patient record notes into dated, structured events so that questions can be answered without generating new text. They compared it with four locally hosted AI language models on 694 predefined questions about 100 coronary artery bypass grafting patients. CueCut answered about 92% of questions correctly and never failed to respond, while the language models scored lower under standard settings. When the models were given more room to read, several performed about as well, but CueCut needed far less time per correct answer. The study is a single-registry, descriptive evaluation, so larger multicenter testing is needed before wider use.",
+      "key_terms": [
+        {
+          "term": "Preprint",
+          "definition": "A study posted publicly before independent expert review (peer review) has checked it."
+        },
+        {
+          "term": "Retrieval",
+          "definition": "Finding and pulling the most relevant pieces of information out of a large collection of text."
+        },
+        {
+          "term": "Yield",
+          "definition": "In this study, the share of all scheduled questions answered correctly, with failures counted as wrong."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:41.213Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.16.26370684",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-18",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370684v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.16.26370684",
+      "title": "Evaluating gaps in biobanking consent and specimen collection in gynecologic cancer research",
+      "hook": "Most patients agreed to give tumor samples",
+      "plain_summary": "A hospital study found patients willingly agreed to share tumor tissue, but fewer samples were actually collected.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "gynecologic cancer",
+        "biobanking",
+        "consent",
+        "ovarian cancer",
+        "uterine cancer",
+        "research ethics",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 9 in 10 eligible patients were asked to take part, and about 93% of those asked agreed. But tumor samples were actually collected from only 257 patients, about 56% of those asked."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers looked back at records from one hospital over 18 months. They reviewed 517 eligible patients having surgery for suspected ovarian or uterine cancer, checking who agreed to donate tissue and whether samples were collected."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Biobanks store tumor samples that scientists use to test new treatments. If samples are lost before they are collected, research may not reflect real patients, so future doctors should care about how samples are gathered."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a single-hospital, retrospective preprint that has not been peer reviewed. It shows where samples were lost at one centre, not why every hospital has the same problem."
+        }
+      ],
+      "caption": "This preprint reviewed 517 eligible women having surgery for suspected ovarian or uterine cancer at one hospital over 18 months. Most patients who were asked agreed to join biobanking research, with the highest agreement when consent was gathered before surgery. However, tumor samples were successfully collected from only about 56% of those approached, mostly due to pathology scheduling and too little leftover tissue. The authors suggest that improving consent and collection workflows could reduce sample loss. Because the study used one institution and has not yet been peer reviewed, the results should be treated as a starting point.",
+      "key_terms": [
+        {
+          "term": "Biobank",
+          "definition": "A storage facility that keeps samples such as tissue, blood, or tumor pieces, along with their data, for future research."
+        },
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing medical records rather than enrolling and following patients forward in time."
+        },
+        {
+          "term": "Residual tissue",
+          "definition": "Leftover tissue from a surgical or biopsy specimen that remains after pathologists have taken what they need for diagnosis."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:38.180Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.16.26370705",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-18",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370705v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.16.26370705",
+      "title": "Shared Decision-Making to Improve Cardiovascular Preventive Care: Results of a Stepped-Wedge, Cluster-Randomized Pragmatic Trial",
+      "hook": "Helping doctors and patients decide on heart medicines",
+      "plain_summary": "A large study tested ways to help doctors talk through heart-drug choices with patients, with a small gain.",
+      "emoji": "💊",
+      "specialty": "Cardiology",
+      "tags": [
+        "heart disease prevention",
+        "shared decision-making",
+        "primary care",
+        "preprint",
+        "clinical trial"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Heart-protecting medicine use rose a little, from about 61% of patients to about 64%, a gain of roughly 3 percentage points. The researchers call this modest."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A stepped-wedge trial across three US health systems, with 78,637 patients aged 40 to 75 in primary care. Clinics switched to the new support approach at different times, chosen by chance."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors often under-treat high-risk patients and over-treat low-risk ones. Future doctors should know that simple decision tools may help, but extra support may add only a little."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. The authors say it is unclear whether the extra support helped beyond the tool already built into patient records."
+        }
+      ],
+      "caption": "This study tested whether extra support for shared decision-making, where doctors and patients weigh options together, improved prescribing of heart-protecting medicines. It enrolled 78,637 patients aged 40 to 75 without prior heart attacks or strokes across three US health systems between 2021 and 2024. Medicine use was about 60.9% in usual care and 63.8% during active support, a modest increase. The team did not detect the risk-treatment paradox, where treatment does not match risk, at any phase. Because the work is an unreviewed preprint and the added benefit beyond the built-in tool is uncertain, the results should be read cautiously.",
+      "key_terms": [
+        {
+          "term": "Shared decision-making",
+          "definition": "A process where a doctor and patient discuss options together and choose a treatment based on the patient's values and the evidence."
+        },
+        {
+          "term": "Stepped-wedge trial",
+          "definition": "A study design where groups (such as clinics) switch to the new approach in steps, at randomly chosen times, so everyone eventually gets it."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted publicly before it has been checked by independent experts through peer review."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-21T13:42:38.889Z"
+    },
     {
       "id": "pubmed-43210544",
       "source": "PubMed",
@@ -16532,1186 +17714,6 @@
       "aiSummary": true,
       "model": "claude-haiku-5-5",
       "addedAt": "2026-12-06T14:48:58.727Z"
-    },
-    {
-      "id": "pubmed-43137949",
-      "source": "PubMed",
-      "journal": "JAMA Network Open",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43137949/",
-      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.47263",
-      "title": "State Medicaid Nutrition Coverage and Food Insecurity Among US Adults With and Without Cancer.",
-      "hook": "Does Medicaid nutrition coverage help with hunger?",
-      "plain_summary": "A US study checked whether Medicaid paying for nutrition services reduced food insecurity, especially for cancer survivors.",
-      "emoji": "🥦",
-      "specialty": "Public Health",
-      "tags": [
-        "Medicaid",
-        "food insecurity",
-        "cancer survivors",
-        "health policy",
-        "nutrition",
-        "US adults"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Overall, the policy was not clearly linked to less food insecurity, and most comparisons were not statistically significant. Among insured cancer survivors in coverage states, food insecurity improved more than in other states, by about 24 percentage points (with a wide uncertainty range)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Using 2022 and 2024 survey data, researchers studied about 185,000 adults aged 18 to 64 in 24 states plus DC. Four states added the coverage; the others did not. They compared changes over time between the two groups."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Medicaid covers many lower-income patients, so policies that pay for nutrition support could matter. Cancer can strain finances, making survivors a group to watch. The evidence is still early."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The cancer result is a subgroup finding from a comparison that does not prove the policy caused the change. The authors say it is uncertain, and follow-up was only about two years."
-        }
-      ],
-      "caption": "This study looked at whether states that added Medicaid coverage for nutrition-related services saw changes in food insecurity, meaning uncertainty about having enough affordable food. It compared four coverage states with 19 states and Washington, DC, using 2022 and 2024 survey data from about 185,000 adults aged 18 to 64. Across the whole group, the policy was not associated with clear improvements. However, Medicaid-insured cancer survivors in coverage states showed more favorable changes than similar survivors elsewhere, even after adjusting for demographics. The authors caution that this may not reflect a direct policy effect, and they call for longer follow-up and larger samples.",
-      "key_terms": [
-        {
-          "term": "Difference-in-differences",
-          "definition": "A method that compares how much things changed over time in one group against how much they changed in a comparison group."
-        },
-        {
-          "term": "Food insecurity",
-          "definition": "Not having reliable access to enough affordable, nutritious food for everyone in a household."
-        },
-        {
-          "term": "Percentage point",
-          "definition": "The difference between two percentages, such as going from 50% to 40% is a 10-point drop."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:48:58.292Z"
-    },
-    {
-      "id": "pubmed-43141305",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Americas",
-      "country": "🌎",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43141305/",
-      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101704",
-      "title": "The double burden of malnutrition, socioeconomic deprivation, and vocabulary acquisition in early childhood: a nationally representative cross-sectional study from Ecuador.",
-      "hook": "Stunting may slow early word learning in toddlers",
-      "plain_summary": "A large Ecuador survey found toddlers who are stunted tend to know fewer words, regardless of family income.",
-      "emoji": "🧒",
-      "specialty": "Public Health",
-      "tags": [
-        "child development",
-        "malnutrition",
-        "early childhood",
-        "vocabulary",
-        "Ecuador",
-        "global health"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Toddlers who were stunted (too short for their age) had lower vocabulary scores. Being overweight showed no clear link to vocabulary. Poorer families and less-educated mothers also had lower scores."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used a national Ecuador health survey of about 8,900 children aged 1 to 3.5 years. It was a cross-sectional study: they measured height, weight and word skills at one point in time, without following children over years."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Early language is a key sign of brain development. Future doctors may need to check growth and home conditions together when a young child seems behind in speech."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows an association, not proof that poor growth causes weaker vocabulary. A snapshot in time cannot show what happens later, and the reported links are statistical estimates."
-        }
-      ],
-      "caption": "This nationally representative cross-sectional study from Ecuador included 8,873 children aged 12 to 42 months. Stunting, meaning being too short for age, was linked to lower vocabulary percentiles, while overweight was not. Socioeconomic deprivation and maternal education were also independently linked to vocabulary, but they did not change the stunting link. The authors frame these patterns as social determination, where inequities produce and repeat developmental risks across the population. Because the design captures one moment in time, the results show association rather than proven cause.",
-      "key_terms": [
-        {
-          "term": "Stunting",
-          "definition": "Being too short for one's age, measured by height-for-age z-score; it reflects chronic undernutrition over time."
-        },
-        {
-          "term": "Cross-sectional study",
-          "definition": "A study that measures exposures and outcomes at a single point in time, so it cannot establish cause and effect."
-        },
-        {
-          "term": "Vocabulary percentile",
-          "definition": "A child's rank compared with other children of the same age; for example, the 50th percentile is average."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:49:03.419Z"
-    },
-    {
-      "id": "pubmed-43142270",
-      "source": "PubMed",
-      "journal": "Annals of Medicine",
-      "country": "🇫🇮",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142270/",
-      "doiUrl": "https://doi.org/10.1080/07853890.2026.2771634",
-      "title": "Blast threshold heterogeneity in NPM1-mutated acute myeloid leukemia defines divergent clinical outcomes and mutational landscapes.",
-      "hook": "Not all leukemia cases behave the same way",
-      "plain_summary": "A study of 236 patients found that a bone marrow cell count changes how this leukemia behaves.",
-      "emoji": "🩸",
-      "specialty": "Hematology",
-      "tags": [
-        "leukemia",
-        "AML",
-        "NPM1",
-        "bone marrow",
-        "survival",
-        "blood cancer"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Patients with fewer than 20% abnormal cells in their bone marrow lived longer and went longer without relapse. They also more often had a favorable risk profile (about 71% versus 43%)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a retrospective study: researchers looked back at records of 236 newly diagnosed patients with NPM1-mutated acute myeloid leukemia, a blood cancer. Patients were grouped by their bone marrow cell percentage and compared."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Doctors use the 20% cutoff to judge risk and plan treatment. This study suggests bone marrow cell counts add useful information beyond the gene change alone."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a look-back study, so it shows links, not proof of cause. Some analyses were exploratory, and the transplant benefit applied to survival without events but not overall survival."
-        }
-      ],
-      "caption": "This retrospective study examined 236 adults newly diagnosed with NPM1-mutated acute myeloid leukemia. Patients with fewer than 20% abnormal blood-forming cells in the bone marrow had different gene mutation patterns and better survival than those with 20% or more. Those in the lower group were more often classed as favorable risk, while the higher group more often had intermediate risk. Allogeneic stem cell transplant was linked to longer event-free survival but not overall survival. Because the study looked back at records, it can show associations but not prove cause. The authors suggest bone marrow cell percentage may complement gene features when assessing risk.",
-      "key_terms": [
-        {
-          "term": "Bone marrow blasts",
-          "definition": "Immature blood-forming cells in the bone marrow. High numbers often signal leukemia."
-        },
-        {
-          "term": "NPM1 mutation",
-          "definition": "A change in the NPM1 gene that is one of the most common genetic changes seen in acute myeloid leukemia."
-        },
-        {
-          "term": "Retrospective study",
-          "definition": "A study that looks back at existing medical records instead of following patients forward over time."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:49:09.973Z"
-    },
-    {
-      "id": "pubmed-43140302",
-      "source": "PubMed",
-      "journal": "The Medical Journal of Australia",
-      "country": "🇦🇺",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140302/",
-      "doiUrl": "https://doi.org/10.5694/mja2.70346",
-      "title": "Our Way, Our Choice: A Cross-Sectional Online Survey of Awareness and Preferences for Cervical Screening Among Aboriginal and Torres Strait Islander Women and People With a Cervix.",
-      "hook": "First Nations women want easier cervical screening",
-      "plain_summary": "A survey found people who rarely get screened would often prefer swabbing themselves for cervical cancer checks.",
-      "emoji": "🧪",
-      "specialty": "Public Health",
-      "tags": [
-        "cervical screening",
-        "HPV self-collection",
-        "Aboriginal and Torres Strait Islander health",
-        "cervical cancer elimination",
-        "Australia"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Most participants (79%) had heard of HPV self-swabbing. Only 53% of never-screened people had heard of it, compared with 83% of previous screeners. Those who rarely or never screened were more likely to prefer self-swabbing."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "An online survey of 555 Aboriginal and Torres Strait Islander women and people with a cervix, aged 24 to 74. People were recruited through paid social media ads and community networks. Surveys record what people think and prefer, but do not test a treatment."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Self-swabbing lets people collect their own sample for HPV testing, a virus linked to cervical cancer. Flexible, culturally safe options may help more people stay up to date with screening, supporting efforts to eliminate cervical cancer."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows what people prefer, not whether self-swabbing actually increases screening. Participants were recruited online, so they may not represent everyone in these communities."
-        }
-      ],
-      "caption": "This Australian survey asked 555 Aboriginal and Torres Strait Islander women and people with a cervix about cervical screening. Most had heard of HPV self-swabbing, but people who rarely or never screened were less aware of it. Despite this, they were more likely to prefer self-swabbing, and many said automatic mailed swabs would make them more likely to screen on time. Preferred ways to access self-swabbing varied, including clinic visits, home use and telehealth, so the authors call for flexible, community-led approaches. Because this was a survey rather than a trial, it shows preferences and not whether these options would increase screening rates.",
-      "key_terms": [
-        {
-          "term": "HPV (human papillomavirus)",
-          "definition": "A common virus that can cause cervical cancer; HPV testing checks cervical samples for it."
-        },
-        {
-          "term": "Self-collection (self-swabbing)",
-          "definition": "A method where a person takes their own cervical sample, usually with a swab, instead of a clinician doing it."
-        },
-        {
-          "term": "Cross-sectional survey",
-          "definition": "A study that collects information from a group of people at one point in time, showing patterns but not cause and effect."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:49:08.856Z"
-    },
-    {
-      "id": "pubmed-43115956",
-      "source": "PubMed",
-      "journal": "Asian Biomedicine",
-      "country": "🇹🇭",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43115956/",
-      "doiUrl": "https://doi.org/10.2478/abm-2026-0038",
-      "title": "Endovascular aortic arch repair with 3 inner branches: a case series.",
-      "hook": "A new way to fix dangerous arch bulges",
-      "plain_summary": "Doctors in Thailand tried a less invasive repair on three patients with bulging blood vessels near the heart, with promising early results.",
-      "emoji": "🫀",
-      "specialty": "Surgery",
-      "tags": [
-        "aortic arch",
-        "aneurysm",
-        "endovascular repair",
-        "Thailand",
-        "case series"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "All three patients had their bulging aorta fixed through blood vessels, without serious complications in the first 30 days. Two later scans showed no leaks after one year."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a case series: a report on three patients in a row treated at one hospital. Each had an aortic arch aneurysm too risky for standard open surgery. No comparison group was used."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Open surgery needs a heart-lung bypass machine and a major operation. A less invasive option could help patients who are too frail for that, so future doctors should know it exists."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Only three patients were treated, and one died four months later from an unrelated illness. This shows the method is possible, not that it is better than open surgery."
-        }
-      ],
-      "caption": "This report describes three patients with aneurysms in the aortic arch, the curved top section of the main artery leaving the heart. Each was too high-risk for standard open surgery and was treated with an endovascular repair, which places a graft through the blood vessels instead of opening the chest. All three procedures were technically successful, with no deaths or major problems in the first 30 days. Two patients had scans at one year showing no leaks around the graft and open arch branch vessels. Because the study covers only three patients with no comparison group, longer follow-up and larger studies are needed before drawing firm conclusions.",
-      "key_terms": [
-        {
-          "term": "Aneurysm",
-          "definition": "A bulge or weak spot in the wall of a blood vessel that can burst if it grows."
-        },
-        {
-          "term": "Endoleak",
-          "definition": "Blood leaking outside a graft placed inside an aneurysm, so pressure is not fully blocked."
-        },
-        {
-          "term": "Case series",
-          "definition": "A study that describes a small group of patients treated in a similar way, without a control group."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:49:03.591Z"
-    },
-    {
-      "id": "pubmed-43143605",
-      "source": "PubMed",
-      "journal": "Annals of Saudi Medicine",
-      "country": "🇸🇦",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143605/",
-      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.478",
-      "title": "MRI reporting turnaround time in acute ischaemic stroke and its impact on thrombolysis decision-making and functional outcome: A retrospective cohort study from Qatar.",
-      "hook": "Faster brain scan reports didn't change clot-buster choices",
-      "plain_summary": "Doctors in Qatar checked how quickly brain scan reports were ready for stroke patients and whether speed affected treatment.",
-      "emoji": "🧠",
-      "specialty": "Neurology",
-      "tags": [
-        "stroke",
-        "MRI",
-        "radiology",
-        "thrombolysis",
-        "Qatar",
-        "retrospective study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Most brain scan reports were ready within half an hour, typically in about 25 minutes. Report speed did not predict whether patients got the clot-busting drug."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A retrospective cohort study: researchers looked back at records of 130 adults with stroke or mini-stroke at one Qatari hospital, from 2022 to 2024. They tracked report timing and outcomes."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Stroke treatment is time-sensitive, so how fast scans are read and passed on matters. Radiologists who reported faster in this study were consultants, which shows staffing grade can affect speed."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a single-hospital study with few clot-buster cases. Links with recovery are only exploratory, so they show association, not proof that faster reports cause better outcomes."
-        }
-      ],
-      "caption": "Researchers at a hospital in Doha, Qatar, reviewed 130 adults with stroke or mini-stroke who had brain MRI scans. Median time from scan to report was 25 minutes, and 74.6% of reports were finished within 30 minutes. Report speed was not linked to whether patients received the clot-busting drug tPA, though higher stroke severity scores were. Consultant radiologists reported faster than junior grades. Outcome links, including reports over 30 minutes and poorer recovery, were exploratory, and the study was retrospective and single-centre, so causation cannot be concluded.",
-      "key_terms": [
-        {
-          "term": "Retrospective cohort study",
-          "definition": "A study that looks back at existing patient records over time to compare groups, rather than assigning treatments in advance."
-        },
-        {
-          "term": "Thrombolysis",
-          "definition": "Treatment that dissolves a blood clot, such as giving a clot-busting drug to restore blood flow in a stroke."
-        },
-        {
-          "term": "Odds ratio",
-          "definition": "A number comparing how likely an outcome is in one group versus another; above 1 means higher odds, below 1 means lower odds."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:49:14.218Z"
-    },
-    {
-      "id": "pubmed-43136101",
-      "source": "PubMed",
-      "journal": "Journal of Clinical Oncology",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43136101/",
-      "doiUrl": "https://doi.org/10.1200/JCO-26-01333",
-      "title": "Expanding Therapeutic Strategies in Metastatic Androgen Pathway Modulator-Resistant Prostate Cancer.",
-      "hook": "New prostate cancer treatment options are multiplying fast",
-      "plain_summary": "A review explains how doctors are choosing among newer prostate cancer treatments by looking at each tumour's biology.",
-      "emoji": "🧬",
-      "specialty": "Oncology",
-      "tags": [
-        "prostate cancer",
-        "review",
-        "biomarkers",
-        "precision medicine",
-        "oncology"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "This review finds that treatment for hard-to-treat advanced prostate cancer is becoming more varied. Doctors increasingly use biomarkers, which are measurable signs in the tumour or blood, to pick the best option."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a review article, not a new experiment. The authors summarised recent research on treatment strategies for prostate cancer that stopped responding to hormone-blocking drugs."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors will face more treatment choices and more complex decisions about the order of therapies. Knowing which biomarkers guide those choices will be an essential skill."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a summary of existing work, not a set of new trial results. It does not give specific numbers on how well any treatment works, so the evidence strength needs checking in the original studies."
-        }
-      ],
-      "caption": "This review covers treatment of advanced prostate cancer that no longer responds to standard hormone-blocking therapy. Earlier use of effective drugs is changing the disease, making it more biologically varied. The authors discuss newer strategies, including targeted radiation, antibody-based treatments and approaches aimed at specific DNA repair defects. They argue that biomarkers, such as DNA repair alterations and a protein called PSMA, should increasingly guide which treatment is chosen and in what order. They also note that future trials will need to reflect these biomarker-defined groups.",
-      "key_terms": [
-        {
-          "term": "Biomarker",
-          "definition": "A measurable sign in the body, such as a gene change or protein level, that helps show disease type or predict treatment response."
-        },
-        {
-          "term": "Androgen pathway modulator",
-          "definition": "A drug that blocks male hormones (androgens) to slow prostate cancer growth, such as hormone-blocking therapy."
-        },
-        {
-          "term": "Antibody-drug conjugate",
-          "definition": "A treatment that attaches a chemotherapy drug to an antibody, which carries it to cells that display a specific target."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:49:14.457Z"
-    },
-    {
-      "id": "pubmed-43142169",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Europe",
-      "country": "🇪🇺",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142169/",
-      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101940",
-      "title": "Effect of adjunctive dronabinol on quality of life in advanced pancreatic cancer: a randomized, double-blind, placebo-controlled phase III trial.",
-      "hook": "Cannabis pill did not help cancer patients feel better",
-      "plain_summary": "A German-Austrian trial tested whether a cannabis-based pill improves life quality for pancreatic cancer patients on chemotherapy. It did not.",
-      "emoji": "🧪",
-      "specialty": "Oncology",
-      "tags": [
-        "pancreatic cancer",
-        "cannabinoids",
-        "dronabinol",
-        "quality of life",
-        "randomised trial",
-        "chemotherapy"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Adding dronabinol, a cannabis-based pill, did not improve quality of life more than a dummy pill. The difference was not statistically significant (p = 0.196)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A randomised, double-blind, placebo-controlled trial: patients were split by chance into two groups, and neither patients nor doctors knew who got the real pill. Of 109 patients enrolled, 70 could be evaluated for the main result."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Pancreatic cancer causes heavy symptoms during chemotherapy, so doctors want helpful add-ons. This trial suggests dronabinol is not a clear fix for quality of life."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Only 70 of 109 patients were analysed, and the result is uncertain rather than proof of no effect. The study was not designed to show the drug causes harm."
-        }
-      ],
-      "caption": "This phase III trial in Austria and Germany tested whether adding dronabinol, a cannabis-derived medicine, improves quality of life in adults with advanced pancreatic cancer receiving first-line chemotherapy. Patients were randomly assigned to dronabinol or placebo, and neither they nor their doctors knew which they received. The primary measure, a standardised score of quality of life over the treatment period, showed no statistically significant difference between groups, with a mean difference of -4.5 and a confidence interval that included both benefit and harm. Side effects were similar in both groups. Because only 70 of 109 randomised patients were evaluable for the primary endpoint, the findings should be read with caution.",
-      "key_terms": [
-        {
-          "term": "Randomised, double-blind, placebo-controlled trial",
-          "definition": "A study where patients are assigned by chance to a treatment or a dummy pill, and neither patients nor doctors know which one, to reduce bias."
-        },
-        {
-          "term": "Placebo",
-          "definition": "An inactive pill or treatment given to the control group so it can be compared with the real drug."
-        },
-        {
-          "term": "Confidence interval",
-          "definition": "A range of values likely to contain the true effect; a wide range means the result is uncertain."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:49:14.801Z"
-    },
-    {
-      "id": "pubmed-43139726",
-      "source": "PubMed",
-      "journal": "Journal of the Formosan Medical Association",
-      "country": "🇹🇼",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139726/",
-      "doiUrl": "https://doi.org/10.1016/j.jfma.2026.12.002",
-      "title": "Towards long-acting PrEP in Taiwan: a nationwide survey of PrEP preferences among men who have sex with men.",
-      "hook": "Cost matters most in choosing HIV prevention",
-      "plain_summary": "A survey of 2,432 men in Taiwan found cost mattered most when they chose how to prevent HIV.",
-      "emoji": "💊",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "HIV prevention",
-        "PrEP",
-        "Taiwan",
-        "Survey",
-        "Men who have sex with men",
-        "Health policy"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Cost was the biggest factor in these men's choices, ahead of the type of prevention or side effects. Pills taken only around sex, called event-driven PrEP (medicine taken before exposure to prevent HIV), were most preferred."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "An online survey in 2022 asked 2,432 HIV-negative men across Taiwan to repeatedly choose between hypothetical prevention options. This is a discrete choice experiment: people pick their preferred option from several described packages."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "As longer-acting options arrive in Taiwan, planners need to know what people will accept. Cost, familiar options and fewer clinic visits may shape uptake, and long-acting injections may suit some men."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a survey of stated preferences, not real behaviour, and it reached only people who chose to take an online survey, so results may not represent all men. It shows associations, not what will happen if a new option launches."
-        }
-      ],
-      "caption": "This nationwide online survey examined how men who have sex with men in Taiwan weigh different ways of taking PrEP, a medicine used to prevent HIV. Among 2,432 participants, cost was the strongest driver of choice, followed by the type of PrEP and side effects. Oral PrEP taken around sex was most preferred, while implants were least preferred. About a quarter of men fell into a group open to long-acting injections, despite being sensitive to cost. The authors suggest long-acting injectable PrEP could be introduced selectively, but because this was a survey of preferences, its real-world uptake remains to be seen.",
-      "key_terms": [
-        {
-          "term": "Discrete choice experiment",
-          "definition": "A research method where people repeatedly choose their preferred option from sets of described alternatives, revealing which features they value most."
-        },
-        {
-          "term": "Pre-exposure prophylaxis (PrEP)",
-          "definition": "Medicine taken by people who do not have HIV to lower their chance of becoming infected before possible exposure."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:49:20.926Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.01.26369316",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-03",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369316v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.01.26369316",
-      "title": "Integrated fluid management in paediatric dengue care and reduced progression to shock and fluid overload: a 20-year longitudinal study in Nicaragua",
-      "hook": "Fewer children with dengue now develop dangerous shock",
-      "plain_summary": "Nicaraguan hospital data suggest careful fluid drips and close monitoring may keep dengue from getting worse.",
-      "emoji": "🦟",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "dengue",
-        "paediatrics",
-        "fluid therapy",
-        "shock",
-        "Nicaragua",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Among children not in shock on admission, shock fell from 8.1% to 1.1% over 20 years. Fluid overload, too much fluid in the body, fell from 26.7% to 2.1% among children given IV fluids."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers reviewed records of hospitalised children aged 6 months to 17 years with confirmed dengue in Nicaragua, from 2004 to 2025. They compared four periods with different triage, monitoring and fluid practices. It was an observational study, not a randomised trial."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Dengue can become life-threatening when blood pressure drops. This study suggests that early treatment, close monitoring and adjusting fluids as needed may help prevent this progression in children."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, not yet peer reviewed. The periods differed in many ways, so the study shows an association, not proof that the fluid changes caused the drop in shock."
-        }
-      ],
-      "caption": "This study followed hospitalised children with dengue in Nicaragua over two decades, from 2004 to 2025. Over time, doctors started IV fluids earlier and used more structured monitoring and more carefully adjusted fluid volumes. Among children who were not in shock when admitted, the share who developed shock fell sharply, from 8.1% to 1.1%. Fluid overload also dropped, and the authors estimated that changes in fluid volume strategy accounted for part of the reduction in shock. Because the data were observational and the work is an unreviewed preprint, these findings suggest links rather than proven cause and effect.",
-      "key_terms": [
-        {
-          "term": "Observational study",
-          "definition": "A study that watches and records what happens to people without randomly assigning them to treatments."
-        },
-        {
-          "term": "Fluid overload",
-          "definition": "Having too much fluid in the body, which can strain the heart and lungs."
-        },
-        {
-          "term": "Shock",
-          "definition": "A life-threatening state where the body's organs do not get enough blood flow to work properly."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:49:29.263Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.01.26367362",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-03",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26367362v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.01.26367362",
-      "title": "Pathway Genetic Risk Scores to Dissect COPD heterogeneity",
-      "hook": "Genes may explain two types of lung damage",
-      "plain_summary": "Researchers used gene scores and lung scans to find biological pathways behind different types of COPD in smokers.",
-      "emoji": "🫁",
-      "specialty": "Respiratory Medicine",
-      "tags": [
-        "COPD",
-        "genetics",
-        "lung CT scans",
-        "emphysema",
-        "airway disease",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Gene-based risk scores for specific biological pathways were linked to two lung changes seen on CT: airway wall thickening and emphysema (air-sac damage). Some pathways matched one type of change, others the other. This was a preprint, not yet peer reviewed."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers analysed about 11,900 smokers from two large COPD cohorts, using genetic data, breathing tests and chest CT scans. This was an observational study: they looked for associations in existing data rather than testing a treatment."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "COPD is not one disease, and it may need different treatments depending on which biological pathway drives it. Pathway-based gene scores could help doctors and researchers sort patients more precisely in the future."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "These are statistical associations, so they do not prove that these pathways cause lung damage. The study is also a preprint, and the findings still need confirmation in other studies."
-        }
-      ],
-      "caption": "This preprint studied about 11,900 smokers from two large COPD cohorts, COPDGene and ECLIPSE. The researchers built gene risk scores for 29 biological pathways and compared them with CT measures of airway thickening and emphysema. Many pathways were linked to one or both lung changes, with some involving integrin and extracellular matrix signalling. Proteins such as ITGAV, ITGA2 and AGER were frequently associated with these patterns. Because the work is observational and not yet peer reviewed, it suggests possible mechanisms rather than proven causes.",
-      "key_terms": [
-        {
-          "term": "Polygenic risk score",
-          "definition": "A single number summarising how many small genetic variants linked to a disease a person carries."
-        },
-        {
-          "term": "Emphysema",
-          "definition": "Damage to the tiny air sacs in the lungs, making it harder to breathe out air fully."
-        },
-        {
-          "term": "Meta-analysis",
-          "definition": "A statistical method that combines results from several separate studies to get a more reliable overall estimate."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:49:25.726Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.01.26369420",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-03",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369420v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.01.26369420",
-      "title": "Knowledge, preparedness and educational needs regarding cannabis-based medicine among healthcare professionals and health professions students in Zimbabwe: A cross-sectional survey",
-      "hook": "Are Zimbabwe's health workers ready for cannabis medicine?",
-      "plain_summary": "A survey asked Zimbabwean health workers and students how ready they feel to advise patients about cannabis-based medicines.",
-      "emoji": "🌿",
-      "specialty": "Public Health",
-      "tags": [
-        "cannabis",
-        "medicine",
-        "Zimbabwe",
-        "health workers",
-        "medical education",
-        "survey",
-        "preparedness"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Most of the 327 people surveyed think cannabis can help as medicine (86.5%). But only 57.8% feel ready to advise patients, and just 15.4% have had any training."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a cross-sectional survey: a one-time snapshot of people's views. Pharmacists, students, doctors, nurses and wellness therapists completed online or paper questionnaires through networks, clinics and conferences."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Patients may ask future doctors and pharmacists about cannabis products. Knowing the approved uses, possible drug interactions and pregnancy risks helps you give safe, accurate advice."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, not yet peer reviewed. It reflects what people say they know and feel, not how well they actually advise patients, and it covers one country."
-        }
-      ],
-      "caption": "This preprint surveyed 327 healthcare professionals and health professions students in Zimbabwe, mostly pharmacists, about cannabis-based medicine. Most agreed cannabis can be useful as medicine, but only 57.8% felt prepared to counsel patients and 15.4% had received training. Knowledge scores were higher among pharmacists than among physicians and nurses, and more respondents were unsure than wrong on many questions. The authors call for better teaching on approved uses, cannabinoid pharmacology, drug interactions, pregnancy safety and national regulations. As a survey that has not yet been peer reviewed, it shows gaps in confidence and training rather than proving how well clinicians perform.",
-      "key_terms": [
-        {
-          "term": "Cross-sectional survey",
-          "definition": "A study that asks many people questions at one point in time, showing what is common but not what causes what."
-        },
-        {
-          "term": "Cannabidiol (CBD)",
-          "definition": "A non-intoxicating chemical from the cannabis plant, sold in products such as oils and supplements."
-        },
-        {
-          "term": "Odds ratio",
-          "definition": "A number comparing how much more likely an outcome is when a factor is present; above 1 means more likely."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:49:25.426Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.01.26369350",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-03",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369350v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.01.26369350",
-      "title": "Defining intradialytic hypotension: a comparison of four definitions across 107,974 sessions, enabled by on-premise language-model structuring of nursing records",
-      "hook": "Spotting blood pressure dips during dialysis",
-      "plain_summary": "A computer tool read nurses' notes to find which dialysis patients had symptoms with blood pressure drops.",
-      "emoji": "💧",
-      "specialty": "Kidney & Urology",
-      "tags": [
-        "dialysis",
-        "blood pressure",
-        "AI",
-        "nursing records",
-        "kidney health"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Blood pressure rules alone flagged between 5.5% and 40% of sessions, depending on the cutoff. Counting symptoms and treatments found 7.1%, which was linked to higher death rates."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers studied about 108,000 dialysis sessions from 244 patients at one Japanese clinic. An AI text reader, run on one desktop computer, scanned nursing notes for symptoms and treatments. This was a records review, not a trial."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Dialysis patients often have blood pressure drops, and the usual rules can miss the ones that cause symptoms. Better definitions could help doctors spot high-risk sessions sooner and compare treatments fairly."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, not yet peer reviewed. It is one clinic's records, and the death link shows association, not proof that the blood pressure drops caused the deaths."
-        }
-      ],
-      "caption": "Blood pressure drops during dialysis are common, but there is no single agreed way to measure them, and many large studies use blood pressure alone. This study compared four ways to define them in the same sessions at one Japanese clinic. Two open AI models, run on one desktop computer, read nursing notes for documented symptoms and treatments, and they agreed well with a blinded doctor's review (kappa 0.78 and 0.86, where 1 is perfect). Adding symptoms and treatments identified about 7% of sessions, and many of those were different sessions from those flagged by blood pressure rules alone. In an exploratory analysis, these symptomatic episodes were associated with higher mortality, but this does not prove cause. The preprint has not yet been peer reviewed.",
-      "key_terms": [
-        {
-          "term": "Intradialytic hypotension",
-          "definition": "A drop in blood pressure during a dialysis session, sometimes causing symptoms such as dizziness or cramps."
-        },
-        {
-          "term": "Kappa",
-          "definition": "A score from 0 to 1 showing how well two ratings agree, after allowing for chance agreement."
-        },
-        {
-          "term": "Sensitivity",
-          "definition": "The share of true cases that a test or method correctly finds."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:49:36.058Z"
-    },
-    {
-      "id": "pubmed-43139047",
-      "source": "PubMed",
-      "journal": "The Lancet Global Health",
-      "country": "🌐",
-      "region": "Global health",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139047/",
-      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104107",
-      "title": "Behavioural activation versus optimised usual care for depression in people with type 2 diabetes: an open-label, multicentre, parallel group, randomised controlled trial.",
-      "hook": "A simple new therapy helps depression in diabetes",
-      "plain_summary": "Short sessions that encourage daily activity eased depression in people with type 2 diabetes in a trial.",
-      "emoji": "🚶",
-      "specialty": "Psychiatry",
-      "tags": [
-        "depression",
-        "type 2 diabetes",
-        "behavioural activation",
-        "randomised trial",
-        "low-income countries",
-        "multimorbidity"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Six short sessions of behavioural activation led to much lower depression scores after 6 months than usual care. The average drop was about 6 points on a 27-point depression scale (PHQ-9 mean 8.98 vs 15.12)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A randomised controlled trial: 603 adults with type 2 diabetes and depression in five clinics in Bangladesh and Pakistan were split by chance into two groups. One group got the therapy, the other optimised usual care. 551 were analysed."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Depression often goes untreated in people with diabetes, especially in lower-income countries. This therapy was given by non-specialists inside diabetes clinics, which could help close that treatment gap."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Participants knew which group they were in, and about 9% had missing follow-up data. Most participants were women, and the trial covered only two countries, so this shows a benefit but not yet a proven cost saving."
-        }
-      ],
-      "caption": "This randomised controlled trial tested a six-session behavioural activation programme for adults with both type 2 diabetes and depression. The sessions were adapted to local language and culture and focused on diabetes self-care, such as taking medication and being active. Across five clinics in Bangladesh and Pakistan, people receiving the programme had markedly lower depression scores at 6 months than those receiving optimised usual care. The authors describe the approach as low-cost and potentially scalable, though the abstract gives no cost figures. Limitations include lack of participant blinding, missing data, a mostly female sample, and only two countries studied.",
-      "key_terms": [
-        {
-          "term": "Randomised controlled trial",
-          "definition": "A study where participants are assigned to groups by chance, so differences between groups are more likely due to the treatment."
-        },
-        {
-          "term": "Behavioural activation",
-          "definition": "A therapy that helps people with depression increase positive, rewarding activities and daily routines to lift mood."
-        },
-        {
-          "term": "Intention-to-treat analysis",
-          "definition": "A method that analyses everyone in the group they were first assigned to, even if they dropped out or did not follow the plan."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:48:58.942Z"
-    },
-    {
-      "id": "pubmed-43139146",
-      "source": "PubMed",
-      "journal": "Gastroenterology",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139146/",
-      "doiUrl": "https://doi.org/10.1053/j.gastro.2026.11.016",
-      "title": "Bacterial lysophospholipids link dietary phosphatidylcholine to visceral hypersensitivity in IBS.",
-      "hook": "Gut bacteria may turn diet into IBS pain",
-      "plain_summary": "Some gut bacteria may turn a common fat from food into chemicals that make the gut feel more painful.",
-      "emoji": "🦠",
-      "specialty": "Gastroenterology",
-      "tags": [
-        "IBS",
-        "gut bacteria",
-        "diet",
-        "visceral pain",
-        "microbiome"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About a third of people with irritable bowel syndrome (IBS) had higher levels of two gut-made fat-related chemicals, which matched how severe their belly pain was. In mice, these chemicals caused gut pain only when the diet contained extra phosphatidylcholine, a fat found in foods like egg yolk."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers measured chemicals in stool samples from 34 IBS patients and 25 healthy people. They then gave germ-free mice (mice with no gut bacteria) bacteria from these people and fed them either a normal or a fat-enriched diet, testing gut sensitivity in lab experiments."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "It suggests a possible route from diet and gut bacteria to IBS pain, which could one day guide diet advice or new treatments. Doctors may someday need to think about the microbiome, the community of microbes in the gut, when treating pain."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "These were lab mice and small groups, so this shows a possible mechanism, not proof that it causes IBS pain in people. The study also cannot show how common this pathway is across all IBS patients."
-        }
-      ],
-      "caption": "This study looked at whether gut bacteria change a dietary fat called phosphatidylcholine into chemicals that increase visceral hypersensitivity, meaning the gut becomes overly sensitive to pain. Stool samples from 34 IBS patients and 25 healthy controls were analysed, and about one-third of IBS patients had raised levels of these chemicals, which tracked with pain scores. Germ-free mice given IBS patients' gut bacteria developed gut hypersensitivity only on a fat-enriched diet, and the chemicals activated pain-sensing nerve cells through the TRPC5 and LPA receptor pathways. Because the work relies on small groups and animal models, it identifies a promising pathway for future research rather than a proven treatment.",
-      "key_terms": [
-        {
-          "term": "Visceral hypersensitivity",
-          "definition": "An increased sensitivity of internal organs, such as the gut, so that normal sensations feel painful."
-        },
-        {
-          "term": "Germ-free mice",
-          "definition": "Laboratory mice raised without any microbes, so researchers can add specific bacteria and see their effects."
-        },
-        {
-          "term": "Phosphatidylcholine",
-          "definition": "A fat molecule found in foods such as egg yolk and soybeans, and a major component of cell membranes."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:48:57.074Z"
-    },
-    {
-      "id": "pubmed-43138924",
-      "source": "PubMed",
-      "journal": "Clinics",
-      "country": "🇧🇷",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138924/",
-      "doiUrl": "https://doi.org/10.1016/j.clinsp.2026.101249",
-      "title": "Multiple daily insulin injections versus insulin pump therapy in literate patients with type 1 diabetes mellitus: systematic review and meta-analysis.",
-      "hook": "An insulin pump may control blood sugar better",
-      "plain_summary": "Researchers combined 12 trials to compare insulin pumps with daily insulin shots for type 1 diabetes.",
-      "emoji": "💉",
-      "specialty": "Endocrinology & Diabetes",
-      "tags": [
-        "type 1 diabetes",
-        "insulin pump",
-        "insulin injections",
-        "HbA1c",
-        "meta-analysis",
-        "systematic review"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Insulin pumps lowered average blood sugar (HbA1c, a marker of the past 2–3 months) by about half a percentage point more than daily injections after 12 months. Severe low blood sugar and serious side effects were not significantly different between the two."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a systematic review with meta-analysis: researchers pooled 12 randomised trials. In these trials, 1,333 people aged 7 to 75 were split by chance into pump or injection groups."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Pumps may help some people with type 1 diabetes reach better blood sugar control. The authors say the choice should be individual, based on each patient's health, adherence to treatment and social circumstances."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The certainty of evidence was mostly very low, and results varied a lot between trials. This shows a difference in outcomes between treatments, not a guarantee that every patient will benefit."
-        }
-      ],
-      "caption": "This meta-analysis pooled 12 randomised trials of 1,333 people with type 1 diabetes who used carbohydrate counting. Insulin pumps lowered HbA1c more than optimised daily injections, with the clearest benefit at 12 months. Time spent in the target blood sugar range also increased, though this result varied widely between studies. Rates of severe hypoglycaemia, diabetic ketoacidosis, adverse events and quality of life did not differ significantly. The authors conclude that pump use should be individualised, and the overall certainty of evidence is limited.",
-      "key_terms": [
-        {
-          "term": "HbA1c",
-          "definition": "A blood test showing average blood sugar over roughly the past 2–3 months."
-        },
-        {
-          "term": "Randomised trial",
-          "definition": "A study where participants are assigned to treatment groups by chance, to make fair comparisons."
-        },
-        {
-          "term": "Diabetic ketoacidosis",
-          "definition": "A dangerous complication of diabetes where the body produces harmful acids because it lacks enough insulin."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:01.027Z"
-    },
-    {
-      "id": "pubmed-43139951",
-      "source": "PubMed",
-      "journal": "Internal and Emergency Medicine",
-      "country": "🇮🇹",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139951/",
-      "doiUrl": "https://doi.org/10.1007/s11739-026-04621-6",
-      "title": "The hidden target: high lipoprotein (a) beyond PCSK9i therapy.",
-      "hook": "A hidden heart risk your cholesterol test may miss",
-      "plain_summary": "Some people stay at higher heart risk even on strong cholesterol drugs, and a genetic fat particle may explain why.",
-      "emoji": "🫀",
-      "specialty": "Cardiology",
-      "tags": [
-        "cholesterol",
-        "lipoprotein(a)",
-        "PCSK9 inhibitors",
-        "heart disease",
-        "residual risk"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Among 463 patients on PCSK9 inhibitor cholesterol drugs, those with high lipoprotein(a) had about twice the odds of a heart event (odds ratio 2.1). Lipoprotein(a) is a blood fat particle largely set by genes."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A single-centre observational study: researchers followed 463 consecutive patients for about 5 years and recorded who had a heart event, such as a heart attack. They compared the two groups, 77 with events and the rest without."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "LDL cholesterol looked well controlled in both groups, so standard testing alone can miss risk. The authors suggest doctors consider checking lipoprotein(a) in high-risk patients."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was an observational study, so it shows an association, not proof that lipoprotein(a) causes the events. It came from one centre and was not randomised, so other factors may still play a role."
-        }
-      ],
-      "caption": "This single-centre observational study followed 463 patients treated with PCSK9 inhibitor cholesterol drugs for about 5 years. Of these, 77 (17%) had at least one cardiovascular event. Patients with events were more likely to have high lipoprotein(a), a genetically influenced fat particle, with 38% versus 16% affected. After adjusting for other factors, high lipoprotein(a) remained independently linked to events, with an odds ratio of 2.1. The authors suggest checking lipoprotein(a) in high-risk patients, but causation and treatment benefit remain to be proven.",
-      "key_terms": [
-        {
-          "term": "Lipoprotein(a)",
-          "definition": "A cholesterol-carrying particle in the blood, mostly set by genes, that raises heart and artery risk independently of LDL cholesterol."
-        },
-        {
-          "term": "PCSK9 inhibitor",
-          "definition": "A drug that lowers LDL cholesterol by helping the liver remove more of it from the blood."
-        },
-        {
-          "term": "Odds ratio",
-          "definition": "A measure of how much more likely an outcome is in one group versus another; a value of 2 means roughly double the odds."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:48:56.454Z"
-    },
-    {
-      "id": "pubmed-43140306",
-      "source": "PubMed",
-      "journal": "The Medical Journal of Australia",
-      "country": "🇦🇺",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140306/",
-      "doiUrl": "https://doi.org/10.5694/mja2.70351",
-      "title": "Preparing the Current and Future Clinical Workforce for AI: A Call to Action.",
-      "hook": "Doctors need training to use AI safely",
-      "plain_summary": "Hospitals are adding AI tools fast, so future doctors need to learn how to use them well.",
-      "emoji": "🤖",
-      "specialty": "Digital Health & AI",
-      "tags": [
-        "AI in medicine",
-        "medical education",
-        "Australia",
-        "clinical workforce",
-        "digital health"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "AI tools are spreading in Australian hospitals and clinics, but many clinicians and students have low AI skills. The authors call for urgent training changes."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a call to action, not a trial. The authors review the current situation and argue for reforms, rather than testing patients or measuring outcomes in a study group."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors will work alongside AI and talk with patients who use AI health chatbots. Knowing how to use these tools safely is becoming part of basic clinical skills."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a position paper giving recommendations, not new evidence. It does not show that AI improves care or which specific training methods work best."
-        }
-      ],
-      "caption": "This Medical Journal of Australia paper argues that AI tools are increasingly used in Australian hospitals, clinics and consumer health chatbots. The authors say current and future clinicians need training to use these tools safely and effectively. They report that AI literacy among Australian clinicians and students is low and needs to improve. They call for defined AI competencies and educational reform by universities and professional colleges, including using AI to support learning. The paper is a call to action rather than a study with new data.",
-      "key_terms": [
-        {
-          "term": "AI literacy",
-          "definition": "The ability to understand what AI tools do, how they work, and their limits, so they can be used safely."
-        },
-        {
-          "term": "Competencies",
-          "definition": "Specific skills and knowledge a person must be able to demonstrate to practise safely in their role."
-        },
-        {
-          "term": "Position paper",
-          "definition": "An article that argues for a viewpoint or recommendations, rather than reporting new experimental results."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:05.017Z"
-    },
-    {
-      "id": "pubmed-43116302",
-      "source": "PubMed",
-      "journal": "Asian Biomedicine",
-      "country": "🇹🇭",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43116302/",
-      "doiUrl": "https://doi.org/10.2478/abm-2026-0033",
-      "title": "2025 Thai Society for Metabolic and Bariatric Surgery (TSMBS) consensus guidelines on metabolic and bariatric surgery: a modified Delphi study.",
-      "hook": "Thailand updates its weight-loss surgery rules",
-      "plain_summary": "Thai experts have rewritten national guidelines on weight-loss surgery to improve obesity care across the country.",
-      "emoji": "🏥",
-      "specialty": "Surgery",
-      "tags": [
-        "bariatric surgery",
-        "obesity",
-        "Thailand",
-        "clinical guidelines",
-        "consensus statement"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Thailand's medical society has issued updated national guidelines for weight-loss surgery. The update covers who should have surgery, how to prepare, which operation to choose, and aftercare."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a consensus process, not a trial. The committee reviewed existing guidelines, systematic reviews and published studies from 2007 to 2024, then approved each section by unanimous agreement."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Obesity and weight-loss surgery are both rising in Thailand. Clear, shared standards help doctors give consistent care and track patient outcomes in a national database."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "These are expert recommendations, not new test results. The abstract does not report patient outcomes, so the guidelines depend on the quality of the evidence they reviewed."
-        }
-      ],
-      "caption": "The Thai Society for Metabolic and Bariatric Surgery published revised national guidelines for weight-loss surgery in 2025. The update responds to rising obesity rates and growing numbers of operations in Thailand. The guidelines cover six areas: obesity classification, surgical indications, preoperative care, choice of procedure, postoperative care, and revision surgery. The committee also set up a framework for accredited bariatric centres and a national patient database to monitor outcomes. The guidelines were produced by reviewing prior guidelines, systematic reviews and publications, and approved by unanimous committee agreement. They are expected to be updated as new evidence emerges.",
-      "key_terms": [
-        {
-          "term": "Consensus guideline",
-          "definition": "A set of recommendations written by expert committee members who agree on them, usually when strong trial evidence is limited."
-        },
-        {
-          "term": "Systematic review",
-          "definition": "A structured summary that gathers and assesses all published studies on a specific question using a fixed method."
-        },
-        {
-          "term": "Bariatric surgery",
-          "definition": "Operations that change the stomach or intestines to help people with obesity lose weight and improve related health problems."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:05.586Z"
-    },
-    {
-      "id": "pubmed-43138519",
-      "source": "PubMed",
-      "journal": "Journal of Clinical Oncology",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43138519/",
-      "doiUrl": "https://doi.org/10.1200/JCO-26-00256",
-      "title": "Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing.",
-      "hook": "Hormone pills and radiation can often be given together",
-      "plain_summary": "A review of many studies found that breast cancer hormone pills can usually be taken during radiation safely.",
-      "emoji": "🎗️",
-      "specialty": "Oncology",
-      "tags": [
-        "breast cancer",
-        "radiation therapy",
-        "endocrine therapy",
-        "systematic review",
-        "treatment sequencing"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Taking hormone pills at the same time as radiation did not add clear side effects. Delaying the pills did not clearly reduce radiation side effects either."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers searched five medical databases for studies from 1995 to March 2026. They combined randomised trials and cohort studies, where patients are followed over time, in a systematic review."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Concurrent treatment is the default for most patients getting modern breast radiation. Future doctors should know that waiting is not automatically safer, and the choice should be tailored to each patient."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a review of existing studies, not a new trial, and most data come from tamoxifen and aromatase inhibitors. Results may differ for newer hormone drugs, which have less evidence."
-        }
-      ],
-      "caption": "This systematic review looked at studies of hormone therapy given alongside or after radiation in early hormone receptor-positive breast cancer. Historically, tamoxifen given with radiation was linked to more fibrosis, or scarring, in breast and lung tissue, but newer studies show few clinically relevant side effects. Delaying tamoxifen did not clearly reduce side effects, and aromatase inhibitors showed no increase in radiation-related harm. Cancer control and survival did not differ consistently between the two approaches. The authors conclude that delaying hormone therapy should not be routine for side effect reasons, and timing should be individualised.",
-      "key_terms": [
-        {
-          "term": "Systematic review",
-          "definition": "A study that gathers and combines results from many published studies using a fixed, transparent search method."
-        },
-        {
-          "term": "Endocrine therapy",
-          "definition": "Treatment that blocks hormones such as oestrogen to slow the growth of hormone receptor-positive cancers."
-        },
-        {
-          "term": "Fibrosis",
-          "definition": "Scarring of tissue that becomes thicker and stiffer after injury, such as from radiation."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-05T14:49:05.420Z"
     }
   ]
 }
