@@ -1,6 +1,1188 @@
 {
-  "updated": "2026-12-21T13:42:41.213Z",
+  "updated": "2026-12-22T13:05:59.313Z",
   "items": [
+    {
+      "id": "pubmed-43223638",
+      "source": "PubMed",
+      "journal": "BMJ Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223638/",
+      "doiUrl": "https://doi.org/10.1136/bmjgh-2024-017649",
+      "title": "Building the case for sustainable community interventions: social contracting for HIV in Vietnam.",
+      "hook": "Vietnam is testing a new way to fund HIV care",
+      "plain_summary": "Vietnam tried paying local community groups with state money to run HIV services, as foreign funding shrinks.",
+      "emoji": "🇻🇳",
+      "specialty": "Public Health",
+      "tags": [
+        "HIV",
+        "Vietnam",
+        "Social contracting",
+        "Global health",
+        "Community services",
+        "Health policy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A pilot showed local community groups can run HIV services well under government contracts. Programme reach was still too small to replace foreign funding fully."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a government pilot from 2021 to 2024, not a randomised trial. Local groups were contracted to deliver HIV prevention, testing and follow-up support, and the results were monitored."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "As international donors pull back, countries need domestic ways to keep HIV services running. This pilot offers a working model that other lower- and middle-income countries could adapt."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The abstract does not give outcome numbers, so it shows the approach is workable, not how well it improved health. Local rules still do not let provinces pay for services."
+        }
+      ],
+      "caption": "Vietnam has made strong progress against HIV, largely through widespread prevention and treatment, and is moving antiretroviral drug costs onto social health insurance. However, there was no domestic way to keep community HIV services going as international funding declined. From 2021 to 2024, the government ran a donor-supported pilot in which civil society organisations were contracted with state funding to deliver HIV services, supported by new implementation guidelines, cost norms and monitoring. The pilot showed local organisations can deliver these contracts effectively, but targets and coverage remained too small to sustain epidemic control without international support. The pilot is now informing a national social contracting approach, expected to be finalised this year.",
+      "key_terms": [
+        {
+          "term": "Social contracting",
+          "definition": "When a government pays outside organisations, often non-profits, to deliver public services under a formal agreement."
+        },
+        {
+          "term": "Antiretroviral drugs",
+          "definition": "Medicines that stop HIV from copying itself in the body, used to treat HIV and keep the virus at low levels."
+        },
+        {
+          "term": "Civil society organisations (CSOs)",
+          "definition": "Non-government groups, such as community charities and local associations, that work on public issues."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:14.002Z"
+    },
+    {
+      "id": "pubmed-43223604",
+      "source": "PubMed",
+      "journal": "CMAJ",
+      "country": "🇨🇦",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223604/",
+      "doiUrl": "https://doi.org/10.1503/cmaj.251297",
+      "title": "Canadian guidelines for post-COVID-19 condition: primary prevention.",
+      "hook": "Ways to avoid long COVID, according to Canada",
+      "plain_summary": "Canadian experts suggest ways to lower your chance of catching COVID and its lingering effects.",
+      "emoji": "😷",
+      "specialty": "Public Health",
+      "tags": [
+        "COVID-19",
+        "Long COVID",
+        "Prevention",
+        "Guidelines",
+        "Canada"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Canadian experts recommend masks, vaccines, better indoor air, and gargling or nasal rinses to lower the chance of long COVID. These are suggestions, not firm rules, because the evidence is weak."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "The CAN-PCC team reviewed existing research, running 13 rapid reviews between February and June 2024. They then used a standard method (GRADE) to rate how strong the evidence was and turn it into recommendations."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Roughly 6 in 100 people with COVID develop long COVID, so preventing infection is the first line of defence. Future doctors may be asked which simple steps patients can take."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The evidence behind these suggestions was rated low to very low certainty. They are advice based on limited data, not proof that each step prevents long COVID."
+        }
+      ],
+      "caption": "The Canadian Guidelines for Post COVID-19 Condition Collaborative looked at how to prevent long COVID, meaning ongoing symptoms after a COVID infection. Between February and June 2024, the team completed 13 rapid reviews of existing research and used the GRADE method to judge the evidence and write recommendations. They suggest masking in certain settings during high transmission, using gargling or nasal rinses, staying up to date on vaccines, and improving indoor ventilation and filtration. The team notes that the evidence is low to very low certainty, so these are conditional recommendations, and it also highlights the value of public education on transmission risk.",
+      "key_terms": [
+        {
+          "term": "Post-COVID-19 condition (PCC)",
+          "definition": "Long-term symptoms that continue or appear after a COVID-19 infection, also called long COVID."
+        },
+        {
+          "term": "Primary prevention",
+          "definition": "Actions taken to stop a disease from happening at all, such as avoiding the infection itself."
+        },
+        {
+          "term": "Rapid review",
+          "definition": "A faster, streamlined review of existing research, used when decisions are needed quickly."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:14.326Z"
+    },
+    {
+      "id": "pubmed-43225139",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Europe",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225139/",
+      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101960",
+      "title": "Spatial diffusion and climatic suitability in West Nile virus invasion across Europe, 2006-2026: a longitudinal ecological cohort study.",
+      "hook": "A mosquito virus is spreading across Europe",
+      "plain_summary": "Scientists found that nearby infected areas help predict where West Nile virus will appear next.",
+      "emoji": "🦟",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "West Nile virus",
+        "mosquito-borne disease",
+        "Europe",
+        "disease spread",
+        "public health",
+        "climate and disease",
+        "surveillance"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About a third of the 1,088 European regions studied had West Nile virus cases by 2026. Most new cases appeared within 150 km of an area already affected, and a region's risk of being hit first dropped by about 42% for every 100 km of distance from an infected area."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers followed 1,088 regions in 21 European countries from 2006 onward, recording locally acquired human infections. They used statistics to see how distance from infected areas, pressure from nearby infections and climate related to when each region was first hit."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Knowing how the virus spreads from place to place could help health teams spot high-risk regions earlier. Early warning gives mosquito control and testing more time to start before cases rise."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows patterns and links, not proof that spread directly caused each case. Its predictions were less accurate for 2025 (0.66 out of 1) than for 2026 (0.82 out of 1)."
+        }
+      ],
+      "caption": "This study tracked 1,088 regions across 21 European countries to understand how West Nile virus spreads from one area to another. West Nile virus is carried by mosquitoes and can infect humans, and by 2026 about 35% of the regions had recorded locally acquired cases. The researchers found that regions close to already affected areas were much more likely to be hit, and that warmer temperatures weakened the protective effect of distance. A statistical model using these spread measures was able to tell affected regions from unaffected ones, particularly in 2026. The authors suggest these measures could help improve surveillance and early warning, though the study is observational and cannot prove cause.",
+      "key_terms": [
+        {
+          "term": "Zoonosis",
+          "definition": "An infection that passes from animals to people, such as West Nile virus passing from birds to humans via mosquitoes."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how quickly an event happens in one group versus another; a value below 1 means it happens more slowly or less often."
+        },
+        {
+          "term": "Ecological study",
+          "definition": "A study that looks at groups or areas rather than individual people, so it can show patterns but not prove why they occur."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:19.694Z"
+    },
+    {
+      "id": "pubmed-43225092",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Western Pacific",
+      "country": "🌏",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225092/",
+      "doiUrl": "https://doi.org/10.1016/j.lanwpc.2026.102046",
+      "title": "Clinical characteristics and long-term outcomes of asymptomatic congenital biliary dilatation under surveillance: a multicenter cohort study from China.",
+      "hook": "Hidden bile duct swelling can still cause serious trouble",
+      "plain_summary": "Some people with widened bile ducts feel fine, but many still develop problems over the years, so they need checking.",
+      "emoji": "🩺",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "bile duct",
+        "congenital condition",
+        "long-term outcomes",
+        "cohort study",
+        "China"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Many people with a widened bile duct and no symptoms still developed problems over time. About 45% had a bile-related complication, and about 8% developed cancer, during a median follow-up of about seven years."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A cohort study: researchers followed 526 symptom-free patients at 11 Chinese hospitals, from 2006 to 2023. Patients were monitored regularly, and their outcomes were recorded over time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Feeling well does not mean the condition is harmless. Doctors may use these long-term figures to counsel patients and decide how closely to monitor them."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was an observational study, not a randomised trial, so it shows an association rather than proof that treatment changes outcomes. Results come from one country's hospitals."
+        }
+      ],
+      "caption": "This study followed 526 people in China who had congenital bile duct widening but no symptoms, while their condition was watched over time. By around 10 years, more than half had developed a bile-related complication, and about 11% had developed cancer. People with the type IV form had a higher risk of complications than those with other types. Because this was an observational cohort, it shows patterns and associations rather than proof of cause. The findings may help doctors discuss expected outcomes and plan follow-up.",
+      "key_terms": [
+        {
+          "term": "Congenital",
+          "definition": "Present from birth, rather than developing later in life."
+        },
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a group of people over time to see what happens to them."
+        },
+        {
+          "term": "Biliary",
+          "definition": "Relating to bile, the digestive fluid made by the liver and carried through the bile ducts."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:13.830Z"
+    },
+    {
+      "id": "pubmed-43223637",
+      "source": "PubMed",
+      "journal": "BMJ Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223637/",
+      "doiUrl": "https://doi.org/10.1136/bmjgh-2026-024228",
+      "title": "Burden of childhood obesity misclassification in eight African countries.",
+      "hook": "Growth charts miss most children carrying extra fat",
+      "plain_summary": "Across eight African countries, a common weight check missed most children with excess fat.",
+      "emoji": "📏",
+      "specialty": "Public Health",
+      "tags": [
+        "childhood obesity",
+        "body fat",
+        "BMI",
+        "Africa",
+        "surveillance",
+        "global health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The standard BMI-for-age chart missed about 70% of children with excess body fat (70.3%). Detection ranged from 7% in Kenya to 47% in Tanzania."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed 1,516 children aged 8 to 11 across eight African countries. Body fat was measured precisely using a tracer drink, then compared with the usual weight-based label."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Weight-only screening may leave many children unidentified, so health losses and costs may be underestimated. Better body fat measurement could help guide prevention spending."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The health-loss and cost figures are model estimates with wide uncertainty ranges. The children were urban, so results may not apply to rural areas."
+        }
+      ],
+      "caption": "This study looked at children aged 8 to 11 in eight low- and middle-income African countries, comparing a standard BMI-for-age weight chart with a precise body fat measurement. The weight chart missed about 70% of children who had obesity based on body fat, and detection varied widely between countries. The researchers estimated that these missed cases correspond to roughly 3,100 disability-adjusted life years and about 9 million international dollars in yearly direct medical costs, with wide uncertainty ranges. About 36% of those costs were estimated to fall on families. Because the estimates were modelled from published counts and the sample was urban, the figures should be read as indicative rather than definitive.",
+      "key_terms": [
+        {
+          "term": "BMI-for-age",
+          "definition": "A growth chart that compares a child's body mass index (weight relative to height) with others of the same age and sex."
+        },
+        {
+          "term": "Deuterium oxide dilution",
+          "definition": "A tracer method where a harmless water containing deuterium is drunk, and its spread through the body is used to measure total body water and so body fat."
+        },
+        {
+          "term": "Sensitivity",
+          "definition": "The proportion of people who truly have a condition that a test correctly identifies as positive."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:29.312Z"
+    },
+    {
+      "id": "pubmed-43222715",
+      "source": "PubMed",
+      "journal": "Annals of Internal Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222715/",
+      "doiUrl": "https://doi.org/10.7326/ANNALS-26-00190",
+      "title": "Evaluating the Effectiveness and Safety of Statin Therapy in a Young Population Aged 18 to 39 Years at High Cardiovascular Risk : A Sequential Target Trial Emulation Study.",
+      "hook": "Could young adults benefit from cholesterol pills?",
+      "plain_summary": "A large Hong Kong study looked at whether statins protect young high-risk adults from heart problems and strokes.",
+      "emoji": "💊",
+      "specialty": "Cardiology",
+      "tags": [
+        "statins",
+        "heart disease prevention",
+        "young adults",
+        "cholesterol",
+        "observational study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Young adults at high risk who took statins steadily had about a quarter fewer heart attacks, strokes or heart failure over 5 years (RR 0.74). Muscle problems were slightly more common."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used electronic medical records from Hong Kong and compared about 7,400 people who started statins with about 345,000 who did not. This was an observational study that copied the design of a trial, not a true randomised trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Statins are usually prescribed to older adults, so this offers early evidence for younger people. Future doctors may need to weigh long-term benefits against side effects like muscle pain."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Differences between the groups may not be fully accounted for, so this shows an association, not proof that statins caused the benefit. Results also depend on people continuing to take them."
+        }
+      ],
+      "caption": "This study followed adults aged 18 to 39 at high cardiovascular risk in Hong Kong electronic medical records. People who took statins consistently had a lower estimated 5-year risk of heart attack, stroke or heart failure than those who did not. Deaths from any cause were lower too, but this difference was not statistically clear. Muscle problems (myopathy) were slightly more frequent in statin users. Because the study was observational, hidden differences between groups may explain some of the results.",
+      "key_terms": [
+        {
+          "term": "Statin",
+          "definition": "A medicine that lowers LDL cholesterol, mainly by blocking a liver enzyme used to make cholesterol."
+        },
+        {
+          "term": "Relative risk (RR)",
+          "definition": "The chance of an event in one group divided by the chance in another; below 1 means fewer events."
+        },
+        {
+          "term": "Residual confounding",
+          "definition": "Leftover differences between groups, unrelated to the treatment, that can still distort results."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:23.767Z"
+    },
+    {
+      "id": "pubmed-43223212",
+      "source": "PubMed",
+      "journal": "The Lancet Public Health",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223212/",
+      "doiUrl": "https://doi.org/10.1016/S2468-2667(26)00228-8",
+      "title": "Advancing infection prevention and control: the concept of the personalised protecting bubble.",
+      "hook": "A new way to stop infections spreading in care",
+      "plain_summary": "Researchers propose a patient-centred infection shield that follows people from hospital to home.",
+      "emoji": "🫧",
+      "specialty": "Public Health",
+      "tags": [
+        "infection control",
+        "patient safety",
+        "transitions of care",
+        "ageing",
+        "health systems"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Infection control has mostly been planned for single places like hospitals. The authors propose a \"personalised protecting bubble\" that follows each patient across hospital, community and home care."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a conceptual paper, not a trial. The authors reviewed the problem and proposed a framework, so no patients were tested or counted in a study."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Older patients with several long-term conditions move between care settings often. Each handover is a point where germs can spread, so future doctors need to plan for the whole journey."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an idea, not a proven method. The authors suggest it has not yet been tested in real care, so its benefits remain unconfirmed."
+        }
+      ],
+      "caption": "This commentary argues that infection prevention and control has mainly focused on single settings such as hospitals, while care increasingly spans hospital, community and home. The authors propose a personalised protecting bubble, a person-centred concept that follows the patient through every phase of their care. It rests on three conditions: treating transitions between settings as key risk points, making sure information travels with the patient, and assessing infection risk across the patient, their caregivers and the care environment. The authors note that as pathogens evolve, infection control must keep pace. The paper proposes a framework rather than reporting tested results.",
+      "key_terms": [
+        {
+          "term": "Multimorbidity",
+          "definition": "Having two or more long-term health conditions at the same time."
+        },
+        {
+          "term": "Triad",
+          "definition": "A group of three linked things, here the patient, caregiver and care environment."
+        },
+        {
+          "term": "Transitions of care",
+          "definition": "Moments when a patient moves between settings, such as hospital discharge to home."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:23.448Z"
+    },
+    {
+      "id": "pubmed-43223885",
+      "source": "PubMed",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "country": "🇨🇳",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223885/",
+      "doiUrl": "https://doi.org/10.1038/s41392-026-03050-3",
+      "title": "ADT-030, a novel PDE10 inhibitor, demonstrates potent antitumor activity in pancreatic ductal adenocarcinoma.",
+      "hook": "A new pill may slow pancreatic cancer",
+      "plain_summary": "Scientists tested a new experimental pill in mice and cancer cells, and it slowed pancreatic tumors and helped mice live longer.",
+      "emoji": "🧪",
+      "specialty": "Oncology",
+      "tags": [
+        "pancreatic cancer",
+        "drug development",
+        "KRAS mutation",
+        "animal study",
+        "preclinical"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In lab and mouse studies, a new experimental pill, ADT-030, slowed pancreatic tumor growth, reduced spread to the lungs and liver, and helped mice survive longer, without obvious serious side effects."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers tested the drug on pancreatic cancer cells in the lab and in several groups of mice with tumors, including mice with tumors grown from patient samples. This was preclinical work, not a trial in people."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Pancreatic cancer is hard to treat, and many tumors carry KRAS mutations that current drugs often miss. This study suggests a new target worth pursuing, which could lead to human trials later."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These results come from cells and animals only. Mouse results often do not carry over to people, so the drug's safety and benefit in humans are still unknown."
+        }
+      ],
+      "caption": "Researchers tested a novel oral drug called ADT-030, which blocks an enzyme called PDE10, on pancreatic cancer cells and mouse models. In the lab, the drug stopped cancer cells from multiplying and triggered cell death, including in cells with KRAS mutations that resist current drugs. In mice, oral treatment slowed tumor growth, reduced spread to the lungs and liver, and improved survival without systemic toxicity. The drug also appeared to change the tumor's immune environment and improved response to chemotherapy in some models. These are early, preclinical findings, so human safety and effectiveness remain to be tested.",
+      "key_terms": [
+        {
+          "term": "KRAS mutation",
+          "definition": "A change in the KRAS gene that keeps a growth signal switched on, driving many pancreatic cancers."
+        },
+        {
+          "term": "Xenograft",
+          "definition": "A tumor from one source, such as a human patient, grown in an animal, usually a mouse, for testing treatments."
+        },
+        {
+          "term": "Preclinical",
+          "definition": "Research done before human testing, using cells or animals to check whether a treatment is worth trying in people."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:24.188Z"
+    },
+    {
+      "id": "pubmed-43222650",
+      "source": "PubMed",
+      "journal": "Journal of Clinical Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222650/",
+      "doiUrl": "https://doi.org/10.1200/JCO-26-01366",
+      "title": "First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study.",
+      "hook": "Immunotherapy helps nose-and-throat cancer patients live longer",
+      "plain_summary": "A six-year follow-up suggests a drug plus chemo keeps patients alive longer, with good quality of life.",
+      "emoji": "🩺",
+      "specialty": "Oncology",
+      "tags": [
+        "nasopharyngeal carcinoma",
+        "immunotherapy",
+        "survival",
+        "quality of life",
+        "randomised trial"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Patients on the new drug plus chemotherapy lived a median of about 65 months (about 5.4 years). Those given chemotherapy with a dummy pill lived about 34 months (about 2.8 years)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: 289 patients with nasopharyngeal cancer that had returned or spread were split by chance into two groups. One group got the drug plus chemotherapy, the other a dummy pill plus chemotherapy. Patients were followed for about six years."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Cancer that returns or spreads has limited options. Benefit lasting six years, with eating and social life largely maintained, suggests this treatment could be a meaningful option for future patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The survival difference was reported with a nominal P value, meaning it was not adjusted for multiple comparisons. Findings like this need confirmation in larger studies."
+        }
+      ],
+      "caption": "This long-term follow-up of the JUPITER-02 trial tested toripalimab, an immunotherapy drug, added to gemcitabine and cisplatin chemotherapy in 289 patients with nasopharyngeal carcinoma that had returned or spread. Median overall survival was about 65 months with the drug versus about 34 months with placebo, a hazard ratio of 0.62, meaning a lower risk of death at any point in time. Quality of life was generally maintained, with improvements reported in swallowing, social eating and social contact. Patients who cleared Epstein-Barr virus DNA from their blood early tended to live longer in both groups, but this is an association and does not prove cause. The statistical results were reported without adjustment for multiple comparisons, so they should be interpreted with care.",
+      "key_terms": [
+        {
+          "term": "Overall survival",
+          "definition": "How long patients live from the start of treatment or study entry, regardless of cause of death."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A comparison of how often an event, such as death, happens over time in two groups; below 1 means fewer events in the treatment group."
+        },
+        {
+          "term": "Epstein-Barr virus (EBV) DNA",
+          "definition": "Genetic material from the Epstein-Barr virus, a common herpes-family virus linked to nasopharyngeal cancer, which can be measured in the blood to track the disease."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:39.765Z"
+    },
+    {
+      "id": "pubmed-43223209",
+      "source": "PubMed",
+      "journal": "The Lancet Diabetes & Endocrinology",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223209/",
+      "doiUrl": "https://doi.org/10.1016/S2213-8587(26)00299-8",
+      "title": "Heart failure with preserved ejection fraction in type 2 diabetes: management in the diabetes outpatient clinic.",
+      "hook": "Diabetes can quietly strain the heart's pumping stiffness",
+      "plain_summary": "A review explains how type 2 diabetes can lead to a heart problem where the heart stiffens and struggles to fill, and how clinics might catch it earlier.",
+      "emoji": "❤️",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "type 2 diabetes",
+        "heart failure",
+        "HFpEF",
+        "cardiovascular risk",
+        "diabetes clinic",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In type 2 diabetes, several body systems interact to stiffen the heart, so it relaxes poorly even though it still pumps normally. This can develop gradually, starting before symptoms appear."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a new experiment. The authors pulled together existing research on the biology linking diabetes and this heart condition, then proposed a clinic-based approach."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Diabetes clinics often see these patients first. Spotting at-risk people early and treating by their dominant problem could help doctors prevent or manage the heart disease sooner."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a summary of biology and suggested approaches, not proof that these steps improve outcomes. Symptoms overlap with obesity, kidney and lung disease, so diagnosis remains hard."
+        }
+      ],
+      "caption": "This review looks at heart failure with preserved ejection fraction, a condition where the heart's main pumping chamber still contracts normally but becomes stiff and relaxes poorly. It is a complication of type 2 diabetes and is linked to high blood sugar, insulin resistance, inflammation, kidney disease, fatty liver and changes in gut bacteria. The authors note that early diagnosis is difficult because its symptoms overlap with other conditions, and standard heart tests have limits in people with diabetes. They propose identifying at-risk patients, grouping them by their dominant features, and closer teamwork between diabetes specialists and cardiologists. The article offers a framework for practice rather than new trial results, so its recommendations need testing in future studies.",
+      "key_terms": [
+        {
+          "term": "Heart failure with preserved ejection fraction (HFpEF)",
+          "definition": "A form of heart failure where the heart still pumps out a normal share of blood with each beat, but its muscle is stiff and fills poorly."
+        },
+        {
+          "term": "Insulin resistance",
+          "definition": "A state where the body's cells respond poorly to insulin, so blood sugar stays higher than normal."
+        },
+        {
+          "term": "Ejection fraction",
+          "definition": "The percentage of blood in the main heart chamber that is pumped out with each beat; normal is roughly 55% or more."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:35.015Z"
+    },
+    {
+      "id": "pubmed-43223804",
+      "source": "PubMed",
+      "journal": "Journal of the Formosan Medical Association",
+      "country": "🇹🇼",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223804/",
+      "doiUrl": "https://doi.org/10.1016/j.jfma.2026.12.026",
+      "title": "Compared seasonal dynamics of influenza viruses and age distribution of cases across pre- and post-COVID-19 pandemic seasons in Taiwan.",
+      "hook": "Flu patterns shifted in Taiwan after the pandemic",
+      "plain_summary": "Taiwan tracked flu for seven years and found the pandemic changed who got sick.",
+      "emoji": "🦠",
+      "specialty": "Public Health",
+      "tags": [
+        "influenza",
+        "COVID-19 pandemic",
+        "Taiwan",
+        "age distribution",
+        "flu surveillance",
+        "epidemiology"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Flu activity paused for about 28 months during the pandemic, then returned to pre-pandemic levels. In 2022 to 2023, more young adults aged 13 to 23 were seen as outpatients with some flu types, and this shift faded by 2024 to 2025."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed national flu surveillance data from Taiwan, covering July 2018 to June 2025. Surveillance means systematically collecting and tracking disease reports. This was an observational study: it looked at existing records rather than assigning people to treatments."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Flu can be disrupted and then come back with different age patterns. Understanding who is affected helps public health teams plan prevention and vaccination more precisely."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows patterns and timing, not the cause of the age shifts. Surveillance data also depend on who gets tested and reported, so the picture may be incomplete."
+        }
+      ],
+      "caption": "This study looked at seven years of national flu surveillance data from Taiwan, spanning before and after the COVID-19 pandemic. Flu activity stopped for about 28 months during the pandemic and then rebounded to pre-pandemic levels. During the rebound, outpatient cases shifted toward younger age groups for some flu types, and this pattern returned to normal by 2024 to 2025. Among the most severely ill patients, adults over 65 remained the most affected group for influenza A throughout. The authors conclude that disruptions to virus spread can cause temporary but notable changes in who gets infected, which may help guide more tailored flu control strategies.",
+      "key_terms": [
+        {
+          "term": "Surveillance",
+          "definition": "Ongoing, systematic collection and tracking of disease cases to spot trends and guide public health action."
+        },
+        {
+          "term": "Lineage",
+          "definition": "A branch of a virus family that has evolved from a common ancestor, such as the B/Victoria and B/Yamagata lines of influenza B."
+        },
+        {
+          "term": "Observational study",
+          "definition": "A study that watches and records what happens without randomly assigning people to an intervention, so it can show links but not prove cause."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:37.992Z"
+    },
+    {
+      "id": "pubmed-43222526",
+      "source": "PubMed",
+      "journal": "Circulation",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222526/",
+      "doiUrl": "https://doi.org/10.1161/CIRCULATIONAHA.125.074772",
+      "title": "RNA Modifications in Cardiovascular Disease: Molecular Insights and Clinical Potential.",
+      "hook": "Hidden chemical tags on RNA may shape heart disease",
+      "plain_summary": "A review explains how chemical tags on RNA may influence heart disease and future treatments.",
+      "emoji": "🧬",
+      "specialty": "Cardiology",
+      "tags": [
+        "RNA",
+        "heart disease",
+        "epitranscriptome",
+        "cardiovascular research",
+        "precision medicine"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "RNA carries chemical tags that help switch genes on and off in heart and blood vessel cells. Different cell types show different tag patterns, which are linked to atherosclerosis, heart attacks, and heart failure."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a state-of-the-art review, not a single experiment. The authors summarise known RNA tags, the enzymes that add and remove them, and findings across cardiovascular studies using newer sequencing and mapping tools."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "These RNA tags could one day help doctors spot heart risk earlier and guide new RNA-based or small-molecule treatments. It is an early but promising area for precision cardiology."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a review of early research, so most ideas have not yet been tested in patients. The links between RNA tags and heart disease show association, not proven cause."
+        }
+      ],
+      "caption": "RNA is not just a messenger copied from DNA, because chemical marks on it can change how it is stable, translated into protein, and used by the cell. More than 170 types of these marks have been identified across organisms. This review explains how cells in blood vessels, heart muscle, and immune cells appear to use these marks to respond to stress, metabolism, and inflammation. The marks have been linked to atherosclerosis, heart attacks, heart enlargement, and heart failure, but these are associations rather than proven causes. The authors suggest that RNA marks could eventually support new biomarkers, risk tests, and therapies, though this remains early-stage work.",
+      "key_terms": [
+        {
+          "term": "Epitranscriptome",
+          "definition": "The full set of chemical marks placed on RNA in a cell, which affect how that RNA behaves without changing its underlying sequence."
+        },
+        {
+          "term": "Atherosclerosis",
+          "definition": "A build-up of fatty plaques inside artery walls that narrows vessels and can lead to heart attacks and strokes."
+        },
+        {
+          "term": "Myocardial infarction",
+          "definition": "The medical term for a heart attack, which happens when blood flow to part of the heart muscle is blocked."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:37.101Z"
+    },
+    {
+      "id": "pubmed-43223208",
+      "source": "PubMed",
+      "journal": "The Lancet Oncology",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223208/",
+      "doiUrl": "https://doi.org/10.1016/S1470-2045(26)00518-8",
+      "title": "High versus low boost radiation in patients aged 50 years and younger with breast cancer (Young Boost): 10-year results of a multicentre, non-blinded, randomised phase 3 trial.",
+      "hook": "A stronger radiation boost for young breast cancer patients",
+      "plain_summary": "A large trial found a bigger radiation boost slightly reduced cancer returning, but caused more side effects.",
+      "emoji": "🎗️",
+      "specialty": "Oncology",
+      "tags": [
+        "breast cancer",
+        "radiotherapy",
+        "randomised trial",
+        "young women",
+        "long-term results"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Stronger radiation boosts cut the chance of breast cancer returning in the same breast, from about 4 in 100 women to about 3 in 100 after 10 years (4.4% vs 2.8%). The benefit was modest, and side effects were more common."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: about 2,400 women aged 50 or younger with early breast cancer were split by chance into two groups. One got a 16 Gy boost and the other a 26 Gy boost, then followed for about 12 years."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors must weigh a small reduction in cancer returning against more scarring and rib problems. These results do not support giving the stronger boost routinely to all young patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Women knew which boost they had, since the trial was not blinded, which can affect how symptoms are reported. Gy (gray) is a unit of radiation dose."
+        }
+      ],
+      "caption": "This large European trial followed about 2,400 women aged 50 or younger with early breast cancer after breast-conserving surgery. Half received a standard 16 Gy radiation boost to the tumour bed and half received a higher 26 Gy boost. After about 10 years, the higher dose led to a modest but statistically significant drop in cancer returning in the same breast, from 4.4% to 2.8%. However, moderate-to-severe breast fibrosis (scarring of tissue) rose from 27% to 48%, and rib fractures rose from 3.2% to 6.9%. The authors conclude that the higher boost should not be routinely adopted, and that the benefit must be balanced against long-term side effects.",
+      "key_terms": [
+        {
+          "term": "Local recurrence",
+          "definition": "When cancer comes back in the same area it was originally treated, here the same breast."
+        },
+        {
+          "term": "Fibrosis",
+          "definition": "Thickening and scarring of tissue that can form after radiation treatment."
+        },
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to treatment groups by chance, which helps make the groups comparable."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:43.797Z"
+    },
+    {
+      "id": "pubmed-43218092",
+      "source": "PubMed",
+      "journal": "Journal of Epidemiology",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218092/",
+      "doiUrl": "https://doi.org/10.2188/jea.JE20260393",
+      "title": "Identifying Intensive Care Unit Admissions in the Diagnosis Procedure Combination Database: Validation Against the Japanese Intensive care PAtient Database (JIPAD).",
+      "hook": "How hospital billing data can find ICU stays",
+      "plain_summary": "Researchers checked whether Japanese hospital billing records accurately flag patients who spent time in intensive care.",
+      "emoji": "🏥",
+      "specialty": "Public Health",
+      "tags": [
+        "ICU",
+        "hospital records",
+        "Japan",
+        "data validation",
+        "intensive care"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Two billing-based methods found ICU stays very reliably. Billing code A301 caught about 95% of true ICU stays and was correct about 99.9% of the time when it flagged one."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers at four Japanese hospitals compared hospital billing records with a national ICU patient database, which served as the reference. They looked back at 251,178 hospital stays, of which 12,560 were confirmed ICU stays."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many studies use billing data because it is cheap and covers many patients. Knowing which billing markers reliably identify ICU care helps future doctors trust findings built on that data."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was tested in four Japanese hospitals using a retrospective review. Results may differ in other countries or hospitals with different billing habits."
+        }
+      ],
+      "caption": "Researchers in Japan tested whether hospital billing records can accurately identify patients admitted to intensive care units. They compared four billing-based definitions against a national ICU patient database across four hospitals and nearly 251,000 hospital stays. Two methods performed well, with billing code A301 catching about 95% of true ICU stays and almost never flagging stays that were not ICU care. The authors conclude that these markers are useful for claims-based ICU research. Because the study was retrospective and limited to four hospitals, its results should be checked in other settings.",
+      "key_terms": [
+        {
+          "term": "Sensitivity",
+          "definition": "The share of people who truly have a condition that a test correctly flags. A sensitivity of 0.95 means 95 in 100 true cases are caught."
+        },
+        {
+          "term": "Specificity",
+          "definition": "The share of people without a condition that a test correctly rules out. High specificity means few false alarms."
+        },
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at records that already exist, rather than following patients forward in time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:44.064Z"
+    },
+    {
+      "id": "pubmed-43222229",
+      "source": "PubMed",
+      "journal": "JAMA Pediatrics",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222229/",
+      "doiUrl": "https://doi.org/10.1001/jamapediatrics.2026.5966",
+      "title": "Childhood Appendectomy and Subsequent Inflammatory Bowel Disease.",
+      "hook": "Childhood appendix removal linked to later bowel disease",
+      "plain_summary": "Kids who had their appendix removed later had higher rates of a serious gut disease, though this doesn't prove cause.",
+      "emoji": "🩺",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "Appendectomy",
+        "Inflammatory bowel disease",
+        "Crohn disease",
+        "Children",
+        "Gut health",
+        "Observational study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Children who had their appendix removed were more likely to develop inflammatory bowel disease later. The increase was mainly for Crohn disease, not ulcerative colitis. Overall, about 2 in 10,000 children per year developed it, versus about 1 in 10,000 without surgery."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used Taiwan's national health insurance records from 2000 to 2023. They compared 23,060 children who had an appendix removed with 92,240 similar children who did not, matched by sex and age. This was a retrospective study, meaning it looked back at existing records."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Appendix removal is often needed for appendicitis, so this does not mean surgery should be avoided. It suggests that timing and disease type matter, and that doctors may want to watch these children's gut health over the long term."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows a link, not proof that surgery causes the disease. The absolute numbers are small, with 42 cases versus 74, and appendicitis itself may be an early sign of gut inflammation."
+        }
+      ],
+      "caption": "This large Taiwanese study followed over 115,000 children and found that those who had their appendix removed in childhood were more likely to later develop inflammatory bowel disease. The increase was mainly seen for Crohn disease, while the link to ulcerative colitis was not statistically significant. Earlier research had linked appendix removal to lower ulcerative colitis risk, so the picture seems to depend on disease type and timing. Because the study looked at existing health records, it can show an association but cannot prove cause. Doctors should still treat appendicitis when needed, and this work is a reason for further research rather than a change in practice.",
+      "key_terms": [
+        {
+          "term": "Inflammatory bowel disease",
+          "definition": "A long-term condition where the digestive tract becomes repeatedly inflamed, including Crohn disease and ulcerative colitis."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how quickly an outcome happens in one group versus another; above 1 means a higher rate."
+        },
+        {
+          "term": "Matched cohort study",
+          "definition": "A study that pairs each person in one group with similar people in another group, so the groups are more comparable."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:47.553Z"
+    },
+    {
+      "id": "pubmed-43222580",
+      "source": "PubMed",
+      "journal": "Acta Clinica Belgica",
+      "country": "🇧🇪",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222580/",
+      "doiUrl": "https://doi.org/10.1080/17843286.2026.2777704",
+      "title": "Transfusion-related alpha-Gal syndrome (TRAGS): clinical evidence, mechanisms, and implications for transfusion practice.",
+      "hook": "A rare cause of dangerous blood transfusion allergies",
+      "plain_summary": "Some severe allergic reactions to blood transfusions may be linked to a sugar molecule the body has become sensitised to.",
+      "emoji": "🩸",
+      "specialty": "Hematology",
+      "tags": [
+        "transfusion",
+        "allergy",
+        "blood groups",
+        "patient safety",
+        "haemovigilance"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Group O patients given group B or AB platelets had about five times the risk of severe allergic reactions in one French national dataset (relative risk 5.06). Plasma showed a smaller but similar increase."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a narrative review, meaning the authors gathered and summarised existing evidence. It drew on case reports, national safety records, an international cohort of 558,823 transfusions, and lab studies."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors ordering transfusions may need to recognise this reaction, and blood services need to plan supplies. The authors say evidence does not yet justify screening everyone or broadly restricting blood products."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "How often this happens is still uncertain. The findings show a link, not proof that the sensitivity causes these reactions, and much of the evidence comes from reports and observational data."
+        }
+      ],
+      "caption": "This review looks at a proposed condition called transfusion-related alpha-gal syndrome, which may explain some severe allergic reactions to blood transfusions. The strongest signals come from group O patients receiving group B or AB platelets or plasma, with data from France and a large international cohort. Lab studies suggest antibodies against the alpha-gal sugar may cross-react with the blood group B antigen. The authors caution that how many reactions are truly caused by this condition remains unclear. They conclude that current evidence does not support universal screening or broad restrictions on blood components, but they propose a pathway for evaluating severe reactions and managing supplies.",
+      "key_terms": [
+        {
+          "term": "Haemovigilance",
+          "definition": "A national system for monitoring and reporting unwanted reactions and problems related to blood transfusions."
+        },
+        {
+          "term": "Relative risk",
+          "definition": "How many times more likely an outcome is in one group than another; a value of 1 means no difference."
+        },
+        {
+          "term": "Blood group B antigen",
+          "definition": "A sugar-based marker on the surface of red blood cells that defines the B blood group and can be targeted by antibodies."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:48.418Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.18.26370934",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-21",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370934v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.18.26370934",
+      "title": "Federated statistics: Evaluation of federated regression methodologies in a simulation study based on national registry data",
+      "hook": "Hospitals can pool spine surgery data without sharing patient records",
+      "plain_summary": "Researchers tested ways for hospitals to combine results without swapping private patient files, and some methods matched the full answer exactly.",
+      "emoji": "🔒",
+      "specialty": "Surgery",
+      "tags": [
+        "Federated statistics",
+        "Privacy",
+        "Spine surgery",
+        "Medical research methods",
+        "Preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Some privacy-friendly ways of combining hospital data gave exactly the same answers as pooling all the patient files together. Two methods worked well: one for yes-or-no outcomes and one for numerical outcomes."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a computer simulation using Swedish spine surgery registry data, with about 4,500 patients from 23 centers who had neck surgery. Researchers compared six ways of combining results without sharing individual patient records against one central analysis."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Multicenter studies often stall because hospitals cannot share patient-level data legally or ethically. These methods could let future doctors' research cover more patients while keeping records local."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet checked by peer reviewers, and it was a simulation rather than real collaboration. It tested statistical methods; it does not show that any treatment works better."
+        }
+      ],
+      "caption": "Multicenter studies need large numbers of patients, but sharing individual patient records between hospitals is often difficult. This preprint tested federated statistics, where each center shares only summary numbers and never raw patient data. Using Swedish spine surgery registry data from 23 centers, the authors compared six methods against a centralized analysis. Two methods, iterative distributed Newton for logistic regression and exact sufficient statistics for linear regression, reproduced the central results exactly, in 4 and 1 communication rounds. The study is a simulation and has not been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Federated statistics",
+          "definition": "Methods where each site computes summary numbers locally and shares only those, so raw patient data never leaves the hospital."
+        },
+        {
+          "term": "Logistic regression",
+          "definition": "A statistical model used when the outcome is yes or no, such as whether a patient reached a pain-relief target."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper posted publicly before it has gone through formal peer review by independent experts."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:52.536Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.18.26370835",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-21",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370835v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.18.26370835",
+      "title": "Integrated Psychosocial Care Plan for Comorbid Depression in Breast Cancer Patients in Low-Resource Settings - Research Programme Protocol",
+      "hook": "Helping breast cancer patients through depression in Pakistan",
+      "plain_summary": "Researchers are planning a large study testing how to treat depression alongside breast cancer care in Pakistan.",
+      "emoji": "🎗️",
+      "specialty": "Oncology",
+      "tags": [
+        "breast cancer",
+        "depression",
+        "mental health",
+        "Pakistan",
+        "low-resource settings",
+        "randomised trial",
+        "psychosocial care",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This is a study plan, not a result yet. Researchers will test whether a culturally adapted support plan helps breast cancer survivors with depression recover."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a planned sequential randomised trial in health facilities across Pakistan, with about 26,376 patients. Patients are assigned by chance to self-help, intensive therapy, or therapy plus antidepressants, and later steps depend on their response."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "About one in three breast cancer survivors reports depression or anxiety, and mental health support often gets less attention. The programme also aims to produce scalable, policy-relevant evidence for low-resource settings."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint protocol that has not been peer reviewed, so no outcomes exist yet. Whether the plan works in practice will only be known once the trial is completed and reported."
+        }
+      ],
+      "caption": "This preprint describes a research programme in Pakistan that aims to test an integrated psychosocial care plan for women with breast cancer who also have depression. Breast cancer is the leading cause of cancer death among women worldwide, and about a third of survivors report depression and anxiety. The main study is a sequential multiple assignment randomised trial planned for 26,376 patients in health facilities across Pakistan, comparing low-intensity guided self-help, high-intensity cognitive behaviour therapy, and therapy combined with antidepressants. The primary outcome is depression remission at 48 weeks. The programme also includes implementation planning, a breast cancer awareness campaign, policy engagement, research capacity building in several partner countries, and a pilot breast cancer registry. As a protocol, it reports no results, and its findings are not yet peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Comorbid",
+          "definition": "Two or more health conditions present in the same person at the same time, such as cancer and depression."
+        },
+        {
+          "term": "Remission",
+          "definition": "A state in which the signs and symptoms of a disease have largely disappeared."
+        },
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to treatment groups by chance, which helps make fair comparisons."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:57.071Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.18.26370863",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-21",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370863v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.18.26370863",
+      "title": "Altered function of MG23 plays a role in hypertension: evidence from experimental models and rare variants in the UK Biobank",
+      "hook": "A gene may help control blood pressure",
+      "plain_summary": "Scientists found a calcium-related gene that may influence high blood pressure, based on mice and human genetic data.",
+      "emoji": "🫀",
+      "specialty": "Pharmacology",
+      "tags": [
+        "blood pressure",
+        "hypertension",
+        "genetics",
+        "calcium signalling",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Mice without a gene called TMEM109 (MG23) were protected against angiotensin II-driven high blood pressure. In human genetic data, rare variants in this gene were linked to hypertension, with one variant linked to protection and another to higher risk."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used mice lacking the gene, isolated artery muscle cells, and genetic data from the UK Biobank, a large research database. They also checked one variant in the All of Us cohort. This is a preprint, so it has not been peer reviewed."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It points to calcium handling inside blood vessel cells as a possible target for future blood pressure treatments. It also shows how rare genetic changes might affect blood pressure risk."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows links and possible mechanisms, not proof that the gene causes high blood pressure in people. The human findings are associations from genetic data, and the study has not yet been peer reviewed."
+        }
+      ],
+      "caption": "This preprint investigates whether a gene called TMEM109, which encodes a protein named MG23, plays a role in blood pressure. Mice lacking the gene were protected against blood pressure rises caused by angiotensin II, and their artery muscle cells showed altered calcium responses. Analysis of UK Biobank data linked rare variants in the gene to hypertension, with one variant associated with protection and another with increased risk. The researchers also suggest a possible mechanism for the risk variant, though these findings are preliminary and not yet peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Hypertension",
+          "definition": "The medical term for high blood pressure, a condition where the force of blood against artery walls is consistently too high."
+        },
+        {
+          "term": "Variant",
+          "definition": "A small difference in a gene's DNA sequence compared with the common version; some variants change how a gene works."
+        },
+        {
+          "term": "Preprint",
+          "definition": "A research paper shared publicly before it has undergone formal peer review by independent experts."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:52.548Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.18.26370892",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-21",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370892v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.18.26370892",
+      "title": "Risk Profiles and Outcomes of Single Islet Autoantibody Reversion, Persistence, and Progression in the TrialNet Pathway to Prevention Study.",
+      "hook": "Losing a diabetes warning antibody means low risk",
+      "plain_summary": "Young relatives whose diabetes warning marker faded rarely went on to develop diabetes.",
+      "emoji": "🩸",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "type 1 diabetes",
+        "autoantibodies",
+        "TrialNet",
+        "risk prediction",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Among 264 relatives whose single warning antibody disappeared, only 2 later developed multiple antibodies, and none developed stage 3 type 1 diabetes. Among 2,517 who kept it, 207 and 86 did."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analyzed 2,781 relatives of people with type 1 diabetes from the TrialNet Pathway to Prevention study, all with the same antibody found on two tests. This was a follow-up analysis, not a treatment trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Reverters appear to have very low risk, which could help avoid unnecessary worry. Antibody levels, genetic risk and blood sugar markers may help doctors decide who needs closer monitoring."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint and has not been peer reviewed. The findings show links between markers and risk, not proof of cause, and the reverter group was relatively small."
+        }
+      ],
+      "caption": "This preprint looked at 2,781 relatives of people with type 1 diabetes who each had one type of islet autoantibody, a sign of immune attack on insulin-producing cells, confirmed on two tests. About 264 of them lost the antibody (reverters) and 2,517 kept it (maintainers). Reverters rarely developed additional antibodies or stage 3 type 1 diabetes, while maintainers' risk varied. Among maintainers who progressed to stage 3 disease, higher genetic risk and higher HbA1c and Index60 blood sugar measures were linked to progression. The authors suggest combining antibody trends, antibody levels, genetic risk and metabolic markers to stratify risk, but as a non-peer-reviewed preprint, these results need confirmation.",
+      "key_terms": [
+        {
+          "term": "Autoantibody",
+          "definition": "An antibody that mistakenly targets the body's own proteins; in type 1 diabetes, it signals immune attack on insulin-producing cells."
+        },
+        {
+          "term": "Stage 3 type 1 diabetes",
+          "definition": "The stage where blood sugar control has clearly failed and a diabetes diagnosis is made, usually requiring insulin."
+        },
+        {
+          "term": "HbA1c",
+          "definition": "A blood test showing average blood sugar over roughly the past three months."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-22T13:05:59.312Z"
+    },
     {
       "id": "pubmed-43210543",
       "source": "PubMed",
@@ -16534,1186 +17716,6 @@
       "aiSummary": true,
       "model": "claude-haiku-5-5",
       "addedAt": "2026-12-07T17:44:27.260Z"
-    },
-    {
-      "id": "pubmed-43144959",
-      "source": "PubMed",
-      "journal": "Circulation Journal",
-      "country": "🇯🇵",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144959/",
-      "doiUrl": "https://doi.org/10.1253/circj.CJ-26-0408",
-      "title": "Effects of Providing Estimated Survival Information to Attending Physicians on Advance Care Planning Initiation in Patients With Advanced Heart Failure - A Randomized Clinical Trial.",
-      "hook": "Sharing survival estimates with doctors didn't change planning",
-      "plain_summary": "Researchers tested whether giving doctors estimated survival numbers would prompt more end-of-life planning for heart failure patients. It didn't make a clear difference.",
-      "emoji": "🫀",
-      "specialty": "Cardiology",
-      "tags": [
-        "heart failure",
-        "advance care planning",
-        "shared decision-making",
-        "randomised trial",
-        "end-of-life care"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Giving doctors estimated survival information did not clearly increase advance care planning. About 39% of patients in that group had it started, versus 30% with usual care, a difference that could be due to chance."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A randomised trial: 77 hospitalised patients with advanced heart failure were split by chance into two groups. One group's attending doctors received survival-based planning recommendations; the other received usual care."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Many heart failure patients never discuss their future care. This study suggests that simply handing doctors prognosis data may not be enough, so future doctors may need other ways to start these conversations."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The study was small, with only 77 patients, and was open-label, so staff knew who got the information. Negative results from small trials can miss real effects."
-        }
-      ],
-      "caption": "This small randomised trial in Japan tested whether giving attending physicians estimated survival data from the Seattle Heart Failure Model would encourage advance care planning in hospitalised patients with advanced heart failure. Advance care planning was started in 39% of patients in the information group and 30% in usual care, a difference that was not statistically significant (P=0.438). Patient satisfaction with shared decision-making also showed no significant difference between groups. The authors concluded that providing these recommendations did not significantly change planning or decision-making. The study's 77 participants and open-label design limit how strongly these results can be applied.",
-      "key_terms": [
-        {
-          "term": "Randomised trial",
-          "definition": "A study where participants are assigned to groups by chance, so the groups can be fairly compared."
-        },
-        {
-          "term": "Advance care planning",
-          "definition": "Discussing and recording future medical care wishes, in case a patient later cannot decide for themselves."
-        },
-        {
-          "term": "Open-label",
-          "definition": "A study where both researchers and participants know which treatment or intervention each person receives."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:27.557Z"
-    },
-    {
-      "id": "pubmed-43142285",
-      "source": "PubMed",
-      "journal": "Singapore Medical Journal",
-      "country": "🇸🇬",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142285/",
-      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2025-274",
-      "title": "Exploring the spectroscopic signatures of urine in proliferative glomerulonephritis with monoclonal immunoglobulin deposits: a surface-enhanced Raman spectroscopy-based machine learning approach for biomarker discovery.",
-      "hook": "A urine test might spot a rare kidney disease",
-      "plain_summary": "Scientists tested urine with a light-based method and computer learning to spot a rare kidney disease without a needle biopsy.",
-      "emoji": "🧪",
-      "specialty": "Kidney & Urology",
-      "tags": [
-        "kidney disease",
-        "urine test",
-        "machine learning",
-        "non-invasive diagnosis",
-        "rare disease"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "A urine test using light scattering and computer analysis could tell this rare kidney disease apart from other kidney conditions. In the small study, the method was very accurate (about 98% correct)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a retrospective study, meaning researchers looked back at existing records. They included 17 patients with biopsy-confirmed disease and 80 people with other kidney conditions or who were healthy, then compared their urine samples."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "This disease is often misdiagnosed and usually needs a kidney biopsy, a procedure that removes tissue with a needle. A urine test could one day help doctors diagnose it earlier and more safely."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a small, early study from one source, so the test is not ready for clinical use. The results also show association, not proof of how the disease causes harm."
-        }
-      ],
-      "caption": "Proliferative glomerulonephritis with monoclonal immunoglobulin deposits is a rare kidney disease that is often misdiagnosed and usually confirmed by a needle biopsy. Researchers used surface-enhanced Raman spectroscopy, a method that reads the chemical fingerprint of urine with light, combined with machine learning to analyse urine from 17 patients and 80 controls. Two analysis methods distinguished the disease from other kidney conditions with high accuracy, and certain chemical signals linked to protein structure and amino acid metabolism stood out. The study also found that baseline kidney function was the main factor linked to outcomes. Because the sample was small and retrospective, these findings need larger, prospective validation before any clinical use.",
-      "key_terms": [
-        {
-          "term": "Glomerulonephritis",
-          "definition": "Inflammation of the glomeruli, the tiny filters inside the kidney that clean the blood."
-        },
-        {
-          "term": "Machine learning",
-          "definition": "Computer methods that find patterns in data to sort or predict outcomes, such as separating disease from non-disease."
-        },
-        {
-          "term": "Biopsy",
-          "definition": "Removing a small piece of tissue from the body so it can be examined under a microscope."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:37.913Z"
-    },
-    {
-      "id": "pubmed-43143603",
-      "source": "PubMed",
-      "journal": "Annals of Saudi Medicine",
-      "country": "🇸🇦",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143603/",
-      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.457",
-      "title": "Metastases to the thyroid gland diagnosed by fine needle aspiration cytology: a 15-year single-institution case series with emphasis on concurrent presentation.",
-      "hook": "When cancer spreads to the thyroid",
-      "plain_summary": "Doctors in Türkiye reviewed 21 patients whose thyroid lumps turned out to be cancer that started elsewhere.",
-      "emoji": "🦋",
-      "specialty": "Oncology",
-      "tags": [
-        "thyroid",
-        "cancer spread",
-        "needle biopsy",
-        "metastasis",
-        "case series"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "A thin-needle test usually identified the spread correctly, in 20 of 21 patients. Most had cancer that began in the lung. Most patients died, with a typical survival of about 9 months."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a look back at 15 years of records at one hospital in Adana, Türkiye. Researchers included 21 patients whose thyroid needle samples showed spread from another cancer, and checked diagnoses with biopsy, scans or genetic tests."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Spread to the thyroid can look like a cancer that started there, so doctors need to recognise it. Most cases were found at the same time as the original cancer, so checking the thyroid early matters."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a small, single-hospital study of past records. The survival comparisons are exploratory, not proof of cause, and the test's accuracy could not be fully measured."
-        }
-      ],
-      "caption": "Researchers reviewed 21 patients whose thyroid gland was affected by cancer that started elsewhere, most often in the lung, breast or digestive tract. A needle test on the thyroid gave the correct diagnosis in 20 of 21 cases, though special stains were needed in most. Most patients (76%) were diagnosed at the same time as their original cancer, and 17 of the 20 patients with known outcomes had died, with a median survival of 9 months. The authors note that the study is small, retrospective and from one centre, so the survival differences between timing groups are only exploratory. The findings suggest that thyroid spread is often advanced when found and that pathologists should consider it when reading thyroid samples.",
-      "key_terms": [
-        {
-          "term": "Fine needle aspiration cytology (FNAC)",
-          "definition": "A procedure that uses a thin needle to pull out cells from a lump, which are then examined under a microscope."
-        },
-        {
-          "term": "Immunocytochemistry",
-          "definition": "A lab stain that uses antibodies to show which proteins cells carry, helping identify where a cancer started."
-        },
-        {
-          "term": "Metachronous presentation",
-          "definition": "When a second cancer is found at a clearly later time than the first one, rather than at the same time."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:43.816Z"
-    },
-    {
-      "id": "pubmed-43131010",
-      "source": "PubMed",
-      "journal": "JAMA Oncology",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131010/",
-      "doiUrl": "https://doi.org/10.1001/jamaoncol.2026.5015",
-      "title": "Transperineal vs Transrectal Prostate Biopsy: The PREVENT-2 Randomized Clinical Trial.",
-      "hook": "A new prostate biopsy method finds more serious cancers",
-      "plain_summary": "Sampling the prostate through the skin between the scrotum and anus may find more serious cancers than the usual route.",
-      "emoji": "🔬",
-      "specialty": "Kidney & Urology",
-      "tags": [
-        "prostate cancer",
-        "biopsy",
-        "infection",
-        "antibiotics",
-        "randomized trial",
-        "urology"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Infections were rare with both methods: none after the skin-route biopsy and 2 of 475 after the rectal biopsy. The skin route found more serious cancers (43% vs 36%) and fewer slow-growing ones (27% vs 37%)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A randomized trial at 17 US centers. 961 men were split by chance into two groups: a skin-route biopsy (through the perineum, between scrotum and anus) without routine antibiotics, or a rectal biopsy with targeted antibiotics."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Rectal biopsies usually need antibiotics to prevent infection. The authors argue the skin route may allow fewer antibiotics and better cancer detection, which could support its wider use for repeat biopsies."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Only 2 infections happened in this trial, so the infection difference was not statistically significant. The skin route also hurt slightly more (3.8 vs 3.2 out of 10). The infection benefit mostly comes from pooling with an earlier trial."
-        }
-      ],
-      "caption": "This randomized trial compared two ways of taking prostate biopsy samples in men on active surveillance or with a prior negative biopsy. The skin-route method, done in an office without routine antibiotics, found more higher-grade cancers and fewer lower-grade ones than the rectal method. Infections were very rare in both groups, and the difference was not statistically significant within this trial alone. Pooling with an earlier trial in first-time biopsies showed fewer infections with the skin route. The skin route caused slightly more procedural pain, which the authors suggest should be reduced. Larger studies will be needed to confirm these results.",
-      "key_terms": [
-        {
-          "term": "Transperineal biopsy",
-          "definition": "A prostate biopsy taken through the skin between the scrotum and anus, instead of through the rectum."
-        },
-        {
-          "term": "Prophylactic antibiotics",
-          "definition": "Antibiotics given before a procedure to prevent infection, even if no infection is present yet."
-        },
-        {
-          "term": "Grade group",
-          "definition": "A 1 to 5 scale that rates how aggressive a prostate cancer looks under the microscope; higher means more aggressive."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:44.938Z"
-    },
-    {
-      "id": "pubmed-43144512",
-      "source": "PubMed",
-      "journal": "Internal and Emergency Medicine",
-      "country": "🇮🇹",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144512/",
-      "doiUrl": "https://doi.org/10.1007/s11739-026-04617-2",
-      "title": "Aligning treatment goals with patient values in transthyretin amyloid cardiomyopathy: a multi-stakeholder survey.",
-      "hook": "Patients and doctors don't rank heart treatment goals the same way",
-      "plain_summary": "Patients, caregivers and heart doctors were asked what matters most in a rare heart disease, and their answers differed.",
-      "emoji": "💬",
-      "specialty": "Cardiology",
-      "tags": [
-        "heart disease",
-        "patient values",
-        "shared decision-making",
-        "gene therapy",
-        "survey"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Patients and caregivers mostly ranked staying alive as the top goal. Heart doctors ranked fewer hospital stays first, though most still valued survival highly."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a survey, not a treatment trial. 72 patients, 64 caregivers, 34 heart doctors and 14 medical officers rated and ranked treatment goals for a rare heart disease caused by protein build-up."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors should ask patients what they value, since goals chosen by clinicians may not match theirs. This can shape treatment choices and how new trials are designed."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows what different groups prefer, not which treatment works best. Answers came from a relatively small group of people, so results may not apply everywhere."
-        }
-      ],
-      "caption": "This survey compared how patients, caregivers, cardiologists and medical officers rate treatment goals for transthyretin amyloid cardiomyopathy, a rare heart disease where abnormal protein builds up in the heart muscle. Patients and caregivers rated survival, symptom relief, independence and avoiding stronger water pills as highly important. Cardiologists gave the highest priority to reducing hospital admissions, while mortality ranked highest for patients, caregivers and medical officers. Most patients and caregivers preferred conventional therapy over gene therapy, though many wanted more time to decide about gene therapy. The authors conclude that shared decision-making should reflect patients' values in both clinical care and trial design.",
-      "key_terms": [
-        {
-          "term": "Cardiomyopathy",
-          "definition": "A disease of the heart muscle that makes it harder for the heart to pump blood effectively."
-        },
-        {
-          "term": "Endpoint",
-          "definition": "A measurable outcome a study or trial uses to judge whether a treatment works, such as survival or hospital admissions."
-        },
-        {
-          "term": "Diuretic",
-          "definition": "A medicine that helps the body get rid of extra fluid through urine, often called a water pill."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:37.564Z"
-    },
-    {
-      "id": "pubmed-43144946",
-      "source": "PubMed",
-      "journal": "Journal of Epidemiology",
-      "country": "🇯🇵",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144946/",
-      "doiUrl": "https://doi.org/10.2188/jea.JE20260428",
-      "title": "Low physical activity and chronic obstructive pulmonary disease risk in Chinese adults: a prospective cohort study.",
-      "hook": "Being inactive may raise lung disease risk",
-      "plain_summary": "A large Chinese study linked very low daily activity to more cases of a serious lung disease.",
-      "emoji": "🫁",
-      "specialty": "Respiratory Medicine",
-      "tags": [
-        "COPD",
-        "Physical activity",
-        "Cohort study",
-        "China",
-        "Lung health"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Adults in the least active group were about 21% more likely to develop COPD than those in the middle group (HR 1.21). The link held for light and vigorous activity, and for work and leisure activity."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A cohort study: about 440,000 Chinese adults aged 30 to 79 reported their activity, then were followed for around 12 years. Researchers recorded 11,619 new COPD cases and compared groups."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "COPD is a common, long-term lung disease that is often underdiagnosed. Activity is a modifiable habit, so doctors may need to ask patients about movement as part of prevention."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is an observational study, so it shows an association, not proof that inactivity causes COPD. Activity was self-reported, which can be inaccurate."
-        }
-      ],
-      "caption": "This large prospective cohort study followed over 440,000 adults in China for an average of about 11.75 years. Adults in the lowest activity group had a roughly 21% higher risk of developing chronic obstructive pulmonary disease (COPD) than those in the middle group. The association was similar for light and moderate-to-vigorous activity, and for both work and non-work activity. Effects differed somewhat by sex, region and age, with stronger associations in urban residents and men. Because activity was self-reported and the study was observational, the findings suggest a link rather than proven cause.",
-      "key_terms": [
-        {
-          "term": "Cohort study",
-          "definition": "A study that follows a group of people over time to see who develops a condition and what they did beforehand."
-        },
-        {
-          "term": "Hazard ratio (HR)",
-          "definition": "A number comparing how quickly an outcome happens in one group versus another; 1.21 means about 21% higher rate."
-        },
-        {
-          "term": "COPD",
-          "definition": "Chronic obstructive pulmonary disease, a long-term lung condition that makes breathing airflow progressively harder, often from smoking or pollution."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:49.854Z"
-    },
-    {
-      "id": "pubmed-43142284",
-      "source": "PubMed",
-      "journal": "Singapore Medical Journal",
-      "country": "🇸🇬",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142284/",
-      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2026-352",
-      "title": "Deep learning reconstruction for triple-low carotid dual-energy computed tomography: quantitative and qualitative assessment of non-calcified plaques.",
-      "hook": "Smarter neck scans with less radiation and dye",
-      "plain_summary": "Software that cleans up blurry images may let doctors use less radiation and dye.",
-      "emoji": "🩻",
-      "specialty": "Digital Health & AI",
-      "tags": [
-        "CT scan",
-        "Carotid arteries",
-        "Deep learning",
-        "Radiation dose",
-        "Stroke risk",
-        "Medical imaging"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "A lower-dose neck scan used about half the radiation (53% less) of the standard scan. With the strongest AI-based smoothing setting, measurements of plaque iodine matched the standard scan."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Randomised trial: 120 patients were assigned by chance to standard or lower-dose scans. Lower-dose images were rebuilt several ways and compared with standard images."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Carotid scans check the neck arteries for plaque that can lead to strokes. Lower-dose scans could reduce patient exposure, including in patients with higher body weight, while keeping useful detail."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The strongest setting made images look overly smooth and waxy, so doctors rated them less confidently than the medium setting. These results come from one study and need wider confirmation."
-        }
-      ],
-      "caption": "This study tested whether a lower-dose carotid CT scan, using less radiation and less contrast dye, could still produce useful images of plaque in the neck arteries. It compared standard scans with lower-dose scans rebuilt using deep learning software at two strength levels and an older reconstruction method. The lower-dose protocol cut the effective radiation dose by 53%, and the strongest deep learning setting gave plaque measurements similar to the standard scan. Patients with higher body mass index still had good image quality with the strongest deep learning setting, while the older method degraded. However, radiologists felt more confident with the medium setting, because the strongest setting looked overly smooth. The authors suggest choosing the setting based on whether precise measurements or routine visual reading is the priority.",
-      "key_terms": [
-        {
-          "term": "Dual-energy CT",
-          "definition": "A CT scan that uses two X-ray energy levels, helping separate materials such as iodine contrast from tissue."
-        },
-        {
-          "term": "Contrast-to-noise ratio",
-          "definition": "A measure of how clearly a feature, such as plaque, stands out from background grainy noise in an image."
-        },
-        {
-          "term": "Plaque iodine concentration",
-          "definition": "The amount of iodine contrast detected inside a plaque, used to estimate how much blood flows through it."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:55.390Z"
-    },
-    {
-      "id": "pubmed-43143602",
-      "source": "PubMed",
-      "journal": "Annals of Saudi Medicine",
-      "country": "🇸🇦",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143602/",
-      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.416",
-      "title": "Clinical impact of ESBL-producing enterobacterales in adult urinary tract infections: association with recurrence and early microbiological treatment failure.",
-      "hook": "Resistant urine infections often come back",
-      "plain_summary": "A hospital study found drug-resistant germs were linked to repeat urine infections and failed early treatment.",
-      "emoji": "🦠",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "urinary tract infection",
-        "antibiotic resistance",
-        "ESBL",
-        "infectious disease",
-        "UTI"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 4 in 10 infections involved resistant germs (ESBL producers). These germs were linked to repeat infections and to treatment failing within 3 days, though the failure link came from a smaller subset of patients."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A retrospective cohort study: researchers reviewed records of 1,078 adults with lab-confirmed urine infections at one hospital in Türkiye, from 2024 to January 2025. They compared patients with and without resistant germs."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Knowing a patient has risk factors like recent antibiotic use or kidney abnormalities may help doctors choose treatment more carefully from the start. Resistant germs can make standard first-choice antibiotics less reliable."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows links, not proof that resistant germs cause these outcomes. It was done at one hospital with missing data, so results may not apply everywhere."
-        }
-      ],
-      "caption": "This retrospective study looked at 1,078 adults with culture-confirmed urinary tract infections at a secondary referral hospital in Türkiye between January 2024 and January 2025. About 38% of isolates were ESBL-producing Enterobacterales, germs that resist many common antibiotics, and Escherichia coli was the most common bug at 69.4%. Recent antibiotic exposure predicted ESBL positivity, and ESBL positivity was independently associated with recurrent UTI (adjusted OR 2.68). In a complete-case analysis, ESBL positivity was also associated with 72-hour microbiological treatment failure, though this analysis had fewer patients due to missing data. These associations do not prove that the germs cause worse outcomes, and the single-center, retrospective design limits how widely the results can be applied.",
-      "key_terms": [
-        {
-          "term": "ESBL-producing Enterobacterales",
-          "definition": "Gram-negative bacteria, such as E. coli, that make an enzyme (extended-spectrum beta-lactamase) which breaks down many common penicillin-type and cephalosporin antibiotics."
-        },
-        {
-          "term": "Retrospective cohort study",
-          "definition": "A study that looks back at existing medical records, grouping patients by a factor such as antibiotic use and then checking what happened to them."
-        },
-        {
-          "term": "Adjusted odds ratio",
-          "definition": "A number showing how much more likely an outcome is when a factor is present, after accounting for other factors; values above 1 mean higher odds."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:57.497Z"
-    },
-    {
-      "id": "pubmed-43130528",
-      "source": "PubMed",
-      "journal": "JACC",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43130528/",
-      "doiUrl": "https://doi.org/10.1016/j.jacc.2026.10.069",
-      "title": "Moderate Aortic Stenosis With At-Risk Features.",
-      "hook": "Most people with moderate heart valve narrowing show warning signs",
-      "plain_summary": "A huge US hospital database found that most people with a narrowed heart valve had risk signs.",
-      "emoji": "🫀",
-      "specialty": "Cardiology",
-      "tags": [
-        "aortic stenosis",
-        "heart valve",
-        "cardiology",
-        "observational study",
-        "risk stratification"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 4 in 5 people with moderate aortic stenosis had at least one warning sign. Those with warning signs had about twice the 2-year death rate (20% vs 9%) and more heart failure admissions (45% vs 22%)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers analysed anonymised records from nearly 54,000 patients at 48 US centres. This was an observational registry study, not a trial, so patients were not randomly assigned to groups."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Warning signs may help doctors decide who needs closer monitoring. Future trials are testing whether earlier valve replacement helps these higher-risk patients."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows an association, not proof that the warning signs cause worse outcomes. Sicker patients may have both the signs and poorer results. The valve narrowing itself progressed to severe disease at similar rates."
-        }
-      ],
-      "caption": "This large US registry study looked at nearly 54,000 patients with moderate or severe aortic stenosis, a narrowing of the aortic valve. About 79% of patients with moderate disease had at least one risk feature, such as symptoms, weak heart pumping, or atrial fibrillation. Over two years, those with risk features had roughly twice the death rate and heart failure hospitalisations of those without. Progression to severe disease was similar in both groups. Because the study was observational, it suggests these features may help identify higher-risk patients but cannot prove they cause harm.",
-      "key_terms": [
-        {
-          "term": "Aortic stenosis",
-          "definition": "Narrowing of the aortic valve, which controls blood flow from the heart into the body, making the heart work harder."
-        },
-        {
-          "term": "Ejection fraction",
-          "definition": "The percentage of blood the left ventricle pumps out with each heartbeat; lower values mean weaker pumping."
-        },
-        {
-          "term": "Registry study",
-          "definition": "A study that collects existing patient records from many sites to look for patterns, without assigning treatments."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:53.247Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.02.26369545",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-04",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369545v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.02.26369545",
-      "title": "Evaluation of Outpatient Antibiotic Prescribing Patterns Using the 2023 WHO AWaRe Classification in a Tertiary Care Teaching Hospital in Sana'a, Yemen: A Cross-Sectional Study",
-      "hook": "Antibiotics prescribed at one Yemen clinic raise concerns",
-      "plain_summary": "A Yemen hospital reviewed one month of clinic prescriptions and found many antibiotics were the stronger, riskier kinds.",
-      "emoji": "💊",
-      "specialty": "Public Health",
-      "tags": [
-        "antibiotics",
-        "antimicrobial resistance",
-        "Yemen",
-        "prescribing",
-        "children",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Most antibiotics given were from the recommended Access group, but about 41% were broader Watch-group antibiotics. Children got Watch-group antibiotics about 2.8 times as often as adults."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers reviewed outpatient prescriptions from one teaching hospital in Sana'a, Yemen, during December 2022, covering 10,686 visits. This was a cross-sectional study: a snapshot of existing records at one point in time."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Overusing broad antibiotics can help bacteria become resistant, making common infections harder to treat. Future doctors need to know how prescribing is checked against WHO AWaRe guidance."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a single hospital over one month, and it is a preprint not yet peer reviewed. It shows prescribing patterns, not whether patients were harmed or treated wrongly."
-        }
-      ],
-      "caption": "This preprint examined outpatient antibiotic prescriptions at one tertiary teaching hospital in Sana'a, Yemen, during December 2022. Using the WHO AWaRe classification, which groups antibiotics as Access, Watch, or Reserve, the authors found 57% of classified prescriptions were Access antibiotics, below the WHO target of at least 60%. About 41% were Watch antibiotics, and children were significantly more likely than adults to receive them. The study also reported high rates of multiple drugs per visit and very little generic prescribing. Because it is a retrospective, single-site study that has not yet been peer reviewed, the results describe prescribing patterns rather than proving that care was inappropriate or caused harm.",
-      "key_terms": [
-        {
-          "term": "AWaRe classification",
-          "definition": "A WHO system that sorts antibiotics into Access, Watch, and Reserve groups to guide safer, more sustainable prescribing."
-        },
-        {
-          "term": "Watch group antibiotics",
-          "definition": "Broader-spectrum antibiotics that work against many bacteria and should be used more carefully because they drive resistance."
-        },
-        {
-          "term": "Polypharmacy",
-          "definition": "Prescribing many different medicines to one patient at the same time, which raises the chance of side effects and interactions."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:45:04.895Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.02.26369544",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-04",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369544v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.02.26369544",
-      "title": "Minimum Dietary Diversity and Associated Factors among Pregnant Women in Lamjung District, Nepal: A Community-Based Cross-Sectional Study",
-      "hook": "Most pregnant women in Nepal eat varied diets",
-      "plain_summary": "A Nepal survey found education, earning money, and wealth linked to eating more varied food during pregnancy.",
-      "emoji": "🥗",
-      "specialty": "Public Health",
-      "tags": [
-        "pregnancy",
-        "nutrition",
-        "Nepal",
-        "dietary diversity",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 64% of pregnant women in this Nepal study ate a varied enough diet. Women with more education, cash income, or wealthier households were more likely to eat well."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a cross-sectional study: researchers took a snapshot at one point in time. They interviewed 330 pregnant women face to face, chosen at random from local health facility records. It is a preprint, not yet peer reviewed."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Good nutrition in pregnancy supports both mother and baby. Future doctors should know that money, schooling, and food access shape what patients can eat, not just what they are told."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows links, not cause. Nuts, seeds, and vitamin A-rich produce were eaten by few women, and the study cannot prove that education or income directly caused better diets."
-        }
-      ],
-      "caption": "This preprint surveyed 330 pregnant women in three municipalities of Lamjung district, Nepal, asking about the variety of foods they ate. About 64% reported adequate dietary diversity, with pulses widely eaten but nuts, seeds, and vitamin A-rich fruits and vegetables much less common. Higher education, cash earnings, household wealth, and multivitamin use were associated with better diet diversity in adjusted analyses. The study was cross-sectional, so it shows associations rather than cause and effect. The findings have not yet been peer reviewed.",
-      "key_terms": [
-        {
-          "term": "Cross-sectional study",
-          "definition": "A study that measures people and their characteristics at a single point in time, showing links but not cause and effect."
-        },
-        {
-          "term": "Odds ratio (aOR)",
-          "definition": "A measure of how much more likely an outcome is in one group versus another, adjusted for other factors like age or income."
-        },
-        {
-          "term": "Dietary diversity",
-          "definition": "How many different food groups a person eats, used as a rough measure of diet quality."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:45:02.371Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.03.26368813",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-04",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26368813v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.03.26368813",
-      "title": "Development of a daily dietary scoring system and its relationship with the characteristics of older adults: A prospective study",
-      "hook": "A daily food score for older adults",
-      "plain_summary": "Researchers built a simple daily food-balance score for older people and tested it with 30 volunteers over three months.",
-      "emoji": "🥗",
-      "specialty": "Aging & Geriatrics",
-      "tags": [
-        "diet",
-        "older adults",
-        "nutrition",
-        "preprint",
-        "wearables",
-        "daily monitoring"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "A daily food-balance score tracked how well older adults ate across five food groups. Skipping breakfast often was linked to lower scores and more day-to-day swings."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "An observational study of 30 community-dwelling older adults, average age 83, over three months. They logged daily meals on a tablet, and wearables tracked activity and sleep."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Food diaries are often inaccurate and hard to keep up. A simple daily score could help doctors and carers monitor eating habits in older people more continuously."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, not yet peer reviewed, and only 30 people took part. The authors say the sample is small, so the results need confirming in larger studies."
-        }
-      ],
-      "caption": "This preprint describes a new daily scoring system, the SV balance score, based on Japan's Food Guide Spinning Top. Thirty community-dwelling older adults, average age 83, recorded their meals on a tablet for three months while wearable devices tracked activity and sleep. Higher daily scores were associated with eating breakfast, lunch and dinner, and skipping breakfast several times a week was linked to lower average scores and greater variability. The authors note the sample was small, so the findings are preliminary and the study has not yet been peer reviewed.",
-      "key_terms": [
-        {
-          "term": "Preprint",
-          "definition": "A research paper shared publicly before it has been checked by independent experts (peer review)."
-        },
-        {
-          "term": "Observational study",
-          "definition": "A study that watches and records what happens to people without assigning them a treatment, so it can show links but not prove cause."
-        },
-        {
-          "term": "Standard deviation (SD)",
-          "definition": "A number showing how spread out the values in a group are around the average."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:45:01.818Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.02.26369469",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-04",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.02.26369469v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.02.26369469",
-      "title": "Validation of the CARG chemotherapy toxicity tool in a Dutch multicenter cohort of older patients with cancer",
-      "hook": "A chemo side-effect predictor may not work here",
-      "plain_summary": "Researchers tested a tool meant to predict serious chemo side effects in older Dutch cancer patients, and it did poorly.",
-      "emoji": "🧪",
-      "specialty": "Oncology",
-      "tags": [
-        "chemotherapy",
-        "older adults",
-        "cancer",
-        "toxicity prediction",
-        "validation study",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "A tool designed to predict serious chemotherapy side effects in older patients did not perform well. Its predictions often did not match what happened, and it could barely separate patients who would have side effects from those who would not."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a cohort study: 154 Dutch patients aged 70 or older with solid tumours were followed after starting chemotherapy, from 2015 to 2021. Researchers compared the tool's predicted risk with side effects recorded in medical charts."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Doctors may use risk tools to decide how much chemo an older patient can safely take. This study suggests a tool built in one country may not transfer well to another, so local testing matters."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, so it has not been peer reviewed. The sample was fairly small, and the findings still need testing in other groups of patients before any conclusions about clinical use."
-        }
-      ],
-      "caption": "This preprint tested the CARG toxicity tool, developed in the United States, in 154 older Dutch patients with cancer who were starting chemotherapy. Serious side effects (grade 3 to 5) occurred in roughly 43 to 55 percent of patients across low, intermediate and high predicted-risk groups. The tool overestimated risk, especially in the high-risk group, where predicted risk was 83 percent against an observed 55 percent. Its ability to tell patients apart was poor, with an AUC of 0.56, where 0.5 is chance. The authors conclude the tool needs further external validation before use in the Netherlands.",
-      "key_terms": [
-        {
-          "term": "Calibration",
-          "definition": "How well a tool's predicted risks match the risks actually observed in patients."
-        },
-        {
-          "term": "AUC (area under the curve)",
-          "definition": "A 0 to 1 score of how well a test separates patients who will have an outcome from those who will not; 0.5 means no better than chance."
-        },
-        {
-          "term": "Grade 3-5 toxicity",
-          "definition": "Serious side effects of treatment graded on a 1 to 5 severity scale, where grade 3 or higher is considered severe."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:45:02.606Z"
-    },
-    {
-      "id": "pubmed-43143094",
-      "source": "PubMed",
-      "journal": "The Lancet Global Health",
-      "country": "🌐",
-      "region": "Global health",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143094/",
-      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104131",
-      "title": "Safety of the RTS,S/AS01E malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study.",
-      "hook": "A malaria vaccine's safety, checked in real life",
-      "plain_summary": "Researchers followed over 44,000 African children to see whether the malaria vaccine was safe once given in everyday clinics.",
-      "emoji": "💉",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "malaria",
-        "vaccines",
-        "child health",
-        "Africa",
-        "public health"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In real-world use, the malaria vaccine showed no increase in serious side effects, meningitis, cerebral malaria, or deaths in children. Rates of death were similar whether or not children were vaccinated."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A cohort study in Ghana, Kenya and Malawi enrolled about 44,900 children under 18 months. Vaccinated children were compared with unvaccinated children living in nearby areas where the vaccine was not offered."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "The vaccine is being rolled out across malaria-affected countries. Ongoing safety checks like this help show that it can be given widely without adding hidden risks for children."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was an observational study, not a randomised trial, so groups may differ in ways the researchers could not fully account for. Very rare side effects could still be missed."
-        }
-      ],
-      "caption": "This large study followed children in Ghana, Kenya and Malawi after the RTS,S/AS01E malaria vaccine entered routine immunisation programmes. It compared vaccinated children with unvaccinated children in nearby areas over a set follow-up period. The researchers found no increased risk of serious adverse events of special interest, meningitis, cerebral malaria, or death after vaccination, including after the full four-dose schedule. Death rates were similar between the two groups. Because the study was observational rather than randomised, it cannot prove the vaccine is harmless, but it supports its continued use.",
-      "key_terms": [
-        {
-          "term": "Cohort study",
-          "definition": "A study that follows a group of people over time to see who develops an outcome, comparing those exposed and not exposed to something."
-        },
-        {
-          "term": "Meningitis",
-          "definition": "Inflammation of the membranes around the brain and spinal cord, usually caused by infection."
-        },
-        {
-          "term": "Cerebral malaria",
-          "definition": "A severe form of malaria in which the parasite infects the brain, causing confusion, seizures or coma."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:48:47.873Z"
-    },
-    {
-      "id": "pubmed-43139144",
-      "source": "PubMed",
-      "journal": "Gastroenterology",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43139144/",
-      "doiUrl": "https://doi.org/10.1053/j.gastro.2026.11.020",
-      "title": "Management of irritable bowel syndrome.",
-      "hook": "Why gut problems need a personal plan",
-      "plain_summary": "This review explains how doctors can best help people with irritable bowel syndrome, a common gut condition, feel better.",
-      "emoji": "🩺",
-      "specialty": "Gastroenterology",
-      "tags": [
-        "IBS",
-        "gut health",
-        "treatment",
-        "review"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Irritable bowel syndrome (IBS) is common, affecting an estimated 8.9% of people worldwide. The best care is personalised, combining several treatment approaches tailored to each patient."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a review article, not a single experiment. The authors summarised existing knowledge on managing IBS, covering diagnosis, education, diet, medicines, and behaviour-based therapies."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "IBS symptoms are common in clinics. Future doctors need to know that treatment works best when it fits the patient's symptoms, stress levels, and daily life, often with a team including dietitians and psychologists."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is an overview of existing evidence, not new trial results. It does not give exact effect sizes for each treatment, so check the original studies before applying any specific advice."
-        }
-      ],
-      "caption": "Irritable bowel syndrome (IBS) is a disorder of the gut and brain working together, and it affects an estimated 8.9% of people worldwide. This review argues that management should focus on relieving symptoms rather than curing the condition. Good care starts with a confident diagnosis, clear patient education, and a strong partnership between doctor and patient. Treatment should be individualised, considering symptom type, psychological and social factors, and how much the condition limits daily life. Options include lifestyle changes, diet, medicines, and brain-gut behaviour therapies, ideally delivered by a multidisciplinary team.",
-      "key_terms": [
-        {
-          "term": "Irritable bowel syndrome (IBS)",
-          "definition": "A long-term condition causing abdominal pain and changed bowel habits, with no visible structural damage found on tests."
-        },
-        {
-          "term": "Prevalence",
-          "definition": "The proportion of a population that has a condition at a given time."
-        },
-        {
-          "term": "Brain-gut behaviour therapies",
-          "definition": "Treatments such as psychological therapy or hypnotherapy that target how the brain and gut communicate to ease symptoms."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:48:47.872Z"
-    },
-    {
-      "id": "pubmed-43141560",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Americas",
-      "country": "🌎",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43141560/",
-      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101715",
-      "title": "Sociodemographic and regional variations in heat-related hospitalizations among older adults in the United States: a time-stratified case-crossover study.",
-      "hook": "Hot days send more older adults to hospital",
-      "plain_summary": "A large US study found that hot weather is linked to more hospital stays for heat illness among seniors, especially in certain groups.",
-      "emoji": "🌡️",
-      "specialty": "Public Health",
-      "tags": [
-        "heat illness",
-        "older adults",
-        "climate and health",
-        "Medicare",
-        "health equity",
-        "hospitalization"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "On hotter days, Medicare patients aged 65 and over were more likely to be hospitalized for heat illness. At the hottest 1% of temperatures, this link held in 44 of 49 states studied, and it was strongest among Asian and Black patients, dual-eligible patients, and men."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers reviewed Medicare records from 2000 to 2022 covering about 37 million people aged 65 and over in the warm months, June to September. This was a case-crossover study: each heat-illness hospital stay was compared with the same person's own warmer and cooler days from other weeks."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Heat illness is a leading weather-related cause of death in older adults. Doctors may need to watch high-risk patients closely during heatwaves, and public health plans may need to target the groups and regions most affected."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows an association between heat and hospital stays, not proof that heat directly caused each one. It also relied on billing codes and temperature estimates, which can be imperfect."
-        }
-      ],
-      "caption": "This large US study looked at Medicare beneficiaries aged 65 and older during warm months from 2000 to 2022. Researchers compared each hospitalization for heat-related illness with the same person's temperatures on other days. Higher temperatures were linked to more heat-related hospital stays across most states, with the strongest links at the hottest temperatures. The association differed by state, sex, race and ethnicity, and dual Medicare-Medicaid eligibility, suggesting that heat preparedness should be tailored to local communities. Because the design shows association rather than proof of cause, the findings guide planning rather than confirm individual causes.",
-      "key_terms": [
-        {
-          "term": "Case-crossover study",
-          "definition": "A design that compares each person's exposure just before an event with their exposure at other times, so each person acts as their own control."
-        },
-        {
-          "term": "Heat-related illness",
-          "definition": "Health problems caused by the body overheating, ranging from heat cramps and exhaustion to life-threatening heat stroke."
-        },
-        {
-          "term": "Odds ratio",
-          "definition": "A measure of how much more (or less) likely an outcome is under one condition compared with another; a value above 1 means higher odds."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:48:47.784Z"
-    },
-    {
-      "id": "pubmed-43143539",
-      "source": "PubMed",
-      "journal": "Internal and Emergency Medicine",
-      "country": "🇮🇹",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143539/",
-      "doiUrl": "https://doi.org/10.1007/s11739-026-04615-4",
-      "title": "Blood urea nitrogen-to-creatinine ratio, systemic venous congestion, and clinical outcomes in ambulatory chronic heart failure.",
-      "hook": "A simple blood ratio may flag heart failure risk",
-      "plain_summary": "A routine blood test ratio seemed linked to fluid build-up and worse outcomes in heart failure patients over six months.",
-      "emoji": "🫀",
-      "specialty": "Cardiology",
-      "tags": [
-        "heart failure",
-        "kidney function",
-        "blood test",
-        "congestion",
-        "cardiorenal"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Higher BUN-to-creatinine ratios went along with more fluid build-up in the veins and more deaths or worsening heart failure within 180 days. The ratio did not predict who would be affected better than existing markers."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was an observational study of 1094 stable outpatients with chronic heart failure from a Spanish registry across several centres. Researchers compared blood, ultrasound and treatment measures with the ratio, then tracked outcomes for six months."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "The ratio may add a cheap, easy clue about congestion in heart failure, which could support bedside assessment. Future doctors should know it is a helpful sign, not a stand-alone test."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Only 53 patients had the outcome, and the link weakened after adjusting for diuretic dose. This shows an association, not proof that the ratio causes harm."
-        }
-      ],
-      "caption": "This observational study examined 1094 outpatients with chronic heart failure in Spain. A higher blood urea nitrogen-to-creatinine ratio was associated with signs of venous congestion, higher CA125 levels, and greater loop-diuretic use. It was also associated with death or worsening heart failure over 180 days, though the association weakened after adjusting for diuretic dose. The ratio improved model fit but did not improve discrimination beyond established markers, so its value for predicting individual risk appears limited. It may complement bedside assessment, but larger studies are needed.",
-      "key_terms": [
-        {
-          "term": "Chronic heart failure",
-          "definition": "A long-term condition where the heart cannot pump blood as effectively as needed, often causing fluid build-up."
-        },
-        {
-          "term": "Congestion",
-          "definition": "Fluid backing up into the body's veins and tissues because the heart is not clearing it well."
-        },
-        {
-          "term": "Observational study",
-          "definition": "A study that watches what happens to people without assigning them a treatment, so it can show links but not prove cause."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:48:48.164Z"
-    },
-    {
-      "id": "pubmed-43144306",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Western Pacific",
-      "country": "🌏",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144306/",
-      "doiUrl": "https://doi.org/10.1016/j.lanwpc.2026.102007",
-      "title": "A prospective cohort study of Streptococcus pyogenes sore throat among Australian children: preparation for future vaccine trials.",
-      "hook": "Strep throat in kids: how common is it?",
-      "plain_summary": "A large Australian study tracked children for a year to see how often strep throat strikes, to help plan future vaccine tests.",
-      "emoji": "🧒",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "strep throat",
-        "children",
-        "vaccines",
-        "Australia",
-        "cohort study",
-        "Streptococcus pyogenes"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 1 in 7 children (15%) caught a strep throat over the year. About 13% also carried the bacteria without being sick. Strep throat was most common in children aged 5 to 9."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A cohort study: 503 children aged 3 to 14 in Melbourne and Perth were followed for 12 months. Swabs and blood tests were taken at set visits and during sore throats."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Strep throat can lead to rheumatic heart disease, which damages the heart. These numbers help researchers design fair tests for a future strep vaccine."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was one study in two Australian cities. Results may differ elsewhere, and carriers without symptoms can complicate how vaccine trials count infections."
-        }
-      ],
-      "caption": "Researchers followed 503 Australian children aged 3 to 14 for a year, testing their throats and blood. About 15% had a strep throat confirmed by culture, a lab method that grows the bacteria from a swab. Around 13% carried the bacteria without symptoms, which made it harder to tell true infections apart. Infections peaked in children aged 5 to 9. The authors say these figures support using strep throat as an endpoint in future vaccine trials, while noting that asymptomatic carriage must be considered in trial design.",
-      "key_terms": [
-        {
-          "term": "Cohort study",
-          "definition": "A study that follows a group of people over time to see who develops an outcome."
-        },
-        {
-          "term": "Asymptomatic carriage",
-          "definition": "Harbouring a germ, here strep bacteria, in the body without having any symptoms."
-        },
-        {
-          "term": "Cumulative incidence",
-          "definition": "The proportion of people who develop a condition during a set period, such as one year."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:48:52.211Z"
-    },
-    {
-      "id": "pubmed-43142293",
-      "source": "PubMed",
-      "journal": "Singapore Medical Journal",
-      "country": "🇸🇬",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142293/",
-      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2026-429",
-      "title": "Classification of suspicious calcifications with or without round calcifications based on the BI-RADS v2025 framework.",
-      "hook": "Tiny round spots may ease some breast scan worries",
-      "plain_summary": "Round calcium spots seen on breast X-rays may make cancer less likely when suspicious specks are also present.",
-      "emoji": "🔬",
-      "specialty": "Oncology",
-      "tags": [
-        "breast cancer",
-        "mammography",
-        "BI-RADS",
-        "calcifications",
-        "radiology",
-        "screening"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "When round calcium spots appeared alongside suspicious specks, cancer was less likely for fine, irregular specks. Every round spot checked was benign."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers reviewed past records of 289 women, average age 47, who had breast X-ray calcification findings and tissue test results. This was a look-back study, not a new trial."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Doctors use these scans to decide whether a biopsy is needed. Knowing round spots lower cancer risk could help avoid unnecessary procedures and sharpen how scans are rated."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a single look-back study of 289 women, so it shows a link, not proof that round spots cause lower cancer risk. Larger studies are needed."
-        }
-      ],
-      "caption": "This retrospective study from the Singapore Medical Journal looked at 289 women who had calcium deposits on mammograms and later had tissue testing. Calcifications were grouped as pure (only suspicious specks) or mixed (suspicious specks plus round spots). Among mixed findings, fine irregular specks were less likely to be cancer than pure ones, and this was strongest for fine pleomorphic calcifications. Round spots did not change the picture for amorphous (cloudy, poorly defined) calcifications. The authors suggest round spots be factored into the BI-RADS v2025 scoring system, but because the study was observational, these associations need confirmation in larger studies.",
-      "key_terms": [
-        {
-          "term": "Positive predictive value (PPV)",
-          "definition": "The share of abnormal findings that turn out to be cancer when tissue is tested."
-        },
-        {
-          "term": "BI-RADS",
-          "definition": "A standard 0 to 6 scale radiologists use to grade breast imaging findings and suggest next steps."
-        },
-        {
-          "term": "Calcifications",
-          "definition": "Tiny calcium deposits seen as white specks on a mammogram, which can be harmless or a sign of cancer."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:48:58.609Z"
-    },
-    {
-      "id": "pubmed-43143606",
-      "source": "PubMed",
-      "journal": "Annals of Saudi Medicine",
-      "country": "🇸🇦",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143606/",
-      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.493",
-      "title": "Improving the safety of anticoagulant use in patients with cardiovascular events in Al Baha region: a cross-sectional multicenter study.",
-      "hook": "Checking how safely patients get blood thinners",
-      "plain_summary": "Doctors in one Saudi region reviewed patient records to see whether blood thinners were used safely.",
-      "emoji": "🩸",
-      "specialty": "Pharmacology",
-      "tags": [
-        "blood thinners",
-        "medication safety",
-        "atrial fibrillation",
-        "apixaban",
-        "Saudi Arabia",
-        "prescribing"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 1 in 4 patients with an irregular heartbeat (atrial fibrillation) got a lower dose than the label recommends (25.4%). Nearly 1 in 10 had no recorded reason for the drug (10.8%), and many records were incomplete."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a retrospective chart review, meaning researchers looked back at existing medical records. They examined 167 adults taking apixaban, a blood thinner, at two hospitals in Al Baha, Saudi Arabia."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Blood thinners prevent strokes but can cause dangerous bleeding if the dose is wrong. Spotting these gaps helps future doctors check doses, kidney function and bleeding risk before prescribing."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The study only saw what was written down, and it did not measure actual harm to patients. It shows gaps in care, but not that patients were hurt by them."
-        }
-      ],
-      "caption": "This study checked whether patients taking apixaban, a blood thinner, were getting it safely at two hospitals in Saudi Arabia. The researchers reviewed records of 167 adults, most of whom had atrial fibrillation, an irregular heartbeat that raises stroke risk. They found that some patients may have been underdosed, some had no documented reason for the drug, and some were taking other medicines that increase bleeding risk without stomach protection. Important kidney and risk-score information was often missing from the records. The authors plan to use these findings to design a pharmacist-led service to improve anticoagulant safety, but the study did not measure whether patients were actually harmed.",
-      "key_terms": [
-        {
-          "term": "Atrial fibrillation",
-          "definition": "An irregular, often fast heartbeat that raises the risk of blood clots and stroke."
-        },
-        {
-          "term": "Anticoagulant",
-          "definition": "A medicine, often called a blood thinner, that slows down the blood's ability to clot."
-        },
-        {
-          "term": "Retrospective study",
-          "definition": "A study that looks back at existing records rather than following patients forward in time."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-06T14:48:58.727Z"
     }
   ]
 }
