@@ -1,6 +1,1189 @@
 {
-  "updated": "2026-12-22T13:05:59.313Z",
+  "updated": "2026-12-23T12:49:35.589Z",
   "items": [
+    {
+      "id": "pubmed-43228533",
+      "source": "PubMed",
+      "journal": "BMJ Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228533/",
+      "doiUrl": "https://doi.org/10.1136/bmjgh-2026-026354",
+      "title": "Unpacking a success story: a multivariable decomposition of Rwanda's decline in child stunting across four Demographic and Health Surveys, 2010-2025.",
+      "hook": "Rwanda cut child stunting sharply in 15 years",
+      "plain_summary": "Rwanda's children grew taller on average, and a new study tried to explain why, using household surveys.",
+      "emoji": "📈",
+      "specialty": "Public Health",
+      "tags": [
+        "stunting",
+        "child health",
+        "Rwanda",
+        "global health",
+        "nutrition",
+        "low-income countries"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Child stunting (being too short for age) fell from 44% to 27% between 2010 and 2025. About three-fifths of that drop is linked to better living conditions, like household assets and mothers' schooling."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed four national household surveys covering about 18,000 children under five. They used statistics to estimate how much each change, such as wealth, education, and sanitation, lined up with the drop."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It shows that everyday factors like income, schooling and clean water go hand in hand with healthier growth. Future doctors may see these links when advising families and planning care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These results are statistical links, not proof that each factor caused the drop. Also, vitamin A and deworming coverage fell over the same period, which the authors say needs watching."
+        }
+      ],
+      "caption": "This study looked at why child stunting, meaning being too short for one's age due to poor growth, fell from 44% in 2010 to 27% in 2025 in Rwanda. Using four national Demographic and Health Surveys covering 18,137 children under five, the researchers found that about 60% of the decline was statistically accounted for by better household assets, more maternal secondary education, smaller families, urban living and improved sanitation. Among infants aged 6 to 23 months, more diverse diets and earlier breastfeeding also contributed a little. The remaining 40% was unexplained by the measured factors. The authors stress these are statistical attributions, not causal effects, and note that vitamin A and deworming coverage declined.",
+      "key_terms": [
+        {
+          "term": "Stunting",
+          "definition": "Being too short for one's age, usually caused by chronic under-nutrition or repeated infections early in life."
+        },
+        {
+          "term": "Logistic regression",
+          "definition": "A statistical method that estimates how factors are associated with the chance of a yes-or-no outcome, such as being stunted."
+        },
+        {
+          "term": "Cluster bootstrap",
+          "definition": "A resampling method that repeatedly re-draws groups of nearby participants to estimate how uncertain a result is."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:48:59.307Z"
+    },
+    {
+      "id": "pubmed-43226995",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226995/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.50142",
+      "title": "Veterans' Experiences of Care in VA and Non-VA Emergency Departments.",
+      "hook": "Veterans rate emergency care differently by location",
+      "plain_summary": "A small study asked veterans how their emergency room visits felt, at VA and outside hospitals.",
+      "emoji": "🏥",
+      "specialty": "Emergency & Critical Care",
+      "tags": [
+        "veterans",
+        "emergency care",
+        "patient experience",
+        "qualitative study",
+        "VA health system"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Veterans described different experiences at VA and non-VA emergency rooms. Both had good and bad points, like long waits. Non-VA rooms gave quick relief but felt disorganized; VA rooms felt well coordinated but sometimes rigid or stigmatizing."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers interviewed 50 veterans who had recently visited an emergency room, 78% of them men. This was a qualitative study: people talked in private interviews, and researchers looked for recurring themes rather than counting outcomes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "More veterans now use both VA and community emergency care. How staff communicate, and how well the two systems coordinate, may shape whether patients trust their care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study included only 50 veterans, mostly white men, and captured their perceptions. It describes experiences; it cannot show which type of emergency room gives better medical outcomes."
+        }
+      ],
+      "caption": "This qualitative study interviewed 50 veterans about their emergency department visits at both VA and non-VA hospitals. Veterans described shared strengths, such as caring staff and capable emergency services, and shared frustrations, especially long wait times. Non-VA departments were valued for fast symptom relief and feeling validated, but were seen as fragmented and crowded. VA departments were praised for coordination and cultural competence, but some veterans felt they were rigid or stigmatizing. The authors suggest trauma-informed communication training, shared decision-making, and better coordination between systems. Because the sample was small and based on perceptions, the findings generate ideas rather than prove what works best.",
+      "key_terms": [
+        {
+          "term": "Qualitative study",
+          "definition": "Research that explores people's experiences and perceptions through interviews or observation, rather than measuring numbers or outcomes."
+        },
+        {
+          "term": "Semistructured interview",
+          "definition": "A conversation guided by a set list of topics, but with room for the interviewer to ask follow-up questions."
+        },
+        {
+          "term": "Stigma",
+          "definition": "Negative attitudes or labels attached to a person, which can make them feel judged or unwelcome in care."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:48:59.313Z"
+    },
+    {
+      "id": "pubmed-43230059",
+      "source": "PubMed",
+      "journal": "Pan American Journal of Public Health",
+      "country": "🌎",
+      "region": "Latin America",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230059/",
+      "doiUrl": "https://doi.org/10.26633/RPSP.2026.107",
+      "title": "[HEARTS Accreditation: institutionalizing quality improvement of integrated cardiovascular, kidney, and metabolic services in primary careAcreditação na HEARTS: institucionalização da melhoria da qualidade dos serviços integrados de saúde cardiovascular, renal e metabólica na atenção primária].",
+      "hook": "New quality check for heart and kidney care",
+      "plain_summary": "This paper describes a framework for judging whether local primary care services deliver good heart, kidney and blood sugar care.",
+      "emoji": "🩺",
+      "specialty": "Public Health",
+      "tags": [
+        "primary care",
+        "cardiovascular health",
+        "kidney health",
+        "metabolic health",
+        "quality improvement",
+        "accreditation",
+        "hypertension",
+        "Americas"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Rather than a one-off inspection, the authors propose accreditation as a repeating quality process for primary care services. Services are sorted as accredited, progressing towards accreditation, or not yet accredited. The abstract reports no patient outcome results."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a report describing a framework, not a trial. It was built by the Pan American Health Organization's HEARTS team, thematic experts and country implementers. It combines self-assessment, external assessment and improvement plans."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Uncontrolled high blood pressure is the main modifiable risk factor for heart disease in the Americas. This model offers a practical way to check that heart, kidney and blood sugar care is joined up. It is designed to be scaled to other priority services."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This describes a planned model, and the abstract gives no data on whether it improves patients' health. Evidence of benefit would need to come from later evaluation studies."
+        }
+      ],
+      "caption": "This report presents a service-oriented accreditation framework for integrated cardiovascular, kidney and metabolic care in primary care, from the Pan American Health Organization's HEARTS in the Americas initiative. Instead of accrediting whole facilities, it assesses how well primary care services deliver this care. The framework treats accreditation as an advanced stage of continuous quality improvement, not a stand-alone inspection. It combines self-assessment, external review, maturity and performance appraisal, and renewable accreditation. Services are classified as accredited, progressing, or not yet accredited, with findings linked to support and resources. The abstract describes the model but does not report outcome data.",
+      "key_terms": [
+        {
+          "term": "Primary care",
+          "definition": "The first point of contact in a health system, such as a family doctor or local clinic, where most everyday health problems are handled."
+        },
+        {
+          "term": "Hypertension",
+          "definition": "High blood pressure. It is a major risk factor for heart attack, stroke and kidney damage, and it often has no symptoms."
+        },
+        {
+          "term": "Accreditation",
+          "definition": "A formal recognition that a service meets set quality standards, usually reviewed and renewed over time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:03.750Z"
+    },
+    {
+      "id": "pubmed-43229753",
+      "source": "PubMed",
+      "journal": "Journal of Internal Medicine",
+      "country": "🇸🇪",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229753/",
+      "doiUrl": "https://doi.org/10.1111/joim.70186",
+      "title": "SGLT2 inhibitor use and risk of phimosis in men with type 2 diabetes: A Norwegian cohort study.",
+      "hook": "Diabetes pill may raise tight foreskin risk",
+      "plain_summary": "Men on one diabetes pill had nearly double the rate of tight foreskin, a large Norwegian study found.",
+      "emoji": "🩺",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "diabetes",
+        "SGLT2 inhibitors",
+        "phimosis",
+        "urology",
+        "cohort study",
+        "Norway",
+        "medication safety"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Men starting an SGLT2 diabetes pill had about twice the rate of phimosis (a tight, hard-to-retract foreskin) as men starting another diabetes drug type. That is about 49 extra cases per 10,000 person-years. The hazard ratio was 1.9."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used Norwegian health registries covering nearly 45,000 men with type 2 diabetes. They compared about 29,000 SGLT2 starters with about 16,000 starters of a different drug type. Statistical weighting made the two groups more alike at the start."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors prescribing these diabetes pills should know about this possible side effect. Patients with urinary or genital symptoms may need earlier review. Phimosis can cause pain, infection, and urinary problems if untreated."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an observational study, so it shows an association, not proof that the pill causes phimosis. Diagnoses came from hospital records, and other differences between the groups may remain. A similar result in a Danish cohort supports the finding."
+        }
+      ],
+      "caption": "This Norwegian cohort study compared men with type 2 diabetes who started an SGLT2 inhibitor with men who started a GLP-1 receptor agonist. Using health registries, the researchers found phimosis was diagnosed more often in the SGLT2 group, at 105 versus 56 cases per 10,000 person-years. The weighted hazard ratio was 1.9, and a Danish cohort showed a similar increase with a hazard ratio of 1.5. The study was designed to mimic a randomised trial, but it cannot fully rule out other explanations. Clinicians should consider this possible risk, though the findings do not prove that the medication directly causes phimosis.",
+      "key_terms": [
+        {
+          "term": "Phimosis",
+          "definition": "A condition where the foreskin is too tight to be pulled back over the tip of the penis."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how quickly an event happens over time in two groups; 1.9 means about 1.9 times the rate."
+        },
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows groups of people over time to see who develops a condition, comparing exposed and unexposed groups."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:04.305Z"
+    },
+    {
+      "id": "pubmed-43228752",
+      "source": "PubMed",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "country": "🇨🇳",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228752/",
+      "doiUrl": "https://doi.org/10.1038/s41392-026-03144-y",
+      "title": "Bile acid metabolism and homeostasis: from signaling to therapy.",
+      "hook": "Bile acids do much more than help digest fat",
+      "plain_summary": "Bile acids act as messengers that may influence heart, gut, immune, brain, and cancer health, but how much is unclear.",
+      "emoji": "🧬",
+      "specialty": "General Medicine",
+      "tags": [
+        "bile acids",
+        "gut microbiota",
+        "metabolism",
+        "review",
+        "signaling"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Bile acids act as signaling molecules that help control metabolism, heart function, immunity, and brain activity. Their effects change depending on the tissue, the disease, and the gut bacteria present."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a new experiment. The authors summarized existing research on bile acid signaling across many diseases and proposed possible treatment approaches."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Bile acid changes appear in heart disease, liver and gut disorders, autoimmune conditions, brain diseases, and cancer. Future doctors may encounter these links in patient care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The authors say it is still unclear whether these changes cause disease, respond to it, or simply mark it. Clinical treatments based on this biology remain limited so far."
+        }
+      ],
+      "caption": "This review explains how bile acids, once known mainly for helping digest fat, also act as signaling molecules. They interact with receptors in many organs and with gut bacteria, influencing metabolism, heart function, immunity, brain health, and cancer. The effects can be protective or harmful depending on context. The authors note that it is not yet clear whether bile acid changes drive these diseases or are only a consequence or marker. Therapies being explored include bile acid drugs, microbiome modulation, and receptor-targeted treatments, but clinical translation remains limited.",
+      "key_terms": [
+        {
+          "term": "Bile acids",
+          "definition": "Molecules made by the liver that help digest fats and also send signals to cells throughout the body."
+        },
+        {
+          "term": "Gut microbiota",
+          "definition": "The community of bacteria and other microbes living in the intestines, which can alter bile acids."
+        },
+        {
+          "term": "Receptor",
+          "definition": "A protein on or in a cell that binds a specific molecule and triggers a response inside the cell."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:08.197Z"
+    },
+    {
+      "id": "pubmed-43230426",
+      "source": "PubMed",
+      "journal": "Qatar Medical Journal",
+      "country": "🇶🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230426/",
+      "doiUrl": "https://doi.org/10.5339/qmj.2026.70",
+      "title": "Improving prescribing error reporting in an outpatient hospital pharmacy: A quality improvement initiative.",
+      "hook": "Pharmacists now catch and report more prescription mistakes",
+      "plain_summary": "A Qatar hospital pharmacy worked on getting staff to report prescribing errors, and reporting rose sharply.",
+      "emoji": "💊",
+      "specialty": "Pharmacology",
+      "tags": [
+        "patient safety",
+        "pharmacy",
+        "prescribing errors",
+        "quality improvement",
+        "Qatar"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Pharmacists reported far more prescribing errors after changes were made. The reporting rate rose from about 0.035% to 0.31%, more than six times higher."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a quality improvement project at one outpatient pharmacy in a Qatari hospital. Staff tried four small rounds of changes: training, daily team huddles, personal accountability, and system tweaks, then checked results each time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Prescribing errors can harm patients and lead to readmissions, and pharmacists often spot them without recording them. Better reporting helps hospitals find and fix the problems behind them."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a single-site project with no comparison group, so it cannot prove the changes caused the increase. Pharmacist satisfaction stayed stable, but the study is small in scope."
+        }
+      ],
+      "caption": "Pharmacists at an outpatient pharmacy in Qatar often review prescriptions but rarely reported the errors they found, with a median reporting rate of only 0.035% at baseline. The team ran four Plan-Do-Study-Act cycles focusing on staff education, daily huddles, individual accountability, and electronic system optimisation. The median reporting rate rose to 0.31% by March 2021, more than six times higher. Staff satisfaction stayed stable despite worries about extra workload. The authors conclude that building electronic medication history review into dispensing workflow helped, though this single-site improvement project cannot establish cause alone.",
+      "key_terms": [
+        {
+          "term": "Quality improvement",
+          "definition": "A structured approach where teams test small changes in real practice, measure results, and refine them to improve care."
+        },
+        {
+          "term": "Prescribing error",
+          "definition": "A mistake made when a medicine is ordered, such as the wrong dose, drug, or instructions."
+        },
+        {
+          "term": "Balancing measure",
+          "definition": "A check on whether an intervention causes unwanted side effects elsewhere, such as staff stress or workload."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:08.319Z"
+    },
+    {
+      "id": "pubmed-43227957",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227957/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104128",
+      "title": "Research priorities to improve the prevention, detection, and management of maternal infections and sepsis.",
+      "hook": "Research gaps in pregnancy infections identified",
+      "plain_summary": "Experts worldwide ranked the biggest unanswered questions about serious infections during pregnancy and childbirth.",
+      "emoji": "🤰",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "maternal sepsis",
+        "pregnancy infection",
+        "global health",
+        "research priorities",
+        "childbirth"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Researchers agreed on 15 priorities for future work on serious infection in pregnancy. They cover how common it is, new tools and treatments, and how to deliver proven care better."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a consensus exercise, not a trial. Over three stages, researchers gathered questions from a survey of 267 people in 34 countries, interviews with women and community representatives in Malawi and Pakistan, and existing guidelines. A second survey of 133 people in 52 countries ranked the ideas, and 29 experts in a final meeting settled the list."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Maternal sepsis, a dangerous whole-body reaction to infection, is a leading cause of death and illness for mothers worldwide. Many deaths happen even though effective treatments exist, so getting care to women on time is a key challenge for future doctors."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These are priorities for research, not new treatments or proven findings. Rankings reflect the opinions of the people surveyed, who were not a random sample of the world's clinicians or patients."
+        }
+      ],
+      "caption": "This paper reports the PROGRESS exercise, an international effort to set research priorities for maternal infections and sepsis. It combined surveys in 34 and 52 countries, interviews with women and community representatives in Malawi and Pakistan, and an expert consensus meeting. The process produced 15 priorities across three areas: understanding the burden of disease, developing new innovations, and implementing effective prevention, detection and management. The authors stress that many deaths occur despite available interventions, so implementation research is as urgent as developing new tools. The work sets an agenda rather than reporting new clinical results.",
+      "key_terms": [
+        {
+          "term": "Maternal sepsis",
+          "definition": "A life-threatening reaction to infection that occurs during pregnancy or shortly after childbirth, causing organ damage."
+        },
+        {
+          "term": "Consensus exercise",
+          "definition": "A structured process where experts and stakeholders agree on a shared list of priorities or recommendations."
+        },
+        {
+          "term": "Morbidity",
+          "definition": "The presence of illness or disease in a population, as opposed to death (mortality)."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:08.593Z"
+    },
+    {
+      "id": "pubmed-43223602",
+      "source": "PubMed",
+      "journal": "CMAJ",
+      "country": "🇨🇦",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223602/",
+      "doiUrl": "https://doi.org/10.1503/cmaj.251208",
+      "title": "Methodology for the development, implementation, evaluation and impact assessment of the Canadian Guidelines for post-COVID-19 condition.",
+      "hook": "How Canada is writing its long COVID playbook",
+      "plain_summary": "Canadian experts built a big set of evidence-based guidelines to help people and doctors handle long COVID.",
+      "emoji": "📋",
+      "specialty": "Public Health",
+      "tags": [
+        "long COVID",
+        "clinical guidelines",
+        "Canada",
+        "public health",
+        "evidence-based medicine"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "This paper doesn't report a treatment result. It explains how Canada built its first national guidelines for long COVID, a condition affecting about 1 in 7 adults (about 15%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a methods paper describing the process. Teams of Canadian and international experts, including health professionals and patient representatives, wrote recommendations using the GRADE approach, which rates how strong the evidence is for each recommendation."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors, nurses and public health staff will need clear guidance on preventing, diagnosing and treating long COVID. These guidelines aim to support informed decisions across Canada."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This paper describes how the guidelines were made, not whether their advice works. Their real-world impact still needs to be measured over time."
+        }
+      ],
+      "caption": "This CMAJ methods paper describes how Canada developed national guidelines for post-COVID-19 condition, commonly called long COVID. About 15% of Canadian adults are affected, with symptoms lasting at least two months after a probable or confirmed SARS-CoV-2 infection. Six guideline teams, working in English and French between January 2023 and March 2025, produced recommendations covering prevention, diagnosis, treatment, neurologic and psychiatric care, pediatric care, and health services. The authors followed an international checklist for trustworthy guidelines and included public review and a plan to share the guidance widely. The paper focuses on process, so it does not itself show that the recommendations improve patient outcomes.",
+      "key_terms": [
+        {
+          "term": "GRADE approach",
+          "definition": "A standard system for rating how certain the evidence is behind a recommendation, from very low to high."
+        },
+        {
+          "term": "Post-COVID-19 condition",
+          "definition": "Symptoms that persist for at least 2 months after a COVID-19 infection, also called long COVID."
+        },
+        {
+          "term": "Guideline",
+          "definition": "A set of evidence-based recommendations that helps clinicians and policymakers make decisions about care."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:08.413Z"
+    },
+    {
+      "id": "pubmed-43227955",
+      "source": "PubMed",
+      "journal": "The Lancet Public Health",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227955/",
+      "doiUrl": "https://doi.org/10.1016/S2468-2667(26)00253-7",
+      "title": "Assessing population ageing through age-related disease burden for 204 countries and territories and 509 subnational locations from 1990 to 2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+      "hook": "Why some countries are aging faster than others",
+      "plain_summary": "A huge global study finds that the health burden of aging varies a lot between countries and is shifting over time.",
+      "emoji": "🌍",
+      "specialty": "Public Health",
+      "tags": [
+        "population ageing",
+        "global health",
+        "disease burden",
+        "Global Burden of Disease",
+        "health policy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Between 1990 and 2023, the average person worldwide carried a disease burden about 6.5 years older than before. Gaps between countries grew wider, from about 25 to 35 years."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used Global Burden of Disease data covering 204 countries and 509 smaller regions. They measured age-linked illness and lost healthy years, then compared each population with the global average 65-year-old."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Chronological age alone can mislead about a population's health needs. Knowing which conditions drive aging helps policy makers plan care for their own communities."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a large observational analysis based on modelled estimates, so it shows patterns and associations, not the cause of these changes. Results come with wide uncertainty ranges."
+        }
+      ],
+      "caption": "This systematic analysis from the Global Burden of Disease Study 2023 measures population ageing by the burden of age-related diseases rather than age alone. Across 204 countries and 509 subnational locations, age-standardised disease burden fell between 1990 and 2023, largely because people survive longer. The equivalent age of the average population rose by 6.5 years globally, driven mainly by heart disease, bleeding in the brain, and diarrhoeal diseases. Differences between countries widened, while differences within countries changed little, and females had higher equivalent age than males in most countries.",
+      "key_terms": [
+        {
+          "term": "Disability-adjusted life-years (DALYs)",
+          "definition": "A measure combining years of life lost to early death and years lived with disability, counted as one unit of lost healthy life."
+        },
+        {
+          "term": "Subnational locations",
+          "definition": "Smaller geographic areas within a country, such as regions or states, used for more detailed health comparisons."
+        },
+        {
+          "term": "Uncertainty interval (UI)",
+          "definition": "A range showing how precise an estimate is; the true value is likely to fall somewhere within it."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:12.593Z"
+    },
+    {
+      "id": "pubmed-43228632",
+      "source": "PubMed",
+      "journal": "Journal of the Formosan Medical Association",
+      "country": "🇹🇼",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228632/",
+      "doiUrl": "https://doi.org/10.1016/j.jfma.2026.12.024",
+      "title": "Low-frequency electrical stimulation improves flap survival in a gradient ischemia model.",
+      "hook": "Electric pulses may help surgical flaps survive",
+      "plain_summary": "In rat experiments, a specific low-frequency electrical pulse helped more flap tissue survive, though humans weren't tested.",
+      "emoji": "⚡",
+      "specialty": "Surgery",
+      "tags": [
+        "reconstructive surgery",
+        "flap survival",
+        "electrical stimulation",
+        "animal study",
+        "wound healing"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Rats given 23 Hz electrical stimulation lost less flap tissue to death: about 9% of the area versus 21% on the untreated side. The 90 Hz setting showed no significant benefit."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Each rat had a flap on both sides. One side got 30 minutes of daily electrical stimulation for four days; the other side was untreated. Tissue was checked under a microscope on day 14."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Flaps are pieces of tissue moved to cover wounds, and some die after surgery. If later studies confirm this effect, simple non-invasive stimulation could one day help surgeons save more flaps."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was an animal study, so results in rats do not show the same effect in people. It shows an association with a specific frequency, and human benefit and safety are still untested."
+        }
+      ],
+      "caption": "This study tested whether mild electrical stimulation could help surgical skin-and-muscle flaps survive in rats. Each rat had two flaps, and one side was treated while the other served as a control, which allowed a direct comparison within the same animal. The 23 Hz setting significantly reduced the area of tissue death compared with untreated flaps, while the 90 Hz setting did not. Microscope analysis also showed less loss of hair follicles and outer skin layer on the stimulated side at the far end of the flap, where blood supply is weakest. These findings are promising but come from animals, so they cannot yet guide treatment for patients.",
+      "key_terms": [
+        {
+          "term": "Flap",
+          "definition": "A piece of tissue moved from one part of the body to another, keeping its own blood supply, used to cover or rebuild a wound."
+        },
+        {
+          "term": "Ischemia",
+          "definition": "Reduced blood flow to tissue, which deprives cells of oxygen and can cause them to die."
+        },
+        {
+          "term": "Transcutaneous electrical nerve stimulation (TENS)",
+          "definition": "A method of sending mild electrical pulses through the skin using surface electrodes, without surgery."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:17.316Z"
+    },
+    {
+      "id": "pubmed-43230274",
+      "source": "PubMed",
+      "journal": "Qatar Medical Journal",
+      "country": "🇶🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230274/",
+      "doiUrl": "https://doi.org/10.5339/qmj.2026.72",
+      "title": "Post-discharge venous thromboembolism prophylaxis and events in patients admitted to the trauma intensive care unit: A follow-up.",
+      "hook": "Blood clots after trauma ICU stays: who is at risk?",
+      "plain_summary": "After leaving intensive care, few trauma patients got a blood clot, and those who did mostly had limited mobility.",
+      "emoji": "🩸",
+      "specialty": "Emergency & Critical Care",
+      "tags": [
+        "trauma",
+        "blood clots",
+        "intensive care",
+        "post-discharge care",
+        "mobility",
+        "thromboprophylaxis"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Very few trauma patients developed a blood clot after going home: 4 out of 561, about 0.7%. All four used wheelchairs and had spinal or pelvic injuries."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers followed up trauma patients who had been treated in intensive care between 2021 and 2023, for three months after discharge. They used clinic visits and structured phone interviews. The study was descriptive, not a comparison of treatment groups."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Blood clots are a serious risk after trauma. This study suggests patients with severely limited mobility and other serious conditions may be the group most likely to benefit from preventive blood thinners after discharge."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a small, exploratory study with very few clots, so it cannot prove who needs preventive treatment. Larger multicentre studies are needed before changing practice."
+        }
+      ],
+      "caption": "This follow-up study looked at trauma patients treated in intensive care who were tracked for three months after going home. Among 561 patients, only four (0.7%) developed a venous thromboembolism, a blood clot in the leg veins or lungs. All four were wheelchair-dependent and had spinal or pelvic injuries along with chronic health conditions. About a third of patients were prescribed a preventive blood thinner after discharge. The authors describe the findings as exploratory and hypothesis-generating, and call for larger prospective studies to develop validated risk tools and confirm which treatments and durations work best.",
+      "key_terms": [
+        {
+          "term": "Venous thromboembolism (VTE)",
+          "definition": "A blood clot forming in a vein, most often in the leg (deep vein thrombosis), which can travel to the lungs (pulmonary embolism)."
+        },
+        {
+          "term": "Prophylaxis",
+          "definition": "Preventive treatment given to stop a condition, such as a blood clot, from developing in the first place."
+        },
+        {
+          "term": "Descriptive study",
+          "definition": "A study that describes what happened in a group of people without comparing treatments or testing a cause-and-effect hypothesis."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:12.520Z"
+    },
+    {
+      "id": "pubmed-43227956",
+      "source": "PubMed",
+      "journal": "The Lancet Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227956/",
+      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104133",
+      "title": "The growing share of deaths at older ages in Africa: an urgent call to close the data gap on ageing and health.",
+      "hook": "Older Africans are dying more often, yet care lags behind",
+      "plain_summary": "Deaths in Africa are shifting toward people over 50, but health systems are not tracking or serving them well.",
+      "emoji": "🌍",
+      "specialty": "Aging & Geriatrics",
+      "tags": [
+        "ageing",
+        "Africa",
+        "global health",
+        "health data",
+        "mortality"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Deaths among people aged 50 and older in Africa are rising as a share of all deaths. The projection is about 44% of deaths in 2025, rising to about 62% by 2050."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a Viewpoint, not a trial. The authors reviewed UN population estimates and projections for 2025 to 2050, plus regional evidence, to describe changing death patterns."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors will see more older patients with complex needs. Health systems and data records often do not capture older adults well, so their needs can be missed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These are projections built on population models, so future numbers may differ. The paper is a call for action rather than a test of any treatment."
+        }
+      ],
+      "caption": "This Viewpoint in The Lancet Global Health argues that a growing share of deaths in Africa are occurring among adults aged 50 and older. The authors project this share to rise from about 44% of deaths in 2025 to about 62% by 2050, using UN population estimates. They say health systems, routine data and clinical care remain poorly prepared for this group. The authors call for better age-specific data, cause-of-death information and integration across data sources, built on national systems. The piece argues these steps are essential for planning care for ageing populations across Africa.",
+      "key_terms": [
+        {
+          "term": "Mortality",
+          "definition": "The number of deaths in a population over a set time, often shown as a rate."
+        },
+        {
+          "term": "Age disaggregation",
+          "definition": "Splitting health data into age groups so each group's needs and outcomes can be seen separately."
+        },
+        {
+          "term": "Morbidity",
+          "definition": "The presence of illness or disease in a population, including illnesses that do not cause death."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:12.117Z"
+    },
+    {
+      "id": "pubmed-43222713",
+      "source": "PubMed",
+      "journal": "Annals of Internal Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222713/",
+      "doiUrl": "https://doi.org/10.7326/ANNALS-26-00297",
+      "title": "Cardiovascular Risk Prediction in Patients With Breast Cancer: Performance of the PREVENT Equations.",
+      "hook": "Heart risk tools miss many breast cancer survivors",
+      "plain_summary": "A common heart risk calculator underestimated heart problems in women after breast cancer, so researchers adjusted it.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "breast cancer",
+        "heart disease",
+        "risk prediction",
+        "cancer survivors",
+        "PREVENT equations"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The standard PREVENT heart risk equations predicted only about half the heart events that actually happened in breast cancer survivors. A modified version, adding age at diagnosis and certain cancer treatments, predicted total events much more accurately."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers followed 12,408 women diagnosed with breast cancer between ages 30 and 79 who had survived at least a year. This was an observational cohort study, meaning people were tracked over time, for a median of 4.3 years."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors may be underestimating heart risk in breast cancer survivors, especially younger women and those given certain chemotherapy or trastuzumab. Adjusted risk tools could help guide prevention, but they need more testing first."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The women were mainly Kaiser Permanente members, so results may not apply to everyone. The modified tool still needs independent testing in other groups before it is used in clinics."
+        }
+      ],
+      "caption": "This study tested whether PREVENT, a widely used tool for estimating heart disease and stroke risk, works for women who survived breast cancer. In a large group of 12,408 women followed for a median of 4.3 years, the standard tool underestimated heart problems, particularly for total heart and blood vessel events. Adding age at diagnosis and treatment with anthracyclines or trastuzumab, along with recalibration, improved accuracy. The authors note the results came from one health system and need replication in more diverse populations before clinical use.",
+      "key_terms": [
+        {
+          "term": "PREVENT equations",
+          "definition": "Formulas that estimate a person's chance of developing heart disease or stroke over a set period, based on factors like age and health markers."
+        },
+        {
+          "term": "Anthracyclines",
+          "definition": "A class of chemotherapy drugs used to treat several cancers, known to affect the heart in some patients."
+        },
+        {
+          "term": "Trastuzumab",
+          "definition": "A targeted antibody drug used for HER2-positive breast cancer, which can also affect heart function."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:25.237Z"
+    },
+    {
+      "id": "pubmed-43227953",
+      "source": "PubMed",
+      "journal": "The Lancet Respiratory Medicine",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227953/",
+      "doiUrl": "https://doi.org/10.1016/S2213-2600(26)00348-6",
+      "title": "Clinical and patient-reported outcomes with mepolizumab in chronic obstructive pulmonary disease with an eosinophilic phenotype: pooled analysis of randomised, double-blind, placebo-controlled, phase 3 trials.",
+      "hook": "A new shot may cut COPD flare-ups",
+      "plain_summary": "Pooled trials suggest an injected drug reduces COPD flare-ups in people with high blood eosinophils, a type of white blood cell.",
+      "emoji": "🫁",
+      "specialty": "Respiratory Medicine",
+      "tags": [
+        "COPD",
+        "mepolizumab",
+        "eosinophils",
+        "asthma-like COPD",
+        "biologic therapy",
+        "exacerbations",
+        "clinical trials"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In people with COPD and high eosinophil counts, a monthly injection led to about 20 to 30 percent fewer moderate or severe flare-ups than placebo (RR 0.72 to 0.81). Breathing-related quality of life improved slightly, but only in the highest-count group."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers pooled three large randomised trials, with 2089 patients from 16 to 25 countries. Patients were split by chance into an injection group or a placebo (dummy) group, and neither side knew which they had. Everyone also kept their usual inhaled triple therapy."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "COPD flare-ups often lead to hospital stays, so fewer of them is important. Blood eosinophil counts may help doctors pick which patients could benefit from this kind of biologic treatment."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a post-hoc analysis, meaning the groups were examined after the trials ended. Some results were only nominally significant, and the drug's effects on hospital visits were not clearly proven."
+        }
+      ],
+      "caption": "This study pooled data from three large phase 3 trials of mepolizumab, an antibody that blocks interleukin-5 and lowers eosinophils, in people with COPD who were already on triple inhaled therapy. Across patients with high eosinophil counts, the drug was linked to fewer moderate or severe flare-ups compared with placebo. Fewer flare-ups requiring emergency visits or hospital admission were also seen, though these results were less certain. Quality-of-life gains were statistically significant only in the subgroup with the highest eosinophil counts. Because this was a post-hoc pooled analysis, the findings suggest potential benefit that would need confirmation in future prospective studies.",
+      "key_terms": [
+        {
+          "term": "Eosinophils",
+          "definition": "A type of white blood cell involved in allergic and inflammatory responses; higher counts in blood can signal an eosinophilic type of COPD."
+        },
+        {
+          "term": "Post-hoc analysis",
+          "definition": "A study that re-examines data from earlier trials after they have finished, often looking at subgroups that were not the original main question."
+        },
+        {
+          "term": "Rate ratio (RR)",
+          "definition": "A comparison of how often an event happens in one group versus another; an RR of 0.75 means about 25 percent fewer events."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:22.146Z"
+    },
+    {
+      "id": "pubmed-43227973",
+      "source": "PubMed",
+      "journal": "Journal of Korean Medical Science",
+      "country": "🇰🇷",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227973/",
+      "doiUrl": "https://doi.org/10.3346/jkms.2026.41.e354",
+      "title": "Trends in Zombie Latency and Implications for Outbreak Preparedness: A Content Analysis of 40 Cinematic Studies, 1968-2025.",
+      "hook": "Do movie zombies really turn people faster now?",
+      "plain_summary": "Researchers timed how fast zombies turn people across 40 films and shows, and the answer is uncertain.",
+      "emoji": "🧟",
+      "specialty": "Public Health",
+      "tags": [
+        "zombies",
+        "film analysis",
+        "outbreak planning",
+        "content analysis",
+        "pop culture"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Conversion times in these works trended toward faster over 1968 to 2025, but the statistics cannot rule out no change. Times also became more varied, and that change is better supported."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a content analysis: researchers screened 174 candidate works and coded 40 zombie films and TV series, including 9 Korean works. Two coders independently measured how long each took to turn victims."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The authors fed the film trend into a simple outbreak model, where faster conversion raised early growth about 1.9-fold. It is a thought experiment that suggests planners should not assume one fixed timeline."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "These are fictional stories, not real outbreaks, and filmmakers choose the timings. The authors say the study is not direct evidence for real-world preparedness."
+        }
+      ],
+      "caption": "This study asked whether zombies in films and TV shows have become faster at turning victims over the past 57 years. Researchers coded 40 works and measured the time from first exposure to the victim becoming infectious. The overall trend pointed toward faster conversion, but the uncertainty was wide enough that no change could not be ruled out. The spread of conversion times did widen, a change the statistics supported more clearly. The authors used the pattern in an illustrative epidemic model, but they describe the work as a thought experiment, not evidence about real diseases.",
+      "key_terms": [
+        {
+          "term": "Content analysis",
+          "definition": "A research method that systematically codes and counts features of media, such as films or articles."
+        },
+        {
+          "term": "Confidence interval",
+          "definition": "A range of values that likely contains the true result; a wide range means the estimate is uncertain."
+        },
+        {
+          "term": "Latency",
+          "definition": "In infection, the time between exposure to a pathogen and when the person can spread it to others."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:26.418Z"
+    },
+    {
+      "id": "pubmed-43230273",
+      "source": "PubMed",
+      "journal": "Qatar Medical Journal",
+      "country": "🇶🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230273/",
+      "doiUrl": "https://doi.org/10.5339/qmj.2026.71",
+      "title": "Dialysis staff perceptions of health education barriers and decision-making support for end-stage kidney disease treatment choices in Qatar: A multicenter cross-sectional study.",
+      "hook": "Do dialysis staff think patient education is working?",
+      "plain_summary": "Staff at six Qatari dialysis centres shared their views on how well patient education helps kidney patients choose treatments.",
+      "emoji": "🩺",
+      "specialty": "Kidney & Urology",
+      "tags": [
+        "kidney disease",
+        "dialysis",
+        "patient education",
+        "Qatar",
+        "health services",
+        "survey study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Most dialysis staff felt the education program helped patients and families make treatment choices. They also named language gaps, stress and limited support as key barriers. In-center haemodialysis was seen as the most effective option."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a cross-sectional survey: a snapshot taken at one point in time. An online questionnaire went to 400 staff across six dialysis centres, and 148 replied (37%)."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Treatment choices for kidney failure depend on understanding risks, benefits and daily life. Knowing where education falls short helps future doctors and nurses plan better support."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows staff opinions, not patient outcomes. Only about a third of those invited responded, and the study ran in one country, so results may not apply elsewhere."
+        }
+      ],
+      "caption": "This national study in Qatar surveyed dialysis staff about the health education program used to help kidney failure patients choose their treatment. Of 400 staff invited across six Hamad Medical Corporation centres, 148 responded. Most staff viewed the program's content and delivery as effective and valued its educational tools. They also reported many barriers, including language and communication problems, patient stress, and limited support. Support groups and audio-visual aids were the most requested improvements. Because this was a one-time survey of staff perceptions, it describes attitudes rather than measuring whether patients actually make better decisions.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional study",
+          "definition": "A survey that captures information from a group at one point in time, showing associations but not cause and effect."
+        },
+        {
+          "term": "End-stage kidney disease",
+          "definition": "Kidney failure at a stage where the kidneys can no longer keep the body healthy without dialysis or a transplant."
+        },
+        {
+          "term": "In-center hemodialysis",
+          "definition": "Dialysis performed at a clinic or hospital unit, where a machine filters the blood several times a week."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:21.300Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.17.26370823",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-21",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370823v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.17.26370823",
+      "title": "Quantifying Confounder Influence and Residual Genotype-Phenotype Associations in AMR",
+      "hook": "Bacterial resistance clues often disappear under closer checking",
+      "plain_summary": "A preprint found many gene-drug links in bacteria weakened after adjusting for other factors.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "antibiotic resistance",
+        "bacteria",
+        "genomics",
+        "statistics",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Of 3,350 gene-resistance links that first looked significant, about one in five (678) stayed significant in the same direction after adjustment. About three in four (75%) lost statistical significance."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed existing bacterial genome data from surveillance across six bacterial groups, 294 resistance genes and 55 antibiotics. They retested each link while adjusting for bacterial family lineage and other factors."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "A gene linked to resistance in raw data may look more important than it is. Checking results against shared ancestry and co-travelling genes helps avoid misleading conclusions about treatment."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. It shows how statistical support changes with the model used, not proof that a gene causes resistance."
+        }
+      ],
+      "caption": "Researchers built a tool called AMRsift to test whether links between bacterial genes and antibiotic resistance hold up. They analysed surveillance genome data from six bacterial groups, covering 142 bacteria-antibiotic pairs. Many links that looked significant at first lost significance once shared ancestry, co-carried genes and mobile DNA were accounted for. Only about one in five baseline links stayed significant in the same direction, and results varied widely between organisms. The authors frame these findings as describing how conclusions depend on model choice and sampling context within one registry. As a preprint, the work has not yet been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Lineage",
+          "definition": "A family line of bacteria descended from a common ancestor, so related strains often share genes for reasons unrelated to the gene being tested."
+        },
+        {
+          "term": "Confounder",
+          "definition": "An outside factor that is linked to both a gene and an outcome, which can create a false impression that the gene causes the outcome."
+        },
+        {
+          "term": "Genotype-phenotype association",
+          "definition": "A statistical link between a organism's genetic makeup (genotype) and its observable traits, such as whether it resists a drug (phenotype)."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:35.053Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.19.26370946",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-21",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.19.26370946v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.19.26370946",
+      "title": "Epiplexity for shrinkage and variable selection in clinical prediction models: a simulation and empirical study",
+      "hook": "A new way to build safer prediction models",
+      "plain_summary": "Researchers tested a new method for making medical prediction tools more reliable when they are built from small amounts of patient data.",
+      "emoji": "📊",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "prediction models",
+        "statistics",
+        "preprint",
+        "shrinkage",
+        "clinical prediction"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A new tuning method for prediction models did not clearly beat established methods. Its accuracy was similar to cross-validated ridge in most simulated scenarios, and it was better in only 4 of 16 compared scenarios."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a simulation study plus checks on six real datasets, including the GUSTO-I heart attack trial. Computers generated many fake patient groups, and models were built and tested on them, then in separate populations."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The number of outcome events per candidate predictor mattered more than which shrinkage method was chosen. Future doctors should expect that model accuracy depends heavily on sample size and on testing in the population where the tool will be used."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint that has not been peer reviewed. Results come mostly from simulations, and a calibration result close to 1 in one small sample does not guarantee the model is reliable."
+        }
+      ],
+      "caption": "This preprint tested a method called epiplexity for choosing how strongly to shrink coefficients in clinical prediction models. In many simulated scenarios it performed about the same as established methods such as cross-validated ridge, and it was not clearly better. The authors found that the number of events per candidate predictor had a bigger effect on model quality than the choice of shrinkage method. In several real datasets, calibration varied more between populations than between methods. The authors conclude that researchers should plan adequate sample sizes and validate models in the intended population. As a preprint, these findings have not yet undergone peer review.",
+      "key_terms": [
+        {
+          "term": "Shrinkage",
+          "definition": "A statistical adjustment that pulls model coefficients toward zero so the model is less likely to overfit small samples."
+        },
+        {
+          "term": "Calibration",
+          "definition": "How well a model's predicted risks match the risks that actually happen, such as predicted 20% matching about 20% of cases."
+        },
+        {
+          "term": "Events per predictor",
+          "definition": "The number of outcome events (such as deaths) divided by the number of candidate variables, a rough guide to whether a sample is large enough."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:30.584Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.17.26370822",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-21",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370822v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.17.26370822",
+      "title": "A wavelet-based R-peak detection algorithm for preterm infants",
+      "hook": "A faster heartbeat-spotting tool for premature babies",
+      "plain_summary": "Researchers built a quicker computer method that finds each heartbeat in premature babies' heart signals, and it worked well.",
+      "emoji": "👶",
+      "specialty": "Digital Health & AI",
+      "tags": [
+        "preterm infants",
+        "ECG",
+        "R-peak detection",
+        "neonatal monitoring",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A new computer method found heartbeats in premature babies' heart traces accurately and ran faster than 15 older methods. Accuracy was high in one group of babies and slightly lower in another."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers compared their new method with 15 published ones using heart recordings from 24 premature infants: 14 from one hospital in Australia and 10 from a public US database. They measured accuracy and processing speed."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Heart rate variability, a measure of how steady the heartbeat is, depends on spotting each beat correctly. Faster, accurate tools could help monitor fragile babies in real time."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not been peer reviewed. The sample was very small (24 babies), and the method has not yet been tested in routine clinical care."
+        }
+      ],
+      "caption": "Heart rate variability analysis relies on detecting each R-peak, the sharp upward spike of the heartbeat on an ECG trace. Established algorithms often perform worse and run slower on premature infants' signals, which limits real-time monitoring. Researchers developed a wavelet-based method called Halliday and compared it with 15 published algorithms using recordings from 14 infants at Westmead Hospital and 10 infants from the PICS database. Halliday reached an F1 score of 0.986 on the Westmead data and 0.924 on the PICS data, and processed signals substantially faster than the comparison methods. As a preprint that has not been peer reviewed, and with a small sample, these results need confirmation in larger studies.",
+      "key_terms": [
+        {
+          "term": "R-peak",
+          "definition": "The tallest sharp spike in each heartbeat on an ECG (electrical heart trace), used to time heartbeats."
+        },
+        {
+          "term": "ECG (electrocardiogram)",
+          "definition": "A recording of the heart's electrical activity, usually taken with sticky electrodes on the chest."
+        },
+        {
+          "term": "F1 score",
+          "definition": "A 0 to 1 accuracy measure that balances missed beats and falsely detected beats; closer to 1 is better."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:30.682Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.16.26370710",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-21",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370710v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.16.26370710",
+      "title": "GLP-1 receptor agonist initiation and psychiatric instability in borderline personality disorder: A propensity-matched cohort study",
+      "hook": "A weight-loss drug linked to fewer crises",
+      "plain_summary": "Early data suggest people with borderline personality disorder had fewer overdose and crisis episodes on this drug.",
+      "emoji": "🧠",
+      "specialty": "Psychiatry",
+      "tags": [
+        "borderline personality disorder",
+        "GLP-1",
+        "suicide risk",
+        "preprint",
+        "psychiatry",
+        "observational study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Within a year, about 9% of patients on this drug had a recorded suicide attempt or poisoning, versus about 13% on a comparison drug. That is roughly 30% lower odds. Suicide attempt codes alone showed no clear difference."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used a large US health-records network. About 2,400 adults starting this drug were statistically matched on 28 traits to about 2,400 adults starting a different diabetes drug. They then compared records over time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Borderline personality disorder has no approved medicine and carries high suicide risk. If confirmed, this could point to a new treatment direction. Future doctors should wait for controlled trial evidence before acting on it."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed. It shows an association, not proof the drug caused fewer crises. Patients may also have sought care differently, which can distort results."
+        }
+      ],
+      "caption": "This preprint studied adults with borderline personality disorder in a large US health-records database. Those starting a GLP-1 receptor agonist had lower rates of recorded suicide-related poisonings within a year than matched adults starting an SGLT2 inhibitor. The difference came mostly from intentional drug poisoning codes, not suicide attempt codes alone. Hospital visits and psychiatric evaluations were also lower in the drug group. A control condition, upper respiratory infection, showed differences in care-seeking that grew over time, so the results may partly reflect how often people visited doctors. Because the study is retrospective and not yet peer reviewed, it can only suggest an association that needs confirmation in controlled trials.",
+      "key_terms": [
+        {
+          "term": "Propensity matching",
+          "definition": "A statistical method that pairs people in two groups who have similar characteristics, to make the groups more comparable."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A measure comparing how likely an outcome is in one group versus another; below 1 means the outcome is less likely in the first group."
+        },
+        {
+          "term": "Negative control",
+          "definition": "An outcome that should not be affected by the treatment, used to check whether the study is picking up bias."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-23T12:49:35.589Z"
+    },
     {
       "id": "pubmed-43223638",
       "source": "PubMed",
@@ -16539,1183 +17722,6 @@
       "aiSummary": true,
       "model": "claude-haiku-5-5",
       "addedAt": "2026-12-08T17:21:06.830Z"
-    },
-    {
-      "id": "pubmed-43148584",
-      "source": "PubMed",
-      "journal": "The Lancet Global Health",
-      "country": "🌐",
-      "region": "Global health",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148584/",
-      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104123",
-      "title": "The effects of weaponising water, sanitation, and hygiene on communicable diseases.",
-      "hook": "How war damages water and spreads disease",
-      "plain_summary": "A review explains how attacks on clean water and toilets in conflicts help spread illness, especially to children.",
-      "emoji": "🚰",
-      "specialty": "Public Health",
-      "tags": [
-        "conflict",
-        "water and sanitation",
-        "infectious disease",
-        "humanitarian health",
-        "global health"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In armed conflicts, water, sanitation and hygiene services are often deliberately attacked, blocked or contaminated. This creates conditions where diseases such as cholera, typhoid and hepatitis spread easily."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a review article, not a new experiment. The authors examined how conflict parties target water and sanitation systems and how this links to diseases, drawing on existing evidence."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors may treat patients from conflict zones or displaced communities. Knowing that damaged water systems drive infection helps explain outbreaks and guides prevention and response."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a review of existing reports, so it cannot measure exact numbers of cases. It shows a strong link between conflict, water damage and disease, but the evidence is descriptive."
-        }
-      ],
-      "caption": "This Review examines how water, sanitation and hygiene services are weaponised in armed conflicts, including through attacks on infrastructure, intentional contamination, and denial of access. Such settings create conditions that favour the spread of diseases including cholera, typhoid, viral hepatitis, diarrhoeal illness, dysentery and skin conditions. Children, women and displaced people are often most affected. The authors link these conditions to illness and death, and call for accountability for such attacks, recognition of clean water and sanitation as a human right, and stronger protection of health and life. As a narrative review, it synthesises existing evidence rather than testing a new intervention.",
-      "key_terms": [
-        {
-          "term": "Weaponisation",
-          "definition": "Deliberately using something, such as water supplies, as a tool of harm during conflict."
-        },
-        {
-          "term": "Morbidity",
-          "definition": "The amount of illness in a population, such as how many people become sick."
-        },
-        {
-          "term": "Displaced populations",
-          "definition": "People forced to leave their homes, often by war, who may live in crowded or unsafe conditions."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:07.465Z"
-    },
-    {
-      "id": "pubmed-43149042",
-      "source": "PubMed",
-      "journal": "CMAJ",
-      "country": "🇨🇦",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149042/",
-      "doiUrl": "https://doi.org/10.1503/cmaj.251555",
-      "title": "The influence of the COVID-19 pandemic on hospital outcomes for medical patients with and without disabilities in Ontario, Canada.",
-      "hook": "Patients with disabilities fared worse in hospital",
-      "plain_summary": "In Ontario, the COVID pandemic hurt hospital outcomes for all patients, and disabled patients were consistently worse off.",
-      "emoji": "🏥",
-      "specialty": "General Medicine",
-      "tags": [
-        "COVID-19",
-        "disability",
-        "hospital care",
-        "Ontario",
-        "health equity",
-        "medical patients"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Deaths in hospital and ICU admissions rose during the pandemic. Patients with disabilities had higher death rates (9.7% vs 7.9%) and longer stays (12.0 vs 7.7 days) throughout."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A retrospective cohort study: researchers looked back at records of 639,518 non-COVID adult medical admissions at 16 Ontario hospitals, April 2016 to June 2021. Patients were grouped by disability using diagnosis codes, then compared with expected outcomes."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Medical patients with disabilities often need extra support in hospital. Knowing their higher risks helps future doctors spot gaps and push for better care, especially when hospitals are under strain."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is an observational study, so it shows an association, not proof that the pandemic or disability caused the differences. Disability was identified using diagnosis-based algorithms, which may miss some people."
-        }
-      ],
-      "caption": "This study looked at adult hospital patients admitted to medical wards at 16 Ontario hospitals with conditions other than COVID-19, comparing the period before the pandemic with the pandemic period. During the pandemic, in-hospital deaths and ICU admissions rose, and average hospital stays got shorter. Patients with physical, sensory, or cognitive disabilities had higher death and ICU rates and longer stays than patients without disabilities in both periods. The gap between the two groups did not grow during the pandemic, so the authors conclude the pandemic affected both groups similarly. The consistent differences still point to a need to improve care for patients with disabilities.",
-      "key_terms": [
-        {
-          "term": "Retrospective cohort study",
-          "definition": "A study that looks back at existing records of a group of people over time to compare outcomes between those with and without a factor."
-        },
-        {
-          "term": "Unplanned readmission",
-          "definition": "Being admitted to hospital again without a scheduled reason, usually within a set period such as 30 days after discharge."
-        },
-        {
-          "term": "Length of stay (LOS)",
-          "definition": "The number of days a patient stays in hospital during one admission."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:29.137Z"
-    },
-    {
-      "id": "pubmed-43150977",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Americas",
-      "country": "🌎",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43150977/",
-      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101707",
-      "title": "Policy innovations to address Mexico's growing obesogenic food environment: a policy structured review.",
-      "hook": "Mexico's food rules need much more work",
-      "plain_summary": "Researchers reviewed Mexico's food policies and found many gaps in how they are enforced and checked.",
-      "emoji": "🌽",
-      "specialty": "Public Health",
-      "tags": [
-        "obesity",
-        "food policy",
-        "Mexico",
-        "public health",
-        "nutrition"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Mexico has passed 32 national and 35 state food policies aimed at healthier eating. Most focus on what foods are available and how they are promoted, while affordability, quality, sustainability and convenience get far less attention."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a structured policy review: researchers gathered food policies and programmes up to January 2025 from databases, government sources, unpublished reports and public information requests. They then sorted each policy by the food environment areas it targets."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Obesity is a major health problem in Mexico, and the food around people shapes what they eat. Future doctors may be asked to support policies that make healthy choices easier for patients."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This review counted policies on paper, so it does not show whether they work. Many policies had little information about how they were enforced or evaluated."
-        }
-      ],
-      "caption": "Mexico has a high rate of obesity, partly driven by food surroundings that make unhealthy eating easy. Researchers reviewed national and state food policies up to January 2025 and found 32 national and 35 state-level policies. Most focused on food availability and promotion, with much less attention to affordability, quality, sustainability and convenience. Mexico has shown leadership with taxes on unhealthy products and front-of-pack warning labels. The authors call for stronger regulation, enforcement, evaluation and action across sectors.",
-      "key_terms": [
-        {
-          "term": "Obesogenic food environment",
-          "definition": "The surroundings, such as shops, prices, advertising and labels, that make it easy to eat in ways that lead to weight gain."
-        },
-        {
-          "term": "Structured policy review",
-          "definition": "A systematic search and comparison of existing policies, following a set method so the results can be checked and repeated."
-        },
-        {
-          "term": "Grey literature",
-          "definition": "Research and reports published outside standard journals, such as government documents or organisation reports."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:21.604Z"
-    },
-    {
-      "id": "pubmed-43150996",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Europe",
-      "country": "🇪🇺",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43150996/",
-      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101949",
-      "title": "Multidisciplinary robotic surgery programmes and unplanned conversion to open surgery (CONVERT): a prospective multicentre cohort study from PECROP-0002.",
-      "hook": "Hospitals with more robotic surgery teams may convert fewer operations",
-      "plain_summary": "A large French study suggests hospitals running robotic surgery across more specialties may need to switch to open surgery less often.",
-      "emoji": "🤖",
-      "specialty": "Surgery",
-      "tags": [
-        "robotic surgery",
-        "surgical outcomes",
-        "hospital organisation",
-        "France",
-        "cohort study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Robotic operations were switched to open surgery in about 3 in 100 cases. Hospitals using robots in three or more specialties had lower switch rates, though this link weakened after accounting for hospital differences."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A prospective cohort study followed about 5,500 adults having robotic surgery in 15 French hospitals from 2023 to 2025. Patients were tracked over time, not split into groups by chance, and the analysis compared hospitals by how many specialties used the robot."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Unplanned switches to open surgery were linked to more serious complications and more ICU stays. Future doctors should know that hospital setup, not only the surgeon, may influence how safely robotic operations go."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows an association, not proof that more specialties cause fewer switches. Hospital factors it did not measure may explain much of the result, so these are early findings needing further testing."
-        }
-      ],
-      "caption": "This prospective multicentre cohort study followed about 5,500 adults undergoing robotic surgery in urology, gynaecology, general and thoracic surgery across 15 French academic centres between 2023 and 2025. Unplanned conversion to open surgery occurred in 3.0% of procedures and was linked to higher rates of major complications (6.1% vs 2.7%) and ICU admission (7.3% vs 0.8%). Hospitals using robots in at least three specialties had lower conversion risk, and a urology programme was the strongest associated factor, although the three-specialty link lost statistical significance after accounting for differences between centres. The authors describe the findings as hypothesis-generating and say external validation is needed before any organisational targets can be recommended.",
-      "key_terms": [
-        {
-          "term": "Unplanned conversion",
-          "definition": "When a surgeon starts a keyhole or robotic operation but must switch to a larger open operation through a bigger cut during surgery."
-        },
-        {
-          "term": "Cohort study",
-          "definition": "A study that follows a group of people over time to see which outcomes develop, comparing those exposed to a factor with those who are not."
-        },
-        {
-          "term": "Multicentre",
-          "definition": "A study carried out across several hospitals or clinics at once, rather than in a single location."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:20.827Z"
-    },
-    {
-      "id": "pubmed-43149607",
-      "source": "PubMed",
-      "journal": "Signal Transduction and Targeted Therapy",
-      "country": "🇨🇳",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149607/",
-      "doiUrl": "https://doi.org/10.1038/s41392-026-03012-9",
-      "title": "Phase 1/2 studies of birelentinib (DZD8586), a novel LYN/BTK dual inhibitor, for relapsed or refractory chronic lymphocytic leukemia/small lymphocytic lymphoma.",
-      "hook": "A new pill for a common blood cancer",
-      "plain_summary": "An early trial suggests a new pill helped many patients whose cancer had stopped responding to treatment.",
-      "emoji": "🩸",
-      "specialty": "Oncology",
-      "tags": [
-        "blood cancer",
-        "leukemia",
-        "targeted therapy",
-        "clinical trial",
-        "drug resistance"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 7 in 10 patients (27 of 38 at the chosen dose) had a clear response to treatment. Responses also appeared in patients whose cancer had resisted other targeted drugs."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Two early-stage trials enrolled 64 patients with a blood cancer that had returned or stopped responding to treatment. Researchers first found a workable daily dose, then tracked results."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Some cancers beat current targeted pills by switching to backup pathways. This drug blocks two of these signals at once, offering a possible option. A larger trial comparing it with standard care is underway."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "These were small, early studies with no comparison group, and follow-up was about 11 months. Some subgroups had very few patients, so this shows promise, not proof it works better."
-        }
-      ],
-      "caption": "In two early-stage studies of 64 patients with a relapsed or treatment-resistant blood cancer, a new drug called birelentinib, which blocks two signaling proteins, produced a clear response in about 71% of patients given the chosen 50 mg daily dose. Responses appeared across patient groups, including those with resistance mutations and those who had prior targeted therapies. After a median follow-up of 11.2 months, the median progression-free survival was not yet reached, and about 62% of patients were alive without progression at nine months. The most common serious side effects were low neutrophil counts (35%) and pneumonia (14%), both grade 3 or higher, which were managed with supportive care. No drug-related major bleeding or atrial fibrillation was reported. A randomised phase 3 trial comparing the drug with standard treatment is still ongoing.",
-      "key_terms": [
-        {
-          "term": "Progression-free survival",
-          "definition": "The length of time a patient lives without the cancer getting worse. It is a common way to measure how well a treatment works."
-        },
-        {
-          "term": "Neutropenia",
-          "definition": "A low count of neutrophils, a type of white blood cell that fights infection, which raises the risk of infection."
-        },
-        {
-          "term": "Kinase inhibitor",
-          "definition": "A drug that blocks a kinase, an enzyme that switches cell signals on. Blocking it can slow the growth of cancer cells."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:28.184Z"
-    },
-    {
-      "id": "pubmed-43142282",
-      "source": "PubMed",
-      "journal": "Singapore Medical Journal",
-      "country": "🇸🇬",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142282/",
-      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2026-253",
-      "title": "Large-scale computed tomography zones for preoperative invasiveness prediction of pulmonary adenocarcinoma.",
-      "hook": "A scan tool that spots risky lung growths",
-      "plain_summary": "Researchers built a computer tool that reads lung scans to tell how aggressive a lung tumour is before surgery.",
-      "emoji": "🫁",
-      "specialty": "Respiratory Medicine",
-      "tags": [
-        "lung cancer",
-        "CT scan",
-        "radiomics",
-        "AI prediction",
-        "surgery planning"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "A computer model reading CT scans predicted how invasive lung adenocarcinoma was better than standard scan reading. It was accurate in test groups of patients."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers reviewed records of 2884 patients with confirmed lung adenocarcinoma, a common lung cancer. Patients were split into a training group, a internal check group and a separate outside group, and the model's predictions were compared with the lab results."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Knowing how aggressive a tumour is before surgery could help doctors decide how much lung to remove. The authors suggest the tool could support individual surgical planning."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a retrospective study, which looks back at existing records rather than testing the tool in a new trial. The model needs wider testing before it is used routinely."
-        }
-      ],
-      "caption": "Researchers developed a multimodal model that combines CT image features from inside and just around lung tumours with clinical details. In a large retrospective study of 2884 patients with lung adenocarcinoma, the model with a 1 mm margin around the tumour predicted invasiveness much better than clinical factors alone. Performance stayed strong across internal and external test groups, and calibration was reliable. The authors propose it as a reproducible preoperative tool, especially for pure ground-glass and part-solid nodules. Prospective validation would still be needed before routine clinical use.",
-      "key_terms": [
-        {
-          "term": "Adenocarcinoma",
-          "definition": "A type of cancer that starts in gland-like cells, and is the most common form of lung cancer."
-        },
-        {
-          "term": "Radiomics",
-          "definition": "Extracting many measurable features from medical images, such as texture and shape, and using them in computer models."
-        },
-        {
-          "term": "AUC (area under the ROC curve)",
-          "definition": "A score from 0 to 1 showing how well a test separates patients with and without the condition; 1 is perfect and 0.5 is no better than chance."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:34.591Z"
-    },
-    {
-      "id": "pubmed-43148557",
-      "source": "PubMed",
-      "journal": "Georgian Medical News",
-      "country": "🇬🇪",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148557/",
-      "doiUrl": null,
-      "title": "VICARIOUS TRAUMA AS A FACTOR IN PROFESSIONAL BURNOUT AMONG SOCIAL WORKERS AND PSYCHOLOGISTS.",
-      "hook": "Helping others can quietly wear you down",
-      "plain_summary": "A study found social workers feel more secondhand trauma and burnout than psychologists do.",
-      "emoji": "🫂",
-      "specialty": "Public Health",
-      "tags": [
-        "burnout",
-        "vicarious trauma",
-        "social workers",
-        "psychologists",
-        "mental health",
-        "workplace stress"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Social workers reported more vicarious trauma, meaning stress picked up from hearing clients' painful experiences, than psychologists did. The difference was moderate in size. Emotional exhaustion was also higher among social workers, but the gap was smaller."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers surveyed social workers and psychologists using standard questionnaires measuring secondhand trauma, burnout and quality of life. They also analysed interviews by grouping common themes. This was a survey-based comparison, not a trial where people were assigned treatments."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors often work alongside social workers and psychologists, and their stress affects the care patients receive. The authors suggest regular supervision and emotional support could help prevent burnout among helping professionals."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows an association, not proof that trauma exposure causes burnout. Results come from one set of professionals in one setting, so they may not apply everywhere."
-        }
-      ],
-      "caption": "This study looked at how secondhand trauma relates to burnout among social workers and psychologists. Social workers reported higher levels of vicarious trauma than psychologists, with a moderate difference, and their emotional exhaustion was also somewhat higher. The authors argue that vicarious trauma is a key factor contributing to burnout and recommend regular supervision, psycho-emotional support and preventive measures. The study used questionnaires, correlation analysis and interview themes, so it shows links rather than proof of cause. The findings suggest helping professionals need support to protect their own well-being.",
-      "key_terms": [
-        {
-          "term": "Vicarious trauma",
-          "definition": "Emotional distress that builds up when someone repeatedly hears about or witnesses other people's traumatic experiences."
-        },
-        {
-          "term": "Burnout",
-          "definition": "A state of long-term exhaustion, reduced motivation and detachment caused by ongoing work stress."
-        },
-        {
-          "term": "Effect size (Cohen's d)",
-          "definition": "A number showing how large a difference between two groups is; about 0.5 is moderate and 0.8 is large."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:34.433Z"
-    },
-    {
-      "id": "pubmed-43148583",
-      "source": "PubMed",
-      "journal": "The Lancet Global Health",
-      "country": "🌐",
-      "region": "Global health",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148583/",
-      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104132",
-      "title": "Effectiveness of the RTS,S/AS01E malaria vaccine under routine use in Ghana, Kenya, and Malawi: final results from the EPI-MAL-003 phase 4 cohort event-monitoring study.",
-      "hook": "Malaria vaccine tied to fewer sick African kids",
-      "plain_summary": "In three African countries, a malaria vaccine was linked to fewer child malaria cases and hospital visits.",
-      "emoji": "🦟",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "malaria",
-        "vaccines",
-        "children",
-        "Africa",
-        "real-world evidence",
-        "public health"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Children who got the vaccine had about 16% fewer malaria cases in the first period, and about 25% fewer malaria-related hospital admissions. Over two years after the last dose, the drop was smaller: about 8% fewer cases and 22% fewer admissions."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "About 41,600 children under 18 months in Ghana, Kenya and Malawi were followed during routine rollout. Areas that got the vaccine earlier were compared with areas that got it later. This was an observational study, not a randomised trial."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "These results come from everyday health services, not only trial conditions. Fewer hospital admissions and less anaemia (low red blood cell count) in hospitalised children matter for clinicians. You may see this vaccine in young patients."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows a link, not proof of cause, because children were not randomly assigned. Death rates were lower but not statistically significant. The vaccine's maker, GSK, funded the study."
-        }
-      ],
-      "caption": "This study followed children in Ghana, Kenya and Malawi as the RTS,S malaria vaccine was rolled out through routine health care. Vaccinated children had fewer malaria cases and fewer malaria-related hospital admissions than unvaccinated children in areas where the vaccine arrived later. The benefit on cases was smaller over the longer two-year window after the final dose. Anaemia was also less common among hospitalised children who were vaccinated. Deaths were lower too, but the difference was not statistically significant. Because this was an observational study funded by the vaccine's manufacturer, the findings suggest real-world benefit but do not prove cause and effect.",
-      "key_terms": [
-        {
-          "term": "Observational study",
-          "definition": "A study where researchers watch what happens to people without deciding who gets the treatment, so groups may differ in other ways."
-        },
-        {
-          "term": "Incidence rate ratio (IRR)",
-          "definition": "A comparison of how often an event happens in two groups over time. An IRR of 0.84 means about 16% fewer events in the vaccinated group."
-        },
-        {
-          "term": "Anaemia",
-          "definition": "A condition where the blood has too few healthy red blood cells, causing tiredness and pallor."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:41.674Z"
-    },
-    {
-      "id": "pubmed-43148163",
-      "source": "PubMed",
-      "journal": "Annals of Internal Medicine",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148163/",
-      "doiUrl": "https://doi.org/10.7326/ANNALS-26-02412",
-      "title": "Mortality Risk From Compound Heat and Fire-Attributable Air Pollution in the Contiguous United States.",
-      "hook": "Hot, smoky days may raise death risk",
-      "plain_summary": "Hot days with wildfire smoke appear to be linked to more deaths than either problem alone, based on US county records.",
-      "emoji": "🔥",
-      "specialty": "Public Health",
-      "tags": [
-        "wildfire smoke",
-        "extreme heat",
-        "air pollution",
-        "mortality",
-        "climate health"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "On days with wildfire smoke pollution, deaths rose slightly, about 4% for one pollutant and 3% for ozone. When heat and smoke happened together, the extra risk was higher still."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used death records from about 34.6 million deaths in 3103 US counties, from 2008 to 2020. They compared death counts on hot and smoky days with ordinary days, then combined county results."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Heat and wildfire smoke may often arrive together, so future doctors may see more patients affected by both. Public health plans may need to address these hazards jointly."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows a link between heat, smoke and deaths, not proof that they cause them. It also looked at populations, so it cannot tell any one person's risk."
-        }
-      ],
-      "caption": "This large US study looked at death records from 3103 counties between 2008 and 2020. It found that days with wildfire-related air pollution were linked to a small rise in short-term deaths. Days that were both hot and polluted by smoke were linked to a larger increase than smoke alone. The researchers estimate thousands of deaths each year could be associated with these combined conditions. The study is observational, so it shows association rather than direct cause, and it cannot guide individual decisions.",
-      "key_terms": [
-        {
-          "term": "Relative risk (RR)",
-          "definition": "How much more likely an outcome is in one group compared with another; 1.04 means about 4% higher risk."
-        },
-        {
-          "term": "Time series study",
-          "definition": "A study that tracks how daily changes in exposure, like heat or smoke, line up with daily changes in deaths over time."
-        },
-        {
-          "term": "PM2.5",
-          "definition": "Tiny airborne particles, 2.5 micrometres or smaller, that can enter the lungs and bloodstream."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:34.240Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.04.26369649",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-05",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369649v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369649",
-      "title": "Snakebite, care-seeking and antivenom use among women and men in Nigeria: Evidence from the 2024 Nigeria Demographic and Health Survey",
-      "hook": "Snakebites hit men and poorer rural Nigerians hardest",
-      "plain_summary": "A national survey in Nigeria found many snakebite victims never reach a clinic that can treat them.",
-      "emoji": "🐍",
-      "specialty": "Public Health",
-      "tags": [
-        "snakebite",
-        "Nigeria",
-        "public health",
-        "antivenom",
-        "health care access",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 1 in 150 adults reported a snakebite in the past year. Of 301 bitten people, about two in three sought help, but only 29% reached a health facility."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers analysed a large national household survey, the 2024 Nigeria Demographic and Health Survey. About 39,000 women and 12,000 men were asked whether they had been bitten in the past 12 months. This is a survey, not a trial."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Hospital records alone miss many snakebites, because many victims never reach care. Knowing who is bitten and where care breaks down helps plan where antivenom should be available."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Snakebites were self-reported, so memory and reporting errors are possible. The 78% antivenom figure is probably overstated. This shows links, not proof of cause, and it is a preprint not yet peer reviewed."
-        }
-      ],
-      "caption": "This preprint used a nationally representative household survey from Nigeria to estimate how often adults are bitten by snakes and what happens next. About 0.67% of adults reported a snakebite in the previous 12 months, with men, rural residents and poorer households more affected. Most victims who sought help did not reach a health facility, and only about 29% of all victims did. The authors suggest the main gap lies between deciding to seek help and reaching a place that can give antivenom. Because the data were self-reported and the study has not been peer reviewed, the findings should be treated as preliminary.",
-      "key_terms": [
-        {
-          "term": "Antivenom",
-          "definition": "A medicine made from antibodies that neutralises the toxins in snake venom and is given to snakebite victims."
-        },
-        {
-          "term": "Prevalence",
-          "definition": "The proportion of a population that has a condition or experience at a given point or period, such as being bitten in the past year."
-        },
-        {
-          "term": "Odds ratio",
-          "definition": "A measure comparing the odds of an outcome between two groups; a value of 2.6 means the odds are about 2.6 times higher in one group."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:51.987Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.03.26369594",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-05",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369594v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.03.26369594",
-      "title": "Amyloid PET Status Defined by Clinical Read versus Centiloid Quantitation: Discordance as an Indicator of Emergent Pathology",
-      "hook": "Why brain scans for Alzheimer's sometimes disagree",
-      "plain_summary": "Doctors read amyloid brain scans two ways, and the times they disagree may reveal early disease changes.",
-      "emoji": "🧠",
-      "specialty": "Neurology",
-      "tags": [
-        "Alzheimer's disease",
-        "brain imaging",
-        "amyloid PET",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 6% of brain scans gave different answers when read by eye versus measured by number. Scans that disagreed often showed early, low levels of amyloid, a protein linked to Alzheimer's."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers reviewed 1,852 brain scans from two Alzheimer's research studies. Experienced readers judged each scan by eye, and the scans were also scored with a numerical measure called centiloids."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Scans falling between clear positive and clear negative can be hard to classify. Future doctors should know a scan read as negative by eye may still show early changes worth monitoring."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, so it has not yet been checked by other experts. Only three disagreeing cases had autopsy results, so the findings are preliminary."
-        }
-      ],
-      "caption": "This preprint compared two ways of judging amyloid PET brain scans, one visual and one numerical, in 1,852 people from two Alzheimer's research studies. About 6% of scans were discordant, meaning the two methods disagreed. Women and carriers of the APOE-epsilon4 gene were more common among scans read as positive only by number. The authors suggest discordant scans may reflect amyloid build-up that is just starting, and that white matter brightness may cause false positive measurements. Because the study has not been peer reviewed and autopsy data were limited, the conclusions remain preliminary.",
-      "key_terms": [
-        {
-          "term": "Centiloid",
-          "definition": "A standard 0-100 scale that converts amyloid PET scan brightness into a comparable number."
-        },
-        {
-          "term": "Amyloid PET",
-          "definition": "A brain scan that uses a tracer to detect amyloid, a protein that builds up in Alzheimer's disease."
-        },
-        {
-          "term": "APOE-epsilon4",
-          "definition": "A gene variant that raises a person's risk of developing Alzheimer's disease."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:46.953Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.05.26369693",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-05",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369693v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.05.26369693",
-      "title": "Non-invasive ultrasound modulation of the somato-cognitive action network reduces chronic pain",
-      "hook": "A gentle ultrasound may ease long-term pain",
-      "plain_summary": "Scientists used targeted ultrasound on a brain area to reduce chronic pain in 29 people.",
-      "emoji": "🧠",
-      "specialty": "Neurology",
-      "tags": [
-        "chronic pain",
-        "focused ultrasound",
-        "neuromodulation",
-        "thalamus",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Focused ultrasound aimed at a deep brain hub eased chronic pain faster and more than aiming at a nearby area. In the study, pain relief lasted up to four days."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers treated 29 people with chronic pain using low-intensity focused ultrasound, a sound-wave beam aimed through the skull. They compared two brain targets and tracked pain, brain waves (EEG) and brain scans (fMRI)."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "The results point to a specific brain circuit, the SCAN network and the thalamus, as a possible new target for pain treatments. A drop in certain brain waves may also help show whether the target was reached."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, so it has not yet been peer reviewed, and the group was small. The link between this brain circuit and pain relief is likely, but not proven."
-        }
-      ],
-      "caption": "Researchers tested low-intensity focused ultrasound, a non-invasive beam of sound waves, on a brain hub called the centromedian thalamus in 29 people with chronic pain. Stimulating this target reduced pain faster and more than stimulating a nearby thalamic area, and the benefit lasted up to four days. The effect was larger for nociceptive pain, which comes from tissue damage, and for pain present for less than 25 years. Brain-wave and brain-scan changes tracked the pain relief, suggesting the effect may run through a motor-related network called SCAN. Because this is an unreviewed preprint with a small sample, the findings are promising but need larger confirmatory studies.",
-      "key_terms": [
-        {
-          "term": "Low-intensity focused ultrasound (LIFU)",
-          "definition": "A method that uses a focused, low-power sound-wave beam to gently affect a small area of the brain without surgery."
-        },
-        {
-          "term": "Thalamus",
-          "definition": "A deep brain structure that relays sensory and motor signals between other brain regions and the cortex."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:51.311Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.03.26369567",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-05",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369567v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.03.26369567",
-      "title": "Dissecting complex distributional genetic effects with the Genomic Method of Quantiles",
-      "hook": "Genes may affect more than just averages",
-      "plain_summary": "Scientists built a new method to find hidden gene effects that simple averages miss, using large genetic datasets.",
-      "emoji": "🧬",
-      "specialty": "Genetics",
-      "tags": [
-        "genetics",
-        "GWAS",
-        "UK Biobank",
-        "preprint",
-        "statistics"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Standard gene studies only check how a gene shifts a trait's average. This new method looks at the whole spread of values and finds extra gene effects hidden behind that average, such as links to liver health, smoking and blood sugar."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers analysed genetic and trait data from the UK Biobank, a large research database, across 21 traits. They used a computer method called quantile analysis, which examines different points across the full range of each trait. This was a computational study, not a trial in patients."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors may see that one gene can act differently depending on sex, lifestyle or a hidden condition. Looking beyond averages could help explain why some people respond differently to the same disease or treatment."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, so it has not yet been peer reviewed. The method finds patterns linked to genes; it does not prove what causes them or show that they will work in clinical care."
-        }
-      ],
-      "caption": "Most genetic studies only look at the average value of a trait, which can hide important differences. The researchers created the Genomic Method of Quantiles (G-MoQ), a fast tool that examines the full spread of trait values in one analysis. Using UK Biobank data, they found extra gene effects linked to liver disease, body fat, sex differences, smoking and diabetes-related states. The method is scale-free, meaning it is not thrown off by how a measurement is transformed. As a medRxiv preprint, the findings have not yet been peer reviewed, so they should be treated as early results.",
-      "key_terms": [
-        {
-          "term": "Genome-wide association study (GWAS)",
-          "definition": "A study scanning the whole genome to find genetic variants statistically linked to a trait or disease."
-        },
-        {
-          "term": "Quantile",
-          "definition": "A value that splits a set of data into equal parts, such as the median, which is the middle value."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:46.432Z"
-    },
-    {
-      "id": "pubmed-43146459",
-      "source": "PubMed",
-      "journal": "Circulation",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146459/",
-      "doiUrl": "https://doi.org/10.1161/CIR.0000000000001487",
-      "title": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management: A Scientific Statement From the American Heart Association.",
-      "hook": "Spotting hidden heart inflammation needs several scans",
-      "plain_summary": "Experts explain how combining several heart scans can better detect and track hidden inflammation.",
-      "emoji": "🫀",
-      "specialty": "Cardiology",
-      "tags": [
-        "heart inflammation",
-        "cardiac imaging",
-        "expert statement",
-        "diagnosis",
-        "heart failure"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Heart inflammation can come from many causes, and no single scan captures it fully. Combining several imaging methods gives a clearer picture of the injury and its effects."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is an American Heart Association scientific statement, not a single trial. Expert writers reviewed existing evidence and reached consensus on how to combine imaging methods."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Heart inflammation can cause scarring, rhythm problems and heart failure, but symptoms are often vague. Better diagnosis helps doctors judge risk and track how the disease changes over time."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is expert guidance summarising existing evidence, not new patient data. It sets out principles rather than proving that any one test or treatment works better."
-        }
-      ],
-      "caption": "This American Heart Association scientific statement looks at immune-mediated myocardial inflammation, meaning inflammation of the heart muscle driven by the immune system. Heart inflammation can result from autoimmune, infectious, ischaemic, haemodynamic and toxic causes, and it contributes to scarring, arrhythmias and heart failure. Diagnosis is difficult because symptoms are nonspecific and blood markers are not very specific. The authors recommend combining several imaging techniques, each measuring different features such as structure, function, tissue changes and inflammatory activity. In selected patients, a small heart muscle biopsy may still be needed for a definitive diagnosis. The statement offers guiding principles rather than new trial results.",
-      "key_terms": [
-        {
-          "term": "Myocardial inflammation",
-          "definition": "Inflammation of the heart muscle, which can damage cells and lead to scarring and weakened pumping."
-        },
-        {
-          "term": "Multimodality imaging",
-          "definition": "Using several different scanning methods together so each one's strengths cover the others' gaps."
-        },
-        {
-          "term": "Endomyocardial biopsy",
-          "definition": "A procedure that takes a tiny sample of heart muscle, usually through a vein, for examination under a microscope."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:18.980Z"
-    },
-    {
-      "id": "pubmed-43147080",
-      "source": "PubMed",
-      "journal": "Polish Archives of Internal Medicine",
-      "country": "🇵🇱",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43147080/",
-      "doiUrl": "https://doi.org/10.20452/pamw.17472",
-      "title": "Mitral regurgitation: recent advances in management.",
-      "hook": "A leaky heart valve: newer treatment options",
-      "plain_summary": "This review explains how doctors now choose treatments for a heart valve that lets blood flow backward.",
-      "emoji": "🫀",
-      "specialty": "Cardiology",
-      "tags": [
-        "heart valve",
-        "mitral regurgitation",
-        "cardiology",
-        "valve repair",
-        "heart failure"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Doctors now treat leaky heart valves more individually, based on the cause and type of leak. Surgical repair is still preferred when patients are fit enough, and a catheter-based clip repair is an option for those at higher surgical risk."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a review article, not a single experiment. The authors summarized recent research, guidelines and newer devices on managing mitral regurgitation, a condition where the mitral valve lets blood leak backward into the heart's upper chamber."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Mitral regurgitation is common, and its treatment is changing fast. Future doctors need to know how to match the leak's cause to the right option, including timing and team-based decisions."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This review does not add new patient numbers, so it cannot prove which treatment works best. Several questions, including the best approach for atrial-type leaks, remain unresolved."
-        }
-      ],
-      "caption": "This review summarizes recent progress in treating mitral regurgitation, a common heart valve problem in which blood leaks backward through the mitral valve. Care has shifted from simply grading how severe the leak is toward identifying its underlying type and choosing the timing and method of treatment. For primary leaks caused by a problem in the valve itself, surgical repair remains the preferred option in patients who can safely undergo surgery. For secondary leaks, where the valve is damaged by changes in the heart muscle or its chambers, optimized medicines and devices remain the foundation, with a catheter-based repair an option for selected patients. The authors also highlight that atrial-type leaks and some valve anatomies still lack well-established treatments.",
-      "key_terms": [
-        {
-          "term": "Mitral regurgitation",
-          "definition": "A condition in which the mitral valve, between the heart's upper and lower left chambers, does not close fully, so blood leaks backward."
-        },
-        {
-          "term": "Transcatheter edge-to-edge repair",
-          "definition": "A catheter-based procedure, inserted through a blood vessel, that clips the two valve leaflets together to reduce the leak without open surgery."
-        },
-        {
-          "term": "Heart Team",
-          "definition": "A multidisciplinary group of specialists, such as cardiologists and surgeons, who decide together on the best treatment for a patient."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:17.037Z"
-    },
-    {
-      "id": "pubmed-43145111",
-      "source": "PubMed",
-      "journal": "Signal Transduction and Targeted Therapy",
-      "country": "🇨🇳",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43145111/",
-      "doiUrl": "https://doi.org/10.1038/s41392-026-03139-9",
-      "title": "Dual-adjuvant lipid nanoparticle vaccine elicits potent antitumor immunity in prostate cancer.",
-      "hook": "A new vaccine shrank prostate tumors in mice",
-      "plain_summary": "Scientists built a tiny fat-bubble vaccine that trained immune cells to attack prostate cancer in mice.",
-      "emoji": "🧬",
-      "specialty": "Oncology",
-      "tags": [
-        "prostate cancer",
-        "cancer vaccine",
-        "nanoparticles",
-        "immunotherapy",
-        "mouse study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In mice with prostate cancer, the vaccine made tumors disappear completely in about 60% of them. Mice that later got new tumor cells were protected."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a laboratory study in mice with prostate tumors. The team built a tiny fat-particle vaccine carrying two immune boosters and cancer-linked targets, then compared it with standard particles."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "It shows one design approach, combining two immune signals on one particle, may help the body fight cancer more strongly. Future doctors may see similar vaccines tested in people."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was done in mice, not people, so results may not carry over. Mouse studies are an early step, and human safety and benefit still need proof in clinical trials."
-        }
-      ],
-      "caption": "Researchers tested a new lipid nanoparticle vaccine against prostate cancer in mice. The vaccine carried two immune-activating signals and prostate cancer targets, and it was more effective than conventional particles at reaching lymph nodes and activating dendritic cells. In about 60% of treated mice, tumors disappeared completely, and the mice showed lasting immune memory that protected them from new tumor challenges. The authors reported high biosafety and identified expanded antitumor T-cell clones. Because all findings come from animal experiments, human testing is needed before any clinical conclusions.",
-      "key_terms": [
-        {
-          "term": "Dendritic cells",
-          "definition": "Immune cells that capture substances from the body or tumors and display them to T cells to start an immune response."
-        },
-        {
-          "term": "Th1 polarization",
-          "definition": "A shift of helper T cells toward a Th1 pattern, which mainly drives attacks against cancer and viruses inside cells."
-        },
-        {
-          "term": "Lymph node",
-          "definition": "A small bean-shaped organ in the immune system where immune cells gather and learn to recognize threats."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:16.682Z"
-    },
-    {
-      "id": "pubmed-43142289",
-      "source": "PubMed",
-      "journal": "Singapore Medical Journal",
-      "country": "🇸🇬",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142289/",
-      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2026-015",
-      "title": "Trends in GPFirst referral patterns and appropriateness: a ten-year retrospective observational study in Singapore.",
-      "hook": "Referred emergency room visits doubled, mostly appropriate",
-      "plain_summary": "A Singapore hospital tracked family doctor-referred emergency visits over ten years; most were appropriate, though inappropriate ones crept up.",
-      "emoji": "🏥",
-      "specialty": "Public Health",
-      "tags": [
-        "emergency care",
-        "primary care",
-        "referrals",
-        "Singapore",
-        "health services"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Referrals from family doctors to one Singapore emergency room nearly doubled from 2014 to 2024. Inappropriate referrals stayed under 5%, but rose from about 2% to over 3.5% by 2024."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers reviewed past records of 60,484 referrals to Changi General Hospital's emergency room from 2014 to 2024. Whether each visit was appropriate was judged using set criteria about tests, procedures and what happened next."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "The GPFirst scheme aims to keep minor cases out of emergency care. The patterns point to where doctors need clearer referral guidance, such as for younger patients and less experienced family doctors."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is one hospital's records, so it shows links, not proof of cause. Age, diagnosis and doctor experience were associated with inappropriate referrals, but the study does not show they caused them."
-        }
-      ],
-      "caption": "This retrospective study looked at 60,484 GPFirst referrals to Changi General Hospital's emergency department between 2014 and 2024. GPFirst is a Singapore programme that asks patients with mild or non-emergency problems to see a family doctor before going to the emergency department. Referral volume nearly doubled over the decade, and the share judged inappropriate rose from about 2% to over 3.5% by 2024, though it stayed below 5% overall. Younger patients, those referred by doctors with five or fewer years of practice, certain diagnosis groups such as injuries and infections, and referrals after July 2023 were associated with higher odds of inappropriate referral. Because this is an observational study at a single hospital, the findings show associations rather than causes.",
-      "key_terms": [
-        {
-          "term": "Retrospective observational study",
-          "definition": "A study that looks back at existing records to see what happened, without assigning treatments to patients."
-        },
-        {
-          "term": "Adjusted odds ratio (aOR)",
-          "definition": "A measure of how much more or less likely an outcome is for one group than another, after accounting for other factors. A value above 1 means higher odds."
-        },
-        {
-          "term": "Multivariable logistic regression",
-          "definition": "A statistical method that tests several factors at once to see which are linked to a yes-or-no outcome, such as an inappropriate referral."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:22.354Z"
-    },
-    {
-      "id": "pubmed-43143604",
-      "source": "PubMed",
-      "journal": "Annals of Saudi Medicine",
-      "country": "🇸🇦",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143604/",
-      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.469",
-      "title": "Assessment of clinical coding accuracy and associated factors in Ministry of National Guard Health Affairs Hospitals, Saudi Arabia.",
-      "hook": "Hospital bills and records are often coded wrong",
-      "plain_summary": "Hospitals in Saudi Arabia checked whether patient records were coded correctly, and many were not, mostly missing details.",
-      "emoji": "🏥",
-      "specialty": "Public Health",
-      "tags": [
-        "clinical coding",
-        "medical records",
-        "hospital quality",
-        "Saudi Arabia",
-        "health data"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Only about half of the hospital records (52%) were coded correctly. Most errors were missing diagnoses or procedures, not wrong ones. Coders certified by the Saudi health specialties commission did better."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A cross-sectional audit: researchers looked at one snapshot of 375 inpatient records from five hospitals over five months. Experts re-coded each record independently and compared the results."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Codes drive hospital payments, disease tracking and resource planning. Future doctors often write the diagnoses that coders use, so clear documentation helps the whole system."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Coder education and experience overlapped, so the study cannot tell which one made the difference. It shows an association, not proof that certification alone improves accuracy."
-        }
-      ],
-      "caption": "Researchers audited 375 inpatient records from five tertiary hospitals run by the Ministry of National Guard Health Affairs in Saudi Arabia. Only 52% of records were coded fully correctly, meaning every principal diagnosis, secondary diagnosis and procedure matched the audit. Most errors were omissions, with missing secondary diagnoses and procedures being the most common. Coders certified by the Saudi Commission for Health Specialties had higher odds of correct coding, even after adjusting for specialty. Because education and experience could not be separated, the authors suggest certification may be one contributing factor rather than the main one.",
-      "key_terms": [
-        {
-          "term": "Clinical coding",
-          "definition": "Turning a patient's diagnoses and procedures into standard codes used for billing, records and statistics."
-        },
-        {
-          "term": "Cross-sectional study",
-          "definition": "A study that measures a group at one point in time, so it can show links but not cause and effect."
-        },
-        {
-          "term": "Odds ratio",
-          "definition": "A measure of how much more (or less) likely an outcome is in one group compared with another."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:26.763Z"
-    },
-    {
-      "id": "pubmed-43137948",
-      "source": "PubMed",
-      "journal": "JAMA Network Open",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43137948/",
-      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.47291",
-      "title": "Prescription Opioid Continuation, Tapering, or Buprenorphine Switching and Pain Intensity Among US Veterans.",
-      "hook": "Switching off long-term opioids may slightly ease pain",
-      "plain_summary": "Veterans on long-term opioids who switched or tapered later reported slightly less pain than those who stayed on them.",
-      "emoji": "💊",
-      "specialty": "Pharmacology",
-      "tags": [
-        "opioids",
-        "chronic pain",
-        "buprenorphine",
-        "veterans",
-        "pain management",
-        "deprescribing"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Veterans who switched to buprenorphine had a small drop in pain scores (-0.62 points) after 12 to 18 months. Tapering gave a smaller drop, and those who kept taking opioids changed very little."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "3,746 US veterans on long-term opioid pain medicine were tracked using health records from 2014 to 2021. Researchers used target trial emulation: they copied the design of a randomised trial using existing records, rather than running a new trial."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Many people on long-term opioids are at risk of harm. These results suggest tapering or switching may not worsen pain and might slightly help, which future doctors will need to discuss carefully with each patient."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was an observational study using records, so it shows an association, not proof that switching caused the pain change. Pain was self-reported, and the improvements were small."
-        }
-      ],
-      "caption": "This study compared three approaches for veterans at higher risk of opioid-related harm: continuing full-strength opioids, slowly tapering them, or switching to buprenorphine. Pain was rated by patients on a numeric scale over 18 months. Switching to buprenorphine showed the largest improvement, followed by tapering, while continuing opioids showed almost no change. Early differences were not statistically clear and only appeared after 12 months. Because the study used electronic health records and a target trial design, it can suggest links but cannot prove cause and effect. Clinicians should still weigh these small pain changes against individual patient needs.",
-      "key_terms": [
-        {
-          "term": "Buprenorphine",
-          "definition": "A medicine that partly activates opioid receptors, used for pain and opioid dependence; it is a partial agonist."
-        },
-        {
-          "term": "Full agonist opioid",
-          "definition": "A strong opioid, such as morphine, that fully activates opioid receptors in the brain and body."
-        },
-        {
-          "term": "Target trial emulation",
-          "definition": "Analysing existing patient records in a way that mimics the design of a randomised controlled trial."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:32.451Z"
-    },
-    {
-      "id": "pubmed-43146916",
-      "source": "PubMed",
-      "journal": "Annals of Medicine",
-      "country": "🇫🇮",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146916/",
-      "doiUrl": "https://doi.org/10.1080/07853890.2026.2772141",
-      "title": "Venetoclax-azacitidine-cytarabine (VAA) overcomes VA resistance in selected subtypes with superior efficacy and comparable safety in newly diagnosed AML receiving lower-intensity induction: a multicenter real-world study.",
-      "hook": "A new three-drug mix for leukemia patients",
-      "plain_summary": "Adding an old, low-dose chemo drug to a gentler leukemia treatment seemed to help patients get into remission more often.",
-      "emoji": "🩸",
-      "specialty": "Hematology",
-      "tags": [
-        "leukemia",
-        "AML",
-        "venetoclax",
-        "azacitidine",
-        "cytarabine",
-        "real-world study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Patients given three drugs together were more often in remission (about 87% vs 69%). Their survival looked longer, but the study was not designed to prove that difference."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a retrospective study, meaning doctors looked back at patient records from several hospitals. Patients were matched by age and compared: 67 got the three-drug mix and 137 got the two-drug mix."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Acute myeloid leukemia is a blood cancer, and many older patients cannot handle intensive chemo. This suggests a gentler option may work better for some of them, and it did not seem to add serious side effects."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Patients were not randomly assigned, so other differences could explain the results. Results also varied by genetic subtype, and some subgroup findings were exploratory only."
-        }
-      ],
-      "caption": "This real-world study compared two gentler treatment combinations for newly diagnosed acute myeloid leukemia, a blood cancer, in patients too frail for intensive chemotherapy. Researchers matched 67 patients who received three drugs with 137 who received two. The three-drug group more often reached complete remission, 86.6% versus 69.3%, with side effects that looked similar. Survival appeared longer, but the median survival was not reached in the three-drug group, and the difference is from a retrospective review. The authors suggest the approach may help certain genetic subsets, though these subgroup results need confirmation in larger, randomised studies.",
-      "key_terms": [
-        {
-          "term": "Retrospective study",
-          "definition": "A study that looks back at existing medical records rather than following patients forward from the start."
-        },
-        {
-          "term": "Complete remission",
-          "definition": "When signs of leukemia are no longer detectable in blood and bone marrow tests after treatment."
-        },
-        {
-          "term": "Propensity score matching",
-          "definition": "A statistical method that pairs patients with similar characteristics across treatment groups to make comparisons fairer."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-07T17:44:27.260Z"
     }
   ]
 }
