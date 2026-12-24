@@ -1,6 +1,959 @@
 {
-  "updated": "2026-12-23T12:49:35.589Z",
+  "updated": "2026-12-24T12:54:31.289Z",
   "items": [
+    {
+      "id": "pubmed-43234354",
+      "source": "PubMed",
+      "journal": "Gastroenterology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234354/",
+      "doiUrl": "https://doi.org/10.1053/j.gastro.2026.11.029",
+      "title": "Impact of Organized Colorectal Cancer Screening on Cancer Incidence and Mortality Disparities by Sex and Race/Ethnicity.",
+      "hook": "A simple test cut colon cancer deaths nearly in half",
+      "plain_summary": "A large health system mailed yearly home stool tests, and colon cancer deaths later dropped sharply across groups.",
+      "emoji": "🩺",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "colorectal cancer",
+        "cancer screening",
+        "health disparities",
+        "stool test",
+        "population health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "After a yearly home stool test program started, screening roughly doubled, from 35% to 80%. Colon cancer deaths fell about 45% (a 45.5% drop) over the study period."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective cohort study: researchers looked back at records of over 1.1 million adults in two community health systems from 2000 to 2019, comparing before and after the program began in 2006."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Organized outreach, not just available tests, may get more people screened. Future doctors may help set up reminders and outreach so screening reaches patients who would otherwise be missed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was not a randomised trial, so it shows an association, not proof the program caused the drop. Other changes over time could also have contributed."
+        }
+      ],
+      "caption": "Researchers studied over 1.1 million adults in two community health systems from 2000 to 2019. In 2006 the systems began sending yearly fecal immunochemical tests, a home stool test that checks for hidden blood. Screening uptake rose from 35.4% in 2005 to 79.9% in 2019. Colon cancer deaths fell by about 45% overall, with similar drops for men, women, and major racial and ethnic groups. Because this was an observational study, it shows a strong association rather than proof that the program alone caused these changes.",
+      "key_terms": [
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows or reviews a defined group of people over time to see who develops an outcome and why."
+        },
+        {
+          "term": "Fecal immunochemical test (FIT)",
+          "definition": "A home stool test that detects tiny amounts of blood that can signal colon cancer or polyps."
+        },
+        {
+          "term": "Incidence",
+          "definition": "The number of new cases of a disease that appear in a population during a set period of time."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:03.525Z"
+    },
+    {
+      "id": "pubmed-43236098",
+      "source": "PubMed",
+      "journal": "The Lancet Regional Health – Europe",
+      "country": "🇪🇺",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236098/",
+      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101881",
+      "title": "GLP-1 receptor agonist discontinuation and cardiovascular events and all-cause mortality in people with type 2 diabetes: a retrospective cohort study.",
+      "hook": "Stopping diabetes drug linked to more heart attacks",
+      "plain_summary": "Patients who stopped a diabetes medicine had more heart attacks, strokes and deaths in an Italian study.",
+      "emoji": "💊",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "type 2 diabetes",
+        "heart health",
+        "observational study",
+        "medication stopping",
+        "Italy"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People who stopped treatment had about twice the rate of heart attacks, strokes or death. Deaths from any cause were about 4.7 times as high."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Past records from 301 Italian diabetes clinics were compared. 80,302 adults with type 2 diabetes starting the drug were split into those who stopped and those who continued, then matched for similarity."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many patients stop these medicines, so future doctors should plan follow-up carefully and discuss stopping with patients before it happens."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is an observational study: it shows an association, not proof that stopping caused the problems. Patients who stopped may have differed in health in ways the study could not fully measure."
+        }
+      ],
+      "caption": "This retrospective cohort study looked at records from 301 diabetes clinics in Italy, covering 2004 to 2024. It included adults with type 2 diabetes and no prior heart disease who had started a GLP-1 receptor agonist, a class of diabetes and weight-loss medicine. People who stopped treatment had about twice the rate of the combined outcome of heart attack, stroke or death, and about 4.7 times the rate of death from any cause, compared with those who continued. The authors matched the two groups to make them more comparable, but the study cannot prove that stopping the drug directly caused these outcomes. Future prospective studies and trials are needed to confirm the findings.",
+      "key_terms": [
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing medical records to compare groups of people over time, rather than assigning treatments."
+        },
+        {
+          "term": "Propensity score matching",
+          "definition": "A statistical method that pairs people with similar characteristics across groups so the comparison is fairer."
+        },
+        {
+          "term": "Composite endpoint",
+          "definition": "A single outcome made by combining several events, here heart attack, stroke or death, counted together."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:11.339Z"
+    },
+    {
+      "id": "pubmed-43234843",
+      "source": "PubMed",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "country": "🇨🇳",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234843/",
+      "doiUrl": "https://doi.org/10.1038/s41392-026-02893-0",
+      "title": "Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem.",
+      "hook": "Diabetes may make bowel cancer behave worse",
+      "plain_summary": "Researchers looked at bowel tumours in people with and without type 2 diabetes to see how diabetes changes the tumour's surroundings.",
+      "emoji": "🧬",
+      "specialty": "Oncology",
+      "tags": [
+        "colorectal cancer",
+        "type 2 diabetes",
+        "tumour microenvironment",
+        "single-cell sequencing",
+        "proteomics"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Bowel cancers in people with type 2 diabetes were linked to shorter disease-free survival, meaning the cancer returned or progressed sooner. The tumours also showed changes in scar-forming cells, blood vessels and immune cells."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers compared bowel cancer tissue from patients with and without diabetes, using protein analysis, single-cell sequencing and staining. They also checked outcomes in a separate group of tumour samples. This was a lab and tissue study, not a trial."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Diabetes may reshape the tumour's environment, not just the cancer cells. The study points to possible targets, such as the TGF-β signalling pathway, that future doctors may want to test in patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that diabetes causes the cancer to worsen. The sample sizes and follow-up are limited, and the proposed targets still need testing in prospective studies."
+        }
+      ],
+      "caption": "This laboratory and tissue study compared bowel cancers in people with and without type 2 diabetes. Tumours from people with diabetes had shorter disease-free survival in a separate tissue cohort. Using protein analysis and single-cell sequencing, the researchers found diabetes-linked changes in cancer cell metabolism, scar-forming fibroblasts, blood vessel cells and immune cells. They highlighted a TGF-β and MPZL1 signalling network as a possible therapeutic target. The findings are associative and require prospective validation before any clinical conclusions.",
+      "key_terms": [
+        {
+          "term": "Disease-free survival",
+          "definition": "The length of time after treatment that a patient remains free of detectable cancer."
+        },
+        {
+          "term": "Single-cell RNA sequencing",
+          "definition": "A method that measures which genes are active in each individual cell, revealing different cell types within a tumour."
+        },
+        {
+          "term": "Tumour microenvironment",
+          "definition": "The surrounding cells, blood vessels, and immune cells that interact with a tumour and influence its growth."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:03.673Z"
+    },
+    {
+      "id": "pubmed-43236738",
+      "source": "PubMed",
+      "journal": "Qatar Medical Journal",
+      "country": "🇶🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236738/",
+      "doiUrl": "https://doi.org/10.5339/qmj.2026.76",
+      "title": "Interplay among early renal decline, apolipoprotein B, and systemic inflammation in cardiovascular risk stratification among hypertensive Kazakh adults.",
+      "hook": "Weaker kidney filtering may signal higher heart risk",
+      "plain_summary": "A study of 704 Kazakh adults with high blood pressure linked weaker kidney filtering to higher heart risk.",
+      "emoji": "🫘",
+      "specialty": "Cardiology",
+      "tags": [
+        "kidney health",
+        "heart risk",
+        "high blood pressure",
+        "cholesterol",
+        "cardiovascular risk",
+        "Kazakhstan",
+        "cross-sectional study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People whose kidneys filtered less well tended to have higher predicted heart disease risk. Men had about ten times the odds of being classed as high risk (odds ratio 10.15)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed 704 adults aged 25 to 75 with high blood pressure but no known heart disease or diabetes. It was a cross-sectional study: a snapshot of blood tests and risk scores at one point in time."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Kidney function may be an early warning sign that heart risk is rising, even before serious kidney disease. Blood fat particles (apoB) also added independent risk, so they may be worth measuring in routine care."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that kidney decline causes heart risk. It comes from one snapshot in one population, so it needs confirmation in other studies."
+        }
+      ],
+      "caption": "This cross-sectional study examined 704 hypertensive Kazakh adults without known heart disease or diabetes. Lower kidney filtration, estimated by eGFR, was linked to higher predicted cardiovascular risk, with the link becoming stronger below roughly 60 to 90 mL/min/1.73 m2. Men had much higher odds of high-risk classification, and higher apolipoprotein B was independently associated with risk. The authors suggest gender-sensitive screening and combined eGFR and apoB assessment in hypertension care. Because the design captures one point in time, these results show association rather than cause and effect.",
+      "key_terms": [
+        {
+          "term": "eGFR (estimated glomerular filtration rate)",
+          "definition": "A blood-test estimate of how well the kidneys filter waste from the blood. Lower numbers suggest weaker kidney function."
+        },
+        {
+          "term": "Apolipoprotein B (apoB)",
+          "definition": "A protein on the surface of fat particles such as LDL that carries cholesterol through the blood and can build up in artery walls."
+        },
+        {
+          "term": "Cross-sectional study",
+          "definition": "A study that measures people at a single point in time. It can show links between factors but cannot prove which one caused the other."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:08.703Z"
+    },
+    {
+      "id": "pubmed-43233283",
+      "source": "PubMed",
+      "journal": "Science Translational Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233283/",
+      "doiUrl": "https://doi.org/10.1126/scitranslmed.aeb6273",
+      "title": "Repurposing human mitochondrial translation components enables oral control of gene and cell therapies via a noncanonical amino acid.",
+      "hook": "A pill could switch gene therapies on and off",
+      "plain_summary": "Scientists built a human-made switch that a daily oral dose can turn on in mice, controlling treatments.",
+      "emoji": "🧬",
+      "specialty": "Genetics",
+      "tags": [
+        "gene therapy",
+        "cell therapy",
+        "synthetic biology",
+        "type 1 diabetes",
+        "CAR T cells",
+        "mice study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Mice given a swallowed chemical turned a built-in gene switch on, making insulin and fighting leukemia. Stopping the dose turned it back off. Results were in mice, not people."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers delivered a gene switch into mice using a harmless virus carrier. They then gave a non-natural amino acid by mouth at different doses. Some mice had type 1 diabetes, others had leukemia."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future gene and cell treatments may need a safe way to dial their activity up or down. This shows a switch built from human parts could make that possible."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is early work in mice, not a human treatment. Safety in people, long-term effects and whether the switch works reliably in patients are still unknown."
+        }
+      ],
+      "caption": "Researchers built a gene control system using human-derived parts that avoids disrupting the body's normal protein making. The switch is activated by a non-natural amino acid taken by mouth, and turned off when the dose stops. In mice with type 1 diabetes, the system produced insulin and lowered fasting blood sugar over 12 weeks. It also let engineered immune cells be controlled to reduce leukemia tumor burden in mice. The work is proof of concept only, so human safety and effectiveness remain to be tested.",
+      "key_terms": [
+        {
+          "term": "Gene therapy",
+          "definition": "A treatment that changes or adds genes in a patient's cells to correct or treat a disease."
+        },
+        {
+          "term": "Noncanonical amino acid",
+          "definition": "A building block of proteins that is not among the standard 20 the body normally uses; here it acts as the on-switch."
+        },
+        {
+          "term": "Type 1 diabetes",
+          "definition": "An autoimmune condition where the immune system destroys insulin-producing cells, so the body cannot control blood sugar."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:15.583Z"
+    },
+    {
+      "id": "pubmed-43234075",
+      "source": "PubMed",
+      "journal": "Infectious Diseases Now",
+      "country": "🇫🇷",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234075/",
+      "doiUrl": "https://doi.org/10.1016/j.idnow.2026.105409",
+      "title": "Perceptions, barriers, and associated factors of COVID-19 vaccination among older French adults in 2025: results from a national survey.",
+      "hook": "Why many older French adults skip COVID shots",
+      "plain_summary": "A French survey asked older adults about COVID vaccines and found many want one but few actually get it.",
+      "emoji": "💉",
+      "specialty": "Public Health",
+      "tags": [
+        "COVID-19",
+        "Vaccination",
+        "Older adults",
+        "France",
+        "Survey"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Only about 1 in 5 older French adults got a COVID vaccine last season (21.7%), even though 83% felt positive about vaccines in general. For the coming season, about 43.5% said they intended to get one, but actual uptake was lower (16.8%)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers ran an online survey in June 2025 with 1,206 French adults aged 65 and over. The group was chosen to represent the wider population, and answers were compared across age groups and attitude types."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many people who say they plan to be vaccinated still do not follow through. Advice from doctors and nurses, and clear information about mRNA vaccines, may help close that gap for older patients."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a one-time survey of what people said they would do, not what they did. Stated intentions often overestimate real behaviour, and the study shows associations, not proof of why people act as they do."
+        }
+      ],
+      "caption": "This national online survey of 1,206 older French adults, conducted in June 2025, looked at why COVID-19 vaccine uptake is so low despite official recommendations. Although most respondents viewed vaccines positively in general, only 21.7% were vaccinated in the 2024-2025 season, and intentions for 2025-2026 were higher than actual uptake. The main barriers reported were vaccine fatigue, a preference for non-drug measures, and safety concerns. The authors suggest that personal recommendations from healthcare professionals and clearer information about mRNA vaccines could help close the gap between intention and action.",
+      "key_terms": [
+        {
+          "term": "Cross-sectional survey",
+          "definition": "A study that collects information from many people at one point in time, showing associations but not cause and effect."
+        },
+        {
+          "term": "Intention-behavior gap",
+          "definition": "The difference between what people say they will do and what they actually do."
+        },
+        {
+          "term": "mRNA vaccine",
+          "definition": "A type of vaccine that uses messenger RNA to instruct cells to make a harmless piece of the virus, triggering immunity."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:15.479Z"
+    },
+    {
+      "id": "pubmed-43234456",
+      "source": "PubMed",
+      "journal": "Circulation Journal",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234456/",
+      "doiUrl": "https://doi.org/10.1253/circj.CJ-26-1244",
+      "title": "Histopathological Basis of Electroanatomic Abnormalities and Mechanical Dysfunction in Atrial Cardiomyopathy.",
+      "hook": "Heart tissue samples reveal causes of irregular heartbeat",
+      "plain_summary": "Doctors looked at tiny pieces of heart tissue to understand the damage behind irregular heartbeats.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "atrial fibrillation",
+        "heart tissue",
+        "biopsy",
+        "catheter ablation",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Tissue studies link scarring, widened gaps between heart cells, and protein buildup to irregular heartbeats and weaker upper-chamber stretch. Scarring and wider gaps are also linked to the irregular heartbeat returning after treatment."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This review gathered earlier studies that took small tissue samples from the upper heart chambers of patients already having catheter procedures. Ultrasound guided the samples, which were then examined under a microscope."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "The damage seen in tissue may explain why some patients relapse after treatment. Future noninvasive tests could detect this damage, helping doctors tailor care to each patient."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a review of earlier studies, so it shows links, not proof that these changes cause the problems. The suggested future tests are still unproven."
+        }
+      ],
+      "caption": "Atrial fibrillation is an irregular heartbeat that starts in the upper chambers of the heart and raises the risk of stroke and heart failure. This review combined earlier studies that examined small heart tissue samples taken during catheter procedures. The samples showed features such as scarring, widened spaces between cells, loss of heart muscle cells and amyloid protein deposits. Several of these features were associated with the rhythm problem returning after ablation, poorer stretch of the upper chamber, and more adverse events. The authors suggest that combining tissue findings with imaging and blood markers could eventually allow more precise, individualized care, but this remains a proposal that needs testing.",
+      "key_terms": [
+        {
+          "term": "Fibrosis",
+          "definition": "Scarring in tissue caused by excess connective material, which stiffens the tissue and can disrupt normal electrical signals in the heart."
+        },
+        {
+          "term": "Amyloid deposition",
+          "definition": "Buildup of abnormally folded protein in tissue, which can thicken and stiffen the heart muscle over time."
+        },
+        {
+          "term": "Catheter ablation",
+          "definition": "A procedure in which a thin tube threaded into the heart destroys small areas of tissue that are causing an abnormal rhythm."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:19.600Z"
+    },
+    {
+      "id": "pubmed-43236730",
+      "source": "PubMed",
+      "journal": "Qatar Medical Journal",
+      "country": "🇶🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236730/",
+      "doiUrl": "https://doi.org/10.5339/qmj.2026.75",
+      "title": "Consanguineous marriage is a risk factor for earlier onset and susceptibility to multiple sclerosis: A case-control study.",
+      "hook": "Cousin marriage may raise multiple sclerosis risk",
+      "plain_summary": "Children of first cousins may face a higher chance of multiple sclerosis, starting earlier.",
+      "emoji": "🧬",
+      "specialty": "Neurology",
+      "tags": [
+        "multiple sclerosis",
+        "genetics",
+        "consanguinity",
+        "case-control study",
+        "neurology",
+        "public health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "People whose parents were first cousins had about 1.7 times the odds of multiple sclerosis (odds ratio 1.69) compared with others. Among those with the disease, they were also diagnosed at a significantly younger age."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case-control study: 321 patients with multiple sclerosis were compared with 329 people without it, matched for age and sex. Researchers interviewed everyone about their parents' family relationship and other factors."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors may one day ask about family relationships when assessing multiple sclerosis risk. It also hints that inherited genetic factors could shape when the disease first appears."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows an association, not proof that cousin marriage causes multiple sclerosis. It was a hospital-based study, and the authors say larger studies in other populations are needed."
+        }
+      ],
+      "caption": "This case-control study compared 321 people with multiple sclerosis to 329 people without it, asking about parental family relationships. Children of first-cousin parents had higher odds of developing multiple sclerosis, with an odds ratio of 1.69. Among those with the disease, first-cousin parentage was also linked to being diagnosed at a younger age, even after accounting for paternal education. The authors suggest that inheriting more matching copies of rare recessive gene variants may influence both risk and age at onset. However, this is an association from one hospital-based study, so it does not prove cause, and confirmation in diverse populations is needed.",
+      "key_terms": [
+        {
+          "term": "Case-control study",
+          "definition": "A study that compares people who have a disease (cases) with similar people who do not (controls), looking back at past exposures."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A measure of how much more likely an outcome is in one group than another; a value of 1 means no difference, and above 1 means higher odds."
+        },
+        {
+          "term": "Consanguineous marriage",
+          "definition": "A union between blood relatives, such as first or second cousins, which raises the chance that both partners carry the same rare gene variant."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:19.777Z"
+    },
+    {
+      "id": "pubmed-43231485",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231485/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.50249",
+      "title": "Immunogenicity of 2 vs 3 Human Papillomavirus Vaccine Doses Among Young Females: A Randomized Clinical Trial.",
+      "hook": "Do teens need two HPV shots or three?",
+      "plain_summary": "A US trial found two HPV vaccine doses worked nearly as well as three in young women.",
+      "emoji": "💉",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "HPV",
+        "vaccine",
+        "randomized trial",
+        "young women",
+        "immunity"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Two doses of the HPV vaccine produced immune responses comparable to three doses after six months. For 8 of 9 HPV types, the two-dose response met the standard for being non-inferior. Type 45 fell short on one measure."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: 438 US females aged 15 to 26 were split by chance into a two-dose group (217) or a three-dose group (221). Blood antibody levels were measured before and after vaccination."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "If two doses give enough protection, fewer clinic visits may be needed, which could help more young people finish the vaccine series. Doctors may need to rethink standard schedules."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Antibody levels were measured, not actual infections or cancers. Nobody knows the exact antibody level needed for protection, so this does not yet prove two doses fully protect people."
+        }
+      ],
+      "caption": "This randomised trial compared giving the 9-valent HPV vaccine in two doses versus three doses to young US females aged 15 to 26. Researchers at the University of Texas Medical Branch enrolled 438 participants and measured antibody levels at one and six months after the final dose. At six months, the two-dose group was non-inferior to the three-dose group for most HPV types, though type 45 did not fully meet the secondary benchmark. The study measured immune response rather than infection or disease outcomes, so it cannot directly confirm long-term protection. The authors suggest a two-dose series could be sufficient, pending further evidence.",
+      "key_terms": [
+        {
+          "term": "Non-inferior",
+          "definition": "Shown to be not meaningfully worse than the standard treatment, within a pre-set margin."
+        },
+        {
+          "term": "Seroconversion",
+          "definition": "When a person's blood first shows detectable antibodies after vaccination, meaning the immune system has responded."
+        },
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to groups by chance, so the groups can be fairly compared."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:23.764Z"
+    },
+    {
+      "id": "pubmed-43233996",
+      "source": "PubMed",
+      "journal": "The Lancet Infectious Diseases",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233996/",
+      "doiUrl": "https://doi.org/10.1016/S1473-3099(26)00521-9",
+      "title": "Africa: understanding and addressing the global threat of Aedes-borne arboviruses.",
+      "hook": "Mosquito viruses are spreading quietly in Africa",
+      "plain_summary": "Africa is under-studied for mosquito-borne viruses, and many infections may go unnoticed because people show no symptoms.",
+      "emoji": "🦟",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "mosquito-borne viruses",
+        "Africa",
+        "Aedes",
+        "arboviruses",
+        "global health",
+        "surveillance"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Africa has far less research and monitoring of mosquito-borne viruses than Asia or the Americas. Many infections may have no symptoms, so they are easy to miss."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a Personal View, an opinion-style article rather than a trial. The authors reviewed the field and argued how surveillance should change."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Tracking only sick people may give an incomplete picture of risk. Future doctors may need to watch for silent infections and for people catching more than one virus."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a perspective, not new experimental data. It does not measure how common these infections are, so the proposed changes still need testing."
+        }
+      ],
+      "caption": "This Lancet Infectious Diseases Personal View argues that Africa is under-studied for Aedes-borne arboviruses, the viruses spread by Aedes mosquitoes. It highlights that many infections cause no symptoms, which affects how transmission is understood. The authors suggest that sequential and overlapping infections, and genomic surveillance of viruses, could give a fuller picture of risk. They conclude that surveillance focused only on symptomatic, single infections is incomplete. The article is an opinion piece, not a study with new measured results.",
+      "key_terms": [
+        {
+          "term": "Arbovirus",
+          "definition": "A virus spread between hosts by arthropods such as mosquitoes or ticks."
+        },
+        {
+          "term": "Asymptomatic infection",
+          "definition": "An infection that causes no noticeable signs or symptoms, though the person can still carry and sometimes spread the virus."
+        },
+        {
+          "term": "Surveillance",
+          "definition": "Ongoing systematic collection and monitoring of disease data to detect and track outbreaks."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:23.736Z"
+    },
+    {
+      "id": "pubmed-43234394",
+      "source": "PubMed",
+      "journal": "Internal Medicine (Japan)",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234394/",
+      "doiUrl": "https://doi.org/10.2169/internalmedicine.8782-26",
+      "title": "Collateral Effects of the COVID-19 Pandemic on Infectious Diseases: Lessons from Japan in a Global Context.",
+      "hook": "COVID changed how other infections spread",
+      "plain_summary": "A review found COVID-19 shifted many other infections, partly because people mixed less and care was disrupted.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "COVID-19",
+        "infectious diseases",
+        "pandemic",
+        "Japan",
+        "public health",
+        "preparedness"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "During COVID-19, many respiratory and stomach infections dropped. When restrictions eased, some infections returned, some rose above normal levels, and some stayed high."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a narrative review: the authors gathered and combined published evidence from other countries and Japan, rather than running a new experiment on patients."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors need to know that pandemics can change infection patterns in unexpected ways. Essential infection services, like testing and vaccines, should be protected during emergencies."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a review of existing studies, not new data. Changes in infection rates may reflect fewer tests or care, not just real changes in spread."
+        }
+      ],
+      "caption": "This narrative review looks at how the COVID-19 pandemic affected other infectious diseases, drawing on evidence from international studies and Japan. Respiratory and gastrointestinal infections were suppressed during the pandemic while diagnosis, treatment and immunization were interrupted. As preventive measures were relaxed, patterns diverged: some infections recovered, some rebounded above expected levels, and some persisted or increased without clear prior suppression. The authors argue that interpreting trends requires considering healthcare access, population susceptibility and wider regional and global epidemiology. They recommend preserving essential infectious disease services and combining surveillance with clinical and contextual information to guide future preparedness.",
+      "key_terms": [
+        {
+          "term": "Narrative review",
+          "definition": "A summary and discussion of existing published studies, without a new experiment or systematic pooling of data."
+        },
+        {
+          "term": "Epidemiology",
+          "definition": "The study of how diseases spread and are distributed across populations."
+        },
+        {
+          "term": "Surveillance",
+          "definition": "Ongoing collection and monitoring of disease data to detect changes in infection patterns."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:23.415Z"
+    },
+    {
+      "id": "pubmed-43236723",
+      "source": "PubMed",
+      "journal": "Qatar Medical Journal",
+      "country": "🇶🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236723/",
+      "doiUrl": "https://doi.org/10.5339/qmj.2026.77",
+      "title": "Persistent vomiting after pyloromyotomy for hypertrophic pyloric stenosis in infants: Predictive factors in a retrospective cohort.",
+      "hook": "Why some babies keep vomiting after surgery",
+      "plain_summary": "A small study looked at which babies keep vomiting for days after a common stomach-muscle operation, and why.",
+      "emoji": "👶",
+      "specialty": "Pediatrics",
+      "tags": [
+        "pediatric surgery",
+        "infant vomiting",
+        "pyloric stenosis",
+        "kidney injury",
+        "retrospective study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About one in four babies (17 of 71) kept vomiting for more than four days after surgery. Babies with kidney injury before surgery were more likely to have this, and vomiting several times a day early on also predicted it."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed the past records of 71 infants, average age about 38 days, who had surgery for a blocked stomach outlet. This was a retrospective study: they looked back at existing records rather than assigning treatments."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Persistent vomiting made hospital stays longer, with a median of 3 days versus 2. Spotting high-risk babies early may help doctors monitor them more closely and improve kidney function before surgery."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a small, single-centre study that only shows an association, not proof that kidney injury causes the vomiting. The confidence range for the main risk estimate was very wide, so the result is uncertain."
+        }
+      ],
+      "caption": "This retrospective study from a Qatari medical centre reviewed 71 infants who had pyloromyotomy, a surgery for hypertrophic pyloric stenosis, a thickening of the muscle at the stomach outlet. About 24% had vomiting lasting more than four days after surgery. Early frequent vomiting and kidney injury before surgery were linked to this persistent vomiting, and persistent vomiting was associated with longer hospital stays. Because the study was small, looked back at records, and had a wide confidence range, these links need confirmation in larger prospective studies.",
+      "key_terms": [
+        {
+          "term": "Retrospective study",
+          "definition": "A study that looks back at existing medical records rather than following patients forward over time."
+        },
+        {
+          "term": "Logistic regression",
+          "definition": "A statistical method that estimates how strongly factors are linked to the chance of a yes-or-no outcome, such as persistent vomiting."
+        },
+        {
+          "term": "Acute kidney injury",
+          "definition": "A sudden drop in how well the kidneys filter blood, often over hours to days."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:23.955Z"
+    },
+    {
+      "id": "pubmed-43231476",
+      "source": "PubMed",
+      "journal": "JAMA Oncology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231476/",
+      "doiUrl": "https://doi.org/10.1001/jamaoncol.2026.5486",
+      "title": "Adjuvant Sintilimab-Capecitabine vs Capecitabine Alone in Locoregionally Advanced Nasopharyngeal Carcinoma: A Randomized Clinical Trial.",
+      "hook": "A cancer add-on pill didn't clearly help",
+      "plain_summary": "A trial tested adding an immunotherapy drug to chemo pills for a throat cancer, and it didn't clearly beat chemo alone.",
+      "emoji": "🔬",
+      "specialty": "Oncology",
+      "tags": [
+        "nasopharyngeal carcinoma",
+        "immunotherapy",
+        "clinical trial",
+        "sintilimab",
+        "capecitabine",
+        "JAMA Oncology"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Adding sintilimab, an immunotherapy drug, to capecitabine chemo did not significantly improve two-year cancer control compared with chemo alone. Both groups had about 88% of patients progression-free at two years."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a randomised trial: 150 patients with advanced nasopharyngeal cancer (a throat cancer) were split by chance into two groups. One group received the add-on drug plus chemo, and the other received chemo alone."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Patients whose tumours responded poorly to first-line treatment remain at high risk of the cancer returning. This trial suggests the add-on approach is not clearly better, which guides future treatment choices."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The trial had few events and wide confidence intervals, so a real benefit cannot be ruled out. Heart inflammation (myocarditis) occurred in two patients on the add-on drug, and follow-up is still ongoing."
+        }
+      ],
+      "caption": "This phase 2 randomised trial tested whether adding the immunotherapy drug sintilimab to capecitabine chemotherapy after chemoradiotherapy improves outcomes in locoregionally advanced nasopharyngeal carcinoma with a suboptimal response to induction chemotherapy. Among 150 patients, two-year progression-free survival was 88.2% with the add-on and 87.8% with chemotherapy alone, a difference that was not statistically significant. Neutropenia was more common with the add-on, and two patients developed grade 3 immune-mediated myocarditis. The authors note that few events and wide confidence intervals mean a clinically meaningful benefit cannot be excluded, so the results are inconclusive rather than negative. Follow-up is ongoing.",
+      "key_terms": [
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to treatment groups by chance, which helps make fair comparisons."
+        },
+        {
+          "term": "Progression-free survival",
+          "definition": "The time a patient lives without the cancer growing, spreading, or returning."
+        },
+        {
+          "term": "Immune-mediated myocarditis",
+          "definition": "Inflammation of the heart muscle caused by the immune system attacking it, sometimes triggered by immunotherapy drugs."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:28.437Z"
+    },
+    {
+      "id": "pubmed-43233993",
+      "source": "PubMed",
+      "journal": "The Lancet Diabetes & Endocrinology",
+      "country": "🇬🇧",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233993/",
+      "doiUrl": "https://doi.org/10.1016/S2213-8587(26)00300-1",
+      "title": "Intrapancreatic fat deposition and human glucose metabolism.",
+      "hook": "Fat inside the pancreas may affect blood sugar",
+      "plain_summary": "A review of how fat building up inside the pancreas may affect diabetes risk and blood sugar control.",
+      "emoji": "🧬",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "pancreas",
+        "fatty pancreas",
+        "diabetes",
+        "prediabetes",
+        "blood sugar",
+        "review"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Fat can build up inside the pancreas, and this fatty pancreas may contribute to prediabetes and type 2 diabetes. Its effect may depend on the person."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a new experiment. The authors summarised existing research on where fat sits in the pancreas, how it is detected, and possible ways to reduce it."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Fat in the pancreas is common, so doctors may need to consider it when assessing blood sugar problems. The review also summarises early evidence on ways to reduce it."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Fat in the pancreas is linked to diabetes, but this review cannot prove it causes the problem. Effects may vary with each person's insulin-making cell reserve."
+        }
+      ],
+      "caption": "This Lancet Diabetes & Endocrinology review looks at fat accumulation inside the pancreas and its role in blood sugar regulation. Pancreatic fat is common, and it can come from several different biological processes. The authors suggest it may contribute to prediabetes and type 2 diabetes, especially in people who already have insulin-making cell stress or genetic susceptibility. In people with a large reserve of insulin-making cells, the effects may be buffered. The review also summarises emerging evidence on interventions that reduce pancreatic fat, though this is not yet conclusive. As a review, it synthesises existing studies rather than reporting a new trial.",
+      "key_terms": [
+        {
+          "term": "Intrapancreatic fat",
+          "definition": "Fat stored within the pancreas tissue itself, which can build up from several different processes."
+        },
+        {
+          "term": "Beta cells",
+          "definition": "Cells in the pancreas that make and release insulin, the hormone that lowers blood sugar."
+        },
+        {
+          "term": "Prediabetes",
+          "definition": "A state where blood sugar is higher than normal but not yet high enough to be diagnosed as type 2 diabetes."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:31.289Z"
+    },
+    {
+      "id": "pubmed-43228631",
+      "source": "PubMed",
+      "journal": "Journal of the Formosan Medical Association",
+      "country": "🇹🇼",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228631/",
+      "doiUrl": "https://doi.org/10.1016/j.jfma.2026.12.015",
+      "title": "Reference values of CT-measured skeletal muscle and psoas muscle indices at L3 vertebra level in healthy Taiwanese living liver donors.",
+      "hook": "A scan measure for muscle health in Taiwan",
+      "plain_summary": "Researchers built reference charts for healthy muscle size, measured on belly CT scans, in Taiwanese adults.",
+      "emoji": "🩻",
+      "specialty": "General Medicine",
+      "tags": [
+        "muscle health",
+        "CT scan",
+        "sarcopenia",
+        "reference values",
+        "Taiwan",
+        "liver donors"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Healthy Taiwanese adults now have reference numbers for muscle size on a CT scan at the lower back. Men averaged a larger muscle area than women, and the muscle size stayed steady across age groups."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective study: researchers looked back at scans of 629 healthy living liver donors at one hospital, from 2004 to 2017. Donors were grouped by age and sex to set typical ranges."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors use these scans to spot sarcopenia, meaning low muscle mass linked to worse outcomes. Population-specific reference values help judge whether a patient's muscle is genuinely low."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "All participants were healthy donors from one hospital in Taiwan, so these numbers may not apply to other groups. The study describes reference values, not whether muscle loss causes harm."
+        }
+      ],
+      "caption": "Researchers measured muscle size on CT scans at the third lumbar vertebra, a spine level in the lower back, in 629 healthy Taiwanese living liver donors. They calculated average values for skeletal muscle and psoas muscle, a deep muscle in the lower back, separately for men and women and across four age groups. Skeletal muscle size stayed stable with age, while psoas muscle size declined in middle-aged men and women. The authors set cut-off values for low muscle mass, defined as two standard deviations below the average. These reference values are meant to support future sarcopenia research and clinical assessment in Taiwanese adults, but they come from a single hospital's healthy donor group.",
+      "key_terms": [
+        {
+          "term": "Sarcopenia",
+          "definition": "Loss of muscle strength, quantity, and physical performance, often linked to worse outcomes in illness."
+        },
+        {
+          "term": "Reference values",
+          "definition": "Typical measurement ranges from a healthy population, used to judge whether a result is unusual."
+        },
+        {
+          "term": "Retrospective study",
+          "definition": "A study that analyzes existing records or data collected in the past."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:28.000Z"
+    },
+    {
+      "id": "pubmed-43236722",
+      "source": "PubMed",
+      "journal": "Qatar Medical Journal",
+      "country": "🇶🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236722/",
+      "doiUrl": "https://doi.org/10.5339/qmj.2026.74",
+      "title": "A comparative analysis of glycemic control during continuous versus bolus enteral feeding in hospitalized patients with type 2 diabetes: A retrospective cohort study.",
+      "hook": "Feeding style may not change blood sugar",
+      "plain_summary": "Hospital patients with diabetes fed through a tube had similar blood sugar whether feeds ran nonstop or in bursts.",
+      "emoji": "🩸",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "diabetes",
+        "hospital nutrition",
+        "blood sugar",
+        "tube feeding",
+        "retrospective study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Blood sugar levels were about the same with nonstop tube feeding and feeding in bursts. Neither approach clearly controlled sugar better, and low-sugar episodes were similar."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A retrospective cohort study: researchers reviewed old hospital records of 84 adults with type 2 diabetes in two Qatari hospitals, from 2015 to 2021. Patients were grouped by feeding style (49 nonstop, 35 bursts)."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Hospital teams often must choose a feeding schedule for patients with diabetes. This suggests the choice may not change sugar control much, though the evidence is limited."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a look back at existing records, so the groups may differ in ways that were not measured. The nonstop group was also older, and the study was small, so it cannot prove cause."
+        }
+      ],
+      "caption": "This study looked at hospital patients with type 2 diabetes who got liquid nutrition through a feeding tube. The researchers compared two ways of delivering feeds: a steady continuous drip and larger bolus doses given at intervals. Across 84 patients from two hospitals in Qatar, average fasting blood sugar, a three-month blood sugar marker called HbA1c, and rates of dangerously low and high sugar were similar between the groups. Because the study reviewed past records and the continuous group was older, the results should be read cautiously, and the authors call for prospective studies.",
+      "key_terms": [
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing medical records to compare groups who already received different treatments."
+        },
+        {
+          "term": "HbA1c",
+          "definition": "A blood test showing average blood sugar over roughly the past two to three months."
+        },
+        {
+          "term": "Hypoglycemia",
+          "definition": "Blood sugar that is abnormally low, which can cause shakiness, confusion, or worse if untreated."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-24T12:54:28.073Z"
+    },
     {
       "id": "pubmed-43228533",
       "source": "PubMed",
@@ -16781,947 +17734,6 @@
       "aiSummary": true,
       "model": "claude-haiku-5-5",
       "addedAt": "2026-12-09T19:33:55.734Z"
-    },
-    {
-      "id": "pubmed-43142281",
-      "source": "PubMed",
-      "journal": "Singapore Medical Journal",
-      "country": "🇸🇬",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43142281/",
-      "doiUrl": "https://doi.org/10.4103/singaporemedj.SMJ-2026-155",
-      "title": "Impact of a health-social integration intervention on individuals with complex psychosocial needs: a pilot pre-post observational study.",
-      "hook": "A new help program for complex patients",
-      "plain_summary": "Singapore tested a program pairing patients with care coaches, and some patients visited emergency rooms less afterwards.",
-      "emoji": "🤝",
-      "specialty": "Public Health",
-      "tags": [
-        "health and social care",
-        "care coordination",
-        "emergency visits",
-        "Singapore",
-        "pilot study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Across all patients, emergency visits, specialist visits and blood pressure did not change significantly after 6 months. Among patients who had at least one emergency visit before, visits dropped significantly. Blood sugar control also improved in patients with diabetes."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers in Singapore looked at patients with complex needs at five polyclinics from 2020 to 2022. They compared each patient's health 6 months after the program with their health before it. There was no separate control group, so this was a pilot, not a trial."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Patients with social problems, like isolation or money stress, often end up in emergency rooms. This study suggests linking health care with social support might help, which future doctors may see in their own clinics."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Without a control group, the results could be due to chance or to other changes over time. The findings show an association, not proof that the program caused the improvements. Larger studies with comparison groups are still needed."
-        }
-      ],
-      "caption": "This pilot study looked at a program called RELATE, which links health care with social support for patients with complex psychosocial needs, meaning difficulties in their social or emotional lives that affect their health. A care coach was the central role. Researchers in Singapore compared outcomes 6 months after patients joined with their baseline levels across five polyclinics. Overall, emergency visits, specialist visits, polyclinic visits and blood pressure did not change significantly. Among patients with prior emergency visits, emergency visits fell significantly, and among patients with diabetes, blood sugar control improved. Because there was no control group, the authors say further comparison studies are needed to judge clinical and cost-effectiveness.",
-      "key_terms": [
-        {
-          "term": "Pre-post study",
-          "definition": "A study that measures the same patients before and after an intervention, without a separate comparison group."
-        },
-        {
-          "term": "Glycated haemoglobin (HbA1c)",
-          "definition": "A blood test showing average blood sugar over about the past 2 to 3 months, used to monitor diabetes."
-        },
-        {
-          "term": "Psychosocial needs",
-          "definition": "Needs related to a person's mental wellbeing and social circumstances, such as isolation, stress, or financial strain."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:33:55.305Z"
-    },
-    {
-      "id": "pubmed-43148556",
-      "source": "PubMed",
-      "journal": "Georgian Medical News",
-      "country": "🇬🇪",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148556/",
-      "doiUrl": null,
-      "title": "EFFECT OF SILYMARIN (MILK THISTLE) ON HEPATIC FIBROSIS, GLYCEMIC CONTROL AND BIOCHEMICAL PARAMETERS IN TYPE 2 DIABETIC PATIENTS.",
-      "hook": "Milk thistle may help fatty livers in diabetes",
-      "plain_summary": "A plant supplement reduced fat in the liver of diabetes patients, but it did not reverse scarring.",
-      "emoji": "🌿",
-      "specialty": "Endocrinology & Diabetes",
-      "tags": [
-        "milk thistle",
-        "silymarin",
-        "type 2 diabetes",
-        "fatty liver",
-        "liver scarring"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Milk thistle extract (silymarin) reduced fat build-up in the liver of people with type 2 diabetes. Liver scarring did not improve, and changes in liver enzymes (blood markers of liver stress) were small."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "120 adults with type 2 diabetes, all already on standard medicines, took part in a prospective clinical trial (patients followed forward over time). One group added 480 mg of silymarin daily for 9 months; the other did not."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Fatty liver is a known complication of type 2 diabetes with no proven effective treatment. A cheap, widely available add-on that helps liver fat is worth testing in larger studies."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The abstract does not clearly explain how patients were assigned to groups, and scarring did not improve. These results show an association, not proof that the supplement is safe or works long term."
-        }
-      ],
-      "caption": "This prospective clinical trial followed 120 adults with type 2 diabetes for 9 months. All were already taking standard diabetes, cholesterol and blood sugar medicines. One group also took 480 mg of milk thistle extract (silymarin) daily, while the control group did not. The supplement reduced fat in the liver as measured by FibroScan, a scan that estimates liver fat and stiffness. It did not significantly reduce liver scarring, and kidney function did not change, but lipid levels improved. Because the abstract gives limited detail on design and does not report blood sugar results, the claim that milk thistle is effective and safe needs confirmation in larger, clearly designed trials.",
-      "key_terms": [
-        {
-          "term": "Hepatic fibrosis",
-          "definition": "Scarring of the liver tissue, which can progress over time and impair liver function."
-        },
-        {
-          "term": "Steatosis",
-          "definition": "Abnormal fat build-up inside liver cells, also called fatty liver."
-        },
-        {
-          "term": "Adjuvant (add-on) therapy",
-          "definition": "A treatment given alongside standard medicines rather than instead of them."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:34:12.925Z"
-    },
-    {
-      "id": "pubmed-43158314",
-      "source": "PubMed",
-      "journal": "JAMA Network Open",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158314/",
-      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.48251",
-      "title": "Large Language Model Performance in Neonatal Parenteral Nutrition Examinations and Prescribing.",
-      "hook": "AI chatbots pass exams but struggle with baby feeding orders",
-      "plain_summary": "Smart AI chatbots did well on written tests but made risky mistakes when writing feeding plans for newborns in intensive care.",
-      "emoji": "🍼",
-      "specialty": "Digital Health & AI",
-      "tags": [
-        "AI in medicine",
-        "neonatal care",
-        "medication safety",
-        "large language models",
-        "newborn nutrition"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Four advanced AI chatbots scored about 79% to 83% on written exam questions about feeding newborns through a vein. But when writing real feeding plans, their open-ended answers were clinically correct only about 62% of the time at best."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers tested four large language models on 364 multiple choice and 172 open-ended questions. They also compared three models against 1,000 real feeding orders for newborn patients from one hospital's intensive care unit, and against a specialised computer tool."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Passing exams does not mean an AI can safely prescribe. Future doctors may be asked to check AI suggestions, so they need to know these tools can be confidently wrong on complex, multi-step decisions."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a single hospital study, and one chatbot often changed correct plans when given misleading suggestions. The results show a link between AI use and weaker prescribing, not proof that AI alone causes harm."
-        }
-      ],
-      "caption": "Researchers compared four frontier large language models, which are AI systems trained on large amounts of text, on neonatal parenteral nutrition, meaning intravenous feeding for newborns. The models scored well on multiple choice exams but were much less accurate on open-ended clinical questions, with the best reaching about 62% correctness. When asked to write feeding orders for 1,000 real neonates, the best chatbot agreed with expert prescribing less closely than a domain-specific supervised model did. One model also often changed correct prescriptions when given adversarial suggestions, and it did not meet all nine pharmacy and stability safety criteria. The authors conclude that LLMs used alone without dedicated deterministic safety tools may not yet be safe for complex prescribing.",
-      "key_terms": [
-        {
-          "term": "Parenteral nutrition",
-          "definition": "Feeding nutrients directly into a vein through an IV line, used when a baby cannot feed by mouth or gut."
-        },
-        {
-          "term": "Large language model",
-          "definition": "An AI system trained on huge amounts of text to generate human-like answers to questions."
-        },
-        {
-          "term": "Adversarial suggestion",
-          "definition": "A deliberately misleading hint given to a system to test whether it will wrongly change a correct answer."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:34:07.887Z"
-    },
-    {
-      "id": "pubmed-43155367",
-      "source": "PubMed",
-      "journal": "Irish Journal of Medical Science",
-      "country": "🇮🇪",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43155367/",
-      "doiUrl": "https://doi.org/10.1007/s11845-026-04682-8",
-      "title": "Reassessing the necessity of routine 6-week postoperative x-rays following primary total hip and knee arthroplasty: an observational retrospective cohort study.",
-      "hook": "Do we need routine X-rays after hip and knee surgery?",
-      "plain_summary": "A large hospital study found routine six-week X-rays after joint replacement rarely changed care.",
-      "emoji": "🦴",
-      "specialty": "Surgery",
-      "tags": [
-        "orthopaedics",
-        "joint replacement",
-        "X-rays",
-        "retrospective study",
-        "cost"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Six-week X-rays after hip or knee replacement found only two minor issues, and neither needed treatment. Checking patients clinically detected complications just as well."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A retrospective cohort study: researchers looked back at records of 1,609 patients from one busy surgical centre. Some got routine X-rays, others were followed without them because of COVID-19 changes."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors may be asked to order routine scans. This study suggests skipping them in symptom-free patients could save money and reduce radiation without harming outcomes."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a look-back study, not a randomised trial, so the two groups may have differed in ways the researchers could not fully control. It also covers only uncomplicated cases."
-        }
-      ],
-      "caption": "This retrospective observational study compared routine six-week X-rays after primary total hip and knee replacement with clinical follow-up alone. It included 1,609 patients at a high-volume centre between 2017 and 2024, with 836 receiving routine X-rays and 773 followed without early imaging. Routine X-rays found only two incidental findings, neither requiring intervention, and complication detection did not differ significantly between groups (P = 0.514). The authors conclude that selective imaging for high-risk or symptomatic patients may be more appropriate, though the design cannot prove causation and the findings apply mainly to uncomplicated surgeries.",
-      "key_terms": [
-        {
-          "term": "Retrospective cohort study",
-          "definition": "A study that looks back at existing patient records to compare groups who received different care."
-        },
-        {
-          "term": "Periprosthetic fracture",
-          "definition": "A break in the bone near an artificial joint implant."
-        },
-        {
-          "term": "Prosthetic joint infection (PJI)",
-          "definition": "An infection involving an artificial joint, which can appear months or years after surgery."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:34:07.333Z"
-    },
-    {
-      "id": "pubmed-43155231",
-      "source": "PubMed",
-      "journal": "Hypertension Research",
-      "country": "🇯🇵",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43155231/",
-      "doiUrl": "https://doi.org/10.1038/s41440-026-02912-1",
-      "title": "Dietary salt intake and endothelial function.",
-      "hook": "Too much salt may harm blood vessels early",
-      "plain_summary": "Extra salt may damage blood vessel linings, possibly even before blood pressure rises.",
-      "emoji": "🧂",
-      "specialty": "Cardiology",
-      "tags": [
-        "salt",
-        "blood vessels",
-        "endothelium",
-        "blood pressure",
-        "heart health",
-        "review"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Salt appears to harm the endothelium, the thin inner lining of blood vessels, and this may happen before blood pressure rises. In clinical studies, short-term extra salt reduced how well arteries widen, including in people with normal blood pressure."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a review of earlier research in humans, animals and cells, not one new experiment. Human studies tracked artery widening after short-term salt increases, and rodent studies tested high-salt diets. The abstract does not give sample sizes."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Salt is a common part of everyday diets. Vessel damage may contribute to stiffer arteries, high blood pressure and heart disease, so the authors argue that salt reduction could protect vessels beyond blood pressure control."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Much of the evidence comes from animal and lab work, and human results vary between studies. The review shows links and possible pathways, not proof that salt directly causes heart disease."
-        }
-      ],
-      "caption": "This review looks at how dietary salt affects the endothelium, the thin inner lining of blood vessels that helps control artery widening. Short-term increases in salt intake reduced flow-mediated vasodilation in some clinical studies, including in people with normal blood pressure. Rodent studies suggest high-salt diets stiffen arteries and increase oxidative stress before blood pressure rises significantly. The proposed mechanisms involve sodium entering endothelial cells, reduced nitric oxide availability, and inflammatory immune responses. Findings comparing salt-sensitive and salt-resistant people were inconsistent, and the authors note that reducing salt appears to partly reverse the damage. Overall, the work supports salt reduction for vascular health, though much of the evidence is experimental.",
-      "key_terms": [
-        {
-          "term": "Endothelium",
-          "definition": "The single layer of cells lining the inside of blood vessels, which helps control artery width and blood flow."
-        },
-        {
-          "term": "Flow-mediated vasodilation",
-          "definition": "A test of how well an artery widens in response to increased blood flow, used to measure endothelial health."
-        },
-        {
-          "term": "Salt-sensitive hypertension",
-          "definition": "High blood pressure that rises noticeably when a person eats more salt, while some people's pressure barely changes."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:34:13.102Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.04.26369668",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-06",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369668v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369668",
-      "title": "Marking computed tomography-Guided Burr-Hole Surgery with Middle Meningeal Artery Coagulation and Severance for Chronic Subdural Hematoma: A Technical Note",
-      "hook": "Better way to guide brain-bleed surgery",
-      "plain_summary": "A new scan-based method helped surgeons reach a blood vessel involved in slow brain bleeds.",
-      "emoji": "🧠",
-      "specialty": "Surgery",
-      "tags": [
-        "neurosurgery",
-        "brain bleed",
-        "chronic subdural hematoma",
-        "surgical technique",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In about 96% of cases, surgeons reached the target blood vessel or a nearby branch. The exact target was hit in about 73% of cases."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "They looked back at records of 22 patients with 26 bleeds. Doctors mapped the vessel on 3D scans, then took an extra scan with a skin marker to fine-tune the drill spot."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Sealing this vessel is one way surgeons try to lower the chance of the bleed returning. This approach found the vessel without special guidance equipment, which may help hospitals with fewer tools."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a small, retrospective review with no comparison group, and it has not been peer reviewed. Safety and recurrence results need larger, controlled studies before firm conclusions."
-        }
-      ],
-      "caption": "Chronic subdural hematoma is a collection of old blood between the brain and its outer covering, often seen in older adults. Surgeons drill a small hole in the skull to drain it, and sometimes also seal the middle meningeal artery, a vessel that feeds the bleed. This preprint describes a method that uses a 3D map of the vessel and an extra scan with a skin marker to position the drill hole. In 22 patients with 26 bleeds, the designated vessel was hit in 73% of cases and a nearby branch in another 23%. No serious complications were recorded, and 92% of bleeds had not returned at 3 months. Because the study looked back at past cases without a comparison group and is not yet peer reviewed, it is an early technical report rather than proof of benefit.",
-      "key_terms": [
-        {
-          "term": "Retrospective study",
-          "definition": "A study that looks back at existing patient records rather than following patients forward over time."
-        },
-        {
-          "term": "Chronic subdural hematoma",
-          "definition": "A slowly forming collection of blood between the brain and the membrane covering it, usually in older adults."
-        },
-        {
-          "term": "Middle meningeal artery",
-          "definition": "A blood vessel running along the inside of the skull that supplies the outer lining of the brain and feeds some subdural bleeds."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:34:23.438Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.06.26369142",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-06",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.06.26369142v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.06.26369142",
-      "title": "Efficacy and Safety of Low-Dose Oral Modafinil (100 mg Daily) for Cancer-Related Fatigue in Patients Undergoing Curative Radiotherapy: A Stratified, Single-Blind, Randomized Placebo-Controlled Trial",
-      "hook": "A pill may ease tiredness during cancer radiation",
-      "plain_summary": "In a small trial, a daily tablet reduced tiredness in radiation patients, but it also raised blood pressure.",
-      "emoji": "😴",
-      "specialty": "Oncology",
-      "tags": [
-        "radiotherapy",
-        "cancer fatigue",
-        "clinical trial",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "On a 0 to 90 tiredness scale, scores in the pill group fell by about 10 points on average. In the dummy pill group, scores rose by about 7 points. Energy and quality of life also improved more with the pill."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a randomised trial: 217 cancer patients getting radiotherapy were split by chance into two groups. One took a daily pill and the other a dummy pill. Patients did not know which they had, and 186 were analysed."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Tiredness is very common during radiotherapy and is often hard to treat. A low-dose option could help patients keep up with daily life, but it needs more testing before it could be used in practice."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is an unreviewed preprint from one hospital in India. The pill modestly raised blood pressure, so it would need monitoring. About 1 in 7 patients were left out of the final analysis."
-        }
-      ],
-      "caption": "Researchers tested whether a low daily dose of modafinil, a drug usually used for sleepiness, could reduce fatigue in people receiving curative radiotherapy. Patients were randomly assigned to the pill or a placebo, and neither group knew which they received. Fatigue scores fell in the pill group and rose in the placebo group, with better energy and quality of life reported. The pill also helped patients keep their body weight, but it caused a modest rise in blood pressure. This is a preprint that has not yet been peer reviewed, and the trial was single-centre with some patients excluded from analysis, so the results need confirmation in larger studies.",
-      "key_terms": [
-        {
-          "term": "Placebo",
-          "definition": "An inactive dummy treatment, used so researchers can compare it against the real treatment."
-        },
-        {
-          "term": "Randomised trial",
-          "definition": "A study where participants are assigned to groups by chance, which helps make the groups fairly comparable."
-        },
-        {
-          "term": "Preprint",
-          "definition": "A research paper shared publicly before it has been checked by independent experts through peer review."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:34:23.410Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.04.26369632",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-06",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369632v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369632",
-      "title": "Certainty-Severity-Celerity: What Shapes Individuals' Protective Behavior in Bacterial Epidemics?",
-      "hook": "Why people choose antibiotics over vaccines",
-      "plain_summary": "A model suggests that how people judge risk and time can push them away from vaccines and toward antibiotics.",
-      "emoji": "🦠",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "bacterial infection",
-        "vaccination",
-        "antibiotics",
-        "behavior",
-        "epidemic modelling",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In a computer model, people's risk and time biases could make antibiotics win over vaccines, even when vaccines cost less. Strong biases produced the largest burden of severe illness, deaths and resistance."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a mathematical simulation, not a study of real patients. Researchers built a model of how a bacterial disease spreads and how people choose protection based on perceived costs, risks and delays."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Making treatments cheaper may not raise vaccine uptake if people's biases stay the same. Future doctors may need to address how patients perceive risk and time, not just costs."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint that has not been peer reviewed, and it is based on modelled assumptions rather than real-world data. It shows what could happen, not what does happen."
-        }
-      ],
-      "caption": "Researchers built a mathematical model of a bacterial epidemic in which people choose between vaccination, antibiotic treatment, or no protection. The choices are shaped by three biases: overweighting unlikely risks, giving more weight to severity, and preferring immediate rewards over later ones. In the model, strong biases could shift the population from favouring vaccines to favouring antibiotics, and the antibiotic-heavy scenario led to more severe disease, deaths and resistance. The authors conclude that fixing costs alone may not restore vaccine uptake unless these underlying biases are addressed. This is a non-peer-reviewed preprint based on simulation, so the results are theoretical.",
-      "key_terms": [
-        {
-          "term": "Compartmental model",
-          "definition": "A simulation that divides a population into groups, such as susceptible, infected and recovered, and tracks how people move between them."
-        },
-        {
-          "term": "Hyperbolic discounting",
-          "definition": "A tendency to value rewards far more when they arrive sooner, so distant benefits or costs feel smaller than they are."
-        },
-        {
-          "term": "Reproduction number",
-          "definition": "The average number of new infections caused by one infected person; below 1 means an outbreak tends to die out."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:34:18.143Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.04.26369658",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-06",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369658v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369658",
-      "title": "Estimating reproduction number from pathogen detections and wastewater metagenomic sequencing",
-      "hook": "Tracking outbreaks using wastewater germ detection",
-      "plain_summary": "Researchers found a way to estimate how fast viruses spread using simple yes-or-no wastewater testing.",
-      "emoji": "🚰",
-      "specialty": "Public Health",
-      "tags": [
-        "wastewater surveillance",
-        "reproduction number",
-        "metagenomic sequencing",
-        "infectious disease tracking",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Scientists built a method that estimates how fast a virus is spreading using only whether it is detected in sewage. It can also use genetic sequencing read counts. The results broadly matched those from clinical data and quantitative sewage testing."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a computer-based analysis, not a patient trial. Researchers first simulated detections from SARS-CoV-2 sewage measurements in Zurich. They then applied the method to more than 2,400 US wastewater samples from 32 locations across 22 states."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Wastewater can reveal community infections before people see doctors. Public health teams may use this approach to track several viruses, even when labs only report detected or not detected. This could help guide earlier responses."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, so it has not yet been checked by independent peer reviewers. Sewage results reflect population trends, not individual infections, and the method's accuracy depends on how the samples were collected and sequenced."
-        }
-      ],
-      "caption": "This preprint describes a Bayesian method for estimating the reproduction number, the average number of people each infected person passes a virus to, over time. Unlike most approaches, it works with simple detected or not-detected wastewater results, and can also use relative read counts from metagenomic sequencing. The authors tested it on SARS-CoV-2 data from Zurich and on more than 2,400 US wastewater samples covering six viruses. Their estimates were compared with droplet digital PCR wastewater measurements and clinical surveillance. Because the work has not yet been peer reviewed, its conclusions should be treated as provisional.",
-      "key_terms": [
-        {
-          "term": "Reproduction number (R)",
-          "definition": "The average number of new infections caused by one infected person. Above 1 means an outbreak is growing; below 1 means it is shrinking."
-        },
-        {
-          "term": "Metagenomic sequencing",
-          "definition": "Reading all the genetic material in a sample at once, so many different microbes can be identified from one test."
-        },
-        {
-          "term": "Bayesian approach",
-          "definition": "A statistical method that updates an estimate as new data arrive, combining prior knowledge with observed results."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:34:18.671Z"
-    },
-    {
-      "id": "pubmed-43148585",
-      "source": "PubMed",
-      "journal": "The Lancet Global Health",
-      "country": "🌐",
-      "region": "Global health",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148585/",
-      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104118",
-      "title": "Compounding risks: conflict, forced displacement, and infectious diseases.",
-      "hook": "War helps infectious diseases spread, experts warn",
-      "plain_summary": "A review says conflict and forced moves of people fuel outbreaks like measles and cholera.",
-      "emoji": "🦠",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "conflict",
-        "displacement",
-        "outbreaks",
-        "vaccination",
-        "global health"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Armed conflict makes outbreaks more likely. It damages health clinics, water systems and disease tracking, so outbreaks are harder to spot and stop. Measles, cholera and malaria control have all slipped in conflict zones."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a review article, not a patient study. The authors pulled together existing evidence on conflict, displacement and infectious disease, then described the links and the steps that could help."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors may work in crisis settings. The paper suggests protecting clinics and water supplies, tracking disease even during fighting, vaccinating pragmatically, and training local leaders to respond."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a summary of evidence, not a new measurement. It shows links between conflict and outbreaks, but does not prove how much each factor causes them."
-        }
-      ],
-      "caption": "This review in The Lancet Global Health looks at how armed conflict and forced displacement raise the risk of infectious diseases. It argues that attacks on health care and water systems, disrupted disease surveillance, low vaccination, and lost funding weaken the ability to prepare for and respond to outbreaks. The authors point to rising rates of measles, diphtheria, cholera, mpox and viral haemorrhagic fevers in recent conflicts. They also note that conflict and climate change have reversed progress against malaria and leishmaniasis, especially among displaced people. The proposed response includes protecting health infrastructure, adapting surveillance to conflict, and giving local and regional groups more leadership. As a review, it synthesises existing evidence rather than testing a new intervention.",
-      "key_terms": [
-        {
-          "term": "Surveillance",
-          "definition": "Ongoing collection and tracking of disease cases so health officials can spot outbreaks early."
-        },
-        {
-          "term": "Zoonotic infection",
-          "definition": "An infection that passes from animals to humans, such as mpox."
-        },
-        {
-          "term": "Vector control",
-          "definition": "Efforts to reduce insects like mosquitoes that carry diseases such as malaria."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:20:58.933Z"
-    },
-    {
-      "id": "pubmed-43152214",
-      "source": "PubMed",
-      "journal": "Circulation",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152214/",
-      "doiUrl": "https://doi.org/10.1161/CIRCULATIONAHA.126.079432",
-      "title": "ACBP Drives Residual Atherosclerotic Risk by Senescence and Inflammation.",
-      "hook": "A protein may drive heart risk beyond cholesterol",
-      "plain_summary": "Scientists found a blood protein linked to artery clogging, even when cholesterol is well controlled, and tested blocking it in mice.",
-      "emoji": "🫀",
-      "specialty": "Cardiology",
-      "tags": [
-        "atherosclerosis",
-        "heart disease",
-        "inflammation",
-        "cholesterol",
-        "biomarker",
-        "mouse study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Higher levels of a blood protein called ACBP were linked to more artery plaque, even after accounting for cholesterol. In mice, blocking ACBP reduced plaque and inflammation without changing cholesterol levels."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers measured ACBP in about 2,600 people across two groups and in 390 patients already on cholesterol-lowering treatment. They also tested an antibody that blocks ACBP in mice, and used genetic analysis to look for cause."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Many patients still have heart risk despite good cholesterol control. This suggests ACBP could be a future blood test marker and a possible treatment target, though it is not used in clinics yet."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Most evidence comes from observational links and mouse experiments. The genetic analysis only suggests a possible cause, and no human treatment trial has tested blocking ACBP yet."
-        }
-      ],
-      "caption": "Heart disease can persist even when cholesterol is well controlled, which suggests other causes are involved. This Circulation study identified ACBP, a blood protein, as associated with the extent of atherosclerosis independently of LDL cholesterol. ACBP levels were linked to inflammation and to cellular senescence, a state where cells stop dividing and release harmful signals. In mice, an antibody that neutralised ACBP reduced plaque and macrophage infiltration without changing blood lipids. Human findings are associative and the genetic analysis is only suggestive, so ACBP remains a candidate biomarker and target rather than an established one.",
-      "key_terms": [
-        {
-          "term": "Atherosclerosis",
-          "definition": "Build-up of fatty, inflamed plaque inside artery walls, which can narrow vessels and cause heart attacks or strokes."
-        },
-        {
-          "term": "Mendelian randomization",
-          "definition": "A genetic method that uses inherited gene variants as a natural experiment to test whether a factor may cause a disease."
-        },
-        {
-          "term": "Senescence",
-          "definition": "A state in which cells stop dividing but stay alive and release substances that promote inflammation and tissue damage."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:20:57.264Z"
-    },
-    {
-      "id": "pubmed-43151026",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Americas",
-      "country": "🌎",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43151026/",
-      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101721",
-      "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile.",
-      "hook": "People with a first psychosis episode face higher early death risk",
-      "plain_summary": "A large Chilean study found people after their first psychosis episode were far more likely to die young.",
-      "emoji": "🧠",
-      "specialty": "Psychiatry",
-      "tags": [
-        "psychosis",
-        "mortality",
-        "suicide prevention",
-        "cardiovascular risk",
-        "Chile",
-        "cohort study",
-        "early intervention"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "People who had a first psychosis episode died at about 3.5 times the rate of similar people without it. Suicide, heart disease, cancer and other causes were all higher."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used health records of about 14,500 people in Chile's public health system aged 10 to 65. Each was matched to three similar people without the condition, then followed over time. This is a matched cohort study: it compares groups over time."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Early psychosis care may need to include suicide prevention and heart disease risk checks from the start. The study is the first large population-based one of its kind in Latin America."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows an association, not proof that psychosis itself causes these deaths. It only covers people in the public health system, and other factors may explain some of the difference."
-        }
-      ],
-      "caption": "This population-based matched cohort study from Chile followed people aged 10 to 65 in the public health system after a first psychosis episode. Each person was compared with three matched people without schizophrenia spectrum disorder, matched by age group and sex. People with a first psychosis episode had about 3.5 times the risk of death from any cause, with suicide showing the largest increase. Heart disease, cancer and other causes were also higher, and risk of heart disease death appeared highest in people aged 30 to 39, though that estimate was very uncertain. The authors suggest early psychosis programs should address suicide prevention and cardiovascular risk from the start of illness, but the study shows association rather than proven cause.",
-      "key_terms": [
-        {
-          "term": "First-episode psychosis",
-          "definition": "The first time a person has an episode of psychosis, where they may lose touch with reality through hallucinations or delusions."
-        },
-        {
-          "term": "Hazard ratio",
-          "definition": "A number comparing how often an event, such as death, happens in one group versus another over time. A value of 3.5 means about 3.5 times the rate."
-        },
-        {
-          "term": "Matched cohort study",
-          "definition": "A study that follows groups of people over time, where each person in one group is paired with similar people from a comparison group."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:00.486Z"
-    },
-    {
-      "id": "pubmed-43151211",
-      "source": "PubMed",
-      "journal": "Pathology & Oncology Research",
-      "country": "🇭🇺",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43151211/",
-      "doiUrl": "https://doi.org/10.3389/pore.2026.1612501",
-      "title": "Long-term dosimetric superiority of VMAT over 3D-CRT in pediatric focal brain irradiation: a comprehensive 15-year institutional analysis.",
-      "hook": "Newer radiation method may better protect children's brains",
-      "plain_summary": "Researchers compared two radiation techniques for children's brain tumors, and the newer one hit targets more precisely.",
-      "emoji": "🧠",
-      "specialty": "Oncology",
-      "tags": [
-        "pediatric radiotherapy",
-        "brain tumors",
-        "radiation planning",
-        "neuro-oncology"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "The newer technique shaped radiation more tightly around the tumor and sent far less high-dose spill into healthy tissue (0.01% vs 0.78% of volume). Tumor coverage was about the same. Survival did not differ significantly."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A look back at one hospital's records over 15 years. Of 175 children treated, 27 brain-only treatment plans were compared: 13 made with the older method and 14 with the newer one."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Radiation to the brain can affect thinking and hormone levels later in life. Better dose shaping may lower these risks, so future doctors should know this option exists."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "The main comparison was computer treatment plans, not patient side effects. The study shows better dose shaping, not proven fewer long-term problems. It used one hospital and few plans."
-        }
-      ],
-      "caption": "This study compared two ways of delivering radiation to children's brains, using treatment plans from one hospital over 15 years. The newer technique, called VMAT, produced a more precise dose that spared more healthy tissue than the older 3D-CRT method. Tumor coverage was similar between the two, and overall survival did not differ significantly. The authors suggest the gentler dose may reduce long-term thinking and hormone problems, but this was not measured directly. Because the sample was small and from a single center, the results need confirmation in larger, prospective studies.",
-      "key_terms": [
-        {
-          "term": "Dosimetry",
-          "definition": "The calculation and measurement of how much radiation a body part receives during treatment."
-        },
-        {
-          "term": "Conformity index",
-          "definition": "A score showing how closely the radiation dose matches the shape of the tumor; higher means a better fit."
-        },
-        {
-          "term": "Organ at risk",
-          "definition": "A healthy structure near a tumor that must receive as little radiation as possible during treatment."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:02.095Z"
-    },
-    {
-      "id": "pubmed-43149645",
-      "source": "PubMed",
-      "journal": "Hypertension Research",
-      "country": "🇯🇵",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149645/",
-      "doiUrl": "https://doi.org/10.1038/s41440-026-02899-9",
-      "title": "Central adiposity by waist-to-height ratio and cardiovascular risk in older hypertensive adults: a secondary analysis of the STEP trial.",
-      "hook": "Waist size may flag hidden heart risk in seniors",
-      "plain_summary": "Older adults with high blood pressure who carry a lot of belly fat may face more heart problems, though this needs confirming.",
-      "emoji": "🫀",
-      "specialty": "Cardiology",
-      "tags": [
-        "blood pressure",
-        "belly fat",
-        "heart risk",
-        "older adults",
-        "waist-to-height ratio"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Older adults with high blood pressure and a lot of belly fat had a higher chance of heart problems, about one-third higher (hazard ratio 1.33). Milder belly fat was not clearly linked."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a secondary analysis of the STEP trial, a study of 8,175 adults aged 60 to 80 with high blood pressure. Researchers looked back at their waist-to-height ratio and later heart events over follow-up."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Waist-to-height ratio is a simple tape-measure check that may help spot patients who still have heart risk even when their blood pressure is treated."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is an exploratory analysis. Results were inconsistent across checks, so it shows a possible link, not proof that belly fat causes heart problems."
-        }
-      ],
-      "caption": "This study looked at whether belly fat, measured as waist-to-height ratio, predicts heart problems in adults aged 60 to 80 with high blood pressure. It used data from the STEP trial, covering 8,175 people. Adults with the highest ratio (0.6 or above) had about a 33% higher chance of a composite of stroke, heart attack-type events, heart failure, procedures, atrial fibrillation, or cardiovascular death, compared with those with low ratios. Body mass index and waist circumference alone were not significantly linked after adjustment. The authors say the findings were inconsistent across sensitivity checks and should be treated as hypothesis-generating rather than conclusive.",
-      "key_terms": [
-        {
-          "term": "Waist-to-height ratio",
-          "definition": "Waist circumference divided by height. A value of 0.5 or higher suggests excess central (belly) fat."
-        },
-        {
-          "term": "Hazard ratio",
-          "definition": "A comparison of how often an event happens in one group versus another over time. A value of 1.33 means about 33% higher rate."
-        },
-        {
-          "term": "Competing risk",
-          "definition": "When another event, such as death from non-heart causes, can prevent the outcome of interest from happening, and must be accounted for in the analysis."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:06.242Z"
-    },
-    {
-      "id": "pubmed-43152799",
-      "source": "PubMed",
-      "journal": "Indian Journal of Medical Research",
-      "country": "🇮🇳",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152799/",
-      "doiUrl": "https://doi.org/10.25259/IJMR_3674_2025",
-      "title": "Burden of high-risk HPV, cervical precancer, and prevention gaps among women living with HIV in India.",
-      "hook": "Cancer checks worked well at a virus clinic",
-      "plain_summary": "In India, women getting virus treatment were tested for a cancer-linked infection, and nearly all finished the follow-up steps.",
-      "emoji": "🧬",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "HPV",
-        "cervical cancer",
-        "screening",
-        "HIV care",
-        "India",
-        "women's health"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About 1 in 5 women (22.6%) carried high-risk HPV, a virus that can cause cervical cancer. Of the infected women, 16 had precancerous cell changes, and one had cervical cancer."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers followed 327 women receiving HIV treatment at one clinic in India from 2023 to 2025, watching what happened rather than assigning treatments. Women testing positive for HPV had a magnified cervix exam (colposcopy) and a tissue sample (biopsy)."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "HPV testing fit smoothly into routine clinic visits, and 98.2% of women completed the full screening-to-treatment pathway. Women with lower immune counts when starting treatment were more likely to have HPV, so they may need closer checks."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a single clinic, so results may not apply everywhere. The study shows links and patterns, not proof that weak immunity causes HPV. Prevention knowledge was poor in both HPV-positive and HPV-negative women."
-        }
-      ],
-      "caption": "This study looked at 327 women receiving HIV treatment at an Indian clinic, and about 22.6% had high-risk HPV, a virus linked to cervical cancer. Among infected women, 16 had precancerous cervical changes and one had cancer. Women with a CD4 count of 200 or more when starting treatment had lower odds of HPV infection, though the study shows an association rather than proof of cause. Nearly all women (98.2%) completed the path from screening to treatment, suggesting HPV testing can be built into routine HIV clinic care. However, knowledge about cervical cancer prevention was poor, and the study was done at one site, so wider generalization needs caution.",
-      "key_terms": [
-        {
-          "term": "HPV (human papillomavirus)",
-          "definition": "A common virus spread through sexual contact. Some high-risk types can cause cervical cancer over many years."
-        },
-        {
-          "term": "Colposcopy",
-          "definition": "A procedure where a doctor uses a magnifying instrument to closely examine the cervix after an abnormal screening result."
-        },
-        {
-          "term": "CD4 count",
-          "definition": "A blood measure of certain immune cells. Lower counts indicate weaker immunity, which is common in untreated HIV."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:16.184Z"
-    },
-    {
-      "id": "pubmed-43152511",
-      "source": "PubMed",
-      "journal": "Medical Principles and Practice",
-      "country": "🇰🇼",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-08",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152511/",
-      "doiUrl": "https://doi.org/10.1159/mpp/adpag043",
-      "title": "Reduced Plasma Bradykinin and an Elevated Angiotensin converting enzyme/Bradykinin Ratio are Associated with Disease Severity in COVID-19: A Retrospective Study of 224 Severity-Stratified Patients.",
-      "hook": "Blood chemical may signal how sick COVID patients get",
-      "plain_summary": "Researchers found a blood chemical that drops as COVID-19 gets more severe, which could help doctors spot risk.",
-      "emoji": "🩸",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "COVID-19",
-        "bradykinin",
-        "biomarker",
-        "severity",
-        "blood test",
-        "retrospective study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "In COVID-19 patients, levels of a blood chemical called bradykinin fell as illness got worse. Patients with severe or critical illness had clearly lower levels than those with mild or no symptoms."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a retrospective study, meaning researchers looked back at stored blood samples. They tested 224 COVID-19 patients across the full range of severity, from no symptoms to critical illness."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "The researchers suggest a ratio of two blood markers, ACE to bradykinin, could one day help doctors gauge how severe a COVID-19 case is. Bradykinin is a small protein that widens blood vessels and affects inflammation."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows an association, not proof that low bradykinin causes severe disease. The ratio is not yet validated as a clinical test, and the study was from a single retrospective cohort."
-        }
-      ],
-      "caption": "This retrospective study measured plasma bradykinin, a small protein involved in blood vessel widening and inflammation, in 224 COVID-19 patients spanning asymptomatic infection to critical illness. Bradykinin levels decreased progressively as severity increased, with severe and critical patients showing significantly lower levels than asymptomatic and mild patients. The researchers also measured angiotensin converting enzyme (ACE), which breaks down bradykinin, and found that the ACE to bradykinin ratio rose with severity. The authors propose this ratio as a possible marker of disease severity, but the findings show association rather than cause, and prospective validation is needed.",
-      "key_terms": [
-        {
-          "term": "Bradykinin",
-          "definition": "A small peptide produced in the blood that widens blood vessels and increases inflammation and vascular leakage."
-        },
-        {
-          "term": "Retrospective study",
-          "definition": "A study that looks back at existing records or stored samples rather than following patients forward in time."
-        },
-        {
-          "term": "Biomarker",
-          "definition": "A measurable substance in the body, such as a blood level, that indicates a disease state or its severity."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-08T17:21:06.830Z"
     }
   ]
 }
