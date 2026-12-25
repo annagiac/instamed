@@ -1,6 +1,1188 @@
 {
-  "updated": "2026-12-24T12:54:31.289Z",
+  "updated": "2026-12-25T12:46:27.266Z",
   "items": [
+    {
+      "id": "pubmed-43240967",
+      "source": "PubMed",
+      "journal": "BMJ Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240967/",
+      "doiUrl": "https://doi.org/10.1136/bmjgh-2026-026300",
+      "title": "Surveillance under siege: communicable-disease reporting availability in Gaza, 2023-2026 - a retrospective longitudinal analysis of WHO reports.",
+      "hook": "Disease data from Gaza has big gaps",
+      "plain_summary": "WHO's public disease reports for Gaza were patchy during the conflict, so the numbers are hard to read fully.",
+      "emoji": "🩺",
+      "specialty": "Public Health",
+      "tags": [
+        "Gaza",
+        "surveillance",
+        "armed conflict",
+        "WHO",
+        "communicable disease",
+        "global health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "WHO's public reports on infectious diseases in Gaza were irregular from October 2023 to June 2026. About 10 of 33 months had no disease numbers at all, including October 2023."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed 63 WHO emergency situation reports for the occupied Palestinian territory, plus seven other WHO publications. They checked what disease data was published, when, and what gaps or changes appeared."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Disease counts during a war can look lower or higher than reality. Doctors and planners need to know how complete the data is before trusting it."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a review of what was published, not a measure of actual disease levels. Missing reports mean we cannot know how many people were sick in those months."
+        }
+      ],
+      "caption": "This study looked at public WHO reports on communicable diseases in Gaza from October 2023 to June 2026. Of 70 documents, 69 could be accessed, and 38 contained quantitative disease data. No disease numbers were available in 10 of the 33 study months. Reporting sites expanded from 13 pilot sites to 117 during 2024, yet none of 209 assessed health-service units was fully functioning by June 2026. The authors conclude that reported counts should be read alongside information about surveillance coverage and documented disruptions.",
+      "key_terms": [
+        {
+          "term": "Surveillance",
+          "definition": "The ongoing collection, checking and reporting of data on disease cases so health authorities can spot and respond to outbreaks."
+        },
+        {
+          "term": "Communicable disease",
+          "definition": "An illness that spreads from person to person or from animals or the environment, such as respiratory infections or diarrhoeal disease."
+        },
+        {
+          "term": "Situation report",
+          "definition": "A regular document, often issued by agencies like WHO during emergencies, summarising the current health situation and data."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:45:55.972Z"
+    },
+    {
+      "id": "pubmed-43240761",
+      "source": "PubMed",
+      "journal": "Gastroenterology",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240761/",
+      "doiUrl": "https://doi.org/10.1053/j.gastro.2026.12.014",
+      "title": "Hepatokine DPP4 flares gut inflammation during MASLD-comorbid-IBD.",
+      "hook": "Fatty liver may fuel bowel inflammation",
+      "plain_summary": "Scientists found a liver protein that may worsen gut inflammation in people with fatty liver disease and bowel disease.",
+      "emoji": "🫀",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "fatty liver",
+        "inflammatory bowel disease",
+        "gut inflammation",
+        "DPP4",
+        "liver-gut axis"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A protein made by the liver, called DPP4, was higher in people with fatty liver disease. In mice, lowering it in the liver calmed gut inflammation, with the effect working through the gut's own cleaning process, autophagy."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used liver and gut samples from people with fatty liver disease and colitis, plus genetically modified mice. Most of the work was done in mice and lab cells, so the human part is mainly tissue observation."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "It suggests the liver can drive bowel disease, not just metabolic problems. Future doctors may one day see liver-targeted treatments aimed at both conditions, though none are tested in people yet."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This shows links and possible pathways, not proof that DPP4 causes bowel disease in people. Human results come from tissue samples, and treatment benefit has not been tested in clinical trials."
+        }
+      ],
+      "caption": "This laboratory and tissue study looked at how fatty liver disease may worsen inflammatory bowel disease. Researchers found higher levels of a liver-made protein, DPP4, in people with fatty liver disease, and it appeared to track with gut inflammation. In mice, reducing DPP4 eased gut inflammation, but only when the gut's autophagy process was working. The authors describe a liver-to-gut pathway and suggest liver-targeted therapy could be explored. Because the work relies heavily on mice and tissue samples, it is an early step toward possible treatments rather than a clinical answer.",
+      "key_terms": [
+        {
+          "term": "Autophagy",
+          "definition": "The cell's internal recycling process, which breaks down and reuses damaged parts of the cell."
+        },
+        {
+          "term": "MASLD",
+          "definition": "Metabolic dysfunction-associated steatotic liver disease, a condition where fat builds up in the liver linked to metabolic health."
+        },
+        {
+          "term": "Colitis",
+          "definition": "Inflammation of the colon (large intestine), often causing pain, diarrhoea and bleeding."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:45:55.962Z"
+    },
+    {
+      "id": "pubmed-43240894",
+      "source": "PubMed",
+      "journal": "Hellenic Journal of Cardiology",
+      "country": "🇬🇷",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240894/",
+      "doiUrl": "https://doi.org/10.1016/j.hjc.2026.12.002",
+      "title": "Age-stratified costs and health status in a selected percutaneous coronary intervention cohort: a single-center observational study.",
+      "hook": "Do heart stent procedures cost more for older patients?",
+      "plain_summary": "A single-hospital Greek study compared costs and recovery quality across three age groups after heart artery stent procedures.",
+      "emoji": "🫀",
+      "specialty": "Cardiology",
+      "tags": [
+        "cardiology",
+        "stents",
+        "PCI",
+        "health economics",
+        "older patients",
+        "quality of life"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Older patients had higher hospital costs and more trouble with mobility and daily activities at one year. Average costs were about €1,232 in the youngest group, €1,310 in the middle group and €1,846 in the oldest."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was an observational study: researchers followed 459 patients at one centre, grouped by age, without assigning treatments. Patients reported their health using a standard questionnaire at one year."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Costs and recovery differ by age, so future doctors may need to think about age when planning care and budgets. Health economics means weighing what a treatment costs against the health it gives."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The study had no baseline health scores and no comparison group receiving a different treatment. It shows differences, not whether stent procedures work better or are worth their cost in any age group."
+        }
+      ],
+      "caption": "This single-centre Greek study followed 459 patients who had uncomplicated heart artery stent procedures (PCI) and grouped them into three age bands. Hospital costs rose with age, and older patients reported more difficulty with mobility, self-care and usual activities one year later. Quality of life was measured using the EQ-5D-5L questionnaire, and quality-adjusted life-years (QALYs) combined survival and health quality. The authors used an exploratory model with an imputed comparator, so its cost-effectiveness results are not observed treatment effects. Because there was no baseline health measure or directly observed comparator, the findings are descriptive and hypothesis-generating and cannot establish whether PCI is appropriate or cost-effective for any age group.",
+      "key_terms": [
+        {
+          "term": "Percutaneous coronary intervention (PCI)",
+          "definition": "A procedure that opens blocked heart arteries, often by inserting a balloon and stent through a blood vessel, usually in the wrist or groin."
+        },
+        {
+          "term": "Observational study",
+          "definition": "A study that watches what happens to people without assigning them treatments, so it can show links but not prove cause."
+        },
+        {
+          "term": "QALY (quality-adjusted life-year)",
+          "definition": "A unit that combines how long a person lives with how good that life is, where one year in full health equals 1."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:45:56.508Z"
+    },
+    {
+      "id": "pubmed-43241285",
+      "source": "PubMed",
+      "journal": "Chinese Medical Journal",
+      "country": "🇨🇳",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241285/",
+      "doiUrl": "https://doi.org/10.1097/CM9.0000000000004351",
+      "title": "Lipid homeostasis imbalance and cancer.",
+      "hook": "Fats and cholesterol may fuel cancer growth",
+      "plain_summary": "A review of how imbalanced fats and cholesterol in cells may help cancer grow and spread.",
+      "emoji": "🧈",
+      "specialty": "Oncology",
+      "tags": [
+        "cancer",
+        "cholesterol",
+        "fatty acids",
+        "lipid rafts",
+        "metabolism",
+        "review article"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Cancer cells often have disrupted fat and cholesterol processing. These changes may alter how cells make energy and how they send growth signals."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This is a review article, not a new experiment. The authors gathered and summarised existing research on fats, cholesterol and cancer."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Understanding these links could point to new drug targets for treating and preventing cancer. Exosomes, tiny particles released by cells, may also serve as possible biomarkers."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a summary of earlier studies, so it shows links rather than proving cause and effect. Many of these ideas still need testing in patients."
+        }
+      ],
+      "caption": "This review in the Chinese Medical Journal looks at how disrupted fatty acid and cholesterol metabolism relates to cancer. Cancer cells often show changes in these fats, which can affect their energy production and the structure of their cell membranes. Cholesterol, sphingolipids and proteins form small structures called lipid rafts, which may help tumours develop and spread when their composition shifts. The authors suggest these pathways could offer new therapeutic targets and prevention strategies. They also note that exosomes may be useful biomarkers for cholesterol metabolism. As a review, the article synthesises existing evidence rather than reporting a new clinical study.",
+      "key_terms": [
+        {
+          "term": "Lipid rafts",
+          "definition": "Small, organised patches in a cell membrane made of cholesterol, sphingolipids and proteins that help cells send signals."
+        },
+        {
+          "term": "Sphingomyelin",
+          "definition": "A type of fat found in cell membranes that works alongside cholesterol to shape how membranes are organised."
+        },
+        {
+          "term": "Exosomes",
+          "definition": "Tiny bubble-like particles released by cells that carry molecules such as proteins and genetic material to other cells."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:45:57.654Z"
+    },
+    {
+      "id": "pubmed-43230272",
+      "source": "PubMed",
+      "journal": "Qatar Medical Journal",
+      "country": "🇶🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230272/",
+      "doiUrl": "https://doi.org/10.5339/qmj.2026.73",
+      "title": "Quantitative analysis of bacterial biofilm formation dynamics under microfluidic conditions: A machine learning approach for real-time growth pattern prediction.",
+      "hook": "A computer model that predicts germ slime growth",
+      "plain_summary": "Scientists trained AI to forecast how bacterial slime grows and when it sheds bacteria, tested in lab dishes.",
+      "emoji": "🧫",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "biofilm",
+        "bacteria",
+        "machine learning",
+        "microfluidics",
+        "antibiotic resistance",
+        "lab study"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "The AI predicted how thick the bacterial slime would get with about 92% accuracy. It also flagged when bacteria were about to break away, 8 to 12 hours in advance."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a lab experiment, not a study of patients. Two bacteria types grew in tiny channels with different food levels and fluid speeds. Microscope photos were taken every 15 minutes for 72 hours."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Biofilms resist antibiotics and can drive long-lasting infections. Early warning of when they spread could one day help doctors time treatment."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Everything was done in lab chambers, not in people. The results cover two bacteria species under set conditions, so real infections may behave differently."
+        }
+      ],
+      "caption": "Researchers grew two bacteria species, Pseudomonas aeruginosa and Staphylococcus aureus, in tiny flow chambers under varied nutrient levels and fluid speeds. They recorded microscope images every 15 minutes for 72 hours and trained machine learning models to predict slime thickness, coverage and structure from early growth patterns. The models forecast thickness with 92% accuracy and classified growth stages with 89% accuracy. Predictions based on early signals flagged when bacteria would detach, with 87.4% sensitivity and 91.2% specificity. Because this was laboratory work, its clinical relevance to human infections still needs to be tested.",
+      "key_terms": [
+        {
+          "term": "Biofilm",
+          "definition": "A slimy community of bacteria stuck to a surface, often much harder to kill with antibiotics."
+        },
+        {
+          "term": "Microfluidic chamber",
+          "definition": "A tiny device with micrometre-sized channels that controls the flow of liquid over cells."
+        },
+        {
+          "term": "Sensitivity",
+          "definition": "The share of true cases a test correctly detects; 87.4% means most real dispersion events were caught."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:07.187Z"
+    },
+    {
+      "id": "pubmed-43240966",
+      "source": "PubMed",
+      "journal": "BMJ Global Health",
+      "country": "🌐",
+      "region": "Global health",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240966/",
+      "doiUrl": "https://doi.org/10.1136/bmjgh-2025-023049",
+      "title": "Clinical outcomes, safety profiles and economic considerations of BPaL-based regimens for drug-resistant tuberculosis through a gender lens: a systematic review.",
+      "hook": "A shorter, all-pill treatment for hard-to-treat tuberculosis",
+      "plain_summary": "Three-drug pill combinations appear to cure more patients and cost less than older treatments.",
+      "emoji": "🫁",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "tuberculosis",
+        "drug resistance",
+        "systematic review",
+        "treatment costs",
+        "global health"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Across 23 studies, treatment succeeded in 77% to 100% of patients, versus 59% to 65% with standard care. Costs fell by roughly 36% to 80%, depending on the study."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers combined 23 studies from 15 countries in a systematic review, which gathers and compares many earlier studies on one question. They also rated each study's quality."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Drug-resistant tuberculosis is hard to treat. Pill-only regimens that may be shorter could lower costs for patients and health systems, so future doctors should know about them."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "The studies varied, and the abstract does not report results by gender despite the title. Some cost savings are model projections, and side effects were common though usually manageable."
+        }
+      ],
+      "caption": "This systematic review pooled 23 studies from 15 countries on a three-drug, all-oral treatment called BPaL for drug-resistant tuberculosis. Reported treatment success ranged from 77% to 100%, compared with 59% to 65% for standard regimens. Adverse events were common but mostly manageable, and no unexpected safety problems were reported. The authors estimate substantial cost savings for patients and health systems, partly through modelled projections. The review's title promises a gender lens, but the abstract does not present gender-specific findings, so readers should check the full paper.",
+      "key_terms": [
+        {
+          "term": "Systematic review",
+          "definition": "A study that collects and analyses all relevant earlier studies on one question, using a fixed, transparent method."
+        },
+        {
+          "term": "Drug-resistant tuberculosis",
+          "definition": "A lung infection caused by TB bacteria that no longer respond to one or more standard antibiotics."
+        },
+        {
+          "term": "Adverse events",
+          "definition": "Unwanted side effects or harmful events that happen during treatment, whether or not the drug caused them."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:06.355Z"
+    },
+    {
+      "id": "pubmed-43237658",
+      "source": "PubMed",
+      "journal": "Diabetes Care",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237658/",
+      "doiUrl": "https://doi.org/10.2337/dc26-1463",
+      "title": "Neonatal Probiotic Limosilactobacillus reuteri Is Inversely Associated With Gut Enteroviruses and First-Appearing Insulin Autoantibodies in Children Genetically At Risk for Type 1 Diabetes.",
+      "hook": "Baby probiotics may lower early type 1 diabetes risk",
+      "plain_summary": "A large study found a common baby probiotic was linked to fewer early diabetes-related immune signals in genetically at-risk children.",
+      "emoji": "🍼",
+      "specialty": "Endocrinology & Diabetes",
+      "tags": [
+        "type 1 diabetes",
+        "probiotics",
+        "gut microbiome",
+        "infant health",
+        "islet autoimmunity"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Babies given a specific probiotic early in life were about half as likely to first show insulin-attacking antibodies (hazard ratio 0.48). The probiotic was also linked to fewer gut enteroviruses, which are viruses that can trigger immune problems."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers followed 7,881 children with a genetic risk for type 1 diabetes up to age 14. They then compared 324 children who developed early immune signs with 324 matched children who did not, checking the gut bacteria and viruses in monthly stool samples."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Type 1 diabetes starts with immune attacks on insulin-making cells, often long before symptoms. Finding possible early triggers and protective factors could help future doctors plan prevention studies."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that the probiotic prevents diabetes. Probiotic use was not randomly assigned, so other family or lifestyle differences may explain part of the link."
+        }
+      ],
+      "caption": "This observational study followed nearly 8,000 genetically at-risk children to see how early probiotic use related to type 1 diabetes. Most children who took probiotics received Limosilactobacillus reuteri, and its neonatal use was associated with a lower risk of insulin autoantibodies appearing first. The probiotic was also linked to fewer gut enteroviruses, and seasonal enterovirus exposure was linked to higher risk. The authors describe possible interactions between probiotics and viruses, not a proven cause. They conclude the findings justify further studies of probiotic-based prevention strategies.",
+      "key_terms": [
+        {
+          "term": "Islet autoimmunity",
+          "definition": "The immune system mistakenly producing antibodies against the insulin-making islet cells of the pancreas."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how quickly an event happens in one group versus another over time; below 1 means slower or fewer events."
+        },
+        {
+          "term": "Enteroviruses",
+          "definition": "A group of common viruses that live in the gut and have been linked to triggering type 1 diabetes in some people."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:02.468Z"
+    },
+    {
+      "id": "pubmed-43240697",
+      "source": "PubMed",
+      "journal": "Infectious Diseases Now",
+      "country": "🇫🇷",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240697/",
+      "doiUrl": "https://doi.org/10.1016/j.idnow.2026.105410",
+      "title": "Environmental mapping of Legionella feeleii and Acanthamoeba DNA in hospital water distribution systems.",
+      "hook": "Germs found hiding in hospital water pipes",
+      "plain_summary": "Researchers checked hospital water systems in Spain and found DNA from water-dwelling germs that can threaten vulnerable patients.",
+      "emoji": "🚰",
+      "specialty": "Public Health",
+      "tags": [
+        "hospital water",
+        "Legionella",
+        "Acanthamoeba",
+        "infection control",
+        "environmental surveillance"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Traces of Legionella germs were found in hospital water in both hospitals studied. The older building had more positive samples, about 45% compared with about 18% in the newer one. Acanthamoeba DNA was found in roughly 79 to 86% of water samples."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers collected 222 water and biofilm samples from two hospitals in Spain over one year. They used molecular tests, which detect the genetic material (DNA) of germs, to look for Legionella species and amoebae. This was an environmental survey, not a study of patients."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Hospital water can be a hidden source of germs for patients with weak immune systems, such as transplant, intensive care and children's respiratory wards. Future doctors should know water systems can carry infection risks. The authors call for wider environmental monitoring."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Finding DNA does not prove the germs are alive or able to infect anyone. The study also did not show that these germs cause infections or autoimmune disease in patients."
+        }
+      ],
+      "caption": "This study tested 222 water and biofilm samples from two hospitals in Spain over one year. It used DNA tests to look for Legionella species and Acanthamoeba, a free-living amoeba. Legionella DNA was found in both hospitals, most often in the older building, and L. feeleii was the most widespread species. Acanthamoeba DNA was common, and the authors suggest broader environmental surveillance. They also stress that whether these organisms are alive and whether they harm patients remains unknown.",
+      "key_terms": [
+        {
+          "term": "Legionella",
+          "definition": "A group of bacteria that grow in water systems and can cause a serious lung infection called Legionnaires' disease."
+        },
+        {
+          "term": "Biofilm",
+          "definition": "A slimy layer of microbes that sticks to surfaces such as pipes, where germs can survive and multiply."
+        },
+        {
+          "term": "DNA detection",
+          "definition": "A lab test that finds a germ's genetic material, showing it was present but not necessarily that it is alive or infectious."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:01.967Z"
+    },
+    {
+      "id": "pubmed-43241152",
+      "source": "PubMed",
+      "journal": "Journal of the Formosan Medical Association",
+      "country": "🇹🇼",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241152/",
+      "doiUrl": "https://doi.org/10.1016/j.jfma.2026.12.031",
+      "title": "Correlational and differential analysis of molecular markers of coagulation-fibrinolysis activation and thromboelastography parameters.",
+      "hook": "Blood clotting tests may not match up neatly",
+      "plain_summary": "A large hospital review found that two kinds of blood clotting tests only loosely agree with each other.",
+      "emoji": "🩸",
+      "specialty": "Hematology",
+      "tags": [
+        "blood clotting",
+        "hematology",
+        "diagnostic tests",
+        "retrospective study",
+        "DIC"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Two types of blood clotting tests were only weakly linked. The strongest match was a correlation of 0.40, which is modest, not close."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers looked back at records from 2,010 patients who had both clotting marker blood tests and a clot-strength test (thromboelastography) done at the same time, giving 2,212 paired results."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Results can differ depending on a patient's sex, age and hospital department, so doctors should consider these factors when reading clotting tests rather than treating numbers as one-size-fits-all."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a look-back study of existing records, not a controlled experiment. A small side analysis of 57 patients with DIC (a serious clotting disorder) was exploratory and needs confirming in future studies."
+        }
+      ],
+      "caption": "This retrospective study examined 2,010 patients to see how blood markers of clotting and breakdown compare with thromboelastography, a test that measures how well blood clots. The two measures were only weakly correlated overall, with a maximum correlation of 0.40. Differences in results across sex, age and hospital department varied depending on the part of the range being examined and also interacted with one another. In an exploratory group of 57 patients with disseminated intravascular coagulation, a combined panel showed promising ability to identify the condition, but this preliminary finding requires prospective validation before clinical use.",
+      "key_terms": [
+        {
+          "term": "Thromboelastography (TEG)",
+          "definition": "A test that places a blood sample in a device and measures how quickly it clots and how strong the clot becomes over time."
+        },
+        {
+          "term": "Disseminated intravascular coagulation (DIC)",
+          "definition": "A serious condition where clotting runs throughout the body's small blood vessels, using up clotting factors and raising bleeding risk."
+        },
+        {
+          "term": "Correlation",
+          "definition": "A statistical measure of how closely two values move together; 0 means no link and 1 means a perfect link."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:11.613Z"
+    },
+    {
+      "id": "pubmed-43230257",
+      "source": "PubMed",
+      "journal": "Qatar Medical Journal",
+      "country": "🇶🇦",
+      "region": "Middle East & Central Asia",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230257/",
+      "doiUrl": "https://doi.org/10.5339/qmj.2026.69",
+      "title": "Epidemiological, clinical characteristics and outcomes of RSV infection in adult patients in Qatar.",
+      "hook": "A common winter virus hits adults harder than we thought",
+      "plain_summary": "A Qatar hospital tracked adults with RSV, a common cold-like virus, and found who ended up in intensive care.",
+      "emoji": "🦠",
+      "specialty": "Infectious Disease",
+      "tags": [
+        "RSV",
+        "adult respiratory illness",
+        "Qatar",
+        "ICU admission",
+        "COPD",
+        "seasonal virus"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 1 in 20 adults with RSV in this study needed intensive care. Having COPD (long-term lung disease) or a neurologic (brain or nerve) condition was linked to a higher chance of ICU admission. Deaths were rare, with just one patient dying."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a retrospective cohort study: researchers looked back at medical records of 211 adults with lab-confirmed RSV at one hospital in Doha during 2023. They compared patients to find factors linked to ICU stays."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "RSV can be serious in adults, especially those with lung or nerve conditions. Doctors may need to watch these patients closely and plan prevention and treatment early."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was a single hospital looking back at records, so it shows links, not proof that these conditions cause ICU admission. Results may not apply to other countries."
+        }
+      ],
+      "caption": "Researchers reviewed 211 adults diagnosed with RSV at Hamad Medical Corporation in Doha, Qatar, during 2023. About half needed hospital care, and 5% were admitted to intensive care. Chronic obstructive pulmonary disease and neurologic disease were linked to ICU admission, while overall mortality was low at one patient. Cases peaked in November, showing a clear seasonal pattern. Because this was a retrospective study at a single centre, the findings suggest where to focus care but cannot prove cause and effect.",
+      "key_terms": [
+        {
+          "term": "Retrospective cohort study",
+          "definition": "A study that looks back at existing medical records of a group of people over time to compare outcomes."
+        },
+        {
+          "term": "Logistic regression",
+          "definition": "A statistical method that estimates how much certain factors are linked to the chance of an outcome, such as ICU admission."
+        },
+        {
+          "term": "Odds ratio (OR)",
+          "definition": "A number comparing the odds of an outcome between two groups; a value well above 1 means higher odds in the group with the factor."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:11.687Z"
+    },
+    {
+      "id": "pubmed-43233282",
+      "source": "PubMed",
+      "journal": "Science Translational Medicine",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233282/",
+      "doiUrl": "https://doi.org/10.1126/scitranslmed.aed4502",
+      "title": "Neuromuscular revision and training facilitate control and embodiment of a bionic knee prosthesis.",
+      "hook": "A surgery that helps people feel their bionic leg",
+      "plain_summary": "Surgeons rebuilt muscles in two above-knee amputees so their bionic knees felt more like part of their body.",
+      "emoji": "🦿",
+      "specialty": "Surgery",
+      "tags": [
+        "amputation",
+        "bionic prosthesis",
+        "neuromuscular surgery",
+        "prosthetic knee",
+        "embodiment"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "After a surgery that reconnected leg muscles in two people, their bionic knees worked better and felt more like their own. Both also showed stronger brain signals for the missing joint."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Two people with an above-knee amputation had a surgical revision to rebalance their remaining thigh muscles. They trained with a bionic knee before and after surgery, with brain scans, movement tests and questionnaires."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors may see patients whose prosthetic limbs feel foreign. This pilot suggests muscle-focused surgery might help a prosthesis feel more natural, though the benefit is not yet proven."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study only had two participants and no control group. The results are promising but cannot show the surgery caused the improvements, and effects varied between the two people."
+        }
+      ],
+      "caption": "This small pilot study looked at two people with an above-knee amputation who had surgery to restore the balance between pairs of muscles in their residual thigh. Before and after the revision, they trained with a bionic knee while researchers recorded nerve signals, brain activity, walking-style tasks such as standing up from a chair and climbing stairs, and questionnaires about how much the prosthesis felt like part of their body. Both participants reported improvements, including better control of the knee and a stronger sense of ownership. However, with only two people and no comparison group, the findings are preliminary and the individual responses differed. Larger studies are needed before this approach can be recommended.",
+      "key_terms": [
+        {
+          "term": "Amputation",
+          "definition": "Surgical removal of a limb or part of a limb, here the leg above the knee."
+        },
+        {
+          "term": "Proprioception",
+          "definition": "The body's sense of where its joints and limbs are in space, without needing to look at them."
+        },
+        {
+          "term": "Agonist-antagonist pairs",
+          "definition": "Muscles that work in opposite directions, such as one that bends a joint and one that straightens it."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:11.716Z"
+    },
+    {
+      "id": "pubmed-43237598",
+      "source": "PubMed",
+      "journal": "Annals of Medicine",
+      "country": "🇫🇮",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237598/",
+      "doiUrl": "https://doi.org/10.1080/07853890.2026.2780538",
+      "title": "Comparative effectiveness of four bowel preparation regimens for colonoscopy: a propensity score-matched analysis.",
+      "hook": "A new bowel prep may find more polyps",
+      "plain_summary": "One bowel cleansing drink seemed to help doctors spot more growths during colonoscopy, though this needs confirming.",
+      "emoji": "🔬",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "colonoscopy",
+        "bowel prep",
+        "polyps",
+        "colorectal screening",
+        "propensity matching"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A magnesium-sulfate-based bowel prep was linked to finding more polyps than other preps. Polyps were found in about 47% versus 34% of diminutive (under 5 mm) cases, and about 59% versus 35% of larger ones. Adenoma detection was not confirmed."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed 1,813 colonoscopies and compared four bowel prep types. Using statistical matching, they paired similar patients on different preps, creating 240 pairs for this comparison. This was an observational analysis, not a randomised trial, so patients were not assigned by chance."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Bowel cleanliness decides how well a doctor can see the bowel lining during colonoscopy. Knowing which preparation works best can help future doctors choose more reliably. Still, these results are not yet strong enough to change practice."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This was an observational study, so it shows an association, not proof that the prep caused better detection. Polyp detection also differs from preventing bowel cancer, and the authors say the findings are hypothesis-generating."
+        }
+      ],
+      "caption": "This study compared four bowel preparation regimens for colonoscopy using 1,813 procedures and statistical matching of similar patients. A magnesium, sodium and potassium sulfate solution was associated with finding more polyps than other preparations, both small and 5 mm or larger. Sodium phosphate and one polyethylene glycol preparation showed no clear advantage. Male sex was also linked to higher polyp detection. The authors stress that adenoma detection was not confirmed, the work cannot show improved cancer prevention, and the findings should not change current practice.",
+      "key_terms": [
+        {
+          "term": "Polyp",
+          "definition": "A small growth on the inner lining of the bowel, which can sometimes become cancer."
+        },
+        {
+          "term": "Propensity score matching",
+          "definition": "A statistical method that pairs patients with similar characteristics to make groups easier to compare fairly."
+        },
+        {
+          "term": "Adenoma",
+          "definition": "A type of polyp that has the potential to develop into colorectal cancer."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:11.493Z"
+    },
+    {
+      "id": "pubmed-43234392",
+      "source": "PubMed",
+      "journal": "Internal Medicine (Japan)",
+      "country": "🇯🇵",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234392/",
+      "doiUrl": "https://doi.org/10.2169/internalmedicine.8371-26",
+      "title": "A Case of Immunoglobulin G4-Related Lower Gastrointestinal Disease Manifesting as Cap Polyposis-like Lesions Prior to Autoimmune Pancreatitis.",
+      "hook": "A rare bowel problem came before pancreas inflammation",
+      "plain_summary": "Doctors describe one patient whose bowel inflammation appeared first, and later their pancreas became inflamed too.",
+      "emoji": "🔬",
+      "specialty": "Gastroenterology",
+      "tags": [
+        "IgG4-related disease",
+        "colitis",
+        "autoimmune pancreatitis",
+        "case report",
+        "gut inflammation"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "In one patient, bowel inflammation with small raised bumps appeared before pancreas inflammation. Steroid treatment eased both, but the small bumps stayed."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a case report, describing a single patient rather than a group. Doctors examined the colon with a camera, took tissue samples, and tested them for a particular type of immune cell."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Bowel disease may be an early warning sign of a wider immune condition affecting several organs. Doctors who see unexplained colitis may need to consider it."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is one patient, so it cannot show how common this pattern is. It describes a possible link, not a proven cause-and-effect pathway."
+        }
+      ],
+      "caption": "This case report describes a patient with IgG4-related lower gastrointestinal disease, a condition in which immune cells called IgG4-positive plasma cells build up in tissue. The patient first developed diffuse colon inflammation with multiple small raised lesions, and no pancreas abnormality was seen at that point. Later, the patient was diagnosed with type 1 autoimmune pancreatitis, a pancreas inflammation linked to IgG4-related disease. Corticosteroid treatment improved the pancreas and colon inflammation, though the small lesions persisted. The authors suggest that bowel involvement may sometimes be the first sign of IgG4-related disease, but a single case cannot establish how often this happens.",
+      "key_terms": [
+        {
+          "term": "IgG4-related disease",
+          "definition": "A condition where immune cells called IgG4-positive plasma cells build up and inflame one or more organs."
+        },
+        {
+          "term": "Autoimmune pancreatitis",
+          "definition": "Inflammation of the pancreas caused by the immune system attacking its own tissue."
+        },
+        {
+          "term": "Corticosteroid",
+          "definition": "A powerful anti-inflammatory medicine, similar to the body's natural steroid hormones, used to calm immune attacks."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:15.699Z"
+    },
+    {
+      "id": "pubmed-43231484",
+      "source": "PubMed",
+      "journal": "JAMA Network Open",
+      "country": "🇺🇸",
+      "region": "North America",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231484/",
+      "doiUrl": "https://doi.org/10.1001/jamanetworkopen.2026.50258",
+      "title": "Chemoradiotherapy With or Without Nimotuzumab for Locally Advanced Cervical Squamous Cell Carcinoma: A Phase 3 Randomized Clinical Trial.",
+      "hook": "A cervical cancer add-on drug: promising but uncertain",
+      "plain_summary": "A Chinese trial tested an extra drug with standard cervical cancer treatment, and the early signs were encouraging but not yet conclusive.",
+      "emoji": "🧪",
+      "specialty": "Oncology",
+      "tags": [
+        "cervical cancer",
+        "randomised trial",
+        "nimotuzumab",
+        "chemoradiotherapy",
+        "progression-free survival",
+        "medical education"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Adding nimotuzumab to chemoradiotherapy looked like it delayed cancer progression more often than chemoradiotherapy alone. However, the result changed when the researchers checked how events were recorded, so it is not yet reliable."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "A randomised trial: 286 women with locally advanced cervical cancer at 28 centres in China were split by chance into two groups. One group got chemoradiotherapy plus nimotuzumab, the other chemoradiotherapy alone."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Chemoradiotherapy is standard treatment for advanced cervical cancer. If an added drug truly helps, it could change care, so future doctors should know how strong the evidence is."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Some progression events were recorded from later treatment dates without supporting scans or notes. When analysed differently, the benefit disappeared, so this is not proof the drug works."
+        }
+      ],
+      "caption": "This phase 3 randomised trial studied 286 women with locally advanced cervical squamous cell carcinoma treated with chemoradiotherapy, with or without the antibody nimotuzumab. The primary measure, three-year progression-free survival, was 87.0% with nimotuzumab versus 76.3% without, with a statistically significant hazard ratio of 0.54. However, 11 control-group events lacked supporting progression records, and when these were handled differently the difference was no longer significant (HR 0.87). Overall survival did not differ (HR 1.03), and the response rate was higher with nimotuzumab. The authors state that verification of progression, censoring and safety records is needed before firm conclusions can be drawn.",
+      "key_terms": [
+        {
+          "term": "Progression-free survival",
+          "definition": "The length of time a patient lives without their cancer growing or spreading."
+        },
+        {
+          "term": "Randomised trial",
+          "definition": "A study where participants are assigned to treatment groups by chance, which reduces bias when comparing treatments."
+        },
+        {
+          "term": "Hazard ratio",
+          "definition": "A number comparing how quickly events happen in two groups over time; below 1 means fewer events in the treated group."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:16.011Z"
+    },
+    {
+      "id": "pubmed-43237360",
+      "source": "PubMed",
+      "journal": "Swiss Medical Weekly",
+      "country": "🇨🇭",
+      "region": "Europe",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237360/",
+      "doiUrl": "https://doi.org/10.57187/4747",
+      "title": "Cannabis-based product use in multiple sclerosis: a Swiss nationwide, registry-based observational study.",
+      "hook": "Many people with MS now use cannabis products",
+      "plain_summary": "In Switzerland, about one in seven people with MS reported using cannabis-based products, more often when symptoms were heavier.",
+      "emoji": "🌿",
+      "specialty": "Neurology",
+      "tags": [
+        "multiple sclerosis",
+        "cannabis",
+        "Switzerland",
+        "observational study",
+        "symptom relief",
+        "prescriptions"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "About 14 in every 100 people with MS in the Swiss registry reported current use of cannabis-based products. Use was more common among people with heavier symptoms and greater disability."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers analysed questionnaire answers from 2,193 people in the Swiss MS Registry, collected between 2016 and 2024. This was an observational study: it recorded what people reported rather than testing a treatment."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Cannabis-based products are a common add-on for MS symptoms like spasms and pain. Doctors should expect patients to ask about them and understand which symptoms drive use."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows associations, not cause. People who use cannabis may differ in other ways, and answers were self-reported, so it cannot show whether these products help."
+        }
+      ],
+      "caption": "This Swiss registry study looked at 2,193 people with multiple sclerosis (MS), a condition that damages nerves in the brain and spinal cord. About 14% reported using cannabis-based products, with use ranging from 12% in 2016 to 26% in 2022. Use was linked to more symptoms, pain, spasms, swallowing problems and greater walking difficulty, and was higher in men. Over time, more of these products were prescribed and more were covered by insurance. Because the study only observed what people reported, it cannot prove that the products work or cause these patterns.",
+      "key_terms": [
+        {
+          "term": "Observational study",
+          "definition": "A study that watches and records what happens to people without assigning them a treatment, so it can show links but not prove cause."
+        },
+        {
+          "term": "Odds ratio",
+          "definition": "A number comparing how likely something is in one group versus another; above 1 means more likely, below 1 means less likely."
+        },
+        {
+          "term": "Spasticity",
+          "definition": "Muscle stiffness and involuntary tightening, common in MS, caused by nerve signals being disrupted."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:15.698Z"
+    },
+    {
+      "id": "pubmed-43227972",
+      "source": "PubMed",
+      "journal": "Journal of Korean Medical Science",
+      "country": "🇰🇷",
+      "region": "East Asia & Pacific",
+      "peerReviewed": true,
+      "date": "2026-12-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227972/",
+      "doiUrl": "https://doi.org/10.3346/jkms.2026.41.e333",
+      "title": "Association Between Average Daily Minimum Temperature and Incidence of Accidental Hypothermia and Cold-Related Illness: Analysis of a National ED-Based Cold-Related Illness Surveillance System in Korea.",
+      "hook": "Colder nights mean more cold injuries",
+      "plain_summary": "Korean emergency room data show cold nights bring more hypothermia and frostbite cases, especially below minus 11 degrees.",
+      "emoji": "🥶",
+      "specialty": "Emergency & Critical Care",
+      "tags": [
+        "hypothermia",
+        "frostbite",
+        "cold weather",
+        "emergency medicine",
+        "public health",
+        "Korea"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "For every 1°C drop in the daily minimum temperature, accidental hypothermia cases rose about 10% (IRR 1.10). Frostbite-type cold injuries rose faster once temperatures fell below -11°C, about 53% per degree (IRR 1.53)."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers reviewed 8 winters of records (2013 to 2021) from a national emergency department surveillance system in Korea. They counted 2,744 hypothermia and 721 localised cold injury cases, then compared them with daily temperatures from the weather agency."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Cold injuries can be fatal and are often missed early. Knowing when risk climbs sharply helps doctors and public health teams plan warnings, shelters and staffing during severe cold waves."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This study shows an association, not proof that cold directly caused each case. Records only include people who reached an emergency department, so milder cases may be missed."
+        }
+      ],
+      "caption": "This retrospective study analysed eight winters of emergency department records from a national cold-related illness surveillance system in Korea. Daily minimum temperatures were linked to cases of accidental hypothermia and localised cold injuries such as frostbite. Hypothermia cases rose steadily as temperatures fell, with about a 10% increase per 1°C drop. Localised cold injuries rose more sharply below -11°C, with about a 53% increase per 1°C drop. Because this is an observational analysis, it shows a strong link rather than proof of cause.",
+      "key_terms": [
+        {
+          "term": "Retrospective observational study",
+          "definition": "A study that looks back at existing records rather than assigning treatments or exposures to people in advance."
+        },
+        {
+          "term": "Incidence rate ratio (IRR)",
+          "definition": "A comparison of how often an event happens under one condition versus another; 1.10 means about 10% more often."
+        },
+        {
+          "term": "Hypothermia",
+          "definition": "A dangerous drop in the body's core temperature, usually below 35°C, that impairs heart and brain function."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:16.013Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.21.26371086",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-22",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371086v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.21.26371086",
+      "title": "Impact of ethics education on ethical competence of undergraduate nursing students: A Quasi-experimental study",
+      "hook": "A nursing ethics class may sharpen future nurses' judgment",
+      "plain_summary": "A university tested a multi-part ethics course and found nursing students felt more prepared to handle tough moral choices.",
+      "emoji": "🩺",
+      "specialty": "General Medicine",
+      "tags": [
+        "nursing education",
+        "medical ethics",
+        "ethics training",
+        "preprint",
+        "students"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "After an ethics course, nursing students scored about 5 points higher on a test of ethical competence (their ability to make sound moral decisions). The gain was clear in judgment, sensitivity and motivation, but not in ethical action."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "This was a quasi-experimental study: one group of about 46 undergraduates took a survey before and after an ethics module. There was no comparison group. Only 37 finished the second survey."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future nurses often face hard ethical dilemmas. This study suggests active teaching, like discussions and writing workshops, may help build those skills before clinical placements."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "Without a comparison group, the change could come from other factors, such as time or general learning. Scores also do not prove students behave differently in real patient care."
+        }
+      ],
+      "caption": "Researchers at a public US university tested a multi-part ethics module for undergraduate nursing students. The module used lectures, discussions, videos, active learning and writing tasks, including a comparison of US and international nursing codes. Students completed the same ethical decision-making survey before and after the module. Their total scores rose by about 4.9 points, with gains in judgment, sensitivity and motivation, while the action subscale change was not statistically significant. Because this was a single-group preprint with a small sample, larger controlled studies are needed.",
+      "key_terms": [
+        {
+          "term": "Quasi-experimental study",
+          "definition": "A study that tests an intervention on a group without randomly assigning people to a separate control group, so cause and effect are harder to confirm."
+        },
+        {
+          "term": "Ethical competence",
+          "definition": "The ability to recognise a moral problem, reason about it, and act on a sound decision in practice."
+        },
+        {
+          "term": "Paired t-test",
+          "definition": "A statistical test that compares the same people's scores before and after an intervention to see if the average change is likely real."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:20.137Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.21.26371097",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-22",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371097v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.21.26371097",
+      "title": "Stroke risk in pregnancy and the postpartum period: a national population-based cohort study from the COVID-19 pandemic",
+      "hook": "Pregnancy strokes are rare, but cluster around birth",
+      "plain_summary": "A large English study found stroke risk peaks around delivery, and pre-eclampsia raised it most, not COVID.",
+      "emoji": "🤰",
+      "specialty": "Obstetrics & Gynecology",
+      "tags": [
+        "pregnancy",
+        "stroke",
+        "postpartum",
+        "pre-eclampsia",
+        "COVID-19",
+        "NHS England",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Stroke was rare in pregnancy but most likely around delivery. Pre-eclampsia (a pregnancy blood pressure condition) was linked to much higher stroke risk. COVID-19 infection and vaccination were not linked to stroke."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers used linked health records covering whole-population data in England, including women who gave birth from late 2019 to mid-2024. They compared stroke rates across pregnancy and the weeks after birth, a cohort study."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Future doctors should check blood pressure closely in late pregnancy and just after birth. Women with a past stroke may benefit from planning and extra monitoring before becoming pregnant."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not yet been checked by other experts. Stroke diagnoses came from routine medical codes, which can be inaccurate. The study shows links, not proof of cause."
+        }
+      ],
+      "caption": "This preprint used linked NHS England health records for women who gave birth between November 2019 and June 2024. Stroke risk roughly doubled in the third trimester compared with the six months before pregnancy, and it peaked in the first six weeks after birth. Pre-eclampsia was strongly linked to stroke during pregnancy, while gestational diabetes was not. COVID-19 infection and vaccination showed no clear link to stroke, and women with an earlier stroke had lower recurrence risk the longer ago it occurred. Because the study is unreviewed and relies on routine coding, the findings should be treated as early evidence.",
+      "key_terms": [
+        {
+          "term": "Pre-eclampsia",
+          "definition": "A pregnancy condition with high blood pressure and signs of stress on organs such as the kidneys or liver, usually after 20 weeks."
+        },
+        {
+          "term": "Postpartum",
+          "definition": "The period after childbirth, typically the first weeks to a year after the baby is born."
+        },
+        {
+          "term": "Cohort study",
+          "definition": "A study that follows a defined group of people over time to see who develops an outcome and what factors are linked to it."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:22.982Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.21.26371066",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-22",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371066v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.21.26371066",
+      "title": "An integrated likelihood-based score for interpretation of heterozygous KCNQ2 variant dysfunction",
+      "hook": "New test helps sort unclear gene changes",
+      "plain_summary": "Scientists built a lab test that grades how strongly genetic changes in a brain-signal gene disrupt its function.",
+      "emoji": "🧬",
+      "specialty": "Genetics",
+      "tags": [
+        "KCNQ2",
+        "genetic testing",
+        "epilepsy",
+        "variants of uncertain significance",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "A new lab test combined four measurements of how a brain-channel protein works into one score. The score separated known harmless gene changes from known disease-causing ones very well."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers changed 54 known KCNQ2 gene variants in lab cells and measured electrical activity using patch-clamp, a method that records tiny currents through ion channels. Variants were already labelled as harmless or disease-causing."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Many KCNQ2 changes in genetic databases are unclear, so families get uncertain answers. A calibrated test could give clearer evidence, and its direction calls might one day guide treatment choice."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, so it has not been peer reviewed. It tested only 54 labelled variants in lab cells, so results may not hold for every patient or real-world setting."
+        }
+      ],
+      "caption": "Researchers developed a high-throughput lab assay for KCNQ2, a gene linked to severe neonatal-onset epilepsy. KCNQ2 has over 1,100 recorded missense variants, and more than half are unclear or conflicting. The team measured four electrical properties of the channel in cells carrying each variant alongside normal copies of related genes. These were combined into a single distance-based score that separated 23 benign from 31 pathogenic reference variants with an AUC of 0.96. The authors also report that the score predicted the direction of effect for all 22 pathogenic controls tested, though this is a preprint and has not been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Missense variant",
+          "definition": "A change in one DNA letter that swaps one amino acid for another in a protein, which may or may not affect how it works."
+        },
+        {
+          "term": "Patch-clamp",
+          "definition": "A laboratory technique that measures tiny electrical currents flowing through individual ion channels in a cell."
+        },
+        {
+          "term": "Variant of uncertain significance (VUS)",
+          "definition": "A genetic change whose effect on health is not yet known well enough to call it harmless or harmful."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:20.706Z"
+    },
+    {
+      "id": "medrxiv-10.64898/2026.12.21.26370854",
+      "source": "medRxiv",
+      "journal": "medRxiv",
+      "peerReviewed": false,
+      "date": "2026-12-22",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.21.26370854v1",
+      "doiUrl": "https://doi.org/10.64898/2026.12.21.26370854",
+      "title": "Genome sequencing identifies deep intronic and complex structural variants in inherited eye diseases",
+      "hook": "Deeper genetic testing helped solve many eye cases",
+      "plain_summary": "A preprint found whole-genome testing diagnosed about half of patients with unexplained inherited eye disease.",
+      "emoji": "👁️",
+      "specialty": "Eyes, Ears & Nose",
+      "tags": [
+        "genetics",
+        "eye disease",
+        "genome sequencing",
+        "rare disease",
+        "preprint"
+      ],
+      "slides": [
+        {
+          "heading": "The finding",
+          "text": "Whole-genome sequencing gave an answer to about half of 213 people with unexplained inherited eye disease. Roughly one in three of those answers needed this full test."
+        },
+        {
+          "heading": "How they studied it",
+          "text": "Researchers tested 213 people whose earlier gene tests had found nothing, at two specialist eye clinics. They read the full genetic code, including non-coding DNA between genes."
+        },
+        {
+          "heading": "Why it matters",
+          "text": "Doctors should not assume a negative gene panel is the final answer. Rechecking earlier test data first may solve many cases before costlier full-genome testing is needed."
+        },
+        {
+          "heading": "Keep in mind",
+          "text": "This is a preprint, not yet peer reviewed, and it comes from only two centres. Finding a gene change does not always prove it causes the disease."
+        }
+      ],
+      "caption": "This preprint studied 213 people with inherited eye diseases who had no diagnosis after earlier exome sequencing or gene panel tests. Whole-genome sequencing, analysed with several tools designed to detect large DNA rearrangements, gave a diagnosis to 103 people (48.4%). About one-third of those diagnoses required whole-genome sequencing, as they involved deep intronic variants, structural changes or non-coding variants that earlier tests could not detect. Most of the remaining diagnoses could be found by reanalysing earlier data or by using current exome designs, and misreading existing data was the most common reason for a missed diagnosis. The authors conclude that structured reanalysis of exome data should come before moving to genome sequencing, though the study has not yet been peer reviewed.",
+      "key_terms": [
+        {
+          "term": "Whole-genome sequencing",
+          "definition": "A test that reads nearly all of a person's DNA, including the parts that do not code for proteins."
+        },
+        {
+          "term": "Deep intronic variant",
+          "definition": "A DNA change inside a non-coding part of a gene that can disrupt how the gene's message is assembled."
+        },
+        {
+          "term": "Structural variant",
+          "definition": "A large DNA rearrangement, such as a deleted, duplicated or flipped section of a chromosome."
+        }
+      ],
+      "aiSummary": true,
+      "model": "claude-haiku-5-5",
+      "addedAt": "2026-12-25T12:46:27.266Z"
+    },
     {
       "id": "pubmed-43234354",
       "source": "PubMed",
@@ -16557,1183 +17739,6 @@
       "aiSummary": true,
       "model": "claude-haiku-5-5",
       "addedAt": "2026-12-10T21:33:23.822Z"
-    },
-    {
-      "id": "pubmed-43159525",
-      "source": "PubMed",
-      "journal": "Diabetes Care",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43159525/",
-      "doiUrl": "https://doi.org/10.2337/dc26-1634",
-      "title": "Phenotypic Diabetes Clusters and Durability of Glycemic Control With Glucose-Lowering Therapies in the GRADE Comparative Effectiveness Trial.",
-      "hook": "Diabetes types may not predict which pill works",
-      "plain_summary": "Researchers sorted type 2 diabetes patients into groups, but the groups did not reliably predict who would need a different treatment.",
-      "emoji": "🩺",
-      "specialty": "Endocrinology & Diabetes",
-      "tags": [
-        "type 2 diabetes",
-        "diabetes subtypes",
-        "GRADE trial",
-        "blood sugar control",
-        "treatment response"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "People with type 2 diabetes fell into five groups. Blood sugar control slipped at different speeds across groups, but sorting people this way did not predict treatment failure better than standard clinical measures."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A post hoc analysis of a large randomised trial of 4,777 adults already taking metformin. A randomised trial splits patients by chance into treatment groups. Researchers compared how long blood sugar stayed controlled."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors may be tempted to use diabetes subtypes to choose drugs. This study suggests these groups describe differences between patients but should not yet guide which second-line medicine to pick."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a secondary analysis of one trial, not a prespecified test. Results may not apply to everyone, and the groups did not improve predictions beyond routine blood tests."
-        }
-      ],
-      "caption": "This analysis of the GRADE trial grouped 4,777 adults with type 2 diabetes into five clusters based on age at diagnosis, body weight, islet antibodies, HbA1c and insulin-related measures. The largest group had obesity-related diabetes, and the smallest had insulin-deficient diabetes. Blood sugar control failed earliest in the insulin-deficient group and latest in the insulin-resistant group. Only one comparison, liraglutide versus sitagliptin, differed by cluster, with a benefit seen only in the mild obesity-related group. The authors conclude that clusters describe patient variation rather than predicting failure or guiding drug choice.",
-      "key_terms": [
-        {
-          "term": "HbA1c",
-          "definition": "A blood test showing average blood sugar over about three months; higher values mean poorer long-term control."
-        },
-        {
-          "term": "Post hoc analysis",
-          "definition": "An analysis of existing trial data performed after the study ended, not one planned in advance, so findings are more exploratory."
-        },
-        {
-          "term": "Hazard ratio",
-          "definition": "A measure comparing how quickly an event happens in two groups; a value below 1 means the event happens more slowly in the treated group."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-10T21:33:18.999Z"
-    },
-    {
-      "id": "pubmed-43163587",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Europe",
-      "country": "🇪🇺",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43163587/",
-      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101950",
-      "title": "Clinical utility of whole-genome and transcriptome sequencing in children with solid tumours: a nationwide population-based cohort study.",
-      "hook": "A deep gene test for children's tumours",
-      "plain_summary": "Sweden tested a full genetic scan on sick children's tumours, and it often helped doctors understand the cancer.",
-      "emoji": "🧬",
-      "specialty": "Oncology",
-      "tags": [
-        "childhood cancer",
-        "genetic testing",
-        "genome sequencing",
-        "Sweden",
-        "paediatric oncology"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Across Sweden, a full genome scan of children's tumours gave useful information for most patients, about 93%. It changed treatment for about 1 in 10 (10%)."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers looked at nearly 1,000 children with suspected solid tumours over 40 months at all six Swedish children's cancer centres. Around 520 had the detailed tumour scan. This was a population study: it tracked everyone in a defined group, not a comparison trial."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors will increasingly order genetic scans at diagnosis. Finding treatment targets, such as drugs aimed at specific gene changes, can guide care, and about 36% of children had a potential target."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Only about 1 in 10 treatments actually changed, so the benefit is real but modest. The study shows what the scans found, not that they improved survival."
-        }
-      ],
-      "caption": "This nationwide Swedish study tested whole-genome and transcriptome sequencing, which reads a tumour's DNA and its active genes, in children with suspected solid tumours. Of about 520 children scanned, roughly 93% had clinically relevant findings and 54% gained information beyond standard tests. Potential treatment targets were found in 36%, and treatment was changed in 10%, mostly through precision drugs or protocol changes. Added value was highest in peripheral neuroblastic tumours. The authors conclude that genomic diagnostics are feasible and worth wider use, but the study does not directly measure long-term outcomes.",
-      "key_terms": [
-        {
-          "term": "Whole-genome sequencing",
-          "definition": "A method that reads the entire genetic code (DNA) of a sample to look for changes that may drive disease."
-        },
-        {
-          "term": "Transcriptome sequencing",
-          "definition": "A method that reads which genes are actively switched on in a sample, showing how cells are behaving."
-        },
-        {
-          "term": "Germline",
-          "definition": "Genetic material inherited from parents, present in every cell of the body, as opposed to changes that appear only in a tumour."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-10T21:33:28.382Z"
-    },
-    {
-      "id": "pubmed-43161235",
-      "source": "PubMed",
-      "journal": "Cancer Science",
-      "country": "🇯🇵",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43161235/",
-      "doiUrl": "https://doi.org/10.1111/cas.70615",
-      "title": "Spatial Niches in the Tumor Microenvironment of Subcutaneous Panniculitis-Like T-Cell Lymphoma.",
-      "hook": "Mapping the immune neighborhood of a rare lymphoma",
-      "plain_summary": "Scientists mapped where immune cells sit inside a rare skin-fat cancer, to find clues for future treatments.",
-      "emoji": "🗺️",
-      "specialty": "Oncology",
-      "tags": [
-        "lymphoma",
-        "tumor microenvironment",
-        "spatial imaging",
-        "immune cells",
-        "rare cancer"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Immune cells that attack the tumor sat close to certain inflammatory immune cells. The team found 4 tumor-linked clusters of neighboring cells, with signalling molecules that may be possible drug targets."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used a detailed imaging method on tissue samples from 3 patients with this lymphoma and 3 normal skin samples. They analysed about 540,000 individual cells, looking at where each cell sat."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "This lymphoma is rare and poorly understood. Knowing which cells cluster together and how they talk to each other may point future doctors toward new treatment targets."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Only 3 patients were studied, so results may not apply to everyone. These are candidate pathways only; the study does not prove they cause the disease or that treating them will help."
-        }
-      ],
-      "caption": "This study looked at subcutaneous panniculitis-like T-cell lymphoma, a rare cancer that grows in the fat layer under the skin. Using a high-detail imaging method on tissue from three patients and three control skin samples, the researchers mapped the position of about 540,000 cells. They found tumor-associated groups of immune cells, called spatial niches, enriched in cytotoxic T cells and macrophages, with active interferon and inflammatory signals. The team nominated several chemical signalling pathways, including CXCL9/10-CXCR3 and CCL5/8-CCR1, as candidate targets. Because the sample was very small and the work is descriptive, these pathways need testing in larger studies before any clinical conclusions.",
-      "key_terms": [
-        {
-          "term": "T-cell lymphoma",
-          "definition": "A cancer that starts in T cells, a type of white blood cell that helps the immune system fight infection."
-        },
-        {
-          "term": "Tumor microenvironment",
-          "definition": "The mix of normal cells, immune cells and signalling molecules surrounding a tumor, which can help or hinder its growth."
-        },
-        {
-          "term": "Spatial niche",
-          "definition": "A small region of tissue where particular cell types sit together and likely interact with one another."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-10T21:33:28.823Z"
-    },
-    {
-      "id": "pubmed-43152791",
-      "source": "PubMed",
-      "journal": "Indian Journal of Medical Research",
-      "country": "🇮🇳",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152791/",
-      "doiUrl": "https://doi.org/10.25259/IJMR_729_2026",
-      "title": "Recombinant proteins in the serodiagnosis of visceral leishmaniasis: Current status and future directions.",
-      "hook": "Better tests for a deadly parasite disease",
-      "plain_summary": "Researchers reviewed studies on new lab-made protein tests for a parasite disease that is hard to diagnose.",
-      "emoji": "🦟",
-      "specialty": "Infectious Disease",
-      "tags": [
-        "visceral leishmaniasis",
-        "diagnosis",
-        "recombinant proteins",
-        "neglected tropical disease",
-        "scoping review"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Lab-engineered protein antigens promise more accurate detection of visceral leishmaniasis, a serious parasite disease. Combined 'chimeric' versions appeared to perform best."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a scoping review, a broad survey of existing studies, covering 2000 to 2025 across PubMed, Scopus and Web of Science. Of 686 studies found, 32 used a lab-made protein and tested human samples."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Visceral leishmaniasis can be fatal if missed, and current tests are often inadequate in affected regions. Better tests could speed diagnosis and help limit spread."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Results vary by region, and the tests may be less sensitive in people with weakened immune systems. Many approaches are still being developed and are not yet in routine use."
-        }
-      ],
-      "caption": "Visceral leishmaniasis is a serious tropical parasite disease that is often diagnosed late, especially in poorer endemic areas. This scoping review looked at published studies using lab-engineered Leishmania protein antigens to detect the disease in people. Of 686 studies identified, 32 met the criteria, and the authors suggest that chimeric antigens may offer the highest sensitivity and specificity. The review also notes challenges such as regional differences, coinfections, cost and sample collection risks. Reduced sensitivity in immunocompromised patients remains a limitation. Emerging multi-epitope, multiplex, AI-guided and point-of-care approaches are highlighted as promising directions.",
-      "key_terms": [
-        {
-          "term": "Recombinant protein",
-          "definition": "A protein made in the lab using genetic engineering, often by inserting a gene into bacteria or yeast to produce it."
-        },
-        {
-          "term": "Chimeric antigen",
-          "definition": "A single engineered molecule combining pieces of several different parasite proteins, designed to be recognised by the immune system."
-        },
-        {
-          "term": "Endemic",
-          "definition": "Present in a particular region or population on an ongoing basis, rather than only occasionally arriving from elsewhere."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-10T21:33:31.807Z"
-    },
-    {
-      "id": "pubmed-43143601",
-      "source": "PubMed",
-      "journal": "Annals of Saudi Medicine",
-      "country": "🇸🇦",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43143601/",
-      "doiUrl": "https://doi.org/10.5144/0256-4947.2026.405",
-      "title": "Long-term outcomes and adrenal recovery in critically ill patients with corticosteroid insufficiency: a regional retrospective cohort study.",
-      "hook": "Stress hormone shortage common in intensive care patients",
-      "plain_summary": "Many critically ill patients had low stress hormone levels, and few were rechecked after leaving hospital.",
-      "emoji": "🩺",
-      "specialty": "Emergency & Critical Care",
-      "tags": [
-        "critical care",
-        "adrenal function",
-        "steroids",
-        "intensive care",
-        "hormones",
-        "retrospective study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "About a third of tested patients (118 of 364) had low levels of the body's stress hormone, cortisol. This was more common in people with brain or nerve conditions and those on breathing machines."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A retrospective cohort study: researchers looked back at the records of 390 adult intensive care patients at one Riyadh hospital who were treated with steroids for suspected low stress hormone, from 2016 to 2024."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Critically ill patients may need stress hormone checks and steroid treatment. Yet after discharge, only 25 of 168 living patients (about 15%) were formally tested, so long-term effects remain unclear."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was one hospital looking back at records, so it shows links, not proof of cause. Few patients were retested later, and small numbers limit some of the analyses."
-        }
-      ],
-      "caption": "This study from King Abdulaziz Medical City in Riyadh reviewed 390 adult intensive care patients who were treated with steroids for suspected low cortisol, a condition called critical illness-related corticosteroid insufficiency. About one in three patients with a cortisol test met the criteria for this condition. It was more common in patients with neurological conditions and in those needing mechanical ventilation. Only a small fraction of survivors were formally assessed afterwards, so whether their adrenal glands recovered is still largely unknown. Because the design was retrospective and single-center, the findings describe associations rather than causes.",
-      "key_terms": [
-        {
-          "term": "Corticosteroid insufficiency",
-          "definition": "When the body does not make enough of its natural steroid hormones, such as cortisol, to cope with severe stress like critical illness."
-        },
-        {
-          "term": "HPA axis",
-          "definition": "The hypothalamus, pituitary gland and adrenal glands working together as a chain that controls cortisol release."
-        },
-        {
-          "term": "Retrospective cohort study",
-          "definition": "A study that looks back at existing medical records of a group of patients over time to compare outcomes."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-10T21:33:32.810Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.04.26369682",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-07",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369682v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369682",
-      "title": "Generative Large Language Models for Automated Pathology Report Error Detection",
-      "hook": "AI may catch mistakes in cancer lab reports",
-      "plain_summary": "Researchers tested AI tools for catching mistakes in lab reports that describe biopsy results.",
-      "emoji": "🔬",
-      "specialty": "Digital Health & AI",
-      "tags": [
-        "AI",
-        "pathology",
-        "medical errors",
-        "language models",
-        "patient safety",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "The best AI tool correctly spotted errors about 92% of the time on a 0-to-1 score of 0.92. It beat an older AI model (0.79). Gains were clearest for changes over time and negated findings."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers built 1,322 pairs of lab reports: one correct version and one with a planted error. Most came from a real cancer data archive, and the rest were AI-generated. Models were then tested on new reports."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Mistakes in pathology reports can affect treatment decisions. Automated checks could flag errors before they reach patients, helping doctors trust their records."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, so it has not yet been peer reviewed. Many errors were planted, not real-world mistakes, so results in busy hospitals may differ."
-        }
-      ],
-      "caption": "This preprint tested large language models, the AI systems behind chatbots, on finding four kinds of errors in pathology reports: wrong left or right side, changes over time, negated findings, and typing mistakes. The team built 1,322 pairs of correct and error-containing reports, using real cancer archive reports and AI-generated ones. Two expert reviewers agreed with the planted error labels for 88.9% of 198 synthetic reports. The top model scored 0.92 on a macro F1 score, outperforming a smaller older model that scored 0.79. Because the study has not been peer reviewed and used mostly planted errors, its real-world value still needs testing.",
-      "key_terms": [
-        {
-          "term": "Preprint",
-          "definition": "A research paper posted online before it has been checked by independent experts through peer review."
-        },
-        {
-          "term": "Zero-shot prompting",
-          "definition": "Asking an AI model to do a task with only instructions and no worked examples first."
-        },
-        {
-          "term": "Macro F1 score",
-          "definition": "A 0-to-1 accuracy measure that balances precision and recall, averaged across all error types; higher is better."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-10T21:33:41.641Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.04.26369667",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-07",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369667v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369667",
-      "title": "Measurement of performance bias in an AI based Type II Diabetes co-morbidity decision support tool",
-      "hook": "An AI tool may work worse for poorer patients",
-      "plain_summary": "A new study found an AI diabetes tool made more mistakes for patients from less affluent areas.",
-      "emoji": "⚖️",
-      "specialty": "Digital Health & AI",
-      "tags": [
-        "AI bias",
-        "type 2 diabetes",
-        "health inequality",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "An AI tool that helps doctors spot other conditions in people with type 2 diabetes made more wrong predictions for the most deprived patients. Overall accuracy looked good, but the errors were uneven across groups."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers built two versions of the AI using patient records, including each patient's area deprivation score. They tested both versions on a set of patients split into the most deprived and more affluent groups, then counted false alarms and missed cases."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "A tool can look reliable on average while quietly serving some patients worse. Future doctors should ask how an AI was tested across different groups before trusting its suggestions."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, so it has not yet been checked by other experts. It also shows a difference in performance, not the reason behind it, and the AI was not tested in real clinics."
-        }
-      ],
-      "caption": "Researchers tested an AI decision support tool for type 2 diabetes patients with other health conditions. They compared its performance between the most deprived and more affluent patients, using two versions of the model. The tool made more false positive and false negative predictions for the most deprived group, and this gap was larger in the version that filled in missing data. The authors argue that AI tools should be transparently reported for uneven performance and that better data collection, especially from deprived patients, could reduce bias. This work is a non-peer-reviewed preprint.",
-      "key_terms": [
-        {
-          "term": "False negative",
-          "definition": "A test result that says a condition is absent when the patient actually has it."
-        },
-        {
-          "term": "False positive",
-          "definition": "A test result that says a condition is present when the patient actually does not have it."
-        },
-        {
-          "term": "Data imputation",
-          "definition": "Filling in missing values in a dataset using estimates, so the data can be used for analysis."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-10T21:33:37.001Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.04.26369602",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-07",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369602v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369602",
-      "title": "The Association Between Pollution and Hypertrophic Cardiomyopathy Prevalence",
-      "hook": "Pollution near factories linked to thick heart muscle",
-      "plain_summary": "A Maryland study found more nearby industrial pollution went with more people having a thickened heart muscle.",
-      "emoji": "🫀",
-      "specialty": "Cardiology",
-      "tags": [
-        "pollution",
-        "heart muscle",
-        "environment",
-        "preprint",
-        "Maryland",
-        "hypertrophic cardiomyopathy"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Areas with more nearby pollution tended to have more people with a thickened heart muscle. The link was weak overall, but somewhat stronger in people without a known gene change."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers reviewed records of 884 adults with this condition in one Maryland health system, from 2016 to 2024. They compared patients' home areas with 663 regulated pollution sites. It was an observational study, not a trial."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Doctors usually treat this condition as purely inherited. If the environment adds to the risk, it could change how we screen patients and which exposures we advise them to avoid."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows a link, not proof that pollution causes the disease. It is a preprint that has not yet been peer reviewed, and the link was weak."
-        }
-      ],
-      "caption": "This preprint analysed 884 adults with hypertrophic cardiomyopathy, a thickening of the heart wall, from a Maryland health system. Places with more nearby regulated pollution sites tended to have higher rates of the condition, though the overall correlation was weak. The link was somewhat stronger in patients without a known disease-linked gene variant. Researchers also identified inorganic nitrate, a pollutant abundant near these facilities, which tracked with disease rates. Separate heart tissue samples showed nitrate-related pathways connected to genes involved in the condition. The study is not peer reviewed and shows an association only, not a cause.",
-      "key_terms": [
-        {
-          "term": "Hypertrophic cardiomyopathy",
-          "definition": "A condition where the heart muscle wall becomes abnormally thick, which can make it harder for the heart to fill or pump blood."
-        },
-        {
-          "term": "Prevalence",
-          "definition": "The share of people in a group who have a condition at a given point in time."
-        },
-        {
-          "term": "Genotype-negative",
-          "definition": "Describes a person in whom no known disease-linked gene variant has been found."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-10T21:33:42.726Z"
-    },
-    {
-      "id": "medrxiv-10.64898/2026.12.04.26369635",
-      "source": "medRxiv",
-      "journal": "medRxiv",
-      "peerReviewed": false,
-      "date": "2026-12-07",
-      "url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369635v1",
-      "doiUrl": "https://doi.org/10.64898/2026.12.04.26369635",
-      "title": "A retrospective bioinformatics analysis of SARS-CoV-2 wastewater amplicons using long-read sequencing data for evaluating potential variant surveillance in Rajasthan, India",
-      "hook": "Sewage samples revealed shifting coronavirus variants in India",
-      "plain_summary": "Scientists sequenced virus genes from 28 sewage samples to follow which coronavirus versions spread in Rajasthan.",
-      "emoji": "🚰",
-      "specialty": "Public Health",
-      "tags": [
-        "wastewater surveillance",
-        "SARS-CoV-2",
-        "Omicron",
-        "India",
-        "genomic surveillance",
-        "preprint"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Over seven months, the dominant Omicron-family coronavirus versions in sewage shifted from earlier types (BA.1.1 and BA.2) toward newer XBB types. This broadly matched clinical surveillance reports."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers analysed 28 untreated sewage samples from Rajasthan, India, collected December 2022 to June 2023. They sequenced each sample's virus genetic code to identify which variant lineages (related virus families) were present."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Sewage sequencing can show community-wide virus changes without testing every person. It may help health teams notice new variants early, as a complement to clinical testing."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a preprint, not yet peer reviewed. Accuracy depended on sequencing quality and depth, and rare variants may be missed."
-        }
-      ],
-      "caption": "This preprint analysed 28 sewage samples from Rajasthan, India, collected between December 2022 and June 2023. Using long-read genetic sequencing, the researchers identified which versions of the SARS-CoV-2 virus were present over time. The dominant variants shifted from earlier Omicron lineages (BA.1.1 and BA.2) toward newer XBB lineages, a pattern broadly consistent with clinical surveillance reports. The authors found that how much genetic data could be recovered from each sample strongly affected how confidently variants could be identified. The study suggests wastewater sequencing could complement clinical surveillance, though it has not yet been peer reviewed.",
-      "key_terms": [
-        {
-          "term": "Lineage",
-          "definition": "A family tree grouping of closely related virus versions that share common genetic changes."
-        },
-        {
-          "term": "Sequencing depth",
-          "definition": "How many times a given stretch of genetic code is read; higher depth gives more reliable results."
-        },
-        {
-          "term": "Recombinant",
-          "definition": "A virus formed when two different variants swap genetic segments within the same host."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-10T21:33:43.099Z"
-    },
-    {
-      "id": "pubmed-43154618",
-      "source": "PubMed",
-      "journal": "BMJ Global Health",
-      "country": "🌐",
-      "region": "Global health",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43154618/",
-      "doiUrl": "https://doi.org/10.1136/bmjgh-2025-022030",
-      "title": "Prevalence of disability, assistive product use and quality of life in ageing populations in Africa.",
-      "hook": "Many older Africans have disabilities but few use aids",
-      "plain_summary": "A large study found many people over 40 in three African countries have hard-to-spot disabilities and rarely use helpful aids.",
-      "emoji": "🦯",
-      "specialty": "Public Health",
-      "tags": [
-        "disability",
-        "ageing",
-        "Africa",
-        "assistive devices",
-        "quality of life"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Disability was far more common when checked by tests than when people simply reported it. Only about 1 in 10 people with a measured impairment used an aid like glasses, hearing aids or a walking aid."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a survey-style study of about 5,300 adults aged 40 and over in rural and urban areas of The Gambia, South Africa and Zimbabwe. Researchers asked questions and also ran hearing, vision and mobility tests."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Future doctors may miss disability if they only ask patients. Routine checks and easier access to aids could help older people stay independent and improve their quality of life."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a cross-sectional study, a snapshot in time, so it shows links between factors, not that one causes another. Results may not apply to all African countries."
-        }
-      ],
-      "caption": "This population-based cross-sectional study surveyed over 5,000 adults aged 40 and older in rural and urban parts of The Gambia, South Africa and Zimbabwe. Disability was found in 4.6% by a single self-report question and in 22.9% using the Washington Group short set questionnaire. Objective tests found more mobility, hearing and vision impairment than self-report did. Only 9.2% of people with measured impairments used assistive products, and use was linked to older age, wealth, education and self-reported disability. Functional difficulty was associated with lower health-related quality of life, and the authors call for disability-inclusive health services.",
-      "key_terms": [
-        {
-          "term": "Cross-sectional study",
-          "definition": "A study that measures people at one point in time, so it can show associations but not cause and effect."
-        },
-        {
-          "term": "Assistive product",
-          "definition": "A device, such as hearing aids, glasses or a mobility aid, that helps a person perform everyday activities."
-        },
-        {
-          "term": "Health-related quality of life (HRQoL)",
-          "definition": "A measure of how a person's health affects their daily physical, mental and social well-being."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:33:33.965Z"
-    },
-    {
-      "id": "pubmed-43158682",
-      "source": "PubMed",
-      "journal": "JAMA",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158682/",
-      "doiUrl": "https://doi.org/10.1001/jama.2026.24529",
-      "title": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial.",
-      "hook": "A simple cord trick didn't cut newborn deaths",
-      "plain_summary": "A large Indian trial tested squeezing the umbilical cord after birth, and it did not help weak newborns.",
-      "emoji": "👶",
-      "specialty": "Pediatrics",
-      "tags": [
-        "newborns",
-        "umbilical cord",
-        "neonatal resuscitation",
-        "randomised trial",
-        "India"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Squeezing the umbilical cord toward weak newborns did not reduce deaths or brain injury compared with clamping it early. Both groups had similar rates, about 16%."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "A randomised trial across 7 hospitals in India enrolled 3,448 weak late preterm or term babies. Whole hospitals were assigned by chance to either cord milking or early clamping, then switched over time."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Milking can be done quickly before resuscitation, so it was tested as an option when delayed clamping is not possible. This evidence suggests it should not be expected to prevent death or brain injury in this group."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "Results were not statistically different, so the study cannot rule out a small benefit or harm. Findings apply to weak newborns in similar hospital settings."
-        }
-      ],
-      "caption": "This large randomised trial in seven Indian hospitals tested umbilical cord milking, a quick way to push blood from the cord into weak newborns, against early cord clamping. Among 3,448 nonvigorous late preterm and term infants, about 16% in each group died or developed moderate to severe hypoxic-ischemic encephalopathy, a brain injury from low oxygen. The difference was not statistically significant, with an adjusted odds ratio of 1.10 (95% CI 0.77 to 1.56). Serious adverse events were similar in both groups. The authors concluded that cord milking did not reduce these outcomes, and the uncertainty range leaves room for a modest effect in either direction.",
-      "key_terms": [
-        {
-          "term": "Hypoxic-ischemic encephalopathy",
-          "definition": "Brain injury caused by reduced oxygen and blood flow, often around birth."
-        },
-        {
-          "term": "Cluster-randomised crossover trial",
-          "definition": "A study where groups (here, whole hospitals) are assigned by chance and later switch to the other intervention."
-        },
-        {
-          "term": "Adjusted odds ratio",
-          "definition": "A measure comparing the chance of an outcome between groups, after statistically accounting for other factors; 1 means no difference."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:33:33.252Z"
-    },
-    {
-      "id": "pubmed-43157126",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Americas",
-      "country": "🌎",
-      "region": "Latin America",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43157126/",
-      "doiUrl": "https://doi.org/10.1016/j.lana.2026.101722",
-      "title": "Timely broad genomic profiling is associated with increased delivery of matched therapy in advanced NSCLC: a nationwide real-world study from Brazil.",
-      "hook": "Faster gene testing helps lung cancer patients get targeted treatment",
-      "plain_summary": "In Brazil, lung cancer patients who got gene test results early were more often matched to targeted medicines that worked better.",
-      "emoji": "🧬",
-      "specialty": "Oncology",
-      "tags": [
-        "lung cancer",
-        "genetic testing",
-        "precision medicine",
-        "Brazil",
-        "targeted therapy"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Patients who started first treatment after their gene test results came back were far more likely to receive a matched, targeted therapy. Among patients with a treatable gene change, nearly 9 in 10 got a matched therapy first."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a retrospective study, meaning researchers looked back at existing records. They reviewed advanced lung cancer patients in a nationwide Brazilian program from 2020 to 2023, analysing 318 patients with usable outcome data."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Gene testing only helps if results arrive in time to guide the first treatment choice. Future doctors should know that delays in testing can mean patients miss out on targeted options that may help them live longer."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study shows an association, not proof that faster testing caused longer survival. Patients were not randomly assigned, so other differences between groups may explain some of the results."
-        }
-      ],
-      "caption": "This retrospective study from Brazil looked at advanced non-squamous lung cancer patients enrolled in a nationwide genomic testing program. About a third of the 318 evaluable patients had a treatable gene change, and nearly 90% of them received a matched targeted therapy as first treatment. Patients who started treatment after their gene results were available had a higher chance of matched therapy and longer time on treatment. Among patients with gene changes, matched therapy was linked to longer overall survival, though the study cannot prove cause and effect. The authors note that timely broad genomic profiling appears important for precision oncology.",
-      "key_terms": [
-        {
-          "term": "Genomic profiling",
-          "definition": "Testing a tumour's DNA broadly to find gene changes that could be targeted with specific drugs."
-        },
-        {
-          "term": "Retrospective study",
-          "definition": "A study that looks back at existing medical records rather than following patients forward over time."
-        },
-        {
-          "term": "Time to treatment discontinuation",
-          "definition": "How long a patient stays on a treatment before it is stopped, used as a proxy for how well it works."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:33:34.253Z"
-    },
-    {
-      "id": "pubmed-43158174",
-      "source": "PubMed",
-      "journal": "European Heart Journal",
-      "country": "🇪🇺",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158174/",
-      "doiUrl": "https://doi.org/10.1093/eurheartj/ehag951",
-      "title": "Vascular calcification in chronic kidney disease: crucial role of tenascin C-positive vascular smooth muscle cells.",
-      "hook": "Protein may drive artery hardening in kidney disease",
-      "plain_summary": "In lab and animal work, blocking this protein reduced artery calcification; it's early and not yet tested in people.",
-      "emoji": "🫀",
-      "specialty": "Kidney & Urology",
-      "tags": [
-        "kidney disease",
-        "artery calcification",
-        "heart risk",
-        "lab study",
-        "tenascin C"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Calcium builds up in artery walls, stiffening them. A protein called tenascin C drove this in kidney-disease models. Mice lacking it had less build-up."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a laboratory and animal study, not a trial in people. Rats with reduced kidney function were fed a high-phosphate diet. Genetically altered mice, cultured artery cells and artery rings were also tested."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Calcified arteries raise the risk of heart and blood-vessel problems and death in kidney disease. A protein that drives this points to possible new drug targets. Future doctors should know this link."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "These are lab and animal results, so they show a possible pathway, not proof it works in people. The small peptide treatment has not been tested in patients."
-        }
-      ],
-      "caption": "Researchers studied how calcium builds up in the artery walls of people and animals with chronic kidney disease, a condition that greatly raises heart risk. Using rats with reduced kidney function, they found a specific group of artery muscle cells that produce a protein called tenascin C. Levels of this protein were higher in calcified arteries and in cells exposed to high phosphate. Mice without the protein developed less calcification, and a short peptide derived from it disrupted a signalling complex and reduced calcification in tests. The work is preclinical, so it suggests a possible treatment target rather than a proven therapy. Human evidence so far is limited to an association seen in patients with kidney disease.",
-      "key_terms": [
-        {
-          "term": "Vascular calcification",
-          "definition": "Abnormal buildup of calcium salts in the walls of blood vessels, which makes them stiff and less flexible."
-        },
-        {
-          "term": "Tenascin C",
-          "definition": "A protein found in the tissue around cells that helps shape tissue and can drive scarring or vessel damage when overactive."
-        },
-        {
-          "term": "Wnt signalling",
-          "definition": "A chain of signals between cells that controls growth and cell type; here it helped push artery muscle cells to behave like bone-forming cells."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:33:44.830Z"
-    },
-    {
-      "id": "pubmed-43158339",
-      "source": "PubMed",
-      "journal": "The Medical Journal of Australia",
-      "country": "🇦🇺",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158339/",
-      "doiUrl": "https://doi.org/10.5694/mja2.70354",
-      "title": "Quality Indicators for Dementia Care Among Older People: A Scoping Review.",
-      "hook": "How we measure dementia care is missing key parts",
-      "plain_summary": "Researchers checked which dementia care scorecards exist worldwide, and found most only track early steps like diagnosis.",
-      "emoji": "📋",
-      "specialty": "Aging & Geriatrics",
-      "tags": [
-        "dementia",
-        "quality of care",
-        "scoping review",
-        "health policy",
-        "older people"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Most dementia quality measures track process steps, like whether assessment happened. Few measure actual outcomes for patients, such as how they fare over time."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a scoping review: researchers searched published papers and reports from 2012 to 2023 for dementia quality measures used across whole populations. They found 714 measures, and 62 from 10 programs in six countries were analysed."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Quality measures shape what services check and improve. If they ignore outcomes, palliative care, carer support or safety, those areas may get less attention in future doctors' practice."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This study looked at which measures exist, not whether patients are actually getting better care. It is a map of gaps, so it cannot show that any programme works or fails."
-        }
-      ],
-      "caption": "This scoping review looked at quality indicators, which are measures used to monitor dementia care across populations. Researchers searched literature from 2012 to May 2023 and identified 714 indicators across 69 programs, with 62 indicators from 10 programs in six countries included. Most were process indicators, mainly about assessment and diagnosis, and most focused on effectiveness of care. Outcome indicators and areas such as palliative care, carer support, safety and equity were rarely monitored. The authors suggest future programs add outcome measures and cover more care areas for comprehensive monitoring.",
-      "key_terms": [
-        {
-          "term": "Scoping review",
-          "definition": "A broad literature review that maps what research exists on a topic, rather than testing a specific answer."
-        },
-        {
-          "term": "Process indicator",
-          "definition": "A quality measure that checks whether a care step was done, such as a test being ordered."
-        },
-        {
-          "term": "Outcome indicator",
-          "definition": "A quality measure that tracks the result for the patient, such as health status or quality of life."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:33:49.484Z"
-    },
-    {
-      "id": "pubmed-43152798",
-      "source": "PubMed",
-      "journal": "Indian Journal of Medical Research",
-      "country": "🇮🇳",
-      "region": "South & Southeast Asia",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43152798/",
-      "doiUrl": "https://doi.org/10.25259/IJMR_317_2026",
-      "title": "The bidirectional relationship between sleep and cognition in stroke recovery: A narrative review.",
-      "hook": "Poor sleep and thinking problems may worsen stroke recovery",
-      "plain_summary": "A review of many studies suggests sleep problems and thinking difficulties after stroke may feed into each other.",
-      "emoji": "😴",
-      "specialty": "Neurology",
-      "tags": [
-        "stroke",
-        "sleep",
-        "cognition",
-        "rehabilitation",
-        "narrative review"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Most stroke patients have sleep problems, and sleep and thinking skills seem to affect each other. Better sleep may help thinking, and the reverse also appears true."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This is a narrative review: researchers searched three medical databases for studies from 2000 to 2025, including observational studies that watch patients and some trials that test treatments."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Sleep and thinking problems may be treated together during stroke rehabilitation. Future doctors may need to screen for both, since one can worsen the other."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This review shows links, not proof of cause. Major randomised trials, where patients are split by chance into groups, are still lacking to confirm which treatments work."
-        }
-      ],
-      "caption": "This narrative review pulled together existing research on sleep and thinking skills after stroke. More than 70% of stroke patients have sleep disorders, and sleep apnoea, a condition where breathing stops briefly during sleep, is linked to thinking problems. The authors suggest the two problems influence each other through shared biological pathways. Some treatments, such as breathing devices and cognitive training, improved both sleep and thinking in studies. However, the authors note that stronger randomised trials are needed to establish cause and effect.",
-      "key_terms": [
-        {
-          "term": "Narrative review",
-          "definition": "A summary of existing studies that does not follow a strict, fixed method for combining their results."
-        },
-        {
-          "term": "Obstructive sleep apnoea",
-          "definition": "A condition where the airway repeatedly collapses during sleep, causing pauses in breathing."
-        },
-        {
-          "term": "Randomised trial",
-          "definition": "A study where participants are assigned to treatment or comparison groups by chance."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:33:49.438Z"
-    },
-    {
-      "id": "pubmed-43153212",
-      "source": "PubMed",
-      "journal": "Medical Principles and Practice",
-      "country": "🇰🇼",
-      "region": "Middle East & Central Asia",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43153212/",
-      "doiUrl": "https://doi.org/10.1159/mpp/adpag039",
-      "title": "Effects of Irrigation Protocols Relevant to Regenerative Endodontics on Root Dentin Gelatinolytic Activity and Matrix Metalloproteinase-2 and -9 Immunolabeling.",
-      "hook": "Dental rinse choice may change tooth tissue",
-      "plain_summary": "Lab study testing which dental rinses best protect tooth root tissue during regenerative root treatment.",
-      "emoji": "🦷",
-      "specialty": "General Medicine",
-      "tags": [
-        "dentistry",
-        "endodontics",
-        "regenerative medicine",
-        "irrigation",
-        "laboratory study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Different rinse protocols changed the activity of enzymes that break down the root's protein scaffold, with effects varying along the root. Rinses with EDTA after sodium hypochlorite produced lower enzyme levels in the apical (deepest) third than the saline-only or other rinse groups. Whether this affects healing is not yet known."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used thirty extracted single-rooted teeth, split at random into five rinse groups of six teeth each. Slices from the top, middle and bottom of each root were examined with lab staining. This was an ex vivo study, meaning it was done on tissue outside the body."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Regenerative root treatment aims to regrow tissue inside a tooth, so the rinse must kill germs without damaging the root's natural scaffold. This study shows that rinse choice can change that scaffold, which future dentists should weigh."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This was a lab study on extracted teeth, not patients, so it cannot show how rinses perform in living mouths. The study also did not measure whether tooth regrowth actually improved."
-        }
-      ],
-      "caption": "Researchers tested five irrigation (rinsing) protocols on thirty extracted single-rooted teeth used in regenerative endodontics, a treatment that aims to regrow tissue inside a tooth. The rinses affected the root's dentin matrix, a protein scaffold, and the activity of enzymes called matrix metalloproteinases (MMP-2 and MMP-9) that can break it down. Effects differed by protocol and by root section, with the deepest part generally showing lower enzyme activity. The study was randomised and blinded, but it was performed in the lab rather than in patients. The authors state that whether these changes affect regenerative outcomes remains to be determined.",
-      "key_terms": [
-        {
-          "term": "Matrix metalloproteinases (MMPs)",
-          "definition": "Enzymes that break down the protein framework of connective tissue, such as the scaffold inside tooth dentin."
-        },
-        {
-          "term": "Ex vivo",
-          "definition": "Done on tissue taken out of the body, studied outside a living organism."
-        },
-        {
-          "term": "Irrigation (in endodontics)",
-          "definition": "Flushing a tooth's root canal with liquid to clean out germs and debris before filling or healing it."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:33:50.674Z"
-    },
-    {
-      "id": "pubmed-43154165",
-      "source": "PubMed",
-      "journal": "The Lancet Global Health",
-      "country": "🌐",
-      "region": "Global health",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43154165/",
-      "doiUrl": "https://doi.org/10.1016/j.langlo.2026.104075",
-      "title": "Burden of disease, injuries, and risk factors in Indonesia and its provinces: a systematic analysis of the Global Burden of Disease Study 2023.",
-      "hook": "Indonesia's health has improved a lot since 1990",
-      "plain_summary": "A large study tracked how long Indonesians live and how healthy those years are, province by province, from 1990 to 2023.",
-      "emoji": "🇮🇩",
-      "specialty": "Public Health",
-      "tags": [
-        "Indonesia",
-        "Global Burden of Disease",
-        "Life expectancy",
-        "Public health",
-        "Provincial inequality"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Indonesians now live about 7.5 years longer than in 1990, reaching around 72.5 years on average. Healthy life expectancy also rose, but big gaps remain between provinces, with Papua lowest and Yogyakarta highest."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers used Global Burden of Disease data from 1990 to 2023 across Indonesia's 34 provinces. This was a large analysis of existing health records and estimates, not a trial testing a treatment on patients."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Heart disease, stroke, and diabetes are now the leading causes of death. Smoking and high blood pressure are key risk factors, so future doctors will likely see these conditions often."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a summary of estimates built from imperfect data, and it shows patterns, not the cause of these changes. Some provinces have incomplete records, so numbers carry uncertainty."
-        }
-      ],
-      "caption": "This systematic analysis from The Lancet Global Health looked at health trends across Indonesia and its 34 provinces from 1990 to 2023. Life expectancy rose by 7.5 years nationally, and deaths from infectious diseases fell sharply. Non-communicable diseases such as stroke, heart disease, and diabetes now cause the most deaths. The COVID-19 pandemic caused a temporary setback, and some provinces had not fully recovered by 2023. The authors call for targeted action in lagging provinces and among working-age men.",
-      "key_terms": [
-        {
-          "term": "Life expectancy",
-          "definition": "The average number of years a newborn is expected to live, based on current death rates at each age."
-        },
-        {
-          "term": "Non-communicable diseases (NCDs)",
-          "definition": "Long-lasting conditions such as heart disease, stroke, cancer, and diabetes that are not passed from person to person."
-        },
-        {
-          "term": "Disability-adjusted life-years (DALYs)",
-          "definition": "A measure combining years of life lost to early death and years lived with disability, used to compare disease burden."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:33:49.092Z"
-    },
-    {
-      "id": "pubmed-43158512",
-      "source": "PubMed",
-      "journal": "NEJM",
-      "country": "🇺🇸",
-      "region": "North America",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158512/",
-      "doiUrl": "https://doi.org/10.1056/NEJMoa2611997",
-      "title": "Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer.",
-      "hook": "A new drug helps untreated advanced breast cancer",
-      "plain_summary": "In a large study in China, a new drug kept cancer from getting worse about twice as long as standard chemo.",
-      "emoji": "💊",
-      "specialty": "Oncology",
-      "tags": [
-        "breast cancer",
-        "cancer drugs",
-        "clinical trial",
-        "oncology",
-        "China study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Patients on the new drug went about twice as long without their cancer getting worse: about 12 months versus 6 months with chemotherapy."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "This was a randomised trial: 537 patients with untreated advanced breast cancer were split by chance into two groups. One group got the new drug, the other got standard chemotherapy. It was run at 71 centres in China."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "This gives doctors a possible new first-line option for a hard-to-treat cancer. Severe side effects were similar overall, about 54% with the new drug versus 56% with chemotherapy."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is an early look from one trial in China, and it shows delayed growth, not yet proof of longer life. Patients and doctors knew which drug was given."
-        }
-      ],
-      "caption": "This phase 3 trial tested sacituzumab tirumotecan, a targeted drug that delivers chemotherapy to cancer cells, in people with advanced triple-negative breast cancer who had not had prior treatment for it. Patients were randomly assigned to the new drug or to chemotherapy chosen by their doctor. The median progression-free survival was 12.1 months with the new drug and 6.0 months with chemotherapy, a meaningful difference. Overall survival data were not yet mature, so it remains unknown whether the drug extends life. Severe side effects were similar in both groups, although eye-surface problems and low neutrophil counts were more common with the new drug. The study was funded by the drug's developer, Sichuan Kelun-Biotech.",
-      "key_terms": [
-        {
-          "term": "Progression-free survival",
-          "definition": "The time from starting treatment until the cancer grows, spreads, or the patient dies, whichever comes first."
-        },
-        {
-          "term": "Randomised trial",
-          "definition": "A study where participants are assigned to treatment groups by chance, so the groups can be fairly compared."
-        },
-        {
-          "term": "Grade 3 or higher adverse events",
-          "definition": "Severe side effects, graded on a scale from 1 (mild) to 5 (death), with 3 meaning serious."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:34:03.116Z"
-    },
-    {
-      "id": "pubmed-43157114",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Europe",
-      "country": "🇪🇺",
-      "region": "Europe",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43157114/",
-      "doiUrl": "https://doi.org/10.1016/j.lanepe.2026.101941",
-      "title": "National, regional, and global iodine status in school-age children, adults, and pregnant women, 2009-2024: an analysis of population-representative data.",
-      "hook": "Many pregnant women may not get enough iodine",
-      "plain_summary": "A global check found iodine levels improving, but pregnant women are often still falling short.",
-      "emoji": "🧂",
-      "specialty": "Public Health",
-      "tags": [
-        "iodine",
-        "pregnancy",
-        "public health",
-        "nutrition",
-        "thyroid",
-        "global health"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Iodine intake has improved in school-age children since 2003, with fewer countries now showing deficiency. Pregnant women were more often short of iodine than children or adults."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers pooled population surveys from 2009 to 2024 across 194 WHO member countries. They measured iodine in urine, a common way to estimate recent iodine intake, and compared children, adults and pregnant women."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Iodine is needed for thyroid hormones that support a baby's brain development. Doctors may need to pay closer attention to iodine status during pregnancy."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This is a population-level survey, so it shows patterns, not what happens to any one person. The authors also suggest the current pregnancy cut-off for adequate iodine may need review."
-        }
-      ],
-      "caption": "This analysis pooled urinary iodine measurements from population studies across 194 WHO Member States between 2009 and 2024. Iodine status in school-age children has improved substantially since 2003, with deficiency falling from 30 to seven countries. However, in 2024 only 26 of 62 countries with data had adequate iodine levels in pregnant women. The authors found median iodine levels were strongly linked across groups, and that the predicted level in pregnant women was below the current adequacy threshold. They call for continued surveillance of iodine levels to guide salt iodisation programmes.",
-      "key_terms": [
-        {
-          "term": "Urinary iodine concentration",
-          "definition": "The amount of iodine measured in a urine sample, used to estimate how much iodine a population recently consumed."
-        },
-        {
-          "term": "Iodine deficiency",
-          "definition": "Having too little iodine in the diet, which can impair thyroid hormone production and brain development."
-        },
-        {
-          "term": "Salt iodisation",
-          "definition": "Adding iodine to table salt as a public health measure to prevent iodine deficiency."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:33:54.949Z"
-    },
-    {
-      "id": "pubmed-43157029",
-      "source": "PubMed",
-      "journal": "The Lancet Regional Health – Western Pacific",
-      "country": "🌏",
-      "region": "East Asia & Pacific",
-      "peerReviewed": true,
-      "date": "2026-12-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43157029/",
-      "doiUrl": "https://doi.org/10.1016/j.lanwpc.2026.102036",
-      "title": "Lifetime risk of heart failure and age-specific risk factor impact in a multi-ethnic asian population: a prospective cohort study.",
-      "hook": "Heart failure risk differs by ethnicity in Asia",
-      "plain_summary": "Singapore researchers tracked over 12,000 people and found heart failure risk varies by ethnic group.",
-      "emoji": "❤️",
-      "specialty": "Cardiology",
-      "tags": [
-        "heart failure",
-        "Asia",
-        "lifetime risk",
-        "diabetes",
-        "ethnicity",
-        "cohort study"
-      ],
-      "slides": [
-        {
-          "heading": "The finding",
-          "text": "Over about 13 years, Malay participants had the highest lifetime risk of heart failure, about 30% by age 90, versus about 15% for Chinese participants. Men and women had similar risk. Diabetes raised heart failure risk more strongly in younger people."
-        },
-        {
-          "heading": "How they studied it",
-          "text": "Researchers followed 12,819 heart-failure-free adults in Singapore's Multi-Ethnic Cohort, a long-term study of a population. Heart failure cases were identified using national health records. This was a prospective cohort: people were tracked forward over time."
-        },
-        {
-          "heading": "Why it matters",
-          "text": "Heart failure risk is not the same across ethnic groups, so screening and prevention may need to account for ethnicity. Diabetes appears especially important to control early in life, when its relative effect was largest."
-        },
-        {
-          "heading": "Keep in mind",
-          "text": "This shows associations, not proof that diabetes or ethnicity directly causes heart failure. The study had 409 heart failure cases, and the wide confidence ranges mean the exact percentages are uncertain."
-        }
-      ],
-      "caption": "This prospective cohort study followed 12,819 heart-failure-free adults in Singapore for a median of 13.5 years, with 409 heart failure events recorded through national health records. Lifetime risk by age 90 was similar for men and women but differed by ethnicity, highest among Malays at 29.5%, then Indians at 23.1%, and Chinese at 15.2%. Diabetes had a much stronger relative effect on heart failure in people under 45 than in those 65 and older. These findings are associations from one population, and confidence intervals are wide.",
-      "key_terms": [
-        {
-          "term": "Prospective cohort study",
-          "definition": "A study that follows a group of people forward over time to see who develops a condition."
-        },
-        {
-          "term": "Lifetime risk",
-          "definition": "The estimated chance a person will develop a condition at some point before a given age, here 90."
-        },
-        {
-          "term": "Hazard ratio (HR)",
-          "definition": "A number comparing how fast events happen in one group versus another; 2 means about twice the rate."
-        }
-      ],
-      "aiSummary": true,
-      "model": "claude-haiku-5-5",
-      "addedAt": "2026-12-09T19:33:55.734Z"
     }
   ]
 }
